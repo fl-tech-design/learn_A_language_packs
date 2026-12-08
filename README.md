@@ -17,11 +17,13 @@ This repository holds the **sources** for all course language packs and the
 
 ```
 learn_A_language_packs/
-├── language_dict/<lang>/      Dictionary JSONs per language (30 verb files,
-│                              optionally extra categories such as adjectives)
+├── language_dict/<lang>/      ONE main folder per language. Inside: one folder
+│                              per category (`<lang>_verbs/`, `<lang>_adjectives/`,
+│                              …), inside that one folder per CEFR level
+│                              (`<lang>_verbs_a1/`, …). See below.
 ├── audio/<lang>/              Audio files; relative paths are identical to the
 │                              `audio` field entries inside the dictionary JSONs
-├── grammar/grammar_<lang>/    Grammar documents (currently only German)
+├── grammar/grammar_<lang>/    Grammar documents (de, es, fr)
 ├── tools/build_packs.dart     Build pipeline: creates the ZIPs + manifest.json
 ├── dist/packs-v<version>/     Versioned, immutable pack ZIPs (committed)
 ├── manifest/manifest.json     Central manifest with SHA-256 sums + URLs
@@ -29,6 +31,22 @@ learn_A_language_packs/
 ```
 
 Language codes: `de`, `en`, `fr`, `es`, `el`, `ru`, `it`, `pt`.
+
+### Dictionary structure (Ticket #87)
+
+Every language has exactly ONE main folder `language_dict/<lang>/`. Inside it
+there is one folder per **category** (`<lang>_verbs/`, `<lang>_adjectives/`, …)
+and inside that one folder per **CEFR level** (`<lang>_verbs_a1/`, …):
+
+```
+language_dict/de/
+├── de_verbs/de_verbs_a1/de_to_be.json
+└── de_adjectives/de_adjectives_a1.json
+```
+
+The build pipeline copies the whole language main folder, so new category
+folders are packed automatically – no change to `tools/build_packs.dart`
+needed when a category is added.
 
 ## Pack format
 
@@ -39,7 +57,7 @@ following contents:
 ```
 lal-pack-<lang>-<version>.zip
 ├── pack.json                  Pack metadata (see below)
-├── language_dict/<lang>/      Dictionary JSONs
+├── language_dict/<lang>/      Language main folder (categories + levels)
 ├── audio/<lang>/              Audio files
 └── grammar/grammar_<lang>/    Grammar (only if present for that language)
 ```
