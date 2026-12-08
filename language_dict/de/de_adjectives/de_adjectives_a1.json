@@ -1,6 +1,7 @@
 {
     "groß": {
         "word": "groß",
+        "id": "size_01",
         "group": "size",
         "examples": [
             "Das Haus ist groß.",
@@ -16,6 +17,7 @@
     },
     "klein": {
         "word": "klein",
+        "id": "size_02",
         "group": "size",
         "examples": [
             "Das Kind ist klein.",
@@ -31,6 +33,7 @@
     },
     "lang": {
         "word": "lang",
+        "id": "size_03",
         "group": "size",
         "examples": [
             "Der Film ist lang.",
@@ -46,6 +49,7 @@
     },
     "kurz": {
         "word": "kurz",
+        "id": "size_04",
         "group": "size",
         "examples": [
             "Das Kleid ist kurz.",
@@ -61,6 +65,7 @@
     },
     "hoch": {
         "word": "hoch",
+        "id": "size_05",
         "group": "size",
         "examples": [
             "Der Turm ist hoch.",
@@ -76,6 +81,7 @@
     },
     "niedrig": {
         "word": "niedrig",
+        "id": "size_06",
         "group": "size",
         "examples": [
             "Der Tisch ist niedrig.",
@@ -91,6 +97,7 @@
     },
     "tief": {
         "word": "tief",
+        "id": "size_07",
         "group": "size",
         "examples": [
             "Der See ist tief.",
@@ -106,6 +113,7 @@
     },
     "breit": {
         "word": "breit",
+        "id": "size_08",
         "group": "size",
         "examples": [
             "Die Straße ist breit.",
@@ -121,6 +129,7 @@
     },
     "schmal": {
         "word": "schmal",
+        "id": "size_09",
         "group": "size",
         "examples": [
             "Der Weg ist schmal.",
@@ -136,6 +145,7 @@
     },
     "dick": {
         "word": "dick",
+        "id": "size_10",
         "group": "size",
         "examples": [
             "Das Buch ist dick.",
@@ -151,6 +161,7 @@
     },
     "dünn": {
         "word": "dünn",
+        "id": "size_11",
         "group": "size",
         "examples": [
             "Das Papier ist dünn.",
@@ -166,6 +177,7 @@
     },
     "weit": {
         "word": "weit",
+        "id": "size_12",
         "group": "size",
         "examples": [
             "Der Weg ist weit.",
@@ -181,6 +193,7 @@
     },
     "eng": {
         "word": "eng",
+        "id": "size_13",
         "group": "size",
         "examples": [
             "Die Hose ist eng.",
@@ -196,6 +209,7 @@
     },
     "leicht": {
         "word": "leicht",
+        "id": "size_14",
         "group": "size",
         "examples": [
             "Die Tasche ist leicht.",
@@ -211,6 +225,7 @@
     },
     "schwer": {
         "word": "schwer",
+        "id": "size_15",
         "group": "size",
         "examples": [
             "Der Koffer ist schwer.",
@@ -226,6 +241,7 @@
     },
     "gut": {
         "word": "gut",
+        "id": "quality_01",
         "group": "quality",
         "examples": [
             "Das Essen ist gut.",
@@ -241,6 +257,7 @@
     },
     "schlecht": {
         "word": "schlecht",
+        "id": "quality_02",
         "group": "quality",
         "examples": [
             "Das Wetter ist schlecht.",
@@ -256,6 +273,7 @@
     },
     "billig": {
         "word": "billig",
+        "id": "quality_03",
         "group": "quality",
         "examples": [
             "Das Brot ist billig.",
@@ -271,6 +289,7 @@
     },
     "teuer": {
         "word": "teuer",
+        "id": "quality_04",
         "group": "quality",
         "examples": [
             "Das Auto ist teuer.",
@@ -286,6 +305,7 @@
     },
     "einfach": {
         "word": "einfach",
+        "id": "quality_05",
         "group": "quality",
         "examples": [
             "Die Aufgabe ist einfach.",
@@ -301,6 +321,7 @@
     },
     "schwierig": {
         "word": "schwierig",
+        "id": "quality_06",
         "group": "quality",
         "examples": [
             "Die Frage ist schwierig.",
@@ -316,6 +337,7 @@
     },
     "wichtig": {
         "word": "wichtig",
+        "id": "quality_07",
         "group": "quality",
         "examples": [
             "Das ist sehr wichtig.",
@@ -331,6 +353,7 @@
     },
     "richtig": {
         "word": "richtig",
+        "id": "quality_08",
         "group": "quality",
         "examples": [
             "Die Antwort ist richtig.",
@@ -344,6 +367,7 @@
     },
     "falsch": {
         "word": "falsch",
+        "id": "quality_09",
         "group": "quality",
         "examples": [
             "Die Antwort ist falsch.",
@@ -357,6 +381,7 @@
     },
     "schön": {
         "word": "schön",
+        "id": "quality_10",
         "group": "quality",
         "examples": [
             "Die Blume ist schön.",
@@ -372,6 +397,7 @@
     },
     "hässlich": {
         "word": "hässlich",
+        "id": "quality_11",
         "group": "quality",
         "examples": [
             "Das Gebäude ist hässlich.",
@@ -387,6 +413,7 @@
     },
     "interessant": {
         "word": "interessant",
+        "id": "quality_12",
         "group": "quality",
         "examples": [
             "Das Buch ist interessant.",
@@ -402,6 +429,7 @@
     },
     "langweilig": {
         "word": "langweilig",
+        "id": "quality_13",
         "group": "quality",
         "examples": [
             "Der Film ist langweilig.",
@@ -417,6 +445,7 @@
     },
     "bequem": {
         "word": "bequem",
+        "id": "quality_14",
         "group": "quality",
         "examples": [
             "Der Stuhl ist bequem.",
@@ -432,6 +461,7 @@
     },
     "praktisch": {
         "word": "praktisch",
+        "id": "quality_15",
         "group": "quality",
         "examples": [
             "Die Tasche ist praktisch.",
@@ -447,6 +477,7 @@
     },
     "alt": {
         "word": "alt",
+        "id": "state_01",
         "group": "state",
         "examples": [
             "Mein Opa ist alt.",
@@ -462,6 +493,7 @@
     },
     "jung": {
         "word": "jung",
+        "id": "state_02",
         "group": "state",
         "examples": [
             "Sie ist noch jung.",
@@ -477,6 +509,7 @@
     },
     "neu": {
         "word": "neu",
+        "id": "state_03",
         "group": "state",
         "examples": [
             "Ich habe ein neues Handy.",
@@ -492,6 +525,7 @@
     },
     "fertig": {
         "word": "fertig",
+        "id": "state_04",
         "group": "state",
         "examples": [
             "Ich bin fertig.",
@@ -505,6 +539,7 @@
     },
     "kaputt": {
         "word": "kaputt",
+        "id": "state_05",
         "group": "state",
         "examples": [
             "Das Auto ist kaputt.",
@@ -518,6 +553,7 @@
     },
     "offen": {
         "word": "offen",
+        "id": "state_06",
         "group": "state",
         "examples": [
             "Der Laden ist offen.",
@@ -531,6 +567,7 @@
     },
     "geschlossen": {
         "word": "geschlossen",
+        "id": "state_07",
         "group": "state",
         "examples": [
             "Der Laden ist geschlossen.",
@@ -544,6 +581,7 @@
     },
     "frei": {
         "word": "frei",
+        "id": "state_08",
         "group": "state",
         "examples": [
             "Der Platz ist frei.",
@@ -559,6 +597,7 @@
     },
     "besetzt": {
         "word": "besetzt",
+        "id": "state_09",
         "group": "state",
         "examples": [
             "Der Platz ist besetzt.",
@@ -572,6 +611,7 @@
     },
     "voll": {
         "word": "voll",
+        "id": "state_10",
         "group": "state",
         "examples": [
             "Der Bus ist voll.",
@@ -587,6 +627,7 @@
     },
     "leer": {
         "word": "leer",
+        "id": "state_11",
         "group": "state",
         "examples": [
             "Die Flasche ist leer.",
@@ -602,6 +643,7 @@
     },
     "sauber": {
         "word": "sauber",
+        "id": "state_12",
         "group": "state",
         "examples": [
             "Das Zimmer ist sauber.",
@@ -617,6 +659,7 @@
     },
     "schmutzig": {
         "word": "schmutzig",
+        "id": "state_13",
         "group": "state",
         "examples": [
             "Die Schuhe sind schmutzig.",
@@ -632,6 +675,7 @@
     },
     "verheiratet": {
         "word": "verheiratet",
+        "id": "state_14",
         "group": "state",
         "examples": [
             "Sie ist verheiratet.",
@@ -645,6 +689,7 @@
     },
     "ledig": {
         "word": "ledig",
+        "id": "state_15",
         "group": "state",
         "examples": [
             "Er ist noch ledig.",
@@ -658,6 +703,7 @@
     },
     "warm": {
         "word": "warm",
+        "id": "senses_01",
         "group": "senses",
         "examples": [
             "Das Wasser ist warm.",
@@ -673,6 +719,7 @@
     },
     "kalt": {
         "word": "kalt",
+        "id": "senses_02",
         "group": "senses",
         "examples": [
             "Das Wasser ist kalt.",
@@ -688,6 +735,7 @@
     },
     "heiß": {
         "word": "heiß",
+        "id": "senses_03",
         "group": "senses",
         "examples": [
             "Der Tee ist heiß.",
@@ -703,6 +751,7 @@
     },
     "kühl": {
         "word": "kühl",
+        "id": "senses_04",
         "group": "senses",
         "examples": [
             "Das Wasser ist kühl.",
@@ -718,6 +767,7 @@
     },
     "nass": {
         "word": "nass",
+        "id": "senses_05",
         "group": "senses",
         "examples": [
             "Die Straße ist nass.",
@@ -733,6 +783,7 @@
     },
     "trocken": {
         "word": "trocken",
+        "id": "senses_06",
         "group": "senses",
         "examples": [
             "Die Wäsche ist trocken.",
@@ -748,6 +799,7 @@
     },
     "hell": {
         "word": "hell",
+        "id": "senses_07",
         "group": "senses",
         "examples": [
             "Das Zimmer ist hell.",
@@ -763,6 +815,7 @@
     },
     "dunkel": {
         "word": "dunkel",
+        "id": "senses_08",
         "group": "senses",
         "examples": [
             "Es ist dunkel.",
@@ -778,6 +831,7 @@
     },
     "laut": {
         "word": "laut",
+        "id": "senses_09",
         "group": "senses",
         "examples": [
             "Die Musik ist laut.",
@@ -793,6 +847,7 @@
     },
     "leise": {
         "word": "leise",
+        "id": "senses_10",
         "group": "senses",
         "examples": [
             "Die Musik ist leise.",
@@ -808,6 +863,7 @@
     },
     "gesund": {
         "word": "gesund",
+        "id": "senses_11",
         "group": "senses",
         "examples": [
             "Obst ist gesund.",
@@ -823,6 +879,7 @@
     },
     "krank": {
         "word": "krank",
+        "id": "senses_12",
         "group": "senses",
         "examples": [
             "Er ist krank.",
@@ -838,6 +895,7 @@
     },
     "hungrig": {
         "word": "hungrig",
+        "id": "senses_13",
         "group": "senses",
         "examples": [
             "Ich bin hungrig.",
@@ -853,6 +911,7 @@
     },
     "durstig": {
         "word": "durstig",
+        "id": "senses_14",
         "group": "senses",
         "examples": [
             "Ich bin durstig.",
@@ -867,6 +926,7 @@
     },
     "müde": {
         "word": "müde",
+        "id": "senses_15",
         "group": "senses",
         "examples": [
             "Ich bin sehr müde.",
@@ -882,6 +942,7 @@
     },
     "spät": {
         "word": "spät",
+        "id": "feelings_01",
         "group": "feelings",
         "examples": [
             "Es ist schon spät.",
@@ -897,6 +958,7 @@
     },
     "früh": {
         "word": "früh",
+        "id": "feelings_02",
         "group": "feelings",
         "examples": [
             "Es ist noch früh.",
@@ -912,6 +974,7 @@
     },
     "schnell": {
         "word": "schnell",
+        "id": "feelings_03",
         "group": "feelings",
         "examples": [
             "Das Auto ist schnell.",
@@ -927,6 +990,7 @@
     },
     "langsam": {
         "word": "langsam",
+        "id": "feelings_04",
         "group": "feelings",
         "examples": [
             "Die Schildkröte ist langsam.",
@@ -942,6 +1006,7 @@
     },
     "freundlich": {
         "word": "freundlich",
+        "id": "feelings_05",
         "group": "feelings",
         "examples": [
             "Die Frau ist freundlich.",
@@ -957,6 +1022,7 @@
     },
     "nett": {
         "word": "nett",
+        "id": "feelings_06",
         "group": "feelings",
         "examples": [
             "Der Nachbar ist nett.",
@@ -972,6 +1038,7 @@
     },
     "lustig": {
         "word": "lustig",
+        "id": "feelings_07",
         "group": "feelings",
         "examples": [
             "Der Film ist lustig.",
@@ -987,6 +1054,7 @@
     },
     "traurig": {
         "word": "traurig",
+        "id": "feelings_08",
         "group": "feelings",
         "examples": [
             "Sie ist traurig.",
@@ -1002,6 +1070,7 @@
     },
     "glücklich": {
         "word": "glücklich",
+        "id": "feelings_09",
         "group": "feelings",
         "examples": [
             "Ich bin glücklich.",
@@ -1017,6 +1086,7 @@
     },
     "böse": {
         "word": "böse",
+        "id": "feelings_10",
         "group": "feelings",
         "examples": [
             "Der Hund ist böse.",
@@ -1032,6 +1102,7 @@
     },
     "ruhig": {
         "word": "ruhig",
+        "id": "feelings_11",
         "group": "feelings",
         "examples": [
             "Die Straße ist ruhig.",
@@ -1047,6 +1118,7 @@
     },
     "lecker": {
         "word": "lecker",
+        "id": "feelings_12",
         "group": "feelings",
         "examples": [
             "Das Essen ist lecker.",
@@ -1061,6 +1133,7 @@
     },
     "süß": {
         "word": "süß",
+        "id": "feelings_13",
         "group": "feelings",
         "examples": [
             "Der Kuchen ist süß.",
@@ -1076,6 +1149,7 @@
     },
     "salzig": {
         "word": "salzig",
+        "id": "feelings_14",
         "group": "feelings",
         "examples": [
             "Die Suppe ist salzig.",
@@ -1090,6 +1164,7 @@
     },
     "sauer": {
         "word": "sauer",
+        "id": "feelings_15",
         "group": "feelings",
         "examples": [
             "Die Zitrone ist sauer.",

@@ -1,6 +1,7 @@
 {
     "grande": {
         "word": "grande",
+        "id": "size_01",
         "group": "size",
         "examples": [
             "La casa es grande.",
@@ -16,6 +17,7 @@
     },
     "pequeño": {
         "word": "pequeño",
+        "id": "size_02",
         "group": "size",
         "examples": [
             "El niño es pequeño.",
@@ -31,6 +33,7 @@
     },
     "largo": {
         "word": "largo",
+        "id": "size_03",
         "group": "size",
         "examples": [
             "La película es larga.",
@@ -46,6 +49,7 @@
     },
     "corto": {
         "word": "corto",
+        "id": "size_04",
         "group": "size",
         "examples": [
             "El vestido es corto.",
@@ -61,6 +65,7 @@
     },
     "alto": {
         "word": "alto",
+        "id": "size_05",
         "group": "size",
         "examples": [
             "La torre es alta.",
@@ -76,6 +81,7 @@
     },
     "bajo": {
         "word": "bajo",
+        "id": "size_06",
         "group": "size",
         "examples": [
             "La mesa es baja.",
@@ -91,6 +97,7 @@
     },
     "profundo": {
         "word": "profundo",
+        "id": "size_07",
         "group": "size",
         "examples": [
             "El lago es profundo.",
@@ -106,6 +113,7 @@
     },
     "ancho": {
         "word": "ancho",
+        "id": "size_08",
         "group": "size",
         "examples": [
             "La calle es ancha.",
@@ -121,6 +129,7 @@
     },
     "angosto": {
         "word": "angosto",
+        "id": "size_09",
         "group": "size",
         "examples": [
             "El camino es angosto.",
@@ -136,6 +145,7 @@
     },
     "grueso": {
         "word": "grueso",
+        "id": "size_10",
         "group": "size",
         "examples": [
             "El libro es grueso.",
@@ -151,6 +161,7 @@
     },
     "fino": {
         "word": "fino",
+        "id": "size_11",
         "group": "size",
         "examples": [
             "El papel es fino.",
@@ -166,6 +177,7 @@
     },
     "lejano": {
         "word": "lejano",
+        "id": "size_12",
         "group": "size",
         "examples": [
             "El camino es lejano.",
@@ -181,6 +193,7 @@
     },
     "estrecho": {
         "word": "estrecho",
+        "id": "size_13",
         "group": "size",
         "examples": [
             "Los pantalones son estrechos.",
@@ -196,6 +209,7 @@
     },
     "ligero": {
         "word": "ligero",
+        "id": "size_14",
         "group": "size",
         "examples": [
             "La bolsa es ligera.",
@@ -211,6 +225,7 @@
     },
     "pesado": {
         "word": "pesado",
+        "id": "size_15",
         "group": "size",
         "examples": [
             "La maleta es pesada.",
@@ -226,6 +241,7 @@
     },
     "bueno": {
         "word": "bueno",
+        "id": "quality_01",
         "group": "quality",
         "examples": [
             "La comida es buena.",
@@ -241,6 +257,7 @@
     },
     "malo": {
         "word": "malo",
+        "id": "quality_02",
         "group": "quality",
         "examples": [
             "El tiempo es malo.",
@@ -256,6 +273,7 @@
     },
     "barato": {
         "word": "barato",
+        "id": "quality_03",
         "group": "quality",
         "examples": [
             "El pan es barato.",
@@ -271,6 +289,7 @@
     },
     "caro": {
         "word": "caro",
+        "id": "quality_04",
         "group": "quality",
         "examples": [
             "El coche es caro.",
@@ -286,6 +305,7 @@
     },
     "fácil": {
         "word": "fácil",
+        "id": "quality_05",
         "group": "quality",
         "examples": [
             "La tarea es fácil.",
@@ -301,6 +321,7 @@
     },
     "difícil": {
         "word": "difícil",
+        "id": "quality_06",
         "group": "quality",
         "examples": [
             "La pregunta es difícil.",
@@ -316,6 +337,7 @@
     },
     "importante": {
         "word": "importante",
+        "id": "quality_07",
         "group": "quality",
         "examples": [
             "Eso es muy importante.",
@@ -331,6 +353,7 @@
     },
     "correcto": {
         "word": "correcto",
+        "id": "quality_08",
         "group": "quality",
         "examples": [
             "La respuesta es correcta.",
@@ -344,6 +367,7 @@
     },
     "incorrecto": {
         "word": "incorrecto",
+        "id": "quality_09",
         "group": "quality",
         "examples": [
             "La respuesta es incorrecta.",
@@ -357,6 +381,7 @@
     },
     "bonito": {
         "word": "bonito",
+        "id": "quality_10",
         "group": "quality",
         "examples": [
             "La flor es bonita.",
@@ -372,6 +397,7 @@
     },
     "feo": {
         "word": "feo",
+        "id": "quality_11",
         "group": "quality",
         "examples": [
             "El edificio es feo.",
@@ -387,6 +413,7 @@
     },
     "interesante": {
         "word": "interesante",
+        "id": "quality_12",
         "group": "quality",
         "examples": [
             "El libro es interesante.",
@@ -402,6 +429,7 @@
     },
     "aburrido": {
         "word": "aburrido",
+        "id": "quality_13",
         "group": "quality",
         "examples": [
             "La película es aburrida.",
@@ -417,6 +445,7 @@
     },
     "cómodo": {
         "word": "cómodo",
+        "id": "quality_14",
         "group": "quality",
         "examples": [
             "La silla es cómoda.",
@@ -432,6 +461,7 @@
     },
     "práctico": {
         "word": "práctico",
+        "id": "quality_15",
         "group": "quality",
         "examples": [
             "La bolsa es práctica.",
@@ -447,6 +477,7 @@
     },
     "viejo": {
         "word": "viejo",
+        "id": "state_01",
         "group": "state",
         "examples": [
             "Mi abuelo es viejo.",
@@ -462,6 +493,7 @@
     },
     "joven": {
         "word": "joven",
+        "id": "state_02",
         "group": "state",
         "examples": [
             "Ella es joven.",
@@ -477,6 +509,7 @@
     },
     "nuevo": {
         "word": "nuevo",
+        "id": "state_03",
         "group": "state",
         "examples": [
             "Tengo un teléfono nuevo.",
@@ -492,6 +525,7 @@
     },
     "terminado": {
         "word": "terminado",
+        "id": "state_04",
         "group": "state",
         "examples": [
             "He terminado.",
@@ -505,6 +539,7 @@
     },
     "roto": {
         "word": "roto",
+        "id": "state_05",
         "group": "state",
         "examples": [
             "El coche está roto.",
@@ -518,6 +553,7 @@
     },
     "abierto": {
         "word": "abierto",
+        "id": "state_06",
         "group": "state",
         "examples": [
             "La tienda está abierta.",
@@ -531,6 +567,7 @@
     },
     "cerrado": {
         "word": "cerrado",
+        "id": "state_07",
         "group": "state",
         "examples": [
             "La tienda está cerrada.",
@@ -544,6 +581,7 @@
     },
     "libre": {
         "word": "libre",
+        "id": "state_08",
         "group": "state",
         "examples": [
             "El asiento está libre.",
@@ -559,6 +597,7 @@
     },
     "ocupado": {
         "word": "ocupado",
+        "id": "state_09",
         "group": "state",
         "examples": [
             "El asiento está ocupado.",
@@ -572,6 +611,7 @@
     },
     "lleno": {
         "word": "lleno",
+        "id": "state_10",
         "group": "state",
         "examples": [
             "El autobús está lleno.",
@@ -587,6 +627,7 @@
     },
     "vacío": {
         "word": "vacío",
+        "id": "state_11",
         "group": "state",
         "examples": [
             "La botella está vacía.",
@@ -602,6 +643,7 @@
     },
     "limpio": {
         "word": "limpio",
+        "id": "state_12",
         "group": "state",
         "examples": [
             "La habitación está limpia.",
@@ -617,6 +659,7 @@
     },
     "sucio": {
         "word": "sucio",
+        "id": "state_13",
         "group": "state",
         "examples": [
             "Los zapatos están sucios.",
@@ -632,6 +675,7 @@
     },
     "casado": {
         "word": "casado",
+        "id": "state_14",
         "group": "state",
         "examples": [
             "Ella está casada.",
@@ -645,6 +689,7 @@
     },
     "soltero": {
         "word": "soltero",
+        "id": "state_15",
         "group": "state",
         "examples": [
             "Él está soltero.",
@@ -658,6 +703,7 @@
     },
     "templado": {
         "word": "templado",
+        "id": "senses_01",
         "group": "senses",
         "examples": [
             "El agua está templada.",
@@ -673,6 +719,7 @@
     },
     "frío": {
         "word": "frío",
+        "id": "senses_02",
         "group": "senses",
         "examples": [
             "El agua está fría.",
@@ -688,6 +735,7 @@
     },
     "caliente": {
         "word": "caliente",
+        "id": "senses_03",
         "group": "senses",
         "examples": [
             "El té está caliente.",
@@ -703,6 +751,7 @@
     },
     "fresco": {
         "word": "fresco",
+        "id": "senses_04",
         "group": "senses",
         "examples": [
             "El agua está fresca.",
@@ -718,6 +767,7 @@
     },
     "mojado": {
         "word": "mojado",
+        "id": "senses_05",
         "group": "senses",
         "examples": [
             "La calle está mojada.",
@@ -733,6 +783,7 @@
     },
     "seco": {
         "word": "seco",
+        "id": "senses_06",
         "group": "senses",
         "examples": [
             "La ropa está seca.",
@@ -748,6 +799,7 @@
     },
     "claro": {
         "word": "claro",
+        "id": "senses_07",
         "group": "senses",
         "examples": [
             "La habitación está clara.",
@@ -763,6 +815,7 @@
     },
     "oscuro": {
         "word": "oscuro",
+        "id": "senses_08",
         "group": "senses",
         "examples": [
             "Está oscuro.",
@@ -778,6 +831,7 @@
     },
     "ruidoso": {
         "word": "ruidoso",
+        "id": "senses_09",
         "group": "senses",
         "examples": [
             "La música es ruidosa.",
@@ -793,6 +847,7 @@
     },
     "silencioso": {
         "word": "silencioso",
+        "id": "senses_10",
         "group": "senses",
         "examples": [
             "La música es silenciosa.",
@@ -808,6 +863,7 @@
     },
     "sano": {
         "word": "sano",
+        "id": "senses_11",
         "group": "senses",
         "examples": [
             "La fruta es sana.",
@@ -823,6 +879,7 @@
     },
     "enfermo": {
         "word": "enfermo",
+        "id": "senses_12",
         "group": "senses",
         "examples": [
             "Él está enfermo.",
@@ -838,6 +895,7 @@
     },
     "hambriento": {
         "word": "hambriento",
+        "id": "senses_13",
         "group": "senses",
         "examples": [
             "Tengo hambre.",
@@ -853,6 +911,7 @@
     },
     "sediento": {
         "word": "sediento",
+        "id": "senses_14",
         "group": "senses",
         "examples": [
             "Tengo sed.",
@@ -867,6 +926,7 @@
     },
     "cansado": {
         "word": "cansado",
+        "id": "senses_15",
         "group": "senses",
         "examples": [
             "Estoy muy cansado.",
@@ -882,6 +942,7 @@
     },
     "tarde": {
         "word": "tarde",
+        "id": "feelings_01",
         "group": "feelings",
         "examples": [
             "Ya es tarde.",
@@ -897,6 +958,7 @@
     },
     "temprano": {
         "word": "temprano",
+        "id": "feelings_02",
         "group": "feelings",
         "examples": [
             "Todavía es temprano.",
@@ -912,6 +974,7 @@
     },
     "rápido": {
         "word": "rápido",
+        "id": "feelings_03",
         "group": "feelings",
         "examples": [
             "El coche es rápido.",
@@ -927,6 +990,7 @@
     },
     "lento": {
         "word": "lento",
+        "id": "feelings_04",
         "group": "feelings",
         "examples": [
             "La tortuga es lenta.",
@@ -942,6 +1006,7 @@
     },
     "amable": {
         "word": "amable",
+        "id": "feelings_05",
         "group": "feelings",
         "examples": [
             "La mujer es amable.",
@@ -957,6 +1022,7 @@
     },
     "simpático": {
         "word": "simpático",
+        "id": "feelings_06",
         "group": "feelings",
         "examples": [
             "El vecino es simpático.",
@@ -972,6 +1038,7 @@
     },
     "divertido": {
         "word": "divertido",
+        "id": "feelings_07",
         "group": "feelings",
         "examples": [
             "La película es divertida.",
@@ -987,6 +1054,7 @@
     },
     "triste": {
         "word": "triste",
+        "id": "feelings_08",
         "group": "feelings",
         "examples": [
             "Ella está triste.",
@@ -1002,6 +1070,7 @@
     },
     "feliz": {
         "word": "feliz",
+        "id": "feelings_09",
         "group": "feelings",
         "examples": [
             "Estoy feliz.",
@@ -1017,6 +1086,7 @@
     },
     "enfadado": {
         "word": "enfadado",
+        "id": "feelings_10",
         "group": "feelings",
         "examples": [
             "El perro está enfadado.",
@@ -1032,6 +1102,7 @@
     },
     "tranquilo": {
         "word": "tranquilo",
+        "id": "feelings_11",
         "group": "feelings",
         "examples": [
             "La calle está tranquila.",
@@ -1047,6 +1118,7 @@
     },
     "delicioso": {
         "word": "delicioso",
+        "id": "feelings_12",
         "group": "feelings",
         "examples": [
             "La comida está deliciosa.",
@@ -1061,6 +1133,7 @@
     },
     "dulce": {
         "word": "dulce",
+        "id": "feelings_13",
         "group": "feelings",
         "examples": [
             "El pastel es dulce.",
@@ -1076,6 +1149,7 @@
     },
     "salado": {
         "word": "salado",
+        "id": "feelings_14",
         "group": "feelings",
         "examples": [
             "La sopa está salada.",
@@ -1090,6 +1164,7 @@
     },
     "ácido": {
         "word": "ácido",
+        "id": "feelings_15",
         "group": "feelings",
         "examples": [
             "El limón es ácido.",

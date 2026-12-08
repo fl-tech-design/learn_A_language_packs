@@ -28,7 +28,7 @@ import 'dart:io';
 /// Pack version. Bump this for every content change. The matching GitHub
 /// Release tag is `packs-v<version>` – all download URLs are derived from it
 /// and are therefore immutable.
-const String packVersion = '1.1.0';
+const String packVersion = '1.2.0';
 
 /// Format version of `pack.json` and `manifest/manifest.json`.
 const int schemaVersion = 1;
@@ -49,7 +49,9 @@ const List<String> packContents = [
 /// The dictionary layout changed in Ticket #87 (`language_dict/<lang>_verbs/
 /// <lang>_verbs_a1/`), so older app versions cannot read these packs.
 /// App release with the new layout: 1.18.0+41.
-const String minAppVersion = '1.18.0';
+/// Ticket #91: the adjective files now carry stable IDs (`adj_<group>_<nr>`);
+/// the matching app release (translation pairing via IDs) is 1.20.0+43.
+const String minAppVersion = '1.20.0';
 
 /// Base URL for immutable download assets: versioned paths under `dist/`
 /// in this repository's `main` branch (served via raw.githubusercontent.com).
