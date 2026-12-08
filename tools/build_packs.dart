@@ -18,7 +18,7 @@
 // ZIP layout (mirrors the app's asset paths, so extracted packs work without
 // path rewrites):
 //   pack.json
-//   language_dict/<lang>/...
+//   language_dict/<lang>/<lang>_verbs/<lang>_verbs_a1/...   (Ticket #87)
 //   audio/<lang>/...
 //   grammar/grammar_<lang>/...   (only if present)
 
@@ -28,7 +28,7 @@ import 'dart:io';
 /// Pack version. Bump this for every content change. The matching GitHub
 /// Release tag is `packs-v<version>` – all download URLs are derived from it
 /// and are therefore immutable.
-const String packVersion = '1.0.0';
+const String packVersion = '1.1.0';
 
 /// Format version of `pack.json` and `manifest/manifest.json`.
 const int schemaVersion = 1;
@@ -46,9 +46,10 @@ const List<String> packContents = [
 ];
 
 /// Minimum app version required to install these packs.
-/// The app is currently at 1.12.2+26; this is the expected next release –
-/// adjust here if the release number differs.
-const String minAppVersion = '1.13.0';
+/// The dictionary layout changed in Ticket #87 (`language_dict/<lang>_verbs/
+/// <lang>_verbs_a1/`), so older app versions cannot read these packs.
+/// App release with the new layout: 1.18.0+41.
+const String minAppVersion = '1.18.0';
 
 /// Base URL for immutable download assets: versioned paths under `dist/`
 /// in this repository's `main` branch (served via raw.githubusercontent.com).
@@ -152,9 +153,23 @@ Future<void> main() async {
   stdout.writeln('\nManifest written: $manifestPath (${packs.length} packs)');
 }
 
-Directory _sourceDir(Directory root, String content, String lang) =>
-    Directory('${root.path}/$content/'
-        '${content == 'grammar' ? 'grammar_$lang' : lang}');
+/// Quellordner eines Inhalts für eine Sprache.
+///
+/// `language_dict` liegt seit Ticket #87 in der Sprach-/Kategorie-/Level-
+/// Struktur `language_dict/<lang>/<lang>_verbs/<lang>_verbs_a1/` (ein
+/// Hauptordner pro Sprache, darin die Kategorie-Ordner, darin die Level).
+///
+/// Für `language_dict` wird deshalb der komplette Sprach-Hauptordner kopiert
+/// (nicht nur der Level-Ordner): So landen alle Kategorie-Ordner der Sprache
+/// (z. B. `de_adjectives`) automatisch im Paket, ohne dass dieses Skript die
+/// Kategorien kennen muss. Alle anderen Inhalte bleiben beim bisherigen Schema.
+Directory _sourceDir(Directory root, String content, String lang) {
+  if (content == 'language_dict') {
+    return Directory('${root.path}/language_dict/$lang');
+  }
+  return Directory(
+      '${root.path}/$content/${content == 'grammar' ? 'grammar_$lang' : lang}');
+}
 
 Future<bool> _isNonEmptyDir(Directory dir) async {
   if (!await dir.exists()) return false;
