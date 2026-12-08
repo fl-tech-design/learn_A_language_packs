@@ -1,0 +1,1107 @@
+{
+    "μεγάλος": {
+        "word": "μεγάλος",
+        "group": "size",
+        "examples": [
+            "Το σπίτι είναι μεγάλο.",
+            "Ο αδερφός μου είναι πολύ μεγάλος."
+        ],
+        "opposite": "μικρός",
+        "comparative": "μεγαλύτερος",
+        "superlative": "ο μεγαλύτερος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_megalos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_megalos_f.mp3"
+        }
+    },
+    "μικρός": {
+        "word": "μικρός",
+        "group": "size",
+        "examples": [
+            "Το παιδί είναι μικρό.",
+            "Το διαμέρισμα είναι μικρό."
+        ],
+        "opposite": "μεγάλος",
+        "comparative": "μικρότερος",
+        "superlative": "ο μικρότερος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_mikros_m.mp3",
+            "female": "audio/el/adjectives/el_audio_mikros_f.mp3"
+        }
+    },
+    "μακρύς": {
+        "word": "μακρύς",
+        "group": "size",
+        "examples": [
+            "Η ταινία είναι μακριά.",
+            "Ο δρόμος είναι μακρύς."
+        ],
+        "opposite": "κοντός",
+        "comparative": "μακρύτερος",
+        "superlative": "ο μακρύτερος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_makrys_m.mp3",
+            "female": "audio/el/adjectives/el_audio_makrys_f.mp3"
+        }
+    },
+    "κοντός": {
+        "word": "κοντός",
+        "group": "size",
+        "examples": [
+            "Το φόρεμα είναι κοντό.",
+            "Ο δρόμος είναι κοντός."
+        ],
+        "opposite": "μακρύς",
+        "comparative": "κοντύτερος",
+        "superlative": "ο κοντύτερος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_kontos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_kontos_f.mp3"
+        }
+    },
+    "ψηλός": {
+        "word": "ψηλός",
+        "group": "size",
+        "examples": [
+            "Ο πύργος είναι ψηλός.",
+            "Το βουνό είναι ψηλό."
+        ],
+        "opposite": "χαμηλός",
+        "comparative": "ψηλότερος",
+        "superlative": "ο ψηλότερος",
+        "note": "ψηλός für hohe Personen/Gebäude; für Berge auch 'υψηλός'",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_psilos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_psilos_f.mp3"
+        }
+    },
+    "χαμηλός": {
+        "word": "χαμηλός",
+        "group": "size",
+        "examples": [
+            "Το τραπέζι είναι χαμηλό.",
+            "Το ταβάνι είναι χαμηλό."
+        ],
+        "opposite": "ψηλός",
+        "comparative": "χαμηλότερος",
+        "superlative": "ο χαμηλότερος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_chamilos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_chamilos_f.mp3"
+        }
+    },
+    "βαθύς": {
+        "word": "βαθύς",
+        "group": "size",
+        "examples": [
+            "Η λίμνη είναι βαθιά.",
+            "Η τρύπα είναι βαθιά."
+        ],
+        "opposite": "ρηχός",
+        "comparative": "βαθύτερος",
+        "superlative": "ο βαθύτερος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_vathys_m.mp3",
+            "female": "audio/el/adjectives/el_audio_vathys_f.mp3"
+        }
+    },
+    "φαρδύς": {
+        "word": "φαρδύς",
+        "group": "size",
+        "examples": [
+            "Ο δρόμος είναι φαρδύς.",
+            "Το ποτάμι είναι φαρδύ."
+        ],
+        "opposite": "στενός",
+        "comparative": "φαρδύτερος",
+        "superlative": "ο φαρδύτερος",
+        "note": "auch 'πλατύς' (platýs) gebräuchlich",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_fardys_m.mp3",
+            "female": "audio/el/adjectives/el_audio_fardys_f.mp3"
+        }
+    },
+    "στενός": {
+        "word": "στενός",
+        "group": "size",
+        "examples": [
+            "Το μονοπάτι είναι στενό.",
+            "Το κρεβάτι είναι στενό."
+        ],
+        "opposite": "φαρδύς",
+        "comparative": "στενότερος",
+        "superlative": "ο στενότερος",
+        "note": "deckt 'schmal' ab; für 'eng' anliegend siehe Slot 'εφαρμοστός'",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_stenos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_stenos_f.mp3"
+        }
+    },
+    "χοντρός": {
+        "word": "χοντρός",
+        "group": "size",
+        "examples": [
+            "Το βιβλίο είναι χοντρό.",
+            "Ο άντρας είναι χοντρός."
+        ],
+        "opposite": "λεπτός",
+        "comparative": "χοντρότερος",
+        "superlative": "ο χοντρότερος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_chontros_m.mp3",
+            "female": "audio/el/adjectives/el_audio_chontros_f.mp3"
+        }
+    },
+    "λεπτός": {
+        "word": "λεπτός",
+        "group": "size",
+        "examples": [
+            "Το χαρτί είναι λεπτό.",
+            "Η γυναίκα είναι λεπτή."
+        ],
+        "opposite": "χοντρός",
+        "comparative": "λεπτότερος",
+        "superlative": "ο λεπτότερος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_leptos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_leptos_f.mp3"
+        }
+    },
+    "μακρινός": {
+        "word": "μακρινός",
+        "group": "size",
+        "examples": [
+            "Ο δρόμος είναι μακρινός.",
+            "Μένουμε μακριά."
+        ],
+        "opposite": "κοντινός",
+        "comparative": "πιο μακρινός",
+        "superlative": "ο πιο μακρινός",
+        "note": "adverbiell meist 'μακριά'; adjektivisch 'μακρινός'",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_makrinos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_makrinos_f.mp3"
+        }
+    },
+    "εφαρμοστός": {
+        "word": "εφαρμοστός",
+        "group": "size",
+        "examples": [
+            "Το παντελόνι είναι εφαρμοστό.",
+            "Το πουκάμισο είναι εφαρμοστό."
+        ],
+        "opposite": "φαρδύς",
+        "note": "für 'eng' anliegend (Kleidung); στενός deckt 'schmal' ab",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_efarmostos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_efarmostos_f.mp3"
+        }
+    },
+    "ελαφρύς": {
+        "word": "ελαφρύς",
+        "group": "size",
+        "examples": [
+            "Η τσάντα είναι ελαφριά.",
+            "Η εργασία είναι ελαφριά."
+        ],
+        "opposite": "βαρύς",
+        "comparative": "ελαφρύτερος",
+        "superlative": "ο ελαφρύτερος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_elafrys_m.mp3",
+            "female": "audio/el/adjectives/el_audio_elafrys_f.mp3"
+        }
+    },
+    "βαρύς": {
+        "word": "βαρύς",
+        "group": "size",
+        "examples": [
+            "Η βαλίτσα είναι βαριά.",
+            "Η εξέταση είναι βαριά."
+        ],
+        "opposite": "ελαφρύς",
+        "comparative": "βαρύτερος",
+        "superlative": "ο βαρύτερος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_varys_m.mp3",
+            "female": "audio/el/adjectives/el_audio_varys_f.mp3"
+        }
+    },
+    "καλός": {
+        "word": "καλός",
+        "group": "quality",
+        "examples": [
+            "Το φαγητό είναι καλό.",
+            "Είμαι καλά."
+        ],
+        "opposite": "κακός",
+        "comparative": "καλύτερος",
+        "superlative": "ο καλύτερος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_kalos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_kalos_f.mp3"
+        }
+    },
+    "κακός": {
+        "word": "κακός",
+        "group": "quality",
+        "examples": [
+            "Ο καιρός είναι κακός.",
+            "Η ταινία είναι κακή."
+        ],
+        "opposite": "καλός",
+        "comparative": "χειρότερος",
+        "superlative": "ο χειρότερος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_kakos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_kakos_f.mp3"
+        }
+    },
+    "φθηνός": {
+        "word": "φθηνός",
+        "group": "quality",
+        "examples": [
+            "Το ψωμί είναι φθηνό.",
+            "Τα παπούτσια είναι φθηνά."
+        ],
+        "opposite": "ακριβός",
+        "comparative": "φθηνότερος",
+        "superlative": "ο φθηνότερος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_fthinos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_fthinos_f.mp3"
+        }
+    },
+    "ακριβός": {
+        "word": "ακριβός",
+        "group": "quality",
+        "examples": [
+            "Το αυτοκίνητο είναι ακριβό.",
+            "Το ρολόι είναι ακριβό."
+        ],
+        "opposite": "φθηνός",
+        "comparative": "ακριβότερος",
+        "superlative": "ο ακριβότερος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_akrivos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_akrivos_f.mp3"
+        }
+    },
+    "εύκολος": {
+        "word": "εύκολος",
+        "group": "quality",
+        "examples": [
+            "Η άσκηση είναι εύκολη.",
+            "Αυτό είναι πολύ εύκολο."
+        ],
+        "opposite": "δύσκολος",
+        "comparative": "ευκολότερος",
+        "superlative": "ο ευκολότερος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_efkolos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_efkolos_f.mp3"
+        }
+    },
+    "δύσκολος": {
+        "word": "δύσκολος",
+        "group": "quality",
+        "examples": [
+            "Η ερώτηση είναι δύσκολη.",
+            "Τα γερμανικά δεν είναι δύσκολα."
+        ],
+        "opposite": "εύκολος",
+        "comparative": "δυσκολότερος",
+        "superlative": "ο δυσκολότερος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_dyskolos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_dyskolos_f.mp3"
+        }
+    },
+    "σημαντικός": {
+        "word": "σημαντικός",
+        "group": "quality",
+        "examples": [
+            "Αυτό είναι πολύ σημαντικό.",
+            "Η δουλειά είναι σημαντική."
+        ],
+        "opposite": "ασήμαντος",
+        "comparative": "σημαντικότερος",
+        "superlative": "ο σημαντικότερος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_simantikos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_simantikos_f.mp3"
+        }
+    },
+    "σωστός": {
+        "word": "σωστός",
+        "group": "quality",
+        "examples": [
+            "Η απάντηση είναι σωστή.",
+            "Αυτό είναι σωστό."
+        ],
+        "opposite": "λάθος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_sostos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_sostos_f.mp3"
+        }
+    },
+    "λανθασμένος": {
+        "word": "λανθασμένος",
+        "group": "quality",
+        "examples": [
+            "Η απάντηση είναι λανθασμένη.",
+            "Αυτό είναι λάθος."
+        ],
+        "opposite": "σωστός",
+        "note": "umgangssprachlich meist 'λάθος' (Adverb/Nomen)",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_lanthasmenos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_lanthasmenos_f.mp3"
+        }
+    },
+    "όμορφος": {
+        "word": "όμορφος",
+        "group": "quality",
+        "examples": [
+            "Το λουλούδι είναι όμορφο.",
+            "Ο καιρός είναι όμορφος."
+        ],
+        "opposite": "άσχημος",
+        "comparative": "ομορφότερος",
+        "superlative": "ο ομορφότερος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_omorfos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_omorfos_f.mp3"
+        }
+    },
+    "άσχημος": {
+        "word": "άσχημος",
+        "group": "quality",
+        "examples": [
+            "Το κτίριο είναι άσχημο.",
+            "Το χρώμα είναι άσχημο."
+        ],
+        "opposite": "όμορφος",
+        "comparative": "ασχημότερος",
+        "superlative": "ο ασχημότερος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_aschimos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_aschimos_f.mp3"
+        }
+    },
+    "ενδιαφέρον": {
+        "word": "ενδιαφέρον",
+        "group": "quality",
+        "examples": [
+            "Το βιβλίο είναι ενδιαφέρον.",
+            "Η ταινία είναι ενδιαφέρουσα."
+        ],
+        "opposite": "βαρετός",
+        "comparative": "πιο ενδιαφέρον",
+        "superlative": "το πιο ενδιαφέρον",
+        "note": "Adjektivform: ενδιαφέρων (endiaféron); umgangssprachlich oft ενδιαφέρον als Adjektiv",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_endiaferon_m.mp3",
+            "female": "audio/el/adjectives/el_audio_endiaferon_f.mp3"
+        }
+    },
+    "βαρετός": {
+        "word": "βαρετός",
+        "group": "quality",
+        "examples": [
+            "Η ταινία είναι βαρετή.",
+            "Το μάθημα είναι βαρετό."
+        ],
+        "opposite": "ενδιαφέρον",
+        "comparative": "βαρετότερος",
+        "superlative": "ο βαρετότερος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_varetos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_varetos_f.mp3"
+        }
+    },
+    "άνετος": {
+        "word": "άνετος",
+        "group": "quality",
+        "examples": [
+            "Η καρέκλα είναι άνετη.",
+            "Τα παπούτσια είναι άνετα."
+        ],
+        "opposite": "άβολος",
+        "comparative": "πιο άνετος",
+        "superlative": "ο πιο άνετος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_anetos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_anetos_f.mp3"
+        }
+    },
+    "πρακτικός": {
+        "word": "πρακτικός",
+        "group": "quality",
+        "examples": [
+            "Η τσάντα είναι πρακτική.",
+            "Αυτό είναι πολύ πρακτικό."
+        ],
+        "opposite": "μη πρακτικός",
+        "comparative": "πρακτικότερος",
+        "superlative": "ο πρακτικότερος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_praktikos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_praktikos_f.mp3"
+        }
+    },
+    "γέρος": {
+        "word": "γέρος",
+        "group": "state",
+        "examples": [
+            "Ο παππούς μου είναι γέρος.",
+            "Το αυτοκίνητο είναι παλιό."
+        ],
+        "opposite": "νέος",
+        "comparative": "γηραιότερος",
+        "superlative": "ο γηραιότερος",
+        "note": "γέρος für Personen; für Dinge/Gebäude 'παλιός' (paljós)",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_geros_m.mp3",
+            "female": "audio/el/adjectives/el_audio_geros_f.mp3"
+        }
+    },
+    "νέος": {
+        "word": "νέος",
+        "group": "state",
+        "examples": [
+            "Είναι ακόμα νέα.",
+            "Ο δάσκαλος είναι νέος."
+        ],
+        "opposite": "γέρος",
+        "comparative": "νεότερος",
+        "superlative": "ο νεότερος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_neos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_neos_f.mp3"
+        }
+    },
+    "καινούριος": {
+        "word": "καινούριος",
+        "group": "state",
+        "examples": [
+            "Έχω ένα καινούριο τηλέφωνο.",
+            "Το βιβλίο είναι καινούριο."
+        ],
+        "opposite": "παλιός",
+        "comparative": "καινούριος σχετικά",
+        "superlative": "ο πιο καινούριος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_kainourios_m.mp3",
+            "female": "audio/el/adjectives/el_audio_kainourios_f.mp3"
+        }
+    },
+    "έτοιμος": {
+        "word": "έτοιμος",
+        "group": "state",
+        "examples": [
+            "Είμαι έτοιμος.",
+            "Το φαγητό είναι έτοιμο."
+        ],
+        "opposite": "ανέτοιμος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_etoimos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_etoimos_f.mp3"
+        }
+    },
+    "χαλασμένος": {
+        "word": "χαλασμένος",
+        "group": "state",
+        "examples": [
+            "Το αυτοκίνητο είναι χαλασμένο.",
+            "Το τηλέφωνό μου είναι χαλασμένο."
+        ],
+        "opposite": "ακέραιος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_chalasménos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_chalasménos_f.mp3"
+        }
+    },
+    "ανοιχτός": {
+        "word": "ανοιχτός",
+        "group": "state",
+        "examples": [
+            "Το μαγαζί είναι ανοιχτό.",
+            "Η πόρτα είναι ανοιχτή."
+        ],
+        "opposite": "κλειστός",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_anixtos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_anixtos_f.mp3"
+        }
+    },
+    "κλειστός": {
+        "word": "κλειστός",
+        "group": "state",
+        "examples": [
+            "Το μαγαζί είναι κλειστό.",
+            "Η πόρτα είναι κλειστή."
+        ],
+        "opposite": "ανοιχτός",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_klistos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_klistos_f.mp3"
+        }
+    },
+    "ελεύθερος": {
+        "word": "ελεύθερος",
+        "group": "state",
+        "examples": [
+            "Η θέση είναι ελεύθερη.",
+            "Σήμερα είμαι ελεύθερος."
+        ],
+        "opposite": "πιασμένος",
+        "comparative": "ελευθερότερος",
+        "superlative": "ο ελευθερότερος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_eleftheros_m.mp3",
+            "female": "audio/el/adjectives/el_audio_eleftheros_f.mp3"
+        }
+    },
+    "πιασμένος": {
+        "word": "πιασμένος",
+        "group": "state",
+        "examples": [
+            "Η θέση είναι πιασμένη.",
+            "Η τουαλέτα είναι πιασμένη."
+        ],
+        "opposite": "ελεύθερος",
+        "note": "für 'besetzt'; formeller: 'κατειλημμένος' (kateilimménos)",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_piasmenos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_piasmenos_f.mp3"
+        }
+    },
+    "γεμάτος": {
+        "word": "γεμάτος",
+        "group": "state",
+        "examples": [
+            "Το λεωφορείο είναι γεμάτο.",
+            "Το ποτήρι είναι γεμάτο."
+        ],
+        "opposite": "άδειος",
+        "comparative": "πιο γεμάτος",
+        "superlative": "ο πιο γεμάτος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_gematos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_gematos_f.mp3"
+        }
+    },
+    "άδειος": {
+        "word": "άδειος",
+        "group": "state",
+        "examples": [
+            "Το μπουκάλι είναι άδειο.",
+            "Το δωμάτιο είναι άδειο."
+        ],
+        "opposite": "γεμάτος",
+        "comparative": "πιο άδειος",
+        "superlative": "ο πιο άδειος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_adeios_m.mp3",
+            "female": "audio/el/adjectives/el_audio_adeios_f.mp3"
+        }
+    },
+    "καθαρός": {
+        "word": "καθαρός",
+        "group": "state",
+        "examples": [
+            "Το δωμάτιο είναι καθαρό.",
+            "Τα χέρια είναι καθαρά."
+        ],
+        "opposite": "βρώμικος",
+        "comparative": "καθαρότερος",
+        "superlative": "ο καθαρότερος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_katharos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_katharos_f.mp3"
+        }
+    },
+    "βρώμικος": {
+        "word": "βρώμικος",
+        "group": "state",
+        "examples": [
+            "Τα παπούτσια είναι βρώμικα.",
+            "Το παράθυρο είναι βρώμικο."
+        ],
+        "opposite": "καθαρός",
+        "comparative": "βρωμικότερος",
+        "superlative": "ο βρωμικότερος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_vromikos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_vromikos_f.mp3"
+        }
+    },
+    "παντρεμένος": {
+        "word": "παντρεμένος",
+        "group": "state",
+        "examples": [
+            "Είναι παντρεμένη.",
+            "Οι γονείς μου είναι παντρεμένοι."
+        ],
+        "opposite": "ανύπαντρος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_pantremenos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_pantremenos_f.mp3"
+        }
+    },
+    "ανύπαντρος": {
+        "word": "ανύπαντρος",
+        "group": "state",
+        "examples": [
+            "Είναι ακόμα ανύπαντρος.",
+            "Είναι ανύπαντρη."
+        ],
+        "opposite": "παντρεμένος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_anipantros_m.mp3",
+            "female": "audio/el/adjectives/el_audio_anipantros_f.mp3"
+        }
+    },
+    "ζεστός": {
+        "word": "ζεστός",
+        "group": "senses",
+        "examples": [
+            "Το νερό είναι ζεστό.",
+            "Σήμερα κάνει ζέστη."
+        ],
+        "opposite": "κρύος",
+        "comparative": "ζεστότερος",
+        "superlative": "ο ζεστότερος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_zestos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_zestos_f.mp3"
+        }
+    },
+    "κρύος": {
+        "word": "κρύος",
+        "group": "senses",
+        "examples": [
+            "Το νερό είναι κρύο.",
+            "Σήμερα κάνει κρύο."
+        ],
+        "opposite": "ζεστός",
+        "comparative": "κρυότερος",
+        "superlative": "ο κρυότερος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_kryos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_kryos_f.mp3"
+        }
+    },
+    "καυτός": {
+        "word": "καυτός",
+        "group": "senses",
+        "examples": [
+            "Το τσάι είναι καυτό.",
+            "Σήμερα κάνει πολλή ζέστη."
+        ],
+        "opposite": "κρύος",
+        "note": "καυτός für sehr heiß (Speisen); für Wetter eher 'κάνει ζέστη'",
+        "comparative": "πιο καυτός",
+        "superlative": "ο πιο καυτός",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_kaftos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_kaftos_f.mp3"
+        }
+    },
+    "δροσερός": {
+        "word": "δροσερός",
+        "group": "senses",
+        "examples": [
+            "Το νερό είναι δροσερό.",
+            "Σήμερα είναι δροσερά."
+        ],
+        "opposite": "ζεστός",
+        "comparative": "δροσερότερος",
+        "superlative": "ο δροσερότερος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_droseros_m.mp3",
+            "female": "audio/el/adjectives/el_audio_droseros_f.mp3"
+        }
+    },
+    "βρεγμένος": {
+        "word": "βρεγμένος",
+        "group": "senses",
+        "examples": [
+            "Ο δρόμος είναι βρεγμένος.",
+            "Τα παπούτσια μου είναι βρεγμένα."
+        ],
+        "opposite": "στεγνός",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_vregmenos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_vregmenos_f.mp3"
+        }
+    },
+    "στεγνός": {
+        "word": "στεγνός",
+        "group": "senses",
+        "examples": [
+            "Τα ρούχα είναι στεγνά.",
+            "Ο καιρός είναι στεγνός."
+        ],
+        "opposite": "βρεγμένος",
+        "comparative": "στεγνότερος",
+        "superlative": "ο στεγνότερος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_stegnos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_stegnos_f.mp3"
+        }
+    },
+    "φωτεινός": {
+        "word": "φωτεινός",
+        "group": "senses",
+        "examples": [
+            "Το δωμάτιο είναι φωτεινό.",
+            "Έχει ήδη φως."
+        ],
+        "opposite": "σκοτεινός",
+        "comparative": "φωτεινότερος",
+        "superlative": "ο φωτεινότερος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_foteinos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_foteinos_f.mp3"
+        }
+    },
+    "σκοτεινός": {
+        "word": "σκοτεινός",
+        "group": "senses",
+        "examples": [
+            "Είναι σκοτεινά.",
+            "Το δωμάτιο είναι σκοτεινό."
+        ],
+        "opposite": "φωτεινός",
+        "comparative": "σκοτεινότερος",
+        "superlative": "ο σκοτεινότερος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_skoteinos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_skoteinos_f.mp3"
+        }
+    },
+    "δυνατός": {
+        "word": "δυνατός",
+        "group": "senses",
+        "examples": [
+            "Η μουσική είναι δυνατή.",
+            "Τα παιδιά είναι δυνατά."
+        ],
+        "opposite": "ήσυχος",
+        "note": "δυνατός heißt auch 'stark'; für 'laut' im A1-Kontext gebräuchlich",
+        "comparative": "δυνατότερος",
+        "superlative": "ο δυνατότερος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_dynatos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_dynatos_f.mp3"
+        }
+    },
+    "ήσυχος": {
+        "word": "ήσυχος",
+        "group": "senses",
+        "examples": [
+            "Η μουσική είναι ήσυχη.",
+            "Παρακαλώ, να είσαι ήσυχος!"
+        ],
+        "opposite": "δυνατός",
+        "comparative": "ησυχότερος",
+        "superlative": "ο ησυχότερος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_isychos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_isychos_f.mp3"
+        }
+    },
+    "υγιής": {
+        "word": "υγιής",
+        "group": "senses",
+        "examples": [
+            "Τα φρούτα είναι υγιεινά.",
+            "Είμαι υγιής."
+        ],
+        "opposite": "άρρωστος",
+        "note": "für Lebensmittel meist 'υγιεινός' (ygieinós = gesund/gesundheitsfördernd); 'υγιής' für Personen",
+        "comparative": "υγιέστερος",
+        "superlative": "ο υγιέστερος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_ygiis_m.mp3",
+            "female": "audio/el/adjectives/el_audio_ygiis_f.mp3"
+        }
+    },
+    "άρρωστος": {
+        "word": "άρρωστος",
+        "group": "senses",
+        "examples": [
+            "Είναι άρρωστος.",
+            "Το παιδί είναι άρρωστο."
+        ],
+        "opposite": "υγιής",
+        "comparative": "πιο άρρωστος",
+        "superlative": "ο πιο άρρωστος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_arrostos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_arrostos_f.mp3"
+        }
+    },
+    "πεινασμένος": {
+        "word": "πεινασμένος",
+        "group": "senses",
+        "examples": [
+            "Είμαι πεινασμένος.",
+            "Το παιδί είναι πεινασμένο."
+        ],
+        "opposite": "χορτάτος",
+        "note": "natürlicher auch: 'πεινάω' (Verb = ich habe Hunger)",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_peinasmenos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_peinasmenos_f.mp3"
+        }
+    },
+    "διψασμένος": {
+        "word": "διψασμένος",
+        "group": "senses",
+        "examples": [
+            "Είμαι διψασμένος.",
+            "Το σκυλί είναι διψασμένο."
+        ],
+        "note": "natürlicher auch: 'διψάω' (Verb = ich habe Durst)",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_dipsasmenos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_dipsasmenos_f.mp3"
+        }
+    },
+    "κουρασμένος": {
+        "word": "κουρασμένος",
+        "group": "senses",
+        "examples": [
+            "Είμαι πολύ κουρασμένος.",
+            "Το παιδί είναι κουρασμένο."
+        ],
+        "opposite": "ξεκούραστος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_kourasmenos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_kourasmenos_f.mp3"
+        }
+    },
+    "όψιμος": {
+        "word": "όψιμος",
+        "group": "feelings",
+        "examples": [
+            "Είναι ήδη αργά.",
+            "Έρχομαι αργά."
+        ],
+        "opposite": "πρώιμος",
+        "note": "adverbiell meist 'αργά'; adjektivisch 'όψιμος' (eher gehoben)",
+        "comparative": "οψιμότερος",
+        "superlative": "ο οψιμότερος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_opsimos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_opsimos_f.mp3"
+        }
+    },
+    "πρώιμος": {
+        "word": "πρώιμος",
+        "group": "feelings",
+        "examples": [
+            "Είναι ακόμα νωρίς.",
+            "Ξυπνάω νωρίς."
+        ],
+        "opposite": "όψιμος",
+        "note": "adverbiell meist 'νωρίς'; adjektivisch 'πρώιμος' (eher gehoben)",
+        "comparative": "πρωιμότερος",
+        "superlative": "ο πρωιμότερος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_proimos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_proimos_f.mp3"
+        }
+    },
+    "γρήγορος": {
+        "word": "γρήγορος",
+        "group": "feelings",
+        "examples": [
+            "Το αυτοκίνητο είναι γρήγορο.",
+            "Τρέχει γρήγορα."
+        ],
+        "opposite": "αργός",
+        "comparative": "γρηγορότερος",
+        "superlative": "ο γρηγορότερος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_grígoros_m.mp3",
+            "female": "audio/el/adjectives/el_audio_grígoros_f.mp3"
+        }
+    },
+    "αργός": {
+        "word": "αργός",
+        "group": "feelings",
+        "examples": [
+            "Η χελώνα είναι αργή.",
+            "Παρακαλώ, μίλα αργά."
+        ],
+        "opposite": "γρήγορος",
+        "comparative": "αργότερος",
+        "superlative": "ο αργότερος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_argos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_argos_f.mp3"
+        }
+    },
+    "φιλικός": {
+        "word": "φιλικός",
+        "group": "feelings",
+        "examples": [
+            "Η γυναίκα είναι φιλική.",
+            "Ο πωλητής είναι φιλικός."
+        ],
+        "opposite": "εχθρικός",
+        "comparative": "φιλικότερος",
+        "superlative": "ο φιλικότερος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_filikós_m.mp3",
+            "female": "audio/el/adjectives/el_audio_filikós_f.mp3"
+        }
+    },
+    "συμπαθητικός": {
+        "word": "συμπαθητικός",
+        "group": "feelings",
+        "examples": [
+            "Ο γείτονας είναι συμπαθητικός.",
+            "Αυτό είναι πολύ συμπαθητικό από μέρους σου."
+        ],
+        "opposite": "αντιπαθητικός",
+        "comparative": "συμπαθητικότερος",
+        "superlative": "ο συμπαθητικότερος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_sympathitikos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_sympathitikos_f.mp3"
+        }
+    },
+    "αστείος": {
+        "word": "αστείος",
+        "group": "feelings",
+        "examples": [
+            "Η ταινία είναι αστεία.",
+            "Είναι πολύ αστείος."
+        ],
+        "opposite": "λυπημένος",
+        "comparative": "αστειότερος",
+        "superlative": "ο αστειότερος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_asteios_m.mp3",
+            "female": "audio/el/adjectives/el_audio_asteios_f.mp3"
+        }
+    },
+    "λυπημένος": {
+        "word": "λυπημένος",
+        "group": "feelings",
+        "examples": [
+            "Είναι λυπημένη.",
+            "Η ταινία είναι λυπημένη."
+        ],
+        "opposite": "ευτυχισμένος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_lypimenos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_lypimenos_f.mp3"
+        }
+    },
+    "ευτυχισμένος": {
+        "word": "ευτυχισμένος",
+        "group": "feelings",
+        "examples": [
+            "Είμαι ευτυχισμένος.",
+            "Τα παιδιά είναι ευτυχισμένα."
+        ],
+        "opposite": "λυπημένος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_eftychismenos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_eftychismenos_f.mp3"
+        }
+    },
+    "θυμωμένος": {
+        "word": "θυμωμένος",
+        "group": "feelings",
+        "examples": [
+            "Ο σκύλος είναι θυμωμένος.",
+            "Μην είσαι θυμωμένος!"
+        ],
+        "opposite": "ήρεμος",
+        "note": "θυμωμένος = wütend; für 'böse' im Sinne von evil: 'κακός'",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_thymomenos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_thymomenos_f.mp3"
+        }
+    },
+    "ήρεμος": {
+        "word": "ήρεμος",
+        "group": "feelings",
+        "examples": [
+            "Ο δρόμος είναι ήρεμος.",
+            "Να είσαι ήρεμος!"
+        ],
+        "opposite": "θυμωμένος",
+        "comparative": "ηρεμότερος",
+        "superlative": "ο ηρεμότερος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_iremos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_iremos_f.mp3"
+        }
+    },
+    "νόστιμος": {
+        "word": "νόστιμος",
+        "group": "feelings",
+        "examples": [
+            "Το φαγητό είναι νόστιμο.",
+            "Το γλυκό είναι νόστιμο."
+        ],
+        "comparative": "νοστιμότερος",
+        "superlative": "ο νοστιμότερος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_nostimos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_nostimos_f.mp3"
+        }
+    },
+    "γλυκός": {
+        "word": "γλυκός",
+        "group": "feelings",
+        "examples": [
+            "Το γλυκό είναι γλυκό.",
+            "Το μωρό είναι γλυκό."
+        ],
+        "opposite": "ξινός",
+        "comparative": "γλυκότερος",
+        "superlative": "ο γλυκότερος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_glykos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_glykos_f.mp3"
+        }
+    },
+    "αλμυρός": {
+        "word": "αλμυρός",
+        "group": "feelings",
+        "examples": [
+            "Η σούπα είναι αλμυρή.",
+            "Οι πατάτες είναι αλμυρές."
+        ],
+        "comparative": "αλμυρότερος",
+        "superlative": "ο αλμυρότερος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_almyros_m.mp3",
+            "female": "audio/el/adjectives/el_audio_almyros_f.mp3"
+        }
+    },
+    "ξινός": {
+        "word": "ξινός",
+        "group": "feelings",
+        "examples": [
+            "Το λεμόνι είναι ξινό.",
+            "Το μήλο είναι ξινό."
+        ],
+        "opposite": "γλυκός",
+        "comparative": "ξινότερος",
+        "superlative": "ο ξινότερος",
+        "audio": {
+            "male": "audio/el/adjectives/el_audio_xinos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_xinos_f.mp3"
+        }
+    }
+}

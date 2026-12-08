@@ -1,0 +1,1113 @@
+{
+    "grande": {
+        "word": "grande",
+        "group": "size",
+        "examples": [
+            "La casa è grande.",
+            "Mio fratello è molto grande."
+        ],
+        "opposite": "piccolo",
+        "comparative": "più grande",
+        "superlative": "il più grande",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_grande_m.mp3",
+            "female": "audio/it/adjectives/it_audio_grande_f.mp3"
+        }
+    },
+    "piccolo": {
+        "word": "piccolo",
+        "group": "size",
+        "examples": [
+            "Il bambino è piccolo.",
+            "L'appartamento è piccolo."
+        ],
+        "opposite": "grande",
+        "comparative": "più piccolo",
+        "superlative": "il più piccolo",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_piccolo_m.mp3",
+            "female": "audio/it/adjectives/it_audio_piccolo_f.mp3"
+        }
+    },
+    "lungo": {
+        "word": "lungo",
+        "group": "size",
+        "examples": [
+            "Il film è lungo.",
+            "La strada è lunga."
+        ],
+        "opposite": "corto",
+        "comparative": "più lungo",
+        "superlative": "il più lungo",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_lungo_m.mp3",
+            "female": "audio/it/adjectives/it_audio_lungo_f.mp3"
+        }
+    },
+    "corto": {
+        "word": "corto",
+        "group": "size",
+        "examples": [
+            "Il vestito è corto.",
+            "Il percorso è corto."
+        ],
+        "opposite": "lungo",
+        "comparative": "più corto",
+        "superlative": "il più corto",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_corto_m.mp3",
+            "female": "audio/it/adjectives/it_audio_corto_f.mp3"
+        }
+    },
+    "alto": {
+        "word": "alto",
+        "group": "size",
+        "examples": [
+            "La torre è alta.",
+            "La montagna è alta."
+        ],
+        "opposite": "basso",
+        "comparative": "più alto",
+        "superlative": "il più alto",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_alto_m.mp3",
+            "female": "audio/it/adjectives/it_audio_alto_f.mp3"
+        }
+    },
+    "basso": {
+        "word": "basso",
+        "group": "size",
+        "examples": [
+            "Il tavolo è basso.",
+            "Il soffitto è basso."
+        ],
+        "opposite": "alto",
+        "comparative": "più basso",
+        "superlative": "il più basso",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_basso_m.mp3",
+            "female": "audio/it/adjectives/it_audio_basso_f.mp3"
+        }
+    },
+    "profondo": {
+        "word": "profondo",
+        "group": "size",
+        "examples": [
+            "Il lago è profondo.",
+            "Il buco è profondo."
+        ],
+        "opposite": "poco profondo",
+        "comparative": "più profondo",
+        "superlative": "il più profondo",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_profondo_m.mp3",
+            "female": "audio/it/adjectives/it_audio_profondo_f.mp3"
+        }
+    },
+    "largo": {
+        "word": "largo",
+        "group": "size",
+        "examples": [
+            "La strada è larga.",
+            "Il fiume è largo."
+        ],
+        "opposite": "stretto",
+        "comparative": "più largo",
+        "superlative": "il più largo",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_largo_m.mp3",
+            "female": "audio/it/adjectives/it_audio_largo_f.mp3"
+        }
+    },
+    "angusto": {
+        "word": "angusto",
+        "group": "size",
+        "examples": [
+            "Il sentiero è angusto.",
+            "La strada è angusta."
+        ],
+        "opposite": "largo",
+        "comparative": "più angusto",
+        "superlative": "il più angusto",
+        "note": "für 'schmal' im Sinne enger Breite",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_angusto_m.mp3",
+            "female": "audio/it/adjectives/it_audio_angusto_f.mp3"
+        }
+    },
+    "grosso": {
+        "word": "grosso",
+        "group": "size",
+        "examples": [
+            "Il libro è grosso.",
+            "L'uomo è grosso."
+        ],
+        "opposite": "sottile",
+        "comparative": "più grosso",
+        "superlative": "il più grosso",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_grosso_m.mp3",
+            "female": "audio/it/adjectives/it_audio_grosso_f.mp3"
+        }
+    },
+    "sottile": {
+        "word": "sottile",
+        "group": "size",
+        "examples": [
+            "La carta è sottile.",
+            "La donna è sottile."
+        ],
+        "opposite": "grosso",
+        "comparative": "più sottile",
+        "superlative": "il più sottile",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_sottile_m.mp3",
+            "female": "audio/it/adjectives/it_audio_sottile_f.mp3"
+        }
+    },
+    "lontano": {
+        "word": "lontano",
+        "group": "size",
+        "examples": [
+            "Il percorso è lontano.",
+            "Abitiamo lontano."
+        ],
+        "opposite": "vicino",
+        "comparative": "più lontano",
+        "superlative": "il più lontano",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_lontano_m.mp3",
+            "female": "audio/it/adjectives/it_audio_lontano_f.mp3"
+        }
+    },
+    "stretto": {
+        "word": "stretto",
+        "group": "size",
+        "examples": [
+            "I pantaloni sono stretti.",
+            "La camicia è stretta."
+        ],
+        "opposite": "largo",
+        "comparative": "più stretto",
+        "superlative": "il più stretto",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_stretto_m.mp3",
+            "female": "audio/it/adjectives/it_audio_stretto_f.mp3"
+        }
+    },
+    "leggero": {
+        "word": "leggero",
+        "group": "size",
+        "examples": [
+            "La borsa è leggera.",
+            "Il compito è leggero."
+        ],
+        "opposite": "pesante",
+        "comparative": "più leggero",
+        "superlative": "il più leggero",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_leggero_m.mp3",
+            "female": "audio/it/adjectives/it_audio_leggero_f.mp3"
+        }
+    },
+    "pesante": {
+        "word": "pesante",
+        "group": "size",
+        "examples": [
+            "La valigia è pesante.",
+            "L'esame è pesante."
+        ],
+        "opposite": "leggero",
+        "comparative": "più pesante",
+        "superlative": "il più pesante",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_pesante_m.mp3",
+            "female": "audio/it/adjectives/it_audio_pesante_f.mp3"
+        }
+    },
+    "buono": {
+        "word": "buono",
+        "group": "quality",
+        "examples": [
+            "Il cibo è buono.",
+            "Sto bene."
+        ],
+        "opposite": "cattivo",
+        "comparative": "migliore",
+        "superlative": "il migliore",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_buono_m.mp3",
+            "female": "audio/it/adjectives/it_audio_buono_f.mp3"
+        }
+    },
+    "cattivo": {
+        "word": "cattivo",
+        "group": "quality",
+        "examples": [
+            "Il tempo è cattivo.",
+            "Il film è cattivo."
+        ],
+        "opposite": "buono",
+        "comparative": "peggiore",
+        "superlative": "il peggiore",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_cattivo_m.mp3",
+            "female": "audio/it/adjectives/it_audio_cattivo_f.mp3"
+        }
+    },
+    "economico": {
+        "word": "economico",
+        "group": "quality",
+        "examples": [
+            "Il pane è economico.",
+            "Le scarpe sono economiche."
+        ],
+        "opposite": "caro",
+        "comparative": "più economico",
+        "superlative": "il più economico",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_economico_m.mp3",
+            "female": "audio/it/adjectives/it_audio_economico_f.mp3"
+        }
+    },
+    "caro": {
+        "word": "caro",
+        "group": "quality",
+        "examples": [
+            "La macchina è cara.",
+            "L'orologio è caro."
+        ],
+        "opposite": "economico",
+        "comparative": "più caro",
+        "superlative": "il più caro",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_caro_m.mp3",
+            "female": "audio/it/adjectives/it_audio_caro_f.mp3"
+        }
+    },
+    "facile": {
+        "word": "facile",
+        "group": "quality",
+        "examples": [
+            "Il compito è facile.",
+            "È molto facile."
+        ],
+        "opposite": "difficile",
+        "comparative": "più facile",
+        "superlative": "il più facile",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_facile_m.mp3",
+            "female": "audio/it/adjectives/it_audio_facile_f.mp3"
+        }
+    },
+    "difficile": {
+        "word": "difficile",
+        "group": "quality",
+        "examples": [
+            "La domanda è difficile.",
+            "Il tedesco non è difficile."
+        ],
+        "opposite": "facile",
+        "comparative": "più difficile",
+        "superlative": "il più difficile",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_difficile_m.mp3",
+            "female": "audio/it/adjectives/it_audio_difficile_f.mp3"
+        }
+    },
+    "importante": {
+        "word": "importante",
+        "group": "quality",
+        "examples": [
+            "È molto importante.",
+            "Il lavoro è importante."
+        ],
+        "opposite": "poco importante",
+        "comparative": "più importante",
+        "superlative": "il più importante",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_importante_m.mp3",
+            "female": "audio/it/adjectives/it_audio_importante_f.mp3"
+        }
+    },
+    "giusto": {
+        "word": "giusto",
+        "group": "quality",
+        "examples": [
+            "La risposta è giusta.",
+            "È giusto."
+        ],
+        "opposite": "sbagliato",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_giusto_m.mp3",
+            "female": "audio/it/adjectives/it_audio_giusto_f.mp3"
+        }
+    },
+    "sbagliato": {
+        "word": "sbagliato",
+        "group": "quality",
+        "examples": [
+            "La risposta è sbagliata.",
+            "È sbagliato."
+        ],
+        "opposite": "giusto",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_sbagliato_m.mp3",
+            "female": "audio/it/adjectives/it_audio_sbagliato_f.mp3"
+        }
+    },
+    "bello": {
+        "word": "bello",
+        "group": "quality",
+        "examples": [
+            "Il fiore è bello.",
+            "Il tempo è bello."
+        ],
+        "opposite": "brutto",
+        "comparative": "più bello",
+        "superlative": "il più bello",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_bello_m.mp3",
+            "female": "audio/it/adjectives/it_audio_bello_f.mp3"
+        }
+    },
+    "brutto": {
+        "word": "brutto",
+        "group": "quality",
+        "examples": [
+            "L'edificio è brutto.",
+            "Il colore è brutto."
+        ],
+        "opposite": "bello",
+        "comparative": "più brutto",
+        "superlative": "il più brutto",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_brutto_m.mp3",
+            "female": "audio/it/adjectives/it_audio_brutto_f.mp3"
+        }
+    },
+    "interessante": {
+        "word": "interessante",
+        "group": "quality",
+        "examples": [
+            "Il libro è interessante.",
+            "Il film è interessante."
+        ],
+        "opposite": "noioso",
+        "comparative": "più interessante",
+        "superlative": "il più interessante",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_interessante_m.mp3",
+            "female": "audio/it/adjectives/it_audio_interessante_f.mp3"
+        }
+    },
+    "noioso": {
+        "word": "noioso",
+        "group": "quality",
+        "examples": [
+            "Il film è noioso.",
+            "La lezione è noiosa."
+        ],
+        "opposite": "interessante",
+        "comparative": "più noioso",
+        "superlative": "il più noioso",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_noioso_m.mp3",
+            "female": "audio/it/adjectives/it_audio_noioso_f.mp3"
+        }
+    },
+    "comodo": {
+        "word": "comodo",
+        "group": "quality",
+        "examples": [
+            "La sedia è comoda.",
+            "Le scarpe sono comode."
+        ],
+        "opposite": "scomodo",
+        "comparative": "più comodo",
+        "superlative": "il più comodo",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_comodo_m.mp3",
+            "female": "audio/it/adjectives/it_audio_comodo_f.mp3"
+        }
+    },
+    "pratico": {
+        "word": "pratico",
+        "group": "quality",
+        "examples": [
+            "La borsa è pratica.",
+            "È molto pratico."
+        ],
+        "opposite": "poco pratico",
+        "comparative": "più pratico",
+        "superlative": "il più pratico",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_pratico_m.mp3",
+            "female": "audio/it/adjectives/it_audio_pratico_f.mp3"
+        }
+    },
+    "vecchio": {
+        "word": "vecchio",
+        "group": "state",
+        "examples": [
+            "Mio nonno è vecchio.",
+            "La macchina è vecchia."
+        ],
+        "opposite": "giovane",
+        "comparative": "più vecchio",
+        "superlative": "il più vecchio",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_vecchio_m.mp3",
+            "female": "audio/it/adjectives/it_audio_vecchio_f.mp3"
+        }
+    },
+    "giovane": {
+        "word": "giovane",
+        "group": "state",
+        "examples": [
+            "Lei è ancora giovane.",
+            "L'insegnante è giovane."
+        ],
+        "opposite": "vecchio",
+        "comparative": "più giovane",
+        "superlative": "il più giovane",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_giovane_m.mp3",
+            "female": "audio/it/adjectives/it_audio_giovane_f.mp3"
+        }
+    },
+    "nuovo": {
+        "word": "nuovo",
+        "group": "state",
+        "examples": [
+            "Ho un telefono nuovo.",
+            "Il libro è nuovo."
+        ],
+        "opposite": "vecchio",
+        "comparative": "più nuovo",
+        "superlative": "il più nuovo",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_nuovo_m.mp3",
+            "female": "audio/it/adjectives/it_audio_nuovo_f.mp3"
+        }
+    },
+    "finito": {
+        "word": "finito",
+        "group": "state",
+        "examples": [
+            "Ho finito.",
+            "Il cibo è finito."
+        ],
+        "opposite": "non finito",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_finito_m.mp3",
+            "female": "audio/it/adjectives/it_audio_finito_f.mp3"
+        }
+    },
+    "rotto": {
+        "word": "rotto",
+        "group": "state",
+        "examples": [
+            "La macchina è rotta.",
+            "Il mio telefono è rotto."
+        ],
+        "opposite": "intero",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_rotto_m.mp3",
+            "female": "audio/it/adjectives/it_audio_rotto_f.mp3"
+        }
+    },
+    "aperto": {
+        "word": "aperto",
+        "group": "state",
+        "examples": [
+            "Il negozio è aperto.",
+            "La porta è aperta."
+        ],
+        "opposite": "chiuso",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_aperto_m.mp3",
+            "female": "audio/it/adjectives/it_audio_aperto_f.mp3"
+        }
+    },
+    "chiuso": {
+        "word": "chiuso",
+        "group": "state",
+        "examples": [
+            "Il negozio è chiuso.",
+            "La porta è chiusa."
+        ],
+        "opposite": "aperto",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_chiuso_m.mp3",
+            "female": "audio/it/adjectives/it_audio_chiuso_f.mp3"
+        }
+    },
+    "libero": {
+        "word": "libero",
+        "group": "state",
+        "examples": [
+            "Il posto è libero.",
+            "Oggi sono libero."
+        ],
+        "opposite": "occupato",
+        "comparative": "più libero",
+        "superlative": "il più libero",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_libero_m.mp3",
+            "female": "audio/it/adjectives/it_audio_libero_f.mp3"
+        }
+    },
+    "occupato": {
+        "word": "occupato",
+        "group": "state",
+        "examples": [
+            "Il posto è occupato.",
+            "Il bagno è occupato."
+        ],
+        "opposite": "libero",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_occupato_m.mp3",
+            "female": "audio/it/adjectives/it_audio_occupato_f.mp3"
+        }
+    },
+    "pieno": {
+        "word": "pieno",
+        "group": "state",
+        "examples": [
+            "L'autobus è pieno.",
+            "Il bicchiere è pieno."
+        ],
+        "opposite": "vuoto",
+        "comparative": "più pieno",
+        "superlative": "il più pieno",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_pieno_m.mp3",
+            "female": "audio/it/adjectives/it_audio_pieno_f.mp3"
+        }
+    },
+    "vuoto": {
+        "word": "vuoto",
+        "group": "state",
+        "examples": [
+            "La bottiglia è vuota.",
+            "La stanza è vuota."
+        ],
+        "opposite": "pieno",
+        "comparative": "più vuoto",
+        "superlative": "il più vuoto",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_vuoto_m.mp3",
+            "female": "audio/it/adjectives/it_audio_vuoto_f.mp3"
+        }
+    },
+    "pulito": {
+        "word": "pulito",
+        "group": "state",
+        "examples": [
+            "La stanza è pulita.",
+            "Le mani sono pulite."
+        ],
+        "opposite": "sporco",
+        "comparative": "più pulito",
+        "superlative": "il più pulito",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_pulito_m.mp3",
+            "female": "audio/it/adjectives/it_audio_pulito_f.mp3"
+        }
+    },
+    "sporco": {
+        "word": "sporco",
+        "group": "state",
+        "examples": [
+            "Le scarpe sono sporche.",
+            "La finestra è sporca."
+        ],
+        "opposite": "pulito",
+        "comparative": "più sporco",
+        "superlative": "il più sporco",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_sporco_m.mp3",
+            "female": "audio/it/adjectives/it_audio_sporco_f.mp3"
+        }
+    },
+    "sposato": {
+        "word": "sposato",
+        "group": "state",
+        "examples": [
+            "Lei è sposata.",
+            "I miei genitori sono sposati."
+        ],
+        "opposite": "single",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_sposato_m.mp3",
+            "female": "audio/it/adjectives/it_audio_sposato_f.mp3"
+        }
+    },
+    "single": {
+        "word": "single",
+        "group": "state",
+        "examples": [
+            "Lui è ancora single.",
+            "Lei è single."
+        ],
+        "opposite": "sposato",
+        "note": "Anglizismus, im Italienischen üblich; Alternative: 'non sposato'",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_single_m.mp3",
+            "female": "audio/it/adjectives/it_audio_single_f.mp3"
+        }
+    },
+    "caldo": {
+        "word": "caldo",
+        "group": "senses",
+        "examples": [
+            "L'acqua è calda.",
+            "Oggi fa caldo."
+        ],
+        "opposite": "freddo",
+        "comparative": "più caldo",
+        "superlative": "il più caldo",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_caldo_m.mp3",
+            "female": "audio/it/adjectives/it_audio_caldo_f.mp3"
+        }
+    },
+    "freddo": {
+        "word": "freddo",
+        "group": "senses",
+        "examples": [
+            "L'acqua è fredda.",
+            "Oggi fa freddo."
+        ],
+        "opposite": "caldo",
+        "comparative": "più freddo",
+        "superlative": "il più freddo",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_freddo_m.mp3",
+            "female": "audio/it/adjectives/it_audio_freddo_f.mp3"
+        }
+    },
+    "bollente": {
+        "word": "bollente",
+        "group": "senses",
+        "examples": [
+            "Il tè è bollente.",
+            "Oggi fa molto caldo."
+        ],
+        "opposite": "freddo",
+        "note": "übersetzt 'heiß' (sehr warm); 'caldo' deckt warm und heiß ab",
+        "comparative": "più bollente",
+        "superlative": "il più bollente",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_bollente_m.mp3",
+            "female": "audio/it/adjectives/it_audio_bollente_f.mp3"
+        }
+    },
+    "fresco": {
+        "word": "fresco",
+        "group": "senses",
+        "examples": [
+            "L'acqua è fresca.",
+            "Oggi è fresco."
+        ],
+        "opposite": "caldo",
+        "comparative": "più fresco",
+        "superlative": "il più fresco",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_fresco_m.mp3",
+            "female": "audio/it/adjectives/it_audio_fresco_f.mp3"
+        }
+    },
+    "bagnato": {
+        "word": "bagnato",
+        "group": "senses",
+        "examples": [
+            "La strada è bagnata.",
+            "Le mie scarpe sono bagnate."
+        ],
+        "opposite": "asciutto",
+        "comparative": "più bagnato",
+        "superlative": "il più bagnato",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_bagnato_m.mp3",
+            "female": "audio/it/adjectives/it_audio_bagnato_f.mp3"
+        }
+    },
+    "asciutto": {
+        "word": "asciutto",
+        "group": "senses",
+        "examples": [
+            "Il bucato è asciutto.",
+            "Il tempo è asciutto."
+        ],
+        "opposite": "bagnato",
+        "comparative": "più asciutto",
+        "superlative": "il più asciutto",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_asciutto_m.mp3",
+            "female": "audio/it/adjectives/it_audio_asciutto_f.mp3"
+        }
+    },
+    "luminoso": {
+        "word": "luminoso",
+        "group": "senses",
+        "examples": [
+            "La stanza è luminosa.",
+            "È già giorno."
+        ],
+        "opposite": "scuro",
+        "comparative": "più luminoso",
+        "superlative": "il più luminoso",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_luminoso_m.mp3",
+            "female": "audio/it/adjectives/it_audio_luminoso_f.mp3"
+        }
+    },
+    "scuro": {
+        "word": "scuro",
+        "group": "senses",
+        "examples": [
+            "È scuro.",
+            "La stanza è scura."
+        ],
+        "opposite": "luminoso",
+        "comparative": "più scuro",
+        "superlative": "il più scuro",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_scuro_m.mp3",
+            "female": "audio/it/adjectives/it_audio_scuro_f.mp3"
+        }
+    },
+    "rumoroso": {
+        "word": "rumoroso",
+        "group": "senses",
+        "examples": [
+            "La musica è rumorosa.",
+            "I bambini sono rumorosi."
+        ],
+        "opposite": "silenzioso",
+        "comparative": "più rumoroso",
+        "superlative": "il più rumoroso",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_rumoroso_m.mp3",
+            "female": "audio/it/adjectives/it_audio_rumoroso_f.mp3"
+        }
+    },
+    "silenzioso": {
+        "word": "silenzioso",
+        "group": "senses",
+        "examples": [
+            "La musica è silenziosa.",
+            "Sii silenzioso!"
+        ],
+        "opposite": "rumoroso",
+        "comparative": "più silenzioso",
+        "superlative": "il più silenzioso",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_silenzioso_m.mp3",
+            "female": "audio/it/adjectives/it_audio_silenzioso_f.mp3"
+        }
+    },
+    "sano": {
+        "word": "sano",
+        "group": "senses",
+        "examples": [
+            "La frutta è sana.",
+            "Sono sano."
+        ],
+        "opposite": "malato",
+        "comparative": "più sano",
+        "superlative": "il più sano",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_sano_m.mp3",
+            "female": "audio/it/adjectives/it_audio_sano_f.mp3"
+        }
+    },
+    "malato": {
+        "word": "malato",
+        "group": "senses",
+        "examples": [
+            "Lui è malato.",
+            "Il bambino è malato."
+        ],
+        "opposite": "sano",
+        "comparative": "più malato",
+        "superlative": "il più malato",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_malato_m.mp3",
+            "female": "audio/it/adjectives/it_audio_malato_f.mp3"
+        }
+    },
+    "affamato": {
+        "word": "affamato",
+        "group": "senses",
+        "examples": [
+            "Ho fame.",
+            "Il bambino ha fame."
+        ],
+        "opposite": "sazio",
+        "note": "natürlicher im Italienischen: 'avere fame'; 'affamato' ist stärker als 'hungrig'",
+        "comparative": "più affamato",
+        "superlative": "il più affamato",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_affamato_m.mp3",
+            "female": "audio/it/adjectives/it_audio_affamato_f.mp3"
+        }
+    },
+    "assetato": {
+        "word": "assetato",
+        "group": "senses",
+        "examples": [
+            "Ho sete.",
+            "Il cane ha sete."
+        ],
+        "note": "natürlicher im Italienischen: 'avere sete'; 'assetato' ist stärker als 'durstig'",
+        "comparative": "più assetato",
+        "superlative": "il più assetato",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_assetato_m.mp3",
+            "female": "audio/it/adjectives/it_audio_assetato_f.mp3"
+        }
+    },
+    "stanco": {
+        "word": "stanco",
+        "group": "senses",
+        "examples": [
+            "Sono molto stanco.",
+            "Il bambino è stanco."
+        ],
+        "opposite": "riposato",
+        "comparative": "più stanco",
+        "superlative": "il più stanco",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_stanco_m.mp3",
+            "female": "audio/it/adjectives/it_audio_stanco_f.mp3"
+        }
+    },
+    "tardivo": {
+        "word": "tardivo",
+        "group": "feelings",
+        "examples": [
+            "È già tardi.",
+            "Arrivo tardi."
+        ],
+        "opposite": "precoce",
+        "note": "im Italienischen meist adverbiell 'tardi'; 'tardivo' ist adjektivisch/formal",
+        "comparative": "più tardivo",
+        "superlative": "il più tardivo",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_tardivo_m.mp3",
+            "female": "audio/it/adjectives/it_audio_tardivo_f.mp3"
+        }
+    },
+    "precoce": {
+        "word": "precoce",
+        "group": "feelings",
+        "examples": [
+            "È ancora presto.",
+            "Mi alzo presto."
+        ],
+        "opposite": "tardivo",
+        "note": "im Italienischen meist adverbiell 'presto'; 'precoce' bedeutet frühreif/frühzeitig",
+        "comparative": "più precoce",
+        "superlative": "il più precoce",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_precoce_m.mp3",
+            "female": "audio/it/adjectives/it_audio_precoce_f.mp3"
+        }
+    },
+    "veloce": {
+        "word": "veloce",
+        "group": "feelings",
+        "examples": [
+            "La macchina è veloce.",
+            "Lui corre veloce."
+        ],
+        "opposite": "lento",
+        "comparative": "più veloce",
+        "superlative": "il più veloce",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_veloce_m.mp3",
+            "female": "audio/it/adjectives/it_audio_veloce_f.mp3"
+        }
+    },
+    "lento": {
+        "word": "lento",
+        "group": "feelings",
+        "examples": [
+            "La tartaruga è lenta.",
+            "Per favore, parla lentamente."
+        ],
+        "opposite": "veloce",
+        "comparative": "più lento",
+        "superlative": "il più lento",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_lento_m.mp3",
+            "female": "audio/it/adjectives/it_audio_lento_f.mp3"
+        }
+    },
+    "gentile": {
+        "word": "gentile",
+        "group": "feelings",
+        "examples": [
+            "La donna è gentile.",
+            "Il venditore è gentile."
+        ],
+        "opposite": "scortese",
+        "comparative": "più gentile",
+        "superlative": "il più gentile",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_gentile_m.mp3",
+            "female": "audio/it/adjectives/it_audio_gentile_f.mp3"
+        }
+    },
+    "simpatico": {
+        "word": "simpatico",
+        "group": "feelings",
+        "examples": [
+            "Il vicino è simpatico.",
+            "È molto simpatico da parte tua."
+        ],
+        "opposite": "antipatico",
+        "comparative": "più simpatico",
+        "superlative": "il più simpatico",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_simpatico_m.mp3",
+            "female": "audio/it/adjectives/it_audio_simpatico_f.mp3"
+        }
+    },
+    "divertente": {
+        "word": "divertente",
+        "group": "feelings",
+        "examples": [
+            "Il film è divertente.",
+            "Lui è molto divertente."
+        ],
+        "opposite": "triste",
+        "comparative": "più divertente",
+        "superlative": "il più divertente",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_divertente_m.mp3",
+            "female": "audio/it/adjectives/it_audio_divertente_f.mp3"
+        }
+    },
+    "triste": {
+        "word": "triste",
+        "group": "feelings",
+        "examples": [
+            "Lei è triste.",
+            "Il film è triste."
+        ],
+        "opposite": "felice",
+        "comparative": "più triste",
+        "superlative": "il più triste",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_triste_m.mp3",
+            "female": "audio/it/adjectives/it_audio_triste_f.mp3"
+        }
+    },
+    "felice": {
+        "word": "felice",
+        "group": "feelings",
+        "examples": [
+            "Sono felice.",
+            "I bambini sono felici."
+        ],
+        "opposite": "triste",
+        "comparative": "più felice",
+        "superlative": "il più felice",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_felice_m.mp3",
+            "female": "audio/it/adjectives/it_audio_felice_f.mp3"
+        }
+    },
+    "arrabbiato": {
+        "word": "arrabbiato",
+        "group": "feelings",
+        "examples": [
+            "Il cane è arrabbiato.",
+            "Non essere arrabbiato!"
+        ],
+        "opposite": "calmo",
+        "comparative": "più arrabbiato",
+        "superlative": "il più arrabbiato",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_arrabbiato_m.mp3",
+            "female": "audio/it/adjectives/it_audio_arrabbiato_f.mp3"
+        }
+    },
+    "calmo": {
+        "word": "calmo",
+        "group": "feelings",
+        "examples": [
+            "La strada è calma.",
+            "Sii calmo!"
+        ],
+        "opposite": "rumoroso",
+        "comparative": "più calmo",
+        "superlative": "il più calmo",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_calmo_m.mp3",
+            "female": "audio/it/adjectives/it_audio_calmo_f.mp3"
+        }
+    },
+    "delizioso": {
+        "word": "delizioso",
+        "group": "feelings",
+        "examples": [
+            "Il cibo è delizioso.",
+            "La torta è deliziosa."
+        ],
+        "comparative": "più delizioso",
+        "superlative": "il più delizioso",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_delizioso_m.mp3",
+            "female": "audio/it/adjectives/it_audio_delizioso_f.mp3"
+        }
+    },
+    "dolce": {
+        "word": "dolce",
+        "group": "feelings",
+        "examples": [
+            "La torta è dolce.",
+            "Il bambino è dolce."
+        ],
+        "opposite": "acido",
+        "comparative": "più dolce",
+        "superlative": "il più dolce",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_dolce_m.mp3",
+            "female": "audio/it/adjectives/it_audio_dolce_f.mp3"
+        }
+    },
+    "salato": {
+        "word": "salato",
+        "group": "feelings",
+        "examples": [
+            "La zuppa è salata.",
+            "Le patatine sono salate."
+        ],
+        "comparative": "più salato",
+        "superlative": "il più salato",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_salato_m.mp3",
+            "female": "audio/it/adjectives/it_audio_salato_f.mp3"
+        }
+    },
+    "acido": {
+        "word": "acido",
+        "group": "feelings",
+        "examples": [
+            "Il limone è acido.",
+            "La mela è acida."
+        ],
+        "opposite": "dolce",
+        "comparative": "più acido",
+        "superlative": "il più acido",
+        "audio": {
+            "male": "audio/it/adjectives/it_audio_acido_m.mp3",
+            "female": "audio/it/adjectives/it_audio_acido_f.mp3"
+        }
+    }
+}
