@@ -48,6 +48,89 @@ The build pipeline copies the whole language main folder, so new category
 folders are packed automatically – no change to `tools/build_packs.dart`
 needed when a category is added.
 
+### Adjectives (Ticket #88)
+
+Adjectives are not conjugated, so one file per lemma would be pure overhead:
+every language and CEFR level gets **one collection file** inside its category
+folder. There is no level sub-folder here – that rule applies to verbs only.
+
+```
+language_dict/de/de_adjectives/de_adjectives_a1.json
+```
+
+The file is a top-level map: key = lemma in the target language (`"groß"`,
+`"big"`), value = entry object. All eight languages (`de`, `en`, `es`, `fr`,
+`it`, `pt`, `ru`, `el`) carry the same 75 A1 entries.
+
+#### Entry fields
+
+| Field | Required | Content |
+| --- | --- | --- |
+| `word` | yes | Lemma (base form) in the target language – `groß`, not `große` or `größer`. Identical to the map key. |
+| `id` | yes | Language-independent ID `<group>_<nn>` (e.g. `size_01`), see “ID convention” below. |
+| `group` | yes | One of the five groups: `size`, `quality`, `state`, `senses`, `feelings`. |
+| `examples` | yes | List of complete sentences in the target language, not tokenised (two per entry). |
+| `opposite` | optional | Antonym as lemma in the target language. Omitted for the three lemmas per language that have no clean counterpart. |
+| `comparative` | optional | Comparative form in the target language. Omitted for lemmas without a gradable form (about 9–17 per language, e.g. `fertig`, `offen`). |
+| `superlative` | optional | Superlative form in the target language. Same omission rule as `comparative`. |
+| `audio` | optional | `{"male": ..., "female": ...}` – paths relative to the pack root: `audio/<lang>/adjectives/<lang>_audio_<slug>_m.mp3` and `_f.mp3`. `<slug>` is the ASCII-transliterated lemma (`groß` → `gross`, `schön` → `schoen`). |
+| `note` | optional | Free-text remark for language specifics, e.g. `"Brasilien meist 'longo'"` (pt) or a regional variant hint. |
+
+#### Groups
+
+| `group` | IDs | Content |
+| --- | --- | --- |
+| `size` | `01`–`15` | size and dimension |
+| `quality` | `01`–`15` | evaluation |
+| `state` | `01`–`15` | age and condition |
+| `senses` | `01`–`15` | weather, senses and body |
+| `feelings` | `01`–`15` | time, feeling and taste |
+
+#### ID convention
+
+`id` is `<group>_<two-digit number>`, numbered contiguously per group
+(`size_01` … `size_15`, `quality_01` … `quality_15`, …).
+
+- **Language-independent:** `size_01` is `groß` (de), `big` (en), `grande`
+  (es), `grand` (fr) and so on. All eight A1 files therefore share the same
+  set of 75 IDs.
+- **Stable:** never renumber or reuse an ID. Append new entries with the next
+  free number of their group, and add the same ID to every language file.
+- **Used by the app:** the vocabulary key is `adj_<id>` → `adj_size_01`
+  (Ticket #91). Course file and native-language file are joined on that key,
+  which is how a translation reaches a learned word. The older lemma-based
+  key `adj_groß` (Ticket #90) is migrated automatically.
+- The map key stays a lemma per language and is **not** usable for
+  cross-language matching – `id` is the only join key.
+
+#### Example entry
+
+```json
+{
+  "schön": {
+    "word": "schön",
+    "id": "quality_10",
+    "group": "quality",
+    "examples": [
+      "Die Blume ist schön.",
+      "Das Wetter ist schön."
+    ],
+    "opposite": "hässlich",
+    "comparative": "schöner",
+    "superlative": "am schönsten",
+    "audio": {
+      "male": "audio/de/adjectives/de_audio_schoen_m.mp3",
+      "female": "audio/de/adjectives/de_audio_schoen_f.mp3"
+    }
+  }
+}
+```
+
+The app side implements exactly this contract:
+`VocabManager.extractAllWordsFromLanguageDict` (loader),
+`lib/models/vocab_key.dart` (`adj_<id>` keys) and
+`lib/models/app_models.dart` (the five groups).
+
 ## Pack format
 
 Per language the build pipeline creates a ZIP named
