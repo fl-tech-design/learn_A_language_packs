@@ -1,0 +1,827 @@
+{
+    "language": "it",
+    "category": "nouns",
+    "level": "a1",
+    "entries": [
+        {
+            "id": "people_01",
+            "group": "people",
+            "word": "l'uomo",
+            "plural": "gli uomini",
+            "examples": [
+                "L'uomo è alto.",
+                "Conosco l'uomo."
+            ]
+        },
+        {
+            "id": "people_02",
+            "group": "people",
+            "word": "la donna",
+            "plural": "le donne",
+            "examples": [
+                "La donna è insegnante.",
+                "La donna abita qui."
+            ]
+        },
+        {
+            "id": "people_03",
+            "group": "people",
+            "word": "il bambino",
+            "plural": "i bambini",
+            "examples": [
+                "Il bambino gioca in giardino.",
+                "Vedo un bambino."
+            ]
+        },
+        {
+            "id": "people_04",
+            "group": "people",
+            "word": "la famiglia",
+            "plural": "le famiglie",
+            "examples": [
+                "La mia famiglia è grande.",
+                "La famiglia abita a Berlino."
+            ]
+        },
+        {
+            "id": "people_05",
+            "group": "people",
+            "word": "l'amico",
+            "plural": "gli amici",
+            "examples": [
+                "Questo è il mio amico.",
+                "Il mio amico viene dalla Spagna."
+            ]
+        },
+        {
+            "id": "people_06",
+            "group": "people",
+            "word": "l'amica",
+            "plural": "le amiche",
+            "examples": [
+                "La mia amica si chiama Anna.",
+                "Incontro la mia amica."
+            ]
+        },
+        {
+            "id": "people_07",
+            "group": "people",
+            "word": "il padre",
+            "plural": "i padri",
+            "examples": [
+                "Mio padre lavora molto.",
+                "Il padre cucina oggi."
+            ]
+        },
+        {
+            "id": "people_08",
+            "group": "people",
+            "word": "la madre",
+            "plural": "le madri",
+            "examples": [
+                "Mia madre è medico.",
+                "La madre legge un libro."
+            ]
+        },
+        {
+            "id": "people_09",
+            "group": "people",
+            "word": "il fratello",
+            "plural": "i fratelli",
+            "examples": [
+                "Mio fratello ha dieci anni.",
+                "Ho un fratello."
+            ]
+        },
+        {
+            "id": "people_10",
+            "group": "people",
+            "word": "la sorella",
+            "plural": "le sorelle",
+            "examples": [
+                "Mia sorella abita ad Amburgo.",
+                "Voglio bene a mia sorella."
+            ]
+        },
+        {
+            "id": "people_11",
+            "group": "people",
+            "word": "il figlio",
+            "plural": "i figli",
+            "examples": [
+                "Il figlio gioca a calcio.",
+                "Questo è mio figlio."
+            ]
+        },
+        {
+            "id": "people_12",
+            "group": "people",
+            "word": "la figlia",
+            "plural": "le figlie",
+            "examples": [
+                "Mia figlia va a scuola.",
+                "Lei ha una figlia."
+            ]
+        },
+        {
+            "id": "people_13",
+            "group": "people",
+            "word": "il ragazzo",
+            "plural": "i ragazzi",
+            "examples": [
+                "Il ragazzo è molto simpatico.",
+                "Al ragazzo piace giocare."
+            ]
+        },
+        {
+            "id": "people_14",
+            "group": "people",
+            "word": "la ragazza",
+            "plural": "le ragazze",
+            "examples": [
+                "La ragazza canta bene.",
+                "Conosco la ragazza."
+            ]
+        },
+        {
+            "id": "people_15",
+            "group": "people",
+            "word": "il vicino",
+            "plural": "i vicini",
+            "examples": [
+                "Il mio vicino è gentile.",
+                "Il vicino mi aiuta."
+            ]
+        },
+        {
+            "id": "home_01",
+            "group": "home",
+            "word": "l'appartamento",
+            "plural": "gli appartamenti",
+            "examples": [
+                "L'appartamento è piccolo.",
+                "Cerco un appartamento."
+            ]
+        },
+        {
+            "id": "home_02",
+            "group": "home",
+            "word": "la casa",
+            "plural": "le case",
+            "examples": [
+                "La casa è vecchia.",
+                "Abbiamo una casa."
+            ]
+        },
+        {
+            "id": "home_03",
+            "group": "home",
+            "word": "la camera",
+            "plural": "le camere",
+            "examples": [
+                "La mia camera è grande.",
+                "La camera ha una finestra."
+            ]
+        },
+        {
+            "id": "home_04",
+            "group": "home",
+            "word": "la cucina",
+            "plural": "le cucine",
+            "examples": [
+                "La cucina è moderna.",
+                "Cucino in cucina."
+            ]
+        },
+        {
+            "id": "home_05",
+            "group": "home",
+            "word": "il bagno",
+            "plural": "i bagni",
+            "examples": [
+                "Il bagno è pulito.",
+                "Pulisco il bagno."
+            ]
+        },
+        {
+            "id": "home_06",
+            "group": "home",
+            "word": "la camera da letto",
+            "plural": "le camere da letto",
+            "examples": [
+                "La camera da letto è al piano di sopra.",
+                "Dormo nella camera da letto."
+            ]
+        },
+        {
+            "id": "home_07",
+            "group": "home",
+            "word": "il soggiorno",
+            "plural": "i soggiorni",
+            "examples": [
+                "In soggiorno c'è un divano.",
+                "Ci sediamo in soggiorno."
+            ]
+        },
+        {
+            "id": "home_08",
+            "group": "home",
+            "word": "il tavolo",
+            "plural": "i tavoli",
+            "examples": [
+                "Il tavolo è grande.",
+                "Il libro è sul tavolo."
+            ]
+        },
+        {
+            "id": "home_09",
+            "group": "home",
+            "word": "la sedia",
+            "plural": "le sedie",
+            "examples": [
+                "La sedia è comoda.",
+                "Mi siedo sulla sedia."
+            ]
+        },
+        {
+            "id": "home_10",
+            "group": "home",
+            "word": "il letto",
+            "plural": "i letti",
+            "examples": [
+                "Il letto è morbido.",
+                "Vado a letto."
+            ]
+        },
+        {
+            "id": "home_11",
+            "group": "home",
+            "word": "l'armadio",
+            "plural": "gli armadi",
+            "examples": [
+                "L'armadio è nuovo.",
+                "I vestiti sono nell'armadio."
+            ]
+        },
+        {
+            "id": "home_12",
+            "group": "home",
+            "word": "il divano",
+            "plural": "i divani",
+            "examples": [
+                "Il divano è grigio.",
+                "Ci sediamo sul divano."
+            ]
+        },
+        {
+            "id": "home_13",
+            "group": "home",
+            "word": "la lampada",
+            "plural": "le lampade",
+            "examples": [
+                "La lampada è rotta.",
+                "La lampada è sul tavolo."
+            ]
+        },
+        {
+            "id": "home_14",
+            "group": "home",
+            "word": "la porta",
+            "plural": "le porte",
+            "examples": [
+                "La porta è aperta.",
+                "Per favore, chiudi la porta."
+            ]
+        },
+        {
+            "id": "home_15",
+            "group": "home",
+            "word": "la finestra",
+            "plural": "le finestre",
+            "examples": [
+                "La finestra è grande.",
+                "Per favore, apri la finestra."
+            ]
+        },
+        {
+            "id": "home_16",
+            "group": "home",
+            "word": "il balcone",
+            "plural": "i balconi",
+            "examples": [
+                "Abbiamo un balcone.",
+                "Mi piace sedermi sul balcone."
+            ]
+        },
+        {
+            "id": "home_17",
+            "group": "home",
+            "word": "il giardino",
+            "plural": "i giardini",
+            "examples": [
+                "Il giardino è bello.",
+                "I bambini giocano in giardino."
+            ]
+        },
+        {
+            "id": "home_18",
+            "group": "home",
+            "word": "l'affitto",
+            "plural": "gli affitti",
+            "examples": [
+                "L'affitto è caro.",
+                "Pago l'affitto alla fine del mese."
+            ]
+        },
+        {
+            "id": "food_01",
+            "group": "food",
+            "word": "il pane",
+            "plural": "i pani",
+            "examples": [
+                "Il pane è fresco.",
+                "Compro il pane al panificio."
+            ]
+        },
+        {
+            "id": "food_02",
+            "group": "food",
+            "word": "il formaggio",
+            "plural": "i formaggi",
+            "examples": [
+                "Il formaggio è buono.",
+                "Mangio pane con formaggio."
+            ]
+        },
+        {
+            "id": "food_03",
+            "group": "food",
+            "word": "la mela",
+            "plural": "le mele",
+            "examples": [
+                "La mela è rossa.",
+                "Mangio una mela ogni giorno."
+            ]
+        },
+        {
+            "id": "food_04",
+            "group": "food",
+            "word": "la banana",
+            "plural": "le banane",
+            "examples": [
+                "La banana è gialla.",
+                "Compro tre banane."
+            ]
+        },
+        {
+            "id": "food_05",
+            "group": "food",
+            "word": "l'acqua",
+            "plural": null,
+            "note": "usually singular",
+            "examples": [
+                "L'acqua è fredda.",
+                "Bevo molta acqua."
+            ]
+        },
+        {
+            "id": "food_06",
+            "group": "food",
+            "word": "il caffè",
+            "plural": null,
+            "note": "usually singular",
+            "examples": [
+                "Il caffè è caldo.",
+                "Vorrei un caffè, per favore."
+            ]
+        },
+        {
+            "id": "food_07",
+            "group": "food",
+            "word": "il tè",
+            "plural": "i tè",
+            "examples": [
+                "Il tè è buono.",
+                "Mi piace bere il tè."
+            ]
+        },
+        {
+            "id": "food_08",
+            "group": "food",
+            "word": "il latte",
+            "plural": null,
+            "note": "usually no plural",
+            "examples": [
+                "Il latte è fresco.",
+                "Ho bisogno di latte per la torta."
+            ]
+        },
+        {
+            "id": "food_09",
+            "group": "food",
+            "word": "l'uovo",
+            "plural": "le uova",
+            "examples": [
+                "L'uovo è sodo.",
+                "Mangio due uova a colazione."
+            ]
+        },
+        {
+            "id": "food_10",
+            "group": "food",
+            "word": "il pesce",
+            "plural": "i pesci",
+            "examples": [
+                "Il pesce è delizioso.",
+                "Mi piace mangiare il pesce."
+            ]
+        },
+        {
+            "id": "food_11",
+            "group": "food",
+            "word": "la carne",
+            "plural": null,
+            "note": "usually singular",
+            "examples": [
+                "La carne è cara.",
+                "Non mangio carne."
+            ]
+        },
+        {
+            "id": "food_12",
+            "group": "food",
+            "word": "l'insalata",
+            "plural": "le insalate",
+            "examples": [
+                "L'insalata è fresca.",
+                "Prendo l'insalata."
+            ]
+        },
+        {
+            "id": "food_13",
+            "group": "food",
+            "word": "la zuppa",
+            "plural": "le zuppe",
+            "examples": [
+                "La zuppa è calda.",
+                "La zuppa è buona."
+            ]
+        },
+        {
+            "id": "food_14",
+            "group": "food",
+            "word": "la torta",
+            "plural": "le torte",
+            "examples": [
+                "La torta è dolce.",
+                "Preparo una torta."
+            ]
+        },
+        {
+            "id": "food_15",
+            "group": "food",
+            "word": "il gelato",
+            "plural": null,
+            "note": "usually singular",
+            "examples": [
+                "Il gelato è freddo.",
+                "Vorrei un gelato, per favore."
+            ]
+        },
+        {
+            "id": "food_16",
+            "group": "food",
+            "word": "la frutta",
+            "plural": null,
+            "note": "usually singular",
+            "examples": [
+                "La frutta è fresca.",
+                "Mangio molta frutta."
+            ]
+        },
+        {
+            "id": "food_17",
+            "group": "food",
+            "word": "la verdura",
+            "plural": null,
+            "note": "usually singular",
+            "examples": [
+                "La verdura è sana.",
+                "Compro la verdura al mercato."
+            ]
+        },
+        {
+            "id": "food_18",
+            "group": "food",
+            "word": "il succo",
+            "plural": "i succhi",
+            "examples": [
+                "Il succo è dolce.",
+                "Bevo un succo."
+            ]
+        },
+        {
+            "id": "work_01",
+            "group": "work",
+            "word": "il lavoro",
+            "plural": "i lavori",
+            "examples": [
+                "Il lavoro mi piace.",
+                "Vado al lavoro."
+            ]
+        },
+        {
+            "id": "work_02",
+            "group": "work",
+            "word": "la professione",
+            "plural": "le professioni",
+            "examples": [
+                "Qual è la tua professione?",
+                "La mia professione è insegnante."
+            ]
+        },
+        {
+            "id": "work_03",
+            "group": "work",
+            "word": "l'ufficio",
+            "plural": "gli uffici",
+            "examples": [
+                "L'ufficio è al terzo piano.",
+                "Lavoro in ufficio."
+            ]
+        },
+        {
+            "id": "work_04",
+            "group": "work",
+            "word": "l'appuntamento",
+            "plural": "gli appuntamenti",
+            "examples": [
+                "Ho un appuntamento alle 10.",
+                "L'appuntamento è importante."
+            ]
+        },
+        {
+            "id": "work_05",
+            "group": "work",
+            "word": "la pausa",
+            "plural": "le pause",
+            "examples": [
+                "Facciamo una pausa.",
+                "La pausa è alle 12."
+            ]
+        },
+        {
+            "id": "work_06",
+            "group": "work",
+            "word": "il computer",
+            "plural": "i computer",
+            "examples": [
+                "Il computer è nuovo.",
+                "Lavoro al computer."
+            ]
+        },
+        {
+            "id": "work_07",
+            "group": "work",
+            "word": "il telefono",
+            "plural": "i telefoni",
+            "examples": [
+                "Il telefono squilla.",
+                "Il mio telefono è rotto."
+            ]
+        },
+        {
+            "id": "work_08",
+            "group": "work",
+            "word": "l'e-mail",
+            "plural": "le e-mail",
+            "examples": [
+                "Scrivo un'e-mail.",
+                "Ho ricevuto un'e-mail."
+            ]
+        },
+        {
+            "id": "work_09",
+            "group": "work",
+            "word": "il giorno",
+            "plural": "i giorni",
+            "examples": [
+                "Il giorno è bello.",
+                "Ho una buona giornata."
+            ]
+        },
+        {
+            "id": "work_10",
+            "group": "work",
+            "word": "la settimana",
+            "plural": "le settimane",
+            "examples": [
+                "La settimana è lunga.",
+                "Lavoro cinque giorni a settimana."
+            ]
+        },
+        {
+            "id": "work_11",
+            "group": "work",
+            "word": "il mese",
+            "plural": "i mesi",
+            "examples": [
+                "Il mese è quasi finito.",
+                "Pago l'affitto ogni mese."
+            ]
+        },
+        {
+            "id": "work_12",
+            "group": "work",
+            "word": "l'anno",
+            "plural": "gli anni",
+            "examples": [
+                "L'anno ha dodici mesi.",
+                "Studio il tedesco da un anno."
+            ]
+        },
+        {
+            "id": "work_13",
+            "group": "work",
+            "word": "l'orologio",
+            "plural": "gli orologi",
+            "examples": [
+                "L'orologio è rotto.",
+                "Che ore sono?"
+            ]
+        },
+        {
+            "id": "work_14",
+            "group": "work",
+            "word": "la mattina",
+            "plural": "le mattine",
+            "examples": [
+                "La mattina è tranquilla.",
+                "La mattina bevo il caffè."
+            ]
+        },
+        {
+            "id": "work_15",
+            "group": "work",
+            "word": "la sera",
+            "plural": "le sere",
+            "examples": [
+                "La sera è bella.",
+                "La sera guardo la TV."
+            ]
+        },
+        {
+            "id": "leisure_01",
+            "group": "leisure",
+            "word": "lo sport",
+            "plural": null,
+            "note": "usually singular",
+            "examples": [
+                "Lo sport fa bene.",
+                "Faccio sport ogni giorno."
+            ]
+        },
+        {
+            "id": "leisure_02",
+            "group": "leisure",
+            "word": "il cinema",
+            "plural": "i cinema",
+            "examples": [
+                "Il cinema è nuovo.",
+                "Andiamo al cinema."
+            ]
+        },
+        {
+            "id": "leisure_03",
+            "group": "leisure",
+            "word": "la musica",
+            "plural": null,
+            "note": "usually singular",
+            "examples": [
+                "La musica è alta.",
+                "Mi piace ascoltare la musica."
+            ]
+        },
+        {
+            "id": "leisure_04",
+            "group": "leisure",
+            "word": "il parco",
+            "plural": "i parchi",
+            "examples": [
+                "Il parco è grande.",
+                "Andiamo al parco."
+            ]
+        },
+        {
+            "id": "leisure_05",
+            "group": "leisure",
+            "word": "il tempo",
+            "plural": null,
+            "note": "usually singular",
+            "examples": [
+                "Il tempo è bello.",
+                "Che tempo fa oggi?"
+            ]
+        },
+        {
+            "id": "leisure_06",
+            "group": "leisure",
+            "word": "il libro",
+            "plural": "i libri",
+            "examples": [
+                "Il libro è interessante.",
+                "Leggo un libro."
+            ]
+        },
+        {
+            "id": "leisure_07",
+            "group": "leisure",
+            "word": "il film",
+            "plural": "i film",
+            "examples": [
+                "Il film è bello.",
+                "Guardo un film."
+            ]
+        },
+        {
+            "id": "leisure_08",
+            "group": "leisure",
+            "word": "il gioco",
+            "plural": "i giochi",
+            "examples": [
+                "Il gioco è divertente.",
+                "Facciamo un gioco."
+            ]
+        },
+        {
+            "id": "leisure_09",
+            "group": "leisure",
+            "word": "la palla",
+            "plural": "le palle",
+            "examples": [
+                "La palla è rotonda.",
+                "I bambini giocano con la palla."
+            ]
+        },
+        {
+            "id": "leisure_10",
+            "group": "leisure",
+            "word": "la bicicletta",
+            "plural": "le biciclette",
+            "examples": [
+                "La bicicletta è nuova.",
+                "Vado in bicicletta."
+            ]
+        },
+        {
+            "id": "leisure_11",
+            "group": "leisure",
+            "word": "il lago",
+            "plural": "i laghi",
+            "examples": [
+                "Il lago è profondo.",
+                "Nuotiamo nel lago."
+            ]
+        },
+        {
+            "id": "leisure_12",
+            "group": "leisure",
+            "word": "la montagna",
+            "plural": "le montagne",
+            "examples": [
+                "La montagna è alta.",
+                "Facciamo escursioni in montagna."
+            ]
+        },
+        {
+            "id": "leisure_13",
+            "group": "leisure",
+            "word": "la città",
+            "plural": "le città",
+            "examples": [
+                "La città è grande.",
+                "Abito in una piccola città."
+            ]
+        },
+        {
+            "id": "leisure_14",
+            "group": "leisure",
+            "word": "il paese",
+            "plural": "i paesi",
+            "examples": [
+                "Il paese è bello.",
+                "Vengo da un paese caldo."
+            ]
+        },
+        {
+            "id": "leisure_15",
+            "group": "leisure",
+            "word": "la strada",
+            "plural": "le strade",
+            "examples": [
+                "La strada è lunga.",
+                "Abito in questa strada."
+            ]
+        }
+    ]
+}

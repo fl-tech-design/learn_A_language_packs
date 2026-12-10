@@ -1,0 +1,1204 @@
+{
+    "language": "it",
+    "category": "functions",
+    "level": "a1",
+    "entries": [
+        {
+            "id": "num_01",
+            "group": "numbers",
+            "word": "zero",
+            "examples": [
+                "Ho zero errori.",
+                "La temperatura è zero gradi."
+            ]
+        },
+        {
+            "id": "num_02",
+            "group": "numbers",
+            "word": "uno",
+            "note": "davanti a un nome: un/uno/una",
+            "examples": [
+                "Uno, due, tre!",
+                "Uno più uno fa due."
+            ]
+        },
+        {
+            "id": "num_03",
+            "group": "numbers",
+            "word": "due",
+            "examples": [
+                "Ho due figli.",
+                "Due caffè, per favore."
+            ]
+        },
+        {
+            "id": "num_04",
+            "group": "numbers",
+            "word": "tre",
+            "examples": [
+                "Siamo tre persone.",
+                "Abito nella stanza tre."
+            ]
+        },
+        {
+            "id": "num_05",
+            "group": "numbers",
+            "word": "quattro",
+            "examples": [
+                "Il tavolo ha quattro gambe.",
+                "Vengo alle quattro."
+            ]
+        },
+        {
+            "id": "num_06",
+            "group": "numbers",
+            "word": "cinque",
+            "examples": [
+                "Lavoro cinque giorni a settimana.",
+                "Costa cinque euro."
+            ]
+        },
+        {
+            "id": "num_07",
+            "group": "numbers",
+            "word": "sei",
+            "examples": [
+                "Mio figlio ha sei anni.",
+                "Mi alzo alle sei."
+            ]
+        },
+        {
+            "id": "num_08",
+            "group": "numbers",
+            "word": "sette",
+            "examples": [
+                "La settimana ha sette giorni.",
+                "Mi alzo alle sette."
+            ]
+        },
+        {
+            "id": "num_09",
+            "group": "numbers",
+            "word": "otto",
+            "examples": [
+                "Il corso inizia alle otto.",
+                "Lavoro otto ore."
+            ]
+        },
+        {
+            "id": "num_10",
+            "group": "numbers",
+            "word": "nove",
+            "examples": [
+                "Il negozio apre alle nove.",
+                "Le nove sono troppo tardi."
+            ]
+        },
+        {
+            "id": "num_11",
+            "group": "numbers",
+            "word": "dieci",
+            "examples": [
+                "Conto fino a dieci.",
+                "Dieci minuti, per favore."
+            ]
+        },
+        {
+            "id": "num_12",
+            "group": "numbers",
+            "word": "undici",
+            "examples": [
+                "Sono le undici.",
+                "Undici bambini sono qui."
+            ]
+        },
+        {
+            "id": "num_13",
+            "group": "numbers",
+            "word": "dodici",
+            "examples": [
+                "L'anno ha dodici mesi.",
+                "Sono le dodici."
+            ]
+        },
+        {
+            "id": "num_14",
+            "group": "numbers",
+            "word": "tredici",
+            "examples": [
+                "Mio figlio ha tredici anni.",
+                "Siamo tredici persone."
+            ]
+        },
+        {
+            "id": "num_15",
+            "group": "numbers",
+            "word": "venti",
+            "examples": [
+                "Costa venti euro.",
+                "Ho vent'anni."
+            ]
+        },
+        {
+            "id": "num_16",
+            "group": "numbers",
+            "word": "trenta",
+            "examples": [
+                "Il mese ha trenta giorni.",
+                "Ho bisogno di trenta minuti."
+            ]
+        },
+        {
+            "id": "num_17",
+            "group": "numbers",
+            "word": "cento",
+            "examples": [
+                "Costa cento euro.",
+                "Conto fino a cento."
+            ]
+        },
+        {
+            "id": "num_18",
+            "group": "numbers",
+            "word": "mille",
+            "examples": [
+                "Costa mille euro.",
+                "Mille grazie!"
+            ]
+        },
+        {
+            "id": "num_19",
+            "group": "numbers",
+            "word": "primo",
+            "note": "ordinale, si declina",
+            "examples": [
+                "È il mio primo giorno.",
+                "Il primo gennaio è un giorno festivo."
+            ]
+        },
+        {
+            "id": "num_20",
+            "group": "numbers",
+            "word": "secondo",
+            "note": "ordinale, si declina",
+            "examples": [
+                "Abito al secondo piano.",
+                "È la seconda domanda."
+            ]
+        },
+        {
+            "id": "time_01",
+            "group": "time",
+            "word": "Che ore sono?",
+            "examples": [
+                "Che ore sono?",
+                "Che ore sono adesso?"
+            ]
+        },
+        {
+            "id": "time_02",
+            "group": "time",
+            "word": "le otto",
+            "examples": [
+                "Sono le otto.",
+                "Il treno arriva alle otto."
+            ]
+        },
+        {
+            "id": "time_03",
+            "group": "time",
+            "word": "le otto e mezza",
+            "note": "= 8:30",
+            "examples": [
+                "Sono le otto e mezza.",
+                "Vengo alle otto e mezza."
+            ]
+        },
+        {
+            "id": "time_04",
+            "group": "time",
+            "word": "le otto e un quarto",
+            "note": "= 8:15",
+            "examples": [
+                "Sono le otto e un quarto.",
+                "Il corso inizia alle otto e un quarto."
+            ]
+        },
+        {
+            "id": "time_05",
+            "group": "time",
+            "word": "le nove meno un quarto",
+            "note": "= 8:45",
+            "examples": [
+                "Sono le nove meno un quarto.",
+                "Ci vediamo alle nove meno un quarto."
+            ]
+        },
+        {
+            "id": "time_06",
+            "group": "time",
+            "word": "le otto in punto",
+            "note": "esattamente 8:00",
+            "examples": [
+                "L'appuntamento è alle otto in punto.",
+                "Il treno parte alle otto in punto."
+            ]
+        },
+        {
+            "id": "time_07",
+            "group": "time",
+            "word": "poco dopo le otto",
+            "note": "ca. 8:05",
+            "examples": [
+                "Sono poco dopo le otto.",
+                "Vengo poco dopo le otto."
+            ]
+        },
+        {
+            "id": "time_08",
+            "group": "time",
+            "word": "poco prima delle otto",
+            "note": "ca. 7:55",
+            "examples": [
+                "Sono poco prima delle otto.",
+                "Siamo lì poco prima delle otto."
+            ]
+        },
+        {
+            "id": "time_09",
+            "group": "time",
+            "word": "mezzogiorno",
+            "examples": [
+                "È mezzogiorno.",
+                "Mangiamo a mezzogiorno."
+            ]
+        },
+        {
+            "id": "time_10",
+            "group": "time",
+            "word": "mezzanotte",
+            "examples": [
+                "È mezzanotte.",
+                "Il treno parte a mezzanotte."
+            ]
+        },
+        {
+            "id": "time_11",
+            "group": "time",
+            "word": "di mattina",
+            "note": "presto",
+            "examples": [
+                "Mi alzo alle sette di mattina.",
+                "Di mattina bevo il caffè."
+            ]
+        },
+        {
+            "id": "time_12",
+            "group": "time",
+            "word": "di mattina",
+            "note": "tarda mattinata",
+            "examples": [
+                "Il corso è di mattina.",
+                "Lavoro di mattina."
+            ]
+        },
+        {
+            "id": "time_13",
+            "group": "time",
+            "word": "a mezzogiorno",
+            "examples": [
+                "Mangiamo a mezzogiorno.",
+                "A mezzogiorno la strada è piena."
+            ]
+        },
+        {
+            "id": "time_14",
+            "group": "time",
+            "word": "di pomeriggio",
+            "examples": [
+                "Di pomeriggio ho tempo.",
+                "Studio il tedesco di pomeriggio."
+            ]
+        },
+        {
+            "id": "time_15",
+            "group": "time",
+            "word": "di sera",
+            "note": "inizio serata",
+            "examples": [
+                "Di sera guardo la TV.",
+                "Ci vediamo di sera."
+            ]
+        },
+        {
+            "id": "time_16",
+            "group": "time",
+            "word": "di notte",
+            "note": "notte fonda",
+            "examples": [
+                "Di notte è tranquillo.",
+                "Lavoro di notte."
+            ]
+        },
+        {
+            "id": "time_17",
+            "group": "time",
+            "word": "presto",
+            "examples": [
+                "Mi alzo presto.",
+                "Di mattina è ancora presto."
+            ]
+        },
+        {
+            "id": "time_18",
+            "group": "time",
+            "word": "tardi",
+            "examples": [
+                "È già tardi.",
+                "Torno a casa tardi."
+            ]
+        },
+        {
+            "id": "weekday_01",
+            "group": "days",
+            "word": "lunedì",
+            "examples": [
+                "Oggi è lunedì.",
+                "Lunedì ho un appuntamento."
+            ]
+        },
+        {
+            "id": "weekday_02",
+            "group": "days",
+            "word": "martedì",
+            "examples": [
+                "Domani è martedì.",
+                "Martedì lavoro."
+            ]
+        },
+        {
+            "id": "weekday_03",
+            "group": "days",
+            "word": "mercoledì",
+            "examples": [
+                "Oggi è mercoledì.",
+                "Mercoledì c'è il corso."
+            ]
+        },
+        {
+            "id": "weekday_04",
+            "group": "days",
+            "word": "giovedì",
+            "examples": [
+                "L'appuntamento è giovedì.",
+                "Giovedì vado a nuotare."
+            ]
+        },
+        {
+            "id": "weekday_05",
+            "group": "days",
+            "word": "venerdì",
+            "examples": [
+                "Venerdì ho finito di lavorare.",
+                "Venerdì è il mio giorno preferito."
+            ]
+        },
+        {
+            "id": "weekday_06",
+            "group": "days",
+            "word": "sabato",
+            "examples": [
+                "Sabato faccio la spesa.",
+                "Il sabato dormo fino a tardi."
+            ]
+        },
+        {
+            "id": "weekday_07",
+            "group": "days",
+            "word": "domenica",
+            "examples": [
+                "Domenica visito la mia famiglia.",
+                "La domenica è tutto chiuso."
+            ]
+        },
+        {
+            "id": "weekday_08",
+            "group": "days",
+            "word": "il fine settimana",
+            "examples": [
+                "Nel fine settimana sono libero.",
+                "Buon fine settimana!"
+            ]
+        },
+        {
+            "id": "weekday_09",
+            "group": "days",
+            "word": "il giorno feriale",
+            "examples": [
+                "Nei giorni feriali lavoro.",
+                "Nei giorni feriali c'è rumore qui."
+            ]
+        },
+        {
+            "id": "weekday_10",
+            "group": "days",
+            "word": "il giorno festivo",
+            "examples": [
+                "Oggi è un giorno festivo.",
+                "Nel giorno festivo sono libero."
+            ]
+        },
+        {
+            "id": "weekday_11",
+            "group": "days",
+            "word": "la vita quotidiana",
+            "examples": [
+                "Nella vita quotidiana ho poco tempo.",
+                "La vita quotidiana a volte è stressante."
+            ]
+        },
+        {
+            "id": "month_01",
+            "group": "months",
+            "word": "gennaio",
+            "examples": [
+                "A gennaio fa freddo.",
+                "Il mio compleanno è a gennaio."
+            ]
+        },
+        {
+            "id": "month_02",
+            "group": "months",
+            "word": "febbraio",
+            "examples": [
+                "A febbraio c'è il carnevale.",
+                "Febbraio ha 28 giorni."
+            ]
+        },
+        {
+            "id": "month_03",
+            "group": "months",
+            "word": "marzo",
+            "examples": [
+                "A marzo inizia la primavera.",
+                "Il mio corso inizia a marzo."
+            ]
+        },
+        {
+            "id": "month_04",
+            "group": "months",
+            "word": "aprile",
+            "examples": [
+                "Ad aprile piove spesso.",
+                "Pesce d'aprile!"
+            ]
+        },
+        {
+            "id": "month_05",
+            "group": "months",
+            "word": "maggio",
+            "examples": [
+                "A maggio è bello.",
+                "Maggio ha 31 giorni."
+            ]
+        },
+        {
+            "id": "month_06",
+            "group": "months",
+            "word": "giugno",
+            "examples": [
+                "A giugno arriva l'estate.",
+                "Le mie vacanze sono a giugno."
+            ]
+        },
+        {
+            "id": "month_07",
+            "group": "months",
+            "word": "luglio",
+            "examples": [
+                "A luglio fa caldo.",
+                "Le vacanze sono a luglio."
+            ]
+        },
+        {
+            "id": "month_08",
+            "group": "months",
+            "word": "agosto",
+            "examples": [
+                "Ad agosto andiamo al mare.",
+                "Agosto è caldo."
+            ]
+        },
+        {
+            "id": "month_09",
+            "group": "months",
+            "word": "settembre",
+            "examples": [
+                "A settembre inizia la scuola.",
+                "L'autunno inizia a settembre."
+            ]
+        },
+        {
+            "id": "month_10",
+            "group": "months",
+            "word": "ottobre",
+            "examples": [
+                "Ad ottobre c'è l'Oktoberfest.",
+                "Le foglie cadono ad ottobre."
+            ]
+        },
+        {
+            "id": "month_11",
+            "group": "months",
+            "word": "novembre",
+            "examples": [
+                "A novembre è grigio.",
+                "Novembre è freddo."
+            ]
+        },
+        {
+            "id": "month_12",
+            "group": "months",
+            "word": "dicembre",
+            "examples": [
+                "A dicembre è Natale.",
+                "Dicembre è il mio mese preferito."
+            ]
+        },
+        {
+            "id": "season_01",
+            "group": "seasons",
+            "word": "la primavera",
+            "examples": [
+                "La primavera è arrivata.",
+                "In primavera fioriscono i fiori."
+            ]
+        },
+        {
+            "id": "season_02",
+            "group": "seasons",
+            "word": "l'estate",
+            "examples": [
+                "L'estate è calda.",
+                "In estate andiamo a nuotare."
+            ]
+        },
+        {
+            "id": "season_03",
+            "group": "seasons",
+            "word": "l'autunno",
+            "examples": [
+                "L'autunno è colorato.",
+                "In autunno piove spesso."
+            ]
+        },
+        {
+            "id": "season_04",
+            "group": "seasons",
+            "word": "l'inverno",
+            "examples": [
+                "L'inverno è freddo.",
+                "In inverno nevica."
+            ]
+        },
+        {
+            "id": "season_05",
+            "group": "seasons",
+            "word": "in primavera",
+            "note": "in + stagione, senza articolo",
+            "examples": [
+                "In primavera fa caldo.",
+                "In primavera fioriscono gli alberi."
+            ]
+        },
+        {
+            "id": "season_06",
+            "group": "seasons",
+            "word": "in estate",
+            "note": "in + stagione, senza articolo",
+            "examples": [
+                "In estate andiamo al mare.",
+                "In estate fa molto caldo."
+            ]
+        },
+        {
+            "id": "season_07",
+            "group": "seasons",
+            "word": "in autunno",
+            "note": "in + stagione, senza articolo",
+            "examples": [
+                "In autunno le foglie sono colorate.",
+                "In autunno fa freddo."
+            ]
+        },
+        {
+            "id": "season_08",
+            "group": "seasons",
+            "word": "in inverno",
+            "note": "in + stagione, senza articolo",
+            "examples": [
+                "In inverno fa buio presto.",
+                "In inverno porto una giacca."
+            ]
+        },
+        {
+            "id": "color_01",
+            "group": "colors",
+            "word": "rosso",
+            "note": "aggettivo di colore, si declina",
+            "examples": [
+                "La rosa è rossa.",
+                "Mi piacciono le rose rosse."
+            ]
+        },
+        {
+            "id": "color_02",
+            "group": "colors",
+            "word": "blu",
+            "note": "aggettivo di colore, invariabile",
+            "examples": [
+                "Il cielo è blu.",
+                "Mi piacciono i jeans blu."
+            ]
+        },
+        {
+            "id": "color_03",
+            "group": "colors",
+            "word": "giallo",
+            "note": "aggettivo di colore, si declina",
+            "examples": [
+                "Il sole è giallo.",
+                "Ho una macchina gialla."
+            ]
+        },
+        {
+            "id": "color_04",
+            "group": "colors",
+            "word": "verde",
+            "note": "aggettivo di colore, invariabile",
+            "examples": [
+                "L'erba è verde.",
+                "Mi piace il tè verde."
+            ]
+        },
+        {
+            "id": "color_05",
+            "group": "colors",
+            "word": "nero",
+            "note": "aggettivo di colore, si declina",
+            "examples": [
+                "Il caffè è nero.",
+                "Porto scarpe nere."
+            ]
+        },
+        {
+            "id": "color_06",
+            "group": "colors",
+            "word": "bianco",
+            "note": "aggettivo di colore, si declina",
+            "examples": [
+                "La neve è bianca.",
+                "Ho una camicia bianca."
+            ]
+        },
+        {
+            "id": "color_07",
+            "group": "colors",
+            "word": "grigio",
+            "note": "aggettivo di colore, si declina",
+            "examples": [
+                "Il cielo è grigio.",
+                "Il topo è grigio."
+            ]
+        },
+        {
+            "id": "color_08",
+            "group": "colors",
+            "word": "marrone",
+            "note": "aggettivo di colore, si declina",
+            "examples": [
+                "Il tavolo è marrone.",
+                "Mi piacciono le scarpe marroni."
+            ]
+        },
+        {
+            "id": "color_09",
+            "group": "colors",
+            "word": "arancione",
+            "note": "aggettivo di colore, invariabile",
+            "examples": [
+                "L'arancia è arancione.",
+                "Mi piacciono i fiori arancioni."
+            ]
+        },
+        {
+            "id": "color_10",
+            "group": "colors",
+            "word": "rosa",
+            "note": "aggettivo di colore, invariabile",
+            "examples": [
+                "Il vestito è rosa.",
+                "Le piacciono i colori rosa."
+            ]
+        },
+        {
+            "id": "color_11",
+            "group": "colors",
+            "word": "viola",
+            "note": "aggettivo di colore, invariabile",
+            "examples": [
+                "Il fiore è viola.",
+                "Mi piacciono i calzini viola."
+            ]
+        },
+        {
+            "id": "color_12",
+            "group": "colors",
+            "word": "il colore",
+            "examples": [
+                "Quale colore ti piace?",
+                "Il blu è il mio colore preferito."
+            ]
+        },
+        {
+            "id": "prep_01",
+            "group": "prepositions",
+            "word": "in",
+            "note": "luogo all'interno",
+            "examples": [
+                "Sono a scuola.",
+                "Abito a Berlino."
+            ]
+        },
+        {
+            "id": "prep_02",
+            "group": "prepositions",
+            "word": "su",
+            "note": "luogo su superficie verticale",
+            "examples": [
+                "Il quadro è sul muro.",
+                "Abito sull'Elba."
+            ]
+        },
+        {
+            "id": "prep_03",
+            "group": "prepositions",
+            "word": "su",
+            "note": "luogo sopra",
+            "examples": [
+                "Il libro è sul tavolo.",
+                "Vado sulla strada."
+            ]
+        },
+        {
+            "id": "prep_04",
+            "group": "prepositions",
+            "word": "sotto",
+            "note": "luogo sotto",
+            "examples": [
+                "Il gatto è sotto il tavolo.",
+                "Metto il cesto sotto il tavolo."
+            ]
+        },
+        {
+            "id": "prep_05",
+            "group": "prepositions",
+            "word": "sopra",
+            "note": "luogo sopra",
+            "examples": [
+                "La lampada è sopra il tavolo.",
+                "Volo sopra la città."
+            ]
+        },
+        {
+            "id": "prep_06",
+            "group": "prepositions",
+            "word": "davanti a",
+            "note": "luogo davanti",
+            "examples": [
+                "Sto davanti alla porta.",
+                "La macchina è davanti alla casa."
+            ]
+        },
+        {
+            "id": "prep_07",
+            "group": "prepositions",
+            "word": "dietro",
+            "note": "luogo dietro",
+            "examples": [
+                "Il giardino è dietro la casa.",
+                "Mi nascondo dietro l'albero."
+            ]
+        },
+        {
+            "id": "prep_08",
+            "group": "prepositions",
+            "word": "accanto a",
+            "note": "luogo accanto",
+            "examples": [
+                "La panchina è accanto all'albero.",
+                "Mi siedo accanto al mio amico."
+            ]
+        },
+        {
+            "id": "prep_09",
+            "group": "prepositions",
+            "word": "tra",
+            "note": "luogo tra",
+            "examples": [
+                "Il libro è tra i CD.",
+                "Mi siedo tra Tom e Anna."
+            ]
+        },
+        {
+            "id": "prep_10",
+            "group": "prepositions",
+            "word": "con",
+            "note": "compagnia",
+            "examples": [
+                "Vado al cinema con il mio amico.",
+                "Bevo il caffè con il latte."
+            ]
+        },
+        {
+            "id": "prep_11",
+            "group": "prepositions",
+            "word": "senza",
+            "note": "assenza",
+            "examples": [
+                "Bevo il caffè senza zucchero.",
+                "Vado senza di te."
+            ]
+        },
+        {
+            "id": "prep_12",
+            "group": "prepositions",
+            "word": "da",
+            "note": "da qualcuno / in un'azienda",
+            "examples": [
+                "Abito dai miei genitori.",
+                "Lavoro da Siemens."
+            ]
+        },
+        {
+            "id": "prep_13",
+            "group": "prepositions",
+            "word": "a",
+            "note": "direzione",
+            "examples": [
+                "Vado a piedi.",
+                "Vado da mia madre."
+            ]
+        },
+        {
+            "id": "prep_14",
+            "group": "prepositions",
+            "word": "da",
+            "note": "origine",
+            "examples": [
+                "Vengo dal lavoro.",
+                "Il libro è di Anna."
+            ]
+        },
+        {
+            "id": "prep_15",
+            "group": "prepositions",
+            "word": "a / dopo",
+            "note": "a (città/paesi), dopo (tempo)",
+            "examples": [
+                "Viaggio a Berlino.",
+                "Dopo il pranzo andiamo a fare una passeggiata."
+            ]
+        },
+        {
+            "id": "prep_16",
+            "group": "prepositions",
+            "word": "da",
+            "note": "origine",
+            "examples": [
+                "Vengo dalla Spagna.",
+                "Bevo dal bicchiere."
+            ]
+        },
+        {
+            "id": "prep_17",
+            "group": "prepositions",
+            "word": "da",
+            "note": "da + durata",
+            "examples": [
+                "Studio il tedesco da un anno.",
+                "Sono malato da ieri."
+            ]
+        },
+        {
+            "id": "prep_18",
+            "group": "prepositions",
+            "word": "per",
+            "note": "scopo / beneficio",
+            "examples": [
+                "Il regalo è per te.",
+                "Ti ringrazio per l'aiuto."
+            ]
+        },
+        {
+            "id": "qword_01",
+            "group": "question_words",
+            "word": "chi",
+            "note": "persone",
+            "examples": [
+                "Chi è?",
+                "Chi viene?"
+            ]
+        },
+        {
+            "id": "qword_02",
+            "group": "question_words",
+            "word": "che cosa",
+            "note": "cose",
+            "examples": [
+                "Che cosa è?",
+                "Che cosa fai?"
+            ]
+        },
+        {
+            "id": "qword_03",
+            "group": "question_words",
+            "word": "dove",
+            "note": "luogo",
+            "examples": [
+                "Dove abiti?",
+                "Dov'è la stazione?"
+            ]
+        },
+        {
+            "id": "qword_04",
+            "group": "question_words",
+            "word": "quando",
+            "note": "tempo",
+            "examples": [
+                "Quando vieni?",
+                "Quando inizia il corso?"
+            ]
+        },
+        {
+            "id": "qword_05",
+            "group": "question_words",
+            "word": "come",
+            "note": "modo",
+            "examples": [
+                "Come stai?",
+                "Come ti chiami?"
+            ]
+        },
+        {
+            "id": "qword_06",
+            "group": "question_words",
+            "word": "perché",
+            "note": "motivo",
+            "examples": [
+                "Perché studi il tedesco?",
+                "Perché è così caro?"
+            ]
+        },
+        {
+            "id": "qword_07",
+            "group": "question_words",
+            "word": "da dove",
+            "note": "origine",
+            "examples": [
+                "Da dove vieni?",
+                "Da dove lo sai?"
+            ]
+        },
+        {
+            "id": "qword_08",
+            "group": "question_words",
+            "word": "dove",
+            "note": "destinazione (con verbo di movimento)",
+            "examples": [
+                "Dove vai?",
+                "Dove andiamo in vacanza?"
+            ]
+        },
+        {
+            "id": "qword_09",
+            "group": "question_words",
+            "word": "quanto",
+            "note": "quantità (singolare)",
+            "examples": [
+                "Quanto costa?",
+                "Che ore sono?"
+            ]
+        },
+        {
+            "id": "qword_10",
+            "group": "question_words",
+            "word": "quanti",
+            "note": "quantità (plurale)",
+            "examples": [
+                "Quanti figli hai?",
+                "Quante lingue parli?"
+            ]
+        },
+        {
+            "id": "qword_11",
+            "group": "question_words",
+            "word": "quale",
+            "note": "scelta",
+            "examples": [
+                "Quale treno va a Berlino?",
+                "Che giorno è oggi?"
+            ]
+        },
+        {
+            "id": "qword_12",
+            "group": "question_words",
+            "word": "quanto tempo",
+            "note": "durata",
+            "examples": [
+                "Da quanto tempo studi il tedesco?",
+                "Quanto tempo dura il film?"
+            ]
+        },
+        {
+            "id": "qword_13",
+            "group": "question_words",
+            "word": "quanto spesso",
+            "note": "frequenza",
+            "examples": [
+                "Quanto spesso vai al cinema?",
+                "Quanto spesso bevi il caffè?"
+            ]
+        },
+        {
+            "id": "qword_14",
+            "group": "question_words",
+            "word": "quanti anni",
+            "note": "età",
+            "examples": [
+                "Quanti anni hai?",
+                "Quanti anni ha tuo figlio?"
+            ]
+        },
+        {
+            "id": "poss_01",
+            "group": "possessives",
+            "word": "mio",
+            "note": "io → mio (masc. sg.)",
+            "examples": [
+                "Questo è mio fratello.",
+                "La mia macchina è nuova."
+            ]
+        },
+        {
+            "id": "poss_02",
+            "group": "possessives",
+            "word": "tuo",
+            "note": "tu → tuo (masc. sg.)",
+            "examples": [
+                "È tuo questo libro?",
+                "Come si chiama il tuo cane?"
+            ]
+        },
+        {
+            "id": "poss_03",
+            "group": "possessives",
+            "word": "suo",
+            "note": "lui → suo (masc. sg.)",
+            "examples": [
+                "Questo è suo padre.",
+                "La sua macchina è vecchia."
+            ]
+        },
+        {
+            "id": "poss_04",
+            "group": "possessives",
+            "word": "suo",
+            "note": "lei → suo (masc. sg.)",
+            "examples": [
+                "Questo è suo fratello.",
+                "La sua macchina è nuova."
+            ]
+        },
+        {
+            "id": "poss_05",
+            "group": "possessives",
+            "word": "nostro",
+            "note": "noi → nostro",
+            "examples": [
+                "Questa è la nostra casa.",
+                "Il nostro insegnante è simpatico."
+            ]
+        },
+        {
+            "id": "poss_06",
+            "group": "possessives",
+            "word": "vostro",
+            "note": "voi → vostro",
+            "examples": [
+                "È vostro questo cane?",
+                "La vostra macchina è bella."
+            ]
+        },
+        {
+            "id": "poss_07",
+            "group": "possessives",
+            "word": "loro",
+            "note": "loro → loro (invariabile)",
+            "examples": [
+                "Questa è la loro casa.",
+                "La loro macchina è nuova."
+            ]
+        },
+        {
+            "id": "poss_08",
+            "group": "possessives",
+            "word": "Suo",
+            "note": "Lei (formale) → Suo",
+            "examples": [
+                "È Suo questo cappotto?",
+                "Qual è il Suo nome?"
+            ]
+        },
+        {
+            "id": "poss_09",
+            "group": "possessives",
+            "word": "mia",
+            "note": "io → mia (femm. sg.)",
+            "examples": [
+                "Mia madre è medico.",
+                "Le mie scarpe sono nuove."
+            ]
+        },
+        {
+            "id": "poss_10",
+            "group": "possessives",
+            "word": "tua",
+            "note": "tu → tua (femm. sg.)",
+            "examples": [
+                "La tua borsa è bella.",
+                "Dove sono le tue chiavi?"
+            ]
+        },
+        {
+            "id": "poss_11",
+            "group": "possessives",
+            "word": "sua",
+            "note": "lui → sua (femm. sg.)",
+            "examples": [
+                "Sua sorella è simpatica.",
+                "Sua moglie lavora qui."
+            ]
+        },
+        {
+            "id": "poss_12",
+            "group": "possessives",
+            "word": "sua",
+            "note": "femm./plur. : sua/sue + nome",
+            "examples": [
+                "Sua figlia va a scuola.",
+                "I suoi genitori abitano qui."
+            ]
+        }
+    ]
+}

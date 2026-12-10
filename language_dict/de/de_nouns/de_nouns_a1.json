@@ -1,0 +1,827 @@
+{
+    "language": "de",
+    "category": "nouns",
+    "level": "a1",
+    "entries": [
+        {
+            "id": "people_01",
+            "group": "people",
+            "word": "der Mann",
+            "plural": "die Männer",
+            "examples": [
+                "Der Mann ist groß.",
+                "Ich kenne den Mann."
+            ]
+        },
+        {
+            "id": "people_02",
+            "group": "people",
+            "word": "die Frau",
+            "plural": "die Frauen",
+            "examples": [
+                "Die Frau ist Lehrerin.",
+                "Die Frau wohnt hier."
+            ]
+        },
+        {
+            "id": "people_03",
+            "group": "people",
+            "word": "das Kind",
+            "plural": "die Kinder",
+            "examples": [
+                "Das Kind spielt im Garten.",
+                "Ich sehe ein Kind."
+            ]
+        },
+        {
+            "id": "people_04",
+            "group": "people",
+            "word": "die Familie",
+            "plural": "die Familien",
+            "examples": [
+                "Meine Familie ist groß.",
+                "Die Familie wohnt in Berlin."
+            ]
+        },
+        {
+            "id": "people_05",
+            "group": "people",
+            "word": "der Freund",
+            "plural": "die Freunde",
+            "examples": [
+                "Das ist mein Freund.",
+                "Mein Freund kommt aus Spanien."
+            ]
+        },
+        {
+            "id": "people_06",
+            "group": "people",
+            "word": "die Freundin",
+            "plural": "die Freundinnen",
+            "examples": [
+                "Meine Freundin heißt Anna.",
+                "Ich treffe meine Freundin."
+            ]
+        },
+        {
+            "id": "people_07",
+            "group": "people",
+            "word": "der Vater",
+            "plural": "die Väter",
+            "examples": [
+                "Mein Vater arbeitet viel.",
+                "Der Vater kocht heute."
+            ]
+        },
+        {
+            "id": "people_08",
+            "group": "people",
+            "word": "die Mutter",
+            "plural": "die Mütter",
+            "examples": [
+                "Meine Mutter ist Ärztin.",
+                "Die Mutter liest ein Buch."
+            ]
+        },
+        {
+            "id": "people_09",
+            "group": "people",
+            "word": "der Bruder",
+            "plural": "die Brüder",
+            "examples": [
+                "Mein Bruder ist zehn Jahre alt.",
+                "Ich habe einen Bruder."
+            ]
+        },
+        {
+            "id": "people_10",
+            "group": "people",
+            "word": "die Schwester",
+            "plural": "die Schwestern",
+            "examples": [
+                "Meine Schwester wohnt in Hamburg.",
+                "Ich liebe meine Schwester."
+            ]
+        },
+        {
+            "id": "people_11",
+            "group": "people",
+            "word": "der Sohn",
+            "plural": "die Söhne",
+            "examples": [
+                "Der Sohn spielt Fußball.",
+                "Das ist mein Sohn."
+            ]
+        },
+        {
+            "id": "people_12",
+            "group": "people",
+            "word": "die Tochter",
+            "plural": "die Töchter",
+            "examples": [
+                "Meine Tochter geht zur Schule.",
+                "Sie hat eine Tochter."
+            ]
+        },
+        {
+            "id": "people_13",
+            "group": "people",
+            "word": "der Junge",
+            "plural": "die Jungen",
+            "examples": [
+                "Der Junge ist sehr nett.",
+                "Der Junge spielt gern."
+            ]
+        },
+        {
+            "id": "people_14",
+            "group": "people",
+            "word": "das Mädchen",
+            "plural": "die Mädchen",
+            "examples": [
+                "Das Mädchen singt schön.",
+                "Ich kenne das Mädchen."
+            ]
+        },
+        {
+            "id": "people_15",
+            "group": "people",
+            "word": "der Nachbar",
+            "plural": "die Nachbarn",
+            "examples": [
+                "Mein Nachbar ist freundlich.",
+                "Der Nachbar hilft mir."
+            ]
+        },
+        {
+            "id": "home_01",
+            "group": "home",
+            "word": "die Wohnung",
+            "plural": "die Wohnungen",
+            "examples": [
+                "Die Wohnung ist klein.",
+                "Ich suche eine Wohnung."
+            ]
+        },
+        {
+            "id": "home_02",
+            "group": "home",
+            "word": "das Haus",
+            "plural": "die Häuser",
+            "examples": [
+                "Das Haus ist alt.",
+                "Wir haben ein Haus."
+            ]
+        },
+        {
+            "id": "home_03",
+            "group": "home",
+            "word": "das Zimmer",
+            "plural": "die Zimmer",
+            "examples": [
+                "Mein Zimmer ist groß.",
+                "Das Zimmer hat ein Fenster."
+            ]
+        },
+        {
+            "id": "home_04",
+            "group": "home",
+            "word": "die Küche",
+            "plural": "die Küchen",
+            "examples": [
+                "Die Küche ist modern.",
+                "Ich koche in der Küche."
+            ]
+        },
+        {
+            "id": "home_05",
+            "group": "home",
+            "word": "das Bad",
+            "plural": "die Bäder",
+            "examples": [
+                "Das Bad ist sauber.",
+                "Ich putze das Bad."
+            ]
+        },
+        {
+            "id": "home_06",
+            "group": "home",
+            "word": "das Schlafzimmer",
+            "plural": "die Schlafzimmer",
+            "examples": [
+                "Das Schlafzimmer ist oben.",
+                "Ich schlafe im Schlafzimmer."
+            ]
+        },
+        {
+            "id": "home_07",
+            "group": "home",
+            "word": "das Wohnzimmer",
+            "plural": "die Wohnzimmer",
+            "examples": [
+                "Im Wohnzimmer steht ein Sofa.",
+                "Wir sitzen im Wohnzimmer."
+            ]
+        },
+        {
+            "id": "home_08",
+            "group": "home",
+            "word": "der Tisch",
+            "plural": "die Tische",
+            "examples": [
+                "Der Tisch ist groß.",
+                "Das Buch liegt auf dem Tisch."
+            ]
+        },
+        {
+            "id": "home_09",
+            "group": "home",
+            "word": "der Stuhl",
+            "plural": "die Stühle",
+            "examples": [
+                "Der Stuhl ist bequem.",
+                "Ich sitze auf dem Stuhl."
+            ]
+        },
+        {
+            "id": "home_10",
+            "group": "home",
+            "word": "das Bett",
+            "plural": "die Betten",
+            "examples": [
+                "Das Bett ist weich.",
+                "Ich gehe ins Bett."
+            ]
+        },
+        {
+            "id": "home_11",
+            "group": "home",
+            "word": "der Schrank",
+            "plural": "die Schränke",
+            "examples": [
+                "Der Schrank ist neu.",
+                "Die Kleidung ist im Schrank."
+            ]
+        },
+        {
+            "id": "home_12",
+            "group": "home",
+            "word": "das Sofa",
+            "plural": "die Sofas",
+            "examples": [
+                "Das Sofa ist grau.",
+                "Wir sitzen auf dem Sofa."
+            ]
+        },
+        {
+            "id": "home_13",
+            "group": "home",
+            "word": "die Lampe",
+            "plural": "die Lampen",
+            "examples": [
+                "Die Lampe ist kaputt.",
+                "Die Lampe steht auf dem Tisch."
+            ]
+        },
+        {
+            "id": "home_14",
+            "group": "home",
+            "word": "die Tür",
+            "plural": "die Türen",
+            "examples": [
+                "Die Tür ist offen.",
+                "Bitte schließe die Tür."
+            ]
+        },
+        {
+            "id": "home_15",
+            "group": "home",
+            "word": "das Fenster",
+            "plural": "die Fenster",
+            "examples": [
+                "Das Fenster ist groß.",
+                "Öffne bitte das Fenster."
+            ]
+        },
+        {
+            "id": "home_16",
+            "group": "home",
+            "word": "der Balkon",
+            "plural": "die Balkone",
+            "examples": [
+                "Wir haben einen Balkon.",
+                "Ich sitze gern auf dem Balkon."
+            ]
+        },
+        {
+            "id": "home_17",
+            "group": "home",
+            "word": "der Garten",
+            "plural": "die Gärten",
+            "examples": [
+                "Der Garten ist schön.",
+                "Die Kinder spielen im Garten."
+            ]
+        },
+        {
+            "id": "home_18",
+            "group": "home",
+            "word": "die Miete",
+            "plural": "die Mieten",
+            "examples": [
+                "Die Miete ist teuer.",
+                "Ich zahle die Miete am Monatsende."
+            ]
+        },
+        {
+            "id": "food_01",
+            "group": "food",
+            "word": "das Brot",
+            "plural": "die Brote",
+            "examples": [
+                "Das Brot ist frisch.",
+                "Ich kaufe Brot beim Bäcker."
+            ]
+        },
+        {
+            "id": "food_02",
+            "group": "food",
+            "word": "der Käse",
+            "plural": "die Käse",
+            "examples": [
+                "Der Käse schmeckt gut.",
+                "Ich esse Brot mit Käse."
+            ]
+        },
+        {
+            "id": "food_03",
+            "group": "food",
+            "word": "der Apfel",
+            "plural": "die Äpfel",
+            "examples": [
+                "Der Apfel ist rot.",
+                "Ich esse jeden Tag einen Apfel."
+            ]
+        },
+        {
+            "id": "food_04",
+            "group": "food",
+            "word": "die Banane",
+            "plural": "die Bananen",
+            "examples": [
+                "Die Banane ist gelb.",
+                "Ich kaufe drei Bananen."
+            ]
+        },
+        {
+            "id": "food_05",
+            "group": "food",
+            "word": "das Wasser",
+            "plural": null,
+            "note": "meist Singular",
+            "examples": [
+                "Das Wasser ist kalt.",
+                "Ich trinke viel Wasser."
+            ]
+        },
+        {
+            "id": "food_06",
+            "group": "food",
+            "word": "der Kaffee",
+            "plural": null,
+            "note": "meist Singular",
+            "examples": [
+                "Der Kaffee ist heiß.",
+                "Ich möchte einen Kaffee, bitte."
+            ]
+        },
+        {
+            "id": "food_07",
+            "group": "food",
+            "word": "der Tee",
+            "plural": "die Tees",
+            "examples": [
+                "Der Tee schmeckt gut.",
+                "Ich trinke gern Tee."
+            ]
+        },
+        {
+            "id": "food_08",
+            "group": "food",
+            "word": "die Milch",
+            "plural": null,
+            "note": "meist ohne Plural",
+            "examples": [
+                "Die Milch ist frisch.",
+                "Ich brauche Milch für den Kuchen."
+            ]
+        },
+        {
+            "id": "food_09",
+            "group": "food",
+            "word": "das Ei",
+            "plural": "die Eier",
+            "examples": [
+                "Das Ei ist gekocht.",
+                "Ich esse zwei Eier zum Frühstück."
+            ]
+        },
+        {
+            "id": "food_10",
+            "group": "food",
+            "word": "der Fisch",
+            "plural": "die Fische",
+            "examples": [
+                "Der Fisch ist lecker.",
+                "Ich esse gern Fisch."
+            ]
+        },
+        {
+            "id": "food_11",
+            "group": "food",
+            "word": "das Fleisch",
+            "plural": null,
+            "note": "meist Singular",
+            "examples": [
+                "Das Fleisch ist teuer.",
+                "Ich esse kein Fleisch."
+            ]
+        },
+        {
+            "id": "food_12",
+            "group": "food",
+            "word": "der Salat",
+            "plural": "die Salate",
+            "examples": [
+                "Der Salat ist frisch.",
+                "Ich nehme den Salat."
+            ]
+        },
+        {
+            "id": "food_13",
+            "group": "food",
+            "word": "die Suppe",
+            "plural": "die Suppen",
+            "examples": [
+                "Die Suppe ist warm.",
+                "Die Suppe schmeckt gut."
+            ]
+        },
+        {
+            "id": "food_14",
+            "group": "food",
+            "word": "der Kuchen",
+            "plural": "die Kuchen",
+            "examples": [
+                "Der Kuchen ist süß.",
+                "Ich backe einen Kuchen."
+            ]
+        },
+        {
+            "id": "food_15",
+            "group": "food",
+            "word": "das Eis",
+            "plural": null,
+            "note": "meist Singular",
+            "examples": [
+                "Das Eis ist kalt.",
+                "Ich möchte ein Eis, bitte."
+            ]
+        },
+        {
+            "id": "food_16",
+            "group": "food",
+            "word": "das Obst",
+            "plural": null,
+            "note": "meist Singular",
+            "examples": [
+                "Das Obst ist frisch.",
+                "Ich esse viel Obst."
+            ]
+        },
+        {
+            "id": "food_17",
+            "group": "food",
+            "word": "das Gemüse",
+            "plural": null,
+            "note": "meist Singular",
+            "examples": [
+                "Das Gemüse ist gesund.",
+                "Ich kaufe Gemüse auf dem Markt."
+            ]
+        },
+        {
+            "id": "food_18",
+            "group": "food",
+            "word": "der Saft",
+            "plural": "die Säfte",
+            "examples": [
+                "Der Saft ist süß.",
+                "Ich trinke einen Saft."
+            ]
+        },
+        {
+            "id": "work_01",
+            "group": "work",
+            "word": "die Arbeit",
+            "plural": "die Arbeiten",
+            "examples": [
+                "Die Arbeit macht mir Spaß.",
+                "Ich gehe zur Arbeit."
+            ]
+        },
+        {
+            "id": "work_02",
+            "group": "work",
+            "word": "der Beruf",
+            "plural": "die Berufe",
+            "examples": [
+                "Was ist dein Beruf?",
+                "Mein Beruf ist Lehrer."
+            ]
+        },
+        {
+            "id": "work_03",
+            "group": "work",
+            "word": "das Büro",
+            "plural": "die Büros",
+            "examples": [
+                "Das Büro ist im dritten Stock.",
+                "Ich arbeite im Büro."
+            ]
+        },
+        {
+            "id": "work_04",
+            "group": "work",
+            "word": "der Termin",
+            "plural": "die Termine",
+            "examples": [
+                "Ich habe einen Termin um 10 Uhr.",
+                "Der Termin ist wichtig."
+            ]
+        },
+        {
+            "id": "work_05",
+            "group": "work",
+            "word": "die Pause",
+            "plural": "die Pausen",
+            "examples": [
+                "Wir machen eine Pause.",
+                "Die Pause ist um 12 Uhr."
+            ]
+        },
+        {
+            "id": "work_06",
+            "group": "work",
+            "word": "der Computer",
+            "plural": "die Computer",
+            "examples": [
+                "Der Computer ist neu.",
+                "Ich arbeite am Computer."
+            ]
+        },
+        {
+            "id": "work_07",
+            "group": "work",
+            "word": "das Telefon",
+            "plural": "die Telefone",
+            "examples": [
+                "Das Telefon klingelt.",
+                "Mein Telefon ist kaputt."
+            ]
+        },
+        {
+            "id": "work_08",
+            "group": "work",
+            "word": "die E-Mail",
+            "plural": "die E-Mails",
+            "examples": [
+                "Ich schreibe eine E-Mail.",
+                "Ich habe eine E-Mail bekommen."
+            ]
+        },
+        {
+            "id": "work_09",
+            "group": "work",
+            "word": "der Tag",
+            "plural": "die Tage",
+            "examples": [
+                "Der Tag ist schön.",
+                "Ich habe einen guten Tag."
+            ]
+        },
+        {
+            "id": "work_10",
+            "group": "work",
+            "word": "die Woche",
+            "plural": "die Wochen",
+            "examples": [
+                "Die Woche ist lang.",
+                "Ich arbeite fünf Tage pro Woche."
+            ]
+        },
+        {
+            "id": "work_11",
+            "group": "work",
+            "word": "der Monat",
+            "plural": "die Monate",
+            "examples": [
+                "Der Monat ist fast vorbei.",
+                "Ich zahle die Miete jeden Monat."
+            ]
+        },
+        {
+            "id": "work_12",
+            "group": "work",
+            "word": "das Jahr",
+            "plural": "die Jahre",
+            "examples": [
+                "Das Jahr hat zwölf Monate.",
+                "Ich lerne seit einem Jahr Deutsch."
+            ]
+        },
+        {
+            "id": "work_13",
+            "group": "work",
+            "word": "die Uhr",
+            "plural": "die Uhren",
+            "examples": [
+                "Die Uhr ist kaputt.",
+                "Wie viel Uhr ist es?"
+            ]
+        },
+        {
+            "id": "work_14",
+            "group": "work",
+            "word": "der Morgen",
+            "plural": "die Morgen",
+            "examples": [
+                "Der Morgen ist ruhig.",
+                "Am Morgen trinke ich Kaffee."
+            ]
+        },
+        {
+            "id": "work_15",
+            "group": "work",
+            "word": "der Abend",
+            "plural": "die Abende",
+            "examples": [
+                "Der Abend ist schön.",
+                "Am Abend sehe ich fern."
+            ]
+        },
+        {
+            "id": "leisure_01",
+            "group": "leisure",
+            "word": "der Sport",
+            "plural": null,
+            "note": "meist Singular",
+            "examples": [
+                "Sport ist gesund.",
+                "Ich mache jeden Tag Sport."
+            ]
+        },
+        {
+            "id": "leisure_02",
+            "group": "leisure",
+            "word": "das Kino",
+            "plural": "die Kinos",
+            "examples": [
+                "Das Kino ist neu.",
+                "Wir gehen ins Kino."
+            ]
+        },
+        {
+            "id": "leisure_03",
+            "group": "leisure",
+            "word": "die Musik",
+            "plural": null,
+            "note": "meist Singular",
+            "examples": [
+                "Die Musik ist laut.",
+                "Ich höre gern Musik."
+            ]
+        },
+        {
+            "id": "leisure_04",
+            "group": "leisure",
+            "word": "der Park",
+            "plural": "die Parks",
+            "examples": [
+                "Der Park ist groß.",
+                "Wir gehen in den Park."
+            ]
+        },
+        {
+            "id": "leisure_05",
+            "group": "leisure",
+            "word": "das Wetter",
+            "plural": null,
+            "note": "meist Singular",
+            "examples": [
+                "Das Wetter ist schön.",
+                "Wie ist das Wetter heute?"
+            ]
+        },
+        {
+            "id": "leisure_06",
+            "group": "leisure",
+            "word": "das Buch",
+            "plural": "die Bücher",
+            "examples": [
+                "Das Buch ist interessant.",
+                "Ich lese ein Buch."
+            ]
+        },
+        {
+            "id": "leisure_07",
+            "group": "leisure",
+            "word": "der Film",
+            "plural": "die Filme",
+            "examples": [
+                "Der Film ist gut.",
+                "Ich sehe einen Film."
+            ]
+        },
+        {
+            "id": "leisure_08",
+            "group": "leisure",
+            "word": "das Spiel",
+            "plural": "die Spiele",
+            "examples": [
+                "Das Spiel ist lustig.",
+                "Wir spielen ein Spiel."
+            ]
+        },
+        {
+            "id": "leisure_09",
+            "group": "leisure",
+            "word": "der Ball",
+            "plural": "die Bälle",
+            "examples": [
+                "Der Ball ist rund.",
+                "Die Kinder spielen mit dem Ball."
+            ]
+        },
+        {
+            "id": "leisure_10",
+            "group": "leisure",
+            "word": "das Fahrrad",
+            "plural": "die Fahrräder",
+            "examples": [
+                "Das Fahrrad ist neu.",
+                "Ich fahre mit dem Fahrrad."
+            ]
+        },
+        {
+            "id": "leisure_11",
+            "group": "leisure",
+            "word": "der See",
+            "plural": "die Seen",
+            "examples": [
+                "Der See ist tief.",
+                "Wir schwimmen im See."
+            ]
+        },
+        {
+            "id": "leisure_12",
+            "group": "leisure",
+            "word": "der Berg",
+            "plural": "die Berge",
+            "examples": [
+                "Der Berg ist hoch.",
+                "Wir wandern in den Bergen."
+            ]
+        },
+        {
+            "id": "leisure_13",
+            "group": "leisure",
+            "word": "die Stadt",
+            "plural": "die Städte",
+            "examples": [
+                "Die Stadt ist groß.",
+                "Ich wohne in einer kleinen Stadt."
+            ]
+        },
+        {
+            "id": "leisure_14",
+            "group": "leisure",
+            "word": "das Land",
+            "plural": "die Länder",
+            "examples": [
+                "Das Land ist schön.",
+                "Ich komme aus einem warmen Land."
+            ]
+        },
+        {
+            "id": "leisure_15",
+            "group": "leisure",
+            "word": "die Straße",
+            "plural": "die Straßen",
+            "examples": [
+                "Die Straße ist lang.",
+                "Ich wohne in dieser Straße."
+            ]
+        }
+    ]
+}

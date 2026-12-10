@@ -1,0 +1,898 @@
+{
+    "language": "ru",
+    "category": "nouns",
+    "level": "a1",
+    "entries": [
+        {
+            "id": "people_01",
+            "group": "people",
+            "word": "мужчина",
+            "plural": "мужчины",
+            "note": "no article",
+            "examples": [
+                "Мужчина высокий.",
+                "Я знаю этого мужчину."
+            ]
+        },
+        {
+            "id": "people_02",
+            "group": "people",
+            "word": "женщина",
+            "plural": "женщины",
+            "note": "no article",
+            "examples": [
+                "Женщина — учительница.",
+                "Женщина живёт здесь."
+            ]
+        },
+        {
+            "id": "people_03",
+            "group": "people",
+            "word": "ребёнок",
+            "plural": "дети",
+            "note": "no article; irregular plural",
+            "examples": [
+                "Ребёнок играет в саду.",
+                "Я вижу ребёнка."
+            ]
+        },
+        {
+            "id": "people_04",
+            "group": "people",
+            "word": "семья",
+            "plural": "семьи",
+            "note": "no article",
+            "examples": [
+                "Моя семья большая.",
+                "Семья живёт в Берлине."
+            ]
+        },
+        {
+            "id": "people_05",
+            "group": "people",
+            "word": "друг",
+            "plural": "друзья",
+            "note": "no article; irregular plural",
+            "examples": [
+                "Это мой друг.",
+                "Мой друг из Испании."
+            ]
+        },
+        {
+            "id": "people_06",
+            "group": "people",
+            "word": "подруга",
+            "plural": "подруги",
+            "note": "no article",
+            "examples": [
+                "Мою подругу зовут Анна.",
+                "Я встречаю подругу."
+            ]
+        },
+        {
+            "id": "people_07",
+            "group": "people",
+            "word": "отец",
+            "plural": "отцы",
+            "note": "no article",
+            "examples": [
+                "Мой отец много работает.",
+                "Отец сегодня готовит."
+            ]
+        },
+        {
+            "id": "people_08",
+            "group": "people",
+            "word": "мать",
+            "plural": "матери",
+            "note": "no article",
+            "examples": [
+                "Моя мать — врач.",
+                "Мать читает книгу."
+            ]
+        },
+        {
+            "id": "people_09",
+            "group": "people",
+            "word": "брат",
+            "plural": "братья",
+            "note": "no article; irregular plural",
+            "examples": [
+                "Моему брату десять лет.",
+                "У меня есть брат."
+            ]
+        },
+        {
+            "id": "people_10",
+            "group": "people",
+            "word": "сестра",
+            "plural": "сёстры",
+            "note": "no article",
+            "examples": [
+                "Моя сестра живёт в Гамбурге.",
+                "Я люблю сестру."
+            ]
+        },
+        {
+            "id": "people_11",
+            "group": "people",
+            "word": "сын",
+            "plural": "сыновья",
+            "note": "no article; irregular plural",
+            "examples": [
+                "Сын играет в футбол.",
+                "Это мой сын."
+            ]
+        },
+        {
+            "id": "people_12",
+            "group": "people",
+            "word": "дочь",
+            "plural": "дочери",
+            "note": "no article",
+            "examples": [
+                "Моя дочь ходит в школу.",
+                "У неё есть дочь."
+            ]
+        },
+        {
+            "id": "people_13",
+            "group": "people",
+            "word": "мальчик",
+            "plural": "мальчики",
+            "note": "no article",
+            "examples": [
+                "Мальчик очень милый.",
+                "Мальчик любит играть."
+            ]
+        },
+        {
+            "id": "people_14",
+            "group": "people",
+            "word": "девочка",
+            "plural": "девочки",
+            "note": "no article",
+            "examples": [
+                "Девочка красиво поёт.",
+                "Я знаю эту девочку."
+            ]
+        },
+        {
+            "id": "people_15",
+            "group": "people",
+            "word": "сосед",
+            "plural": "соседи",
+            "note": "no article",
+            "examples": [
+                "Мой сосед дружелюбный.",
+                "Сосед мне помогает."
+            ]
+        },
+        {
+            "id": "home_01",
+            "group": "home",
+            "word": "квартира",
+            "plural": "квартиры",
+            "note": "no article",
+            "examples": [
+                "Квартира маленькая.",
+                "Я ищу квартиру."
+            ]
+        },
+        {
+            "id": "home_02",
+            "group": "home",
+            "word": "дом",
+            "plural": "дома",
+            "note": "no article; plural irregular",
+            "examples": [
+                "Дом старый.",
+                "У нас есть дом."
+            ]
+        },
+        {
+            "id": "home_03",
+            "group": "home",
+            "word": "комната",
+            "plural": "комнаты",
+            "note": "no article",
+            "examples": [
+                "Моя комната большая.",
+                "В комнате есть окно."
+            ]
+        },
+        {
+            "id": "home_04",
+            "group": "home",
+            "word": "кухня",
+            "plural": "кухни",
+            "note": "no article",
+            "examples": [
+                "Кухня современная.",
+                "Я готовлю на кухне."
+            ]
+        },
+        {
+            "id": "home_05",
+            "group": "home",
+            "word": "ванная",
+            "plural": "ванные",
+            "note": "no article",
+            "examples": [
+                "Ванная чистая.",
+                "Я убираю ванную."
+            ]
+        },
+        {
+            "id": "home_06",
+            "group": "home",
+            "word": "спальня",
+            "plural": "спальни",
+            "note": "no article",
+            "examples": [
+                "Спальня наверху.",
+                "Я сплю в спальне."
+            ]
+        },
+        {
+            "id": "home_07",
+            "group": "home",
+            "word": "гостиная",
+            "plural": "гостиные",
+            "note": "no article",
+            "examples": [
+                "В гостиной стоит диван.",
+                "Мы сидим в гостиной."
+            ]
+        },
+        {
+            "id": "home_08",
+            "group": "home",
+            "word": "стол",
+            "plural": "столы",
+            "note": "no article",
+            "examples": [
+                "Стол большой.",
+                "Книга лежит на столе."
+            ]
+        },
+        {
+            "id": "home_09",
+            "group": "home",
+            "word": "стул",
+            "plural": "стулья",
+            "note": "no article; irregular plural",
+            "examples": [
+                "Стул удобный.",
+                "Я сижу на стуле."
+            ]
+        },
+        {
+            "id": "home_10",
+            "group": "home",
+            "word": "кровать",
+            "plural": "кровати",
+            "note": "no article",
+            "examples": [
+                "Кровать мягкая.",
+                "Я иду в кровать."
+            ]
+        },
+        {
+            "id": "home_11",
+            "group": "home",
+            "word": "шкаф",
+            "plural": "шкафы",
+            "note": "no article",
+            "examples": [
+                "Шкаф новый.",
+                "Одежда в шкафу."
+            ]
+        },
+        {
+            "id": "home_12",
+            "group": "home",
+            "word": "диван",
+            "plural": "диваны",
+            "note": "no article",
+            "examples": [
+                "Диван серый.",
+                "Мы сидим на диване."
+            ]
+        },
+        {
+            "id": "home_13",
+            "group": "home",
+            "word": "лампа",
+            "plural": "лампы",
+            "note": "no article",
+            "examples": [
+                "Лампа сломана.",
+                "Лампа стоит на столе."
+            ]
+        },
+        {
+            "id": "home_14",
+            "group": "home",
+            "word": "дверь",
+            "plural": "двери",
+            "note": "no article",
+            "examples": [
+                "Дверь открыта.",
+                "Пожалуйста, закрой дверь."
+            ]
+        },
+        {
+            "id": "home_15",
+            "group": "home",
+            "word": "окно",
+            "plural": "окна",
+            "note": "no article",
+            "examples": [
+                "Окно большое.",
+                "Пожалуйста, открой окно."
+            ]
+        },
+        {
+            "id": "home_16",
+            "group": "home",
+            "word": "балкон",
+            "plural": "балконы",
+            "note": "no article",
+            "examples": [
+                "У нас есть балкон.",
+                "Я люблю сидеть на балконе."
+            ]
+        },
+        {
+            "id": "home_17",
+            "group": "home",
+            "word": "сад",
+            "plural": "сады",
+            "note": "no article",
+            "examples": [
+                "Сад красивый.",
+                "Дети играют в саду."
+            ]
+        },
+        {
+            "id": "home_18",
+            "group": "home",
+            "word": "аренда",
+            "plural": "аренды",
+            "note": "no article",
+            "examples": [
+                "Аренда дорогая.",
+                "Я плачу аренду в конце месяца."
+            ]
+        },
+        {
+            "id": "food_01",
+            "group": "food",
+            "word": "хлеб",
+            "plural": null,
+            "note": "no article; usually singular",
+            "examples": [
+                "Хлеб свежий.",
+                "Я покупаю хлеб в пекарне."
+            ]
+        },
+        {
+            "id": "food_02",
+            "group": "food",
+            "word": "сыр",
+            "plural": "сыры",
+            "note": "no article",
+            "examples": [
+                "Сыр вкусный.",
+                "Я ем хлеб с сыром."
+            ]
+        },
+        {
+            "id": "food_03",
+            "group": "food",
+            "word": "яблоко",
+            "plural": "яблоки",
+            "note": "no article",
+            "examples": [
+                "Яблоко красное.",
+                "Я ем яблоко каждый день."
+            ]
+        },
+        {
+            "id": "food_04",
+            "group": "food",
+            "word": "банан",
+            "plural": "бананы",
+            "note": "no article",
+            "examples": [
+                "Банан жёлтый.",
+                "Я покупаю три банана."
+            ]
+        },
+        {
+            "id": "food_05",
+            "group": "food",
+            "word": "вода",
+            "plural": null,
+            "note": "no article; usually singular",
+            "examples": [
+                "Вода холодная.",
+                "Я пью много воды."
+            ]
+        },
+        {
+            "id": "food_06",
+            "group": "food",
+            "word": "кофе",
+            "plural": null,
+            "note": "no article; usually singular",
+            "examples": [
+                "Кофе горячий.",
+                "Я хотел бы кофе, пожалуйста."
+            ]
+        },
+        {
+            "id": "food_07",
+            "group": "food",
+            "word": "чай",
+            "plural": "чаи",
+            "note": "no article",
+            "examples": [
+                "Чай вкусный.",
+                "Я люблю пить чай."
+            ]
+        },
+        {
+            "id": "food_08",
+            "group": "food",
+            "word": "молоко",
+            "plural": null,
+            "note": "no article; usually no plural",
+            "examples": [
+                "Молоко свежее.",
+                "Мне нужно молоко для торта."
+            ]
+        },
+        {
+            "id": "food_09",
+            "group": "food",
+            "word": "яйцо",
+            "plural": "яйца",
+            "note": "no article",
+            "examples": [
+                "Яйцо варёное.",
+                "Я ем два яйца на завтрак."
+            ]
+        },
+        {
+            "id": "food_10",
+            "group": "food",
+            "word": "рыба",
+            "plural": "рыбы",
+            "note": "no article",
+            "examples": [
+                "Рыба вкусная.",
+                "Я люблю есть рыбу."
+            ]
+        },
+        {
+            "id": "food_11",
+            "group": "food",
+            "word": "мясо",
+            "plural": null,
+            "note": "no article; usually singular",
+            "examples": [
+                "Мясо дорогое.",
+                "Я не ем мясо."
+            ]
+        },
+        {
+            "id": "food_12",
+            "group": "food",
+            "word": "салат",
+            "plural": "салаты",
+            "note": "no article",
+            "examples": [
+                "Салат свежий.",
+                "Я возьму салат."
+            ]
+        },
+        {
+            "id": "food_13",
+            "group": "food",
+            "word": "суп",
+            "plural": "супы",
+            "note": "no article",
+            "examples": [
+                "Суп горячий.",
+                "Суп вкусный."
+            ]
+        },
+        {
+            "id": "food_14",
+            "group": "food",
+            "word": "торт",
+            "plural": "торты",
+            "note": "no article",
+            "examples": [
+                "Торт сладкий.",
+                "Я пеку торт."
+            ]
+        },
+        {
+            "id": "food_15",
+            "group": "food",
+            "word": "мороженое",
+            "plural": null,
+            "note": "no article; usually singular",
+            "examples": [
+                "Мороженое холодное.",
+                "Я хотел бы мороженое, пожалуйста."
+            ]
+        },
+        {
+            "id": "food_16",
+            "group": "food",
+            "word": "фрукты",
+            "plural": null,
+            "note": "no article; usually plural",
+            "examples": [
+                "Фрукты свежие.",
+                "Я ем много фруктов."
+            ]
+        },
+        {
+            "id": "food_17",
+            "group": "food",
+            "word": "овощи",
+            "plural": null,
+            "note": "no article; usually plural",
+            "examples": [
+                "Овощи полезные.",
+                "Я покупаю овощи на рынке."
+            ]
+        },
+        {
+            "id": "food_18",
+            "group": "food",
+            "word": "сок",
+            "plural": "соки",
+            "note": "no article",
+            "examples": [
+                "Сок сладкий.",
+                "Я пью сок."
+            ]
+        },
+        {
+            "id": "work_01",
+            "group": "work",
+            "word": "работа",
+            "plural": "работы",
+            "note": "no article",
+            "examples": [
+                "Работа мне нравится.",
+                "Я иду на работу."
+            ]
+        },
+        {
+            "id": "work_02",
+            "group": "work",
+            "word": "профессия",
+            "plural": "профессии",
+            "note": "no article",
+            "examples": [
+                "Какая у тебя профессия?",
+                "Моя профессия — учитель."
+            ]
+        },
+        {
+            "id": "work_03",
+            "group": "work",
+            "word": "офис",
+            "plural": "офисы",
+            "note": "no article",
+            "examples": [
+                "Офис на третьем этаже.",
+                "Я работаю в офисе."
+            ]
+        },
+        {
+            "id": "work_04",
+            "group": "work",
+            "word": "встреча",
+            "plural": "встречи",
+            "note": "no article",
+            "examples": [
+                "У меня встреча в 10 часов.",
+                "Встреча важная."
+            ]
+        },
+        {
+            "id": "work_05",
+            "group": "work",
+            "word": "перерыв",
+            "plural": "перерывы",
+            "note": "no article",
+            "examples": [
+                "Мы делаем перерыв.",
+                "Перерыв в 12 часов."
+            ]
+        },
+        {
+            "id": "work_06",
+            "group": "work",
+            "word": "компьютер",
+            "plural": "компьютеры",
+            "note": "no article",
+            "examples": [
+                "Компьютер новый.",
+                "Я работаю за компьютером."
+            ]
+        },
+        {
+            "id": "work_07",
+            "group": "work",
+            "word": "телефон",
+            "plural": "телефоны",
+            "note": "no article",
+            "examples": [
+                "Телефон звонит.",
+                "Мой телефон сломан."
+            ]
+        },
+        {
+            "id": "work_08",
+            "group": "work",
+            "word": "электронная почта",
+            "plural": "электронные почты",
+            "note": "no article",
+            "examples": [
+                "Я пишу электронное письмо.",
+                "Я получил электронное письмо."
+            ]
+        },
+        {
+            "id": "work_09",
+            "group": "work",
+            "word": "день",
+            "plural": "дни",
+            "note": "no article",
+            "examples": [
+                "День хороший.",
+                "У меня хороший день."
+            ]
+        },
+        {
+            "id": "work_10",
+            "group": "work",
+            "word": "неделя",
+            "plural": "недели",
+            "note": "no article",
+            "examples": [
+                "Неделя длинная.",
+                "Я работаю пять дней в неделю."
+            ]
+        },
+        {
+            "id": "work_11",
+            "group": "work",
+            "word": "месяц",
+            "plural": "месяцы",
+            "note": "no article",
+            "examples": [
+                "Месяц почти закончился.",
+                "Я плачу аренду каждый месяц."
+            ]
+        },
+        {
+            "id": "work_12",
+            "group": "work",
+            "word": "год",
+            "plural": "годы",
+            "note": "no article",
+            "examples": [
+                "В году двенадцать месяцев.",
+                "Я учу немецкий год."
+            ]
+        },
+        {
+            "id": "work_13",
+            "group": "work",
+            "word": "часы",
+            "plural": null,
+            "note": "no article; usually plural",
+            "examples": [
+                "Часы сломаны.",
+                "Который час?"
+            ]
+        },
+        {
+            "id": "work_14",
+            "group": "work",
+            "word": "утро",
+            "plural": "утра",
+            "note": "no article",
+            "examples": [
+                "Утро спокойное.",
+                "Утром я пью кофе."
+            ]
+        },
+        {
+            "id": "work_15",
+            "group": "work",
+            "word": "вечер",
+            "plural": "вечера",
+            "note": "no article",
+            "examples": [
+                "Вечер красивый.",
+                "Вечером я смотрю телевизор."
+            ]
+        },
+        {
+            "id": "leisure_01",
+            "group": "leisure",
+            "word": "спорт",
+            "plural": null,
+            "note": "no article; usually singular",
+            "examples": [
+                "Спорт полезен.",
+                "Я занимаюсь спортом каждый день."
+            ]
+        },
+        {
+            "id": "leisure_02",
+            "group": "leisure",
+            "word": "кино",
+            "plural": "кино",
+            "note": "no article; plural same",
+            "examples": [
+                "Кино новое.",
+                "Мы идём в кино."
+            ]
+        },
+        {
+            "id": "leisure_03",
+            "group": "leisure",
+            "word": "музыка",
+            "plural": null,
+            "note": "no article; usually singular",
+            "examples": [
+                "Музыка громкая.",
+                "Я люблю слушать музыку."
+            ]
+        },
+        {
+            "id": "leisure_04",
+            "group": "leisure",
+            "word": "парк",
+            "plural": "парки",
+            "note": "no article",
+            "examples": [
+                "Парк большой.",
+                "Мы идём в парк."
+            ]
+        },
+        {
+            "id": "leisure_05",
+            "group": "leisure",
+            "word": "погода",
+            "plural": null,
+            "note": "no article; usually singular",
+            "examples": [
+                "Погода хорошая.",
+                "Какая сегодня погода?"
+            ]
+        },
+        {
+            "id": "leisure_06",
+            "group": "leisure",
+            "word": "книга",
+            "plural": "книги",
+            "note": "no article",
+            "examples": [
+                "Книга интересная.",
+                "Я читаю книгу."
+            ]
+        },
+        {
+            "id": "leisure_07",
+            "group": "leisure",
+            "word": "фильм",
+            "plural": "фильмы",
+            "note": "no article",
+            "examples": [
+                "Фильм хороший.",
+                "Я смотрю фильм."
+            ]
+        },
+        {
+            "id": "leisure_08",
+            "group": "leisure",
+            "word": "игра",
+            "plural": "игры",
+            "note": "no article",
+            "examples": [
+                "Игра весёлая.",
+                "Мы играем в игру."
+            ]
+        },
+        {
+            "id": "leisure_09",
+            "group": "leisure",
+            "word": "мяч",
+            "plural": "мячи",
+            "note": "no article",
+            "examples": [
+                "Мяч круглый.",
+                "Дети играют с мячом."
+            ]
+        },
+        {
+            "id": "leisure_10",
+            "group": "leisure",
+            "word": "велосипед",
+            "plural": "велосипеды",
+            "note": "no article",
+            "examples": [
+                "Велосипед новый.",
+                "Я еду на велосипеде."
+            ]
+        },
+        {
+            "id": "leisure_11",
+            "group": "leisure",
+            "word": "озеро",
+            "plural": "озёра",
+            "note": "no article",
+            "examples": [
+                "Озеро глубокое.",
+                "Мы плаваем в озере."
+            ]
+        },
+        {
+            "id": "leisure_12",
+            "group": "leisure",
+            "word": "гора",
+            "plural": "горы",
+            "note": "no article",
+            "examples": [
+                "Гора высокая.",
+                "Мы гуляем в горах."
+            ]
+        },
+        {
+            "id": "leisure_13",
+            "group": "leisure",
+            "word": "город",
+            "plural": "города",
+            "note": "no article",
+            "examples": [
+                "Город большой.",
+                "Я живу в маленьком городе."
+            ]
+        },
+        {
+            "id": "leisure_14",
+            "group": "leisure",
+            "word": "страна",
+            "plural": "страны",
+            "note": "no article",
+            "examples": [
+                "Страна красивая.",
+                "Я из тёплой страны."
+            ]
+        },
+        {
+            "id": "leisure_15",
+            "group": "leisure",
+            "word": "улица",
+            "plural": "улицы",
+            "note": "no article",
+            "examples": [
+                "Улица длинная.",
+                "Я живу на этой улице."
+            ]
+        }
+    ]
+}

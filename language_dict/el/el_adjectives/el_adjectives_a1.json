@@ -318,8 +318,8 @@
         "comparative": "ευκολότερος",
         "superlative": "ο ευκολότερος",
         "audio": {
-            "male": "audio/el/adjectives/el_audio_efkolos_m.mp3",
-            "female": "audio/el/adjectives/el_audio_efkolos_f.mp3"
+            "male": "audio/el/adjectives/el_audio_eykolos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_eykolos_f.mp3"
         }
     },
     "δύσκολος": {
@@ -525,8 +525,8 @@
         "comparative": "καινούριος σχετικά",
         "superlative": "ο πιο καινούριος",
         "audio": {
-            "male": "audio/el/adjectives/el_audio_kainourios_m.mp3",
-            "female": "audio/el/adjectives/el_audio_kainourios_f.mp3"
+            "male": "audio/el/adjectives/el_audio_kainoyrios_m.mp3",
+            "female": "audio/el/adjectives/el_audio_kainoyrios_f.mp3"
         }
     },
     "έτοιμος": {
@@ -553,8 +553,8 @@
         ],
         "opposite": "ακέραιος",
         "audio": {
-            "male": "audio/el/adjectives/el_audio_chalasménos_m.mp3",
-            "female": "audio/el/adjectives/el_audio_chalasménos_f.mp3"
+            "male": "audio/el/adjectives/el_audio_chalasmenos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_chalasmenos_f.mp3"
         }
     },
     "ανοιχτός": {
@@ -567,8 +567,8 @@
         ],
         "opposite": "κλειστός",
         "audio": {
-            "male": "audio/el/adjectives/el_audio_anixtos_m.mp3",
-            "female": "audio/el/adjectives/el_audio_anixtos_f.mp3"
+            "male": "audio/el/adjectives/el_audio_anoichtos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_anoichtos_f.mp3"
         }
     },
     "κλειστός": {
@@ -581,8 +581,8 @@
         ],
         "opposite": "ανοιχτός",
         "audio": {
-            "male": "audio/el/adjectives/el_audio_klistos_m.mp3",
-            "female": "audio/el/adjectives/el_audio_klistos_f.mp3"
+            "male": "audio/el/adjectives/el_audio_kleistos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_kleistos_f.mp3"
         }
     },
     "ελεύθερος": {
@@ -597,8 +597,8 @@
         "comparative": "ελευθερότερος",
         "superlative": "ο ελευθερότερος",
         "audio": {
-            "male": "audio/el/adjectives/el_audio_eleftheros_m.mp3",
-            "female": "audio/el/adjectives/el_audio_eleftheros_f.mp3"
+            "male": "audio/el/adjectives/el_audio_eleytheros_m.mp3",
+            "female": "audio/el/adjectives/el_audio_eleytheros_f.mp3"
         }
     },
     "πιασμένος": {
@@ -704,8 +704,8 @@
         ],
         "opposite": "παντρεμένος",
         "audio": {
-            "male": "audio/el/adjectives/el_audio_anipantros_m.mp3",
-            "female": "audio/el/adjectives/el_audio_anipantros_f.mp3"
+            "male": "audio/el/adjectives/el_audio_anypantros_m.mp3",
+            "female": "audio/el/adjectives/el_audio_anypantros_f.mp3"
         }
     },
     "ζεστός": {
@@ -753,8 +753,8 @@
         "comparative": "πιο καυτός",
         "superlative": "ο πιο καυτός",
         "audio": {
-            "male": "audio/el/adjectives/el_audio_kaftos_m.mp3",
-            "female": "audio/el/adjectives/el_audio_kaftos_f.mp3"
+            "male": "audio/el/adjectives/el_audio_kaytos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_kaytos_f.mp3"
         }
     },
     "δροσερός": {
@@ -940,8 +940,8 @@
         ],
         "opposite": "ξεκούραστος",
         "audio": {
-            "male": "audio/el/adjectives/el_audio_kourasmenos_m.mp3",
-            "female": "audio/el/adjectives/el_audio_kourasmenos_f.mp3"
+            "male": "audio/el/adjectives/el_audio_koyrasmenos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_koyrasmenos_f.mp3"
         }
     },
     "όψιμος": {
@@ -990,8 +990,8 @@
         "comparative": "γρηγορότερος",
         "superlative": "ο γρηγορότερος",
         "audio": {
-            "male": "audio/el/adjectives/el_audio_grígoros_m.mp3",
-            "female": "audio/el/adjectives/el_audio_grígoros_f.mp3"
+            "male": "audio/el/adjectives/el_audio_grigoros_m.mp3",
+            "female": "audio/el/adjectives/el_audio_grigoros_f.mp3"
         }
     },
     "αργός": {
@@ -1022,8 +1022,8 @@
         "comparative": "φιλικότερος",
         "superlative": "ο φιλικότερος",
         "audio": {
-            "male": "audio/el/adjectives/el_audio_filikós_m.mp3",
-            "female": "audio/el/adjectives/el_audio_filikós_f.mp3"
+            "male": "audio/el/adjectives/el_audio_filikos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_filikos_f.mp3"
         }
     },
     "συμπαθητικός": {
@@ -1082,8 +1082,8 @@
         ],
         "opposite": "λυπημένος",
         "audio": {
-            "male": "audio/el/adjectives/el_audio_eftychismenos_m.mp3",
-            "female": "audio/el/adjectives/el_audio_eftychismenos_f.mp3"
+            "male": "audio/el/adjectives/el_audio_eytychismenos_m.mp3",
+            "female": "audio/el/adjectives/el_audio_eytychismenos_f.mp3"
         }
     },
     "θυμωμένος": {
