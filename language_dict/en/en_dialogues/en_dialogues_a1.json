@@ -1,0 +1,2059 @@
+{
+    "language": "en",
+    "category": "dialogues",
+    "level": "a1",
+    "entries": [
+        {
+            "id": "greet_01",
+            "group": "greetings",
+            "title": "Informal greeting",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Hello, how are you?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Good, thanks. And you?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Also good."
+                }
+            ],
+            "note": "du-form among friends. 'Wie geht's?' is colloquial."
+        },
+        {
+            "id": "greet_02",
+            "group": "greetings",
+            "title": "Formal greeting",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Good day, Ms. Müller."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Good day, Mr. Schmidt. How are you?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Thank you, good."
+                }
+            ],
+            "note": "Sie-form. Formal: 'Frau/Herr + surname'."
+        },
+        {
+            "id": "greet_03",
+            "group": "greetings",
+            "title": "Morning greeting",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Good morning!"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Good morning! Did you sleep well?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Yes, thanks."
+                }
+            ],
+            "note": "'Guten Morgen' until about 11 a.m."
+        },
+        {
+            "id": "greet_04",
+            "group": "greetings",
+            "title": "Evening greeting",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Good evening!"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Good evening! How was your day?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Long, but good."
+                }
+            ],
+            "note": "'Guten Abend' from about 6 p.m. Sie-form ('Ihr Tag')."
+        },
+        {
+            "id": "greet_05",
+            "group": "greetings",
+            "title": "Informal farewell",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "I have to go. Bye!"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Bye! See you tomorrow!"
+                },
+                {
+                    "speaker": "A",
+                    "text": "See you tomorrow!"
+                }
+            ],
+            "note": "'Tschüss' is informal. 'Ich muss los' = I have to go."
+        },
+        {
+            "id": "greet_06",
+            "group": "greetings",
+            "title": "Formal farewell",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Goodbye, Ms. Weber."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Goodbye, Mr. Klein. Have a nice day!"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Thank you, you too."
+                }
+            ],
+            "note": "'Auf Wiedersehen' is formal. 'Ihnen auch' = dative of 'Sie'."
+        },
+        {
+            "id": "greet_07",
+            "group": "greetings",
+            "title": "Asking how someone is (formal)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Good day. How are you?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Thank you, very well. And you?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Also good, thanks."
+                }
+            ],
+            "note": "Sie-form. 'Ihnen' = dative of 'Sie'."
+        },
+        {
+            "id": "greet_08",
+            "group": "greetings",
+            "title": "Asking how someone is (informal, honest answer)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Hello, how are you?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Not so good. I'm tired."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Oh, I'm sorry."
+                }
+            ],
+            "note": "An honest answer is okay in German. 'Das tut mir leid' = expressing sympathy."
+        },
+        {
+            "id": "greet_09",
+            "group": "greetings",
+            "title": "Farewell: See you soon",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "See you soon!"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Yes, see you soon! Take care!"
+                },
+                {
+                    "speaker": "A",
+                    "text": "You too!"
+                }
+            ],
+            "note": "'Mach's gut' = colloquial farewell. 'Du auch' refers to 'Mach's gut'."
+        },
+        {
+            "id": "greet_10",
+            "group": "greetings",
+            "title": "Have a nice day",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Have a nice day!"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Thanks, likewise!"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Bye!"
+                }
+            ],
+            "note": "Standard farewell phrase, also in shops. 'Gleichfalls' = likewise / you too."
+        },
+        {
+            "id": "intro_01",
+            "group": "introductions",
+            "title": "Asking for the name (informal)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "What's your name?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "I'm Anna. And you?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "I'm Tom."
+                }
+            ],
+            "note": "du-form. 'Ich heiße …' and 'Ich bin …' are both common."
+        },
+        {
+            "id": "intro_02",
+            "group": "introductions",
+            "title": "Asking for the name (formal)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "What's your name?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "My name is Peter Braun."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Nice to meet you, Mr. Braun."
+                }
+            ],
+            "note": "Sie-form. 'Freut mich' = pleased to meet you."
+        },
+        {
+            "id": "intro_03",
+            "group": "introductions",
+            "title": "Origin",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Where are you from?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "I'm from Spain. And you?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "From Germany."
+                }
+            ],
+            "note": "'kommen aus' + country. Country names without article (aus Spanien, aus Deutschland)."
+        },
+        {
+            "id": "intro_04",
+            "group": "introductions",
+            "title": "Place of residence",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Where do you live?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "I live in Berlin. And you?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "I live in Berlin too!"
+                }
+            ],
+            "note": "'wohnen in' + dative (in Berlin, in München). City names without article."
+        },
+        {
+            "id": "intro_05",
+            "group": "introductions",
+            "title": "Profession (informal)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "What do you do?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "I'm a teacher. And you?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "I work in an office."
+                }
+            ],
+            "note": "Profession without article: 'Ich bin Lehrerin.' (not 'eine Lehrerin'). 'im Büro' = in + dem."
+        },
+        {
+            "id": "intro_06",
+            "group": "introductions",
+            "title": "Age",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "How old are you?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "I'm 25 years old. And you?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "I'm 30."
+                }
+            ],
+            "note": "'Ich bin 25 (Jahre alt).' — 'Jahre alt' is optional. Number + 'Jahre' in plural."
+        },
+        {
+            "id": "intro_07",
+            "group": "introductions",
+            "title": "Languages",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Which languages do you speak?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "I speak German and English. A little Spanish."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Great!"
+                }
+            ],
+            "note": "Languages capitalized (Deutsch, Englisch). 'ein bisschen' = a little."
+        },
+        {
+            "id": "intro_08",
+            "group": "introductions",
+            "title": "Formal introduction (origin, residence, profession)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Where are you from, Mr. Yilmaz?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "I'm from Turkey. I live in Munich now."
+                },
+                {
+                    "speaker": "A",
+                    "text": "And what do you do?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "I'm a doctor."
+                }
+            ],
+            "note": "Sie-form. 'aus der Türkei' — few countries have an article (feminine: die Türkei)."
+        },
+        {
+            "id": "intro_09",
+            "group": "introductions",
+            "title": "Introducing yourself",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "May I introduce myself? My name is Lisa."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Nice to meet you. I'm Mark."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Nice to meet you too."
+                }
+            ],
+            "note": "'Darf ich mich vorstellen?' = formulaic introduction. Reflexive verb 'sich vorstellen'."
+        },
+        {
+            "id": "intro_10",
+            "group": "introductions",
+            "title": "Asking for the surname and spelling",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "What's your surname?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "My surname is Meier."
+                },
+                {
+                    "speaker": "A",
+                    "text": "How do you spell that?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "M-E-I-E-R."
+                }
+            ],
+            "note": "'Wie schreibt man das?' = impersonal 'man'. Name the letters individually."
+        },
+        {
+            "id": "talk_01",
+            "group": "small_talk",
+            "title": "Talking about the weather",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "What's the weather like today?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "It's sunny and warm."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Nice! I like the sun."
+                }
+            ],
+            "note": "Weather with 'es ist …'. 'die Sonne' = feminine."
+        },
+        {
+            "id": "talk_02",
+            "group": "small_talk",
+            "title": "Bad weather",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "It's raining again."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Yes, and it's cold."
+                },
+                {
+                    "speaker": "A",
+                    "text": "I need an umbrella."
+                }
+            ],
+            "note": "'es regnet' = weather verb. 'einen Regenschirm' = accusative masculine."
+        },
+        {
+            "id": "talk_03",
+            "group": "small_talk",
+            "title": "Hobbies (informal)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "What do you do in your free time?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "I like reading and listening to music. And you?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "I play football."
+                }
+            ],
+            "note": "'gern' = to like doing. 'in meiner Freizeit' = in + dative feminine."
+        },
+        {
+            "id": "talk_04",
+            "group": "small_talk",
+            "title": "Sport",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Do you do sport?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Yes, I go jogging three times a week."
+                },
+                {
+                    "speaker": "A",
+                    "text": "That's a lot!"
+                }
+            ],
+            "note": "'Sport machen' / 'joggen gehen'. 'dreimal pro Woche' = frequency."
+        },
+        {
+            "id": "talk_05",
+            "group": "small_talk",
+            "title": "Music",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "What kind of music do you like?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "I like pop and rock."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Me too!"
+                }
+            ],
+            "note": "'Was für …' = what kind of. Music genres without article (Pop, Rock)."
+        },
+        {
+            "id": "talk_06",
+            "group": "small_talk",
+            "title": "Weekend (informal)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "What are you doing at the weekend?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "I'm visiting my family."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Nice. Have fun!"
+                }
+            ],
+            "note": "'am Wochenende' = an + dem. 'meine Familie' = possessive feminine accusative."
+        },
+        {
+            "id": "talk_07",
+            "group": "small_talk",
+            "title": "Family",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Do you have siblings?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Yes, I have a brother and a sister."
+                },
+                {
+                    "speaker": "A",
+                    "text": "I don't have any siblings."
+                }
+            ],
+            "note": "'einen Bruder' = accusative masculine, 'eine Schwester' = accusative feminine. 'keine' = negative article."
+        },
+        {
+            "id": "talk_08",
+            "group": "small_talk",
+            "title": "Talking about work (informal)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "How was your day?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Exhausting. I had a lot to do."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Then rest up!"
+                }
+            ],
+            "note": "'hatte' = simple past of 'haben'. 'sich ausruhen' = reflexive."
+        },
+        {
+            "id": "talk_09",
+            "group": "small_talk",
+            "title": "Travel",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Where were you on holiday?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "I was in Italy. It was great."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Great! I'm going to Spain in summer."
+                }
+            ],
+            "note": "'war' = simple past of 'sein'. 'in Italien' vs. 'nach Spanien' — 'nach' for direction without article."
+        },
+        {
+            "id": "talk_10",
+            "group": "small_talk",
+            "title": "Formal small talk (weather + weekend)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Good morning, Ms. Lang. Nice weather today, isn't it?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Yes, finally! How was your weekend?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Very good, thanks. And yours?"
+                }
+            ],
+            "note": "Sie-form. 'nicht wahr?' = tag question. 'Ihres' = your weekend (possessive)."
+        },
+        {
+            "id": "shop_01",
+            "group": "shopping",
+            "title": "At the bakery",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Good morning! What would you like?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "I'd like three rolls."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Certainly. Anything else?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "No, thanks. That's all."
+                }
+            ],
+            "note": "'Ich hätte gern …' = polite order (subjunctive II). 'Noch etwas?' = standard question at the counter."
+        },
+        {
+            "id": "shop_02",
+            "group": "shopping",
+            "title": "Asking the price",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "How much is the bread?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "The bread costs two euros fifty."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Thanks, I'll take it."
+                }
+            ],
+            "note": "'Was kostet …?' = asking the price. Prices: 'zwei Euro fünfzig' (€2.50)."
+        },
+        {
+            "id": "shop_03",
+            "group": "shopping",
+            "title": "At the supermarket: Where can I find …?",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Excuse me, where can I find the milk?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "The milk is back there, on the left."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Thank you!"
+                }
+            ],
+            "note": "'wo finde ich …?' = asking for directions. 'dort hinten, links' = directions."
+        },
+        {
+            "id": "shop_04",
+            "group": "shopping",
+            "title": "Expressing quantity",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "I need a kilo of tomatoes."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Anything else?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Yes, another half a kilo of potatoes, please."
+                }
+            ],
+            "note": "Quantities: 'ein Kilo', 'ein halbes Kilo', 'ein Liter'. 'noch' = additionally."
+        },
+        {
+            "id": "shop_05",
+            "group": "shopping",
+            "title": "Size in the shop",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Do you have this T-shirt in size M?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Yes, here. The changing room is over there on the right."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Thanks!"
+                }
+            ],
+            "note": "'in Größe M' = clothing size. 'die Umkleidekabine' = changing room."
+        },
+        {
+            "id": "shop_06",
+            "group": "shopping",
+            "title": "Paying: cash or card",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Together or separately?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Together, please. Can I pay by card?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Yes, of course."
+                }
+            ],
+            "note": "Standard question at the till. 'mit Karte zahlen' vs. 'bar zahlen' (cash payment)."
+        },
+        {
+            "id": "shop_07",
+            "group": "shopping",
+            "title": "Not having something / alternative",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Do you have cola?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "No, unfortunately not. We only have water and juice."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Then I'll take a water."
+                }
+            ],
+            "note": "'leider nicht' = polite negation. 'Dann nehme ich …' = choosing an alternative."
+        },
+        {
+            "id": "shop_08",
+            "group": "shopping",
+            "title": "Exchange",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Can I exchange this?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Yes, do you have the receipt?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Yes, here you are."
+                }
+            ],
+            "note": "'umtauschen' = return/exchange goods. 'der Kassenbon' = receipt."
+        },
+        {
+            "id": "shop_09",
+            "group": "shopping",
+            "title": "Discount / special offer",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Is this on offer?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Yes, ten percent discount today."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Great, then I'll take two."
+                }
+            ],
+            "note": "'im Angebot' = special price. 'Rabatt' = discount."
+        },
+        {
+            "id": "shop_10",
+            "group": "shopping",
+            "title": "Change",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "That comes to twelve euros eighty."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Here's fifteen euros."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Thank you, two euros twenty change."
+                }
+            ],
+            "note": "'Das macht …' = total price. 'zurück' = change."
+        },
+        {
+            "id": "rest_01",
+            "group": "restaurant_cafe",
+            "title": "Reserving a table",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Good evening. I'd like to reserve a table."
+                },
+                {
+                    "speaker": "B",
+                    "text": "For how many people?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "For two people, at seven o'clock."
+                }
+            ],
+            "note": "'möchte' = polite wish (subjunctive II of 'mögen'). 'um sieben Uhr' = time."
+        },
+        {
+            "id": "rest_02",
+            "group": "restaurant_cafe",
+            "title": "Getting a table",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Do you still have a table for two?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Yes, over there by the window."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Perfect, thanks."
+                }
+            ],
+            "note": "'für zwei' = for two people (people omitted). 'am Fenster' = an + dem."
+        },
+        {
+            "id": "rest_03",
+            "group": "restaurant_cafe",
+            "title": "Ordering a drink",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "What would you like to drink?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "I'll have a water, please."
+                },
+                {
+                    "speaker": "A",
+                    "text": "With or without carbonation?"
+                }
+            ],
+            "note": "'Ich nehme …' = I'll order. In German: 'mit/ohne Kohlensäure' (sparkling water)."
+        },
+        {
+            "id": "rest_04",
+            "group": "restaurant_cafe",
+            "title": "Ordering food",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "I'd like the soup and a salad."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Certainly. Would you like anything else?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "No, thanks. That's all."
+                }
+            ],
+            "note": "'Ich hätte gern …' = polite order. 'die Suppe' (fem.), 'einen Salat' (masc. acc.)."
+        },
+        {
+            "id": "rest_05",
+            "group": "restaurant_cafe",
+            "title": "Asking for a recommendation",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "What do you recommend?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "The fish is very good."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Then I'll take the fish."
+                }
+            ],
+            "note": "'empfehlen' = to recommend. 'den Fisch' = accusative masculine (der → den)."
+        },
+        {
+            "id": "rest_06",
+            "group": "restaurant_cafe",
+            "title": "At the café: coffee and cake",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "What would you like?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "A coffee and a piece of cake, please."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Which cake would you like?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "The chocolate cake."
+                }
+            ],
+            "note": "'ein Stück Kuchen' = a piece. 'Welchen Kuchen …?' = question in accusative (welcher → welchen)."
+        },
+        {
+            "id": "rest_07",
+            "group": "restaurant_cafe",
+            "title": "Allergy / intolerance",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "I'm allergic to nuts."
+                },
+                {
+                    "speaker": "B",
+                    "text": "No problem. This cake is without nuts."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Great, thanks."
+                }
+            ],
+            "note": "'allergisch gegen + accusative'. 'ohne + accusative' (ohne Nüsse)."
+        },
+        {
+            "id": "rest_08",
+            "group": "restaurant_cafe",
+            "title": "Asking for the bill",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Excuse me, the bill, please."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Together or separately?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Separately, please."
+                }
+            ],
+            "note": "'die Rechnung' = bill. 'Zusammen oder getrennt?' = paying together or separately."
+        },
+        {
+            "id": "rest_09",
+            "group": "restaurant_cafe",
+            "title": "Leaving a tip",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "That comes to eighteen euros."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Keep the change, thanks."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Thank you very much!"
+                }
+            ],
+            "note": "'Stimmt so' = the rest is a tip. Common phrase when paying."
+        },
+        {
+            "id": "rest_10",
+            "group": "restaurant_cafe",
+            "title": "Complaint / something missing",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Excuse me, I don't have a spoon."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Oh, sorry. I'll bring one right away."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Thanks."
+                }
+            ],
+            "note": "'ich habe keinen …' = accusative masculine negation. 'Ich bringe sofort einen' = einer (Löffel omitted)."
+        },
+        {
+            "id": "dir_01",
+            "group": "directions_transport",
+            "title": "Asking the way",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Excuse me, where is the station?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Go straight ahead, then left."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Thank you!"
+                }
+            ],
+            "note": "'geradeaus', 'links', 'rechts' = directions. Imperative with 'Sie': 'Gehen Sie …'."
+        },
+        {
+            "id": "dir_02",
+            "group": "directions_transport",
+            "title": "Way to the stop",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "How do I get to the nearest stop?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Go down the street, then right."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Is it far?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "No, only five minutes."
+                }
+            ],
+            "note": "'zur' = zu + der (dative feminine). 'hinunter' = down. 'weit' = distance."
+        },
+        {
+            "id": "dir_03",
+            "group": "directions_transport",
+            "title": "Asking the distance",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "How far is it to the centre?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "About ten minutes on foot."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Okay, thanks."
+                }
+            ],
+            "note": "'bis zum' = bis + zu + dem (dative masc./neut.). 'zu Fuß' = on foot."
+        },
+        {
+            "id": "dir_04",
+            "group": "directions_transport",
+            "title": "Buying a ticket (at the machine)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "I'd like a ticket to Munich."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Single or return?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Return, please."
+                }
+            ],
+            "note": "'die Fahrkarte' = ticket. 'einfach' = one way, 'hin und zurück' = return ticket."
+        },
+        {
+            "id": "dir_05",
+            "group": "directions_transport",
+            "title": "Asking for the platform",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Which platform does the train leave from?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "From platform three."
+                },
+                {
+                    "speaker": "A",
+                    "text": "And when does it leave?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "In ten minutes."
+                }
+            ],
+            "note": "'von welchem Gleis' = dative masculine (welcher → welchem). 'fährt' = 3rd person of 'fahren'."
+        },
+        {
+            "id": "dir_06",
+            "group": "directions_transport",
+            "title": "Asking about changes",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Do I have to change?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Yes, at the main station to line 5."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Thanks for the information."
+                }
+            ],
+            "note": "'umsteigen' = separable verb (um + steigen). 'in die Linie 5' = accusative feminine."
+        },
+        {
+            "id": "dir_07",
+            "group": "directions_transport",
+            "title": "In the taxi",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "To the airport, please."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Certainly. How much time do you have?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Half an hour, my flight leaves at three."
+                }
+            ],
+            "note": "'zum' = zu + dem (dative). 'eine halbe Stunde' = 30 minutes."
+        },
+        {
+            "id": "dir_08",
+            "group": "directions_transport",
+            "title": "Asking about the bus",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Does a bus go to the centre from here?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Yes, bus number 12."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Where is the stop?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Right over there in front."
+                }
+            ],
+            "note": "'Fährt hier …?' = does a bus go here. 'gleich dort vorne' = right there in front."
+        },
+        {
+            "id": "dir_09",
+            "group": "directions_transport",
+            "title": "Delay",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "The train is twenty minutes late."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Oh no, then I'll miss my connection."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Maybe there's another train."
+                }
+            ],
+            "note": "'Verspätung haben' = to be delayed. 'der Anschluss' = connection. 'vielleicht' = maybe."
+        },
+        {
+            "id": "dir_10",
+            "group": "directions_transport",
+            "title": "Asking the way (polite, formal)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Excuse me, could you help me?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Of course, what are you looking for?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "I'm looking for the city library."
+                },
+                {
+                    "speaker": "B",
+                    "text": "It's just around the corner."
+                }
+            ],
+            "note": "'könnten Sie …?' = polite request (subjunctive II). 'um die Ecke' = just around the corner."
+        },
+        {
+            "id": "appt_01",
+            "group": "appointments_time",
+            "title": "Making a doctor's appointment",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Good day. I'd like to make an appointment."
+                },
+                {
+                    "speaker": "B",
+                    "text": "When suits you?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "On Monday at ten o'clock, please."
+                }
+            ],
+            "note": "'einen Termin machen' = to make an appointment. 'Wann passt es Ihnen?' = dative (Ihnen)."
+        },
+        {
+            "id": "appt_02",
+            "group": "appointments_time",
+            "title": "Appointment at the doctor's (helping)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "I need an appointment with the doctor."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Do you have time on Wednesday?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Yes, in the afternoon."
+                }
+            ],
+            "note": "'beim Arzt' = bei + dem (dative masculine). 'Zeit haben' = to be available."
+        },
+        {
+            "id": "appt_03",
+            "group": "appointments_time",
+            "title": "Rescheduling an appointment",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Unfortunately I can't make my appointment."
+                },
+                {
+                    "speaker": "B",
+                    "text": "No problem. When would you like to come?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Could we move the appointment to Friday?"
+                }
+            ],
+            "note": "'wahrnehmen' = to attend. 'verschieben auf + acc.' = to move to another time."
+        },
+        {
+            "id": "appt_04",
+            "group": "appointments_time",
+            "title": "Cancelling an appointment",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Good day. Unfortunately I have to cancel my appointment."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Would you like a new appointment?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Yes, next week, if possible."
+                }
+            ],
+            "note": "'absagen' = to cancel. 'nächste Woche' = next week. 'wenn möglich' = if possible."
+        },
+        {
+            "id": "appt_05",
+            "group": "appointments_time",
+            "title": "Asking the time",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "When does the course start?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "At nine o'clock in the morning."
+                },
+                {
+                    "speaker": "A",
+                    "text": "And how long does it last?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Two hours."
+                }
+            ],
+            "note": "'Um wie viel Uhr?' = what time. 'dauern' = to last. 'zwei Stunden' = two hours."
+        },
+        {
+            "id": "appt_06",
+            "group": "appointments_time",
+            "title": "Asking the date",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "What's the date today?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Today is the fifteenth of May."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Thanks. And what day is tomorrow?"
+                }
+            ],
+            "note": "Date: 'der fünfzehnte Mai' (ordinal with -te). 'Der wievielte?' = asking the date."
+        },
+        {
+            "id": "appt_07",
+            "group": "appointments_time",
+            "title": "Weekday / daily routine",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Do you have time on Saturday?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "On Saturday I work. But on Sunday I'm free."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Then let's meet on Sunday."
+                }
+            ],
+            "note": "'am Samstag' = an + dem (dative masculine). 'frei sein' = to have no work. 'sich treffen' = reflexive."
+        },
+        {
+            "id": "appt_08",
+            "group": "appointments_time",
+            "title": "Making an office appointment",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Can we make an appointment for next week?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Certainly. Tuesday at fourteen o'clock?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "That suits me well."
+                }
+            ],
+            "note": "'einen Termin für + acc.' = appointment for a time. 'Das passt mir gut' = dative (mir)."
+        },
+        {
+            "id": "appt_09",
+            "group": "appointments_time",
+            "title": "Being late",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Sorry, I'm late."
+                },
+                {
+                    "speaker": "B",
+                    "text": "No problem. We're already waiting."
+                },
+                {
+                    "speaker": "A",
+                    "text": "I'll be there in ten minutes."
+                }
+            ],
+            "note": "'zu spät kommen' = to be late. 'in zehn Minuten' = in 10 minutes (future)."
+        },
+        {
+            "id": "appt_10",
+            "group": "appointments_time",
+            "title": "Formal appointment (Sie-form)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Would you have time next week for a talk?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Yes, Thursday morning would be good."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Perfect. I'll send you an email."
+                }
+            ],
+            "note": "'Hätten Sie …?' = polite question (subjunctive II). 'Donnerstagvormittag' = compound time word. 'Ihnen' = dative."
+        },
+        {
+            "id": "inv_01",
+            "group": "invitations_plans",
+            "title": "Inviting someone (informal)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Do you have time on Friday?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Yes, why?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "I'd like to invite you to dinner."
+                }
+            ],
+            "note": "'jemanden einladen' = to invite someone. 'zum Essen' = zu + dem (dative neuter). 'dich' = accusative of 'du'."
+        },
+        {
+            "id": "inv_02",
+            "group": "invitations_plans",
+            "title": "Accepting an invitation",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Are you coming to the party tomorrow?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Yes, gladly! When does it start?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "At eight o'clock at my place."
+                }
+            ],
+            "note": "'zur Party' = zu + der (dative feminine). 'anfangen' = to begin (separable: fängt … an). 'bei mir zu Hause' = at my place."
+        },
+        {
+            "id": "inv_03",
+            "group": "invitations_plans",
+            "title": "Politely declining an invitation",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Would you like to come along?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "That's nice, but unfortunately I don't have time."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Pity. Maybe another time."
+                }
+            ],
+            "note": "'mitkommen' = to come along (separable). Polite refusal: 'Das ist nett, aber …'. 'Schade' = expression of regret."
+        },
+        {
+            "id": "inv_04",
+            "group": "invitations_plans",
+            "title": "Making a suggestion",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "What shall we do at the weekend?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "How about an outing?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Good idea! Where shall we go?"
+                }
+            ],
+            "note": "'Wie wäre es mit + dative?' = making a suggestion (subjunctive II). 'der Ausflug' = day trip. 'Wohin?' = where to?"
+        },
+        {
+            "id": "inv_05",
+            "group": "invitations_plans",
+            "title": "Agreeing a meeting point",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "When shall we meet?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "At seven in front of the cinema?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Okay, see you then!"
+                }
+            ],
+            "note": "'sich treffen' = to meet (reflexive). 'vor dem Kino' = vor + dem (dative neuter). 'bis dann' = see you then."
+        },
+        {
+            "id": "inv_06",
+            "group": "invitations_plans",
+            "title": "Suggesting an alternative",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Shall we go to the cinema?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Not today. The restaurant instead?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Agreed!"
+                }
+            ],
+            "note": "'ins Kino' = in + das (acc. direction). 'Lieber …?' = prefer (comparative of 'gern'). 'Einverstanden' = agreed."
+        },
+        {
+            "id": "inv_07",
+            "group": "invitations_plans",
+            "title": "Birthday invitation",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "It's my birthday on Saturday. Are you coming?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Yes, very gladly! Shall I bring something?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "No, thanks. Just come along."
+                }
+            ],
+            "note": "'Geburtstag haben' = to have a birthday. 'Soll ich …?' = suggestion with modal verb. 'vorbeikommen' = to come by (separable)."
+        },
+        {
+            "id": "inv_08",
+            "group": "invitations_plans",
+            "title": "Confirming an arrangement",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "So, tomorrow at six?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Yes, that suits me well."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Great, see you tomorrow."
+                }
+            ],
+            "note": "'Also, …?' = confirmation. 'Das passt mir gut' = dative (mir)."
+        },
+        {
+            "id": "inv_09",
+            "group": "invitations_plans",
+            "title": "Cancelling an arrangement (at short notice)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "I'm sorry, I have to cancel our meeting."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Oh, has something happened?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "I'm ill. Can we postpone it?"
+                }
+            ],
+            "note": "'Es tut mir leid' = apology. 'absagen' = to cancel. 'verschieben' = to postpone. 'es' = the meeting (pronoun)."
+        },
+        {
+            "id": "inv_10",
+            "group": "invitations_plans",
+            "title": "Formal invitation (Sie-form)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "We'd like to invite you to our party."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Many thanks! I'd be very glad to come."
+                },
+                {
+                    "speaker": "A",
+                    "text": "We're pleased. The party begins at seven o'clock."
+                }
+            ],
+            "note": "Sie-form. 'Sie einladen' = accusative 'Sie'. 'Das freut uns' = accusative 'uns'. 'beginnen' = to begin."
+        },
+        {
+            "id": "health_01",
+            "group": "health_doctor",
+            "title": "At the doctor's: describing symptoms",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "What's wrong with you?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "I have a headache and a fever."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Since when have you had that?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "For two days."
+                }
+            ],
+            "note": "'Was fehlt Ihnen?' = standard doctor's question (dative). 'Seit wann?' = since when? + dative."
+        },
+        {
+            "id": "health_02",
+            "group": "health_doctor",
+            "title": "Feeling ill",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "I don't feel well."
+                },
+                {
+                    "speaker": "B",
+                    "text": "What's wrong?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "I feel sick and I'm tired."
+                }
+            ],
+            "note": "'sich fühlen' = to feel (reflexive). 'Mir ist schlecht' = dative (mir) + 'ist schlecht' = I feel sick."
+        },
+        {
+            "id": "health_03",
+            "group": "health_doctor",
+            "title": "Sore throat / cold",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "I have a sore throat."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Please open your mouth."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Is it serious?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "No, just a cold."
+                }
+            ],
+            "note": "Body parts: 'der Hals', 'der Mund'. 'Öffnen Sie den Mund' = accusative masculine. 'die Erkältung' = cold."
+        },
+        {
+            "id": "health_04",
+            "group": "health_doctor",
+            "title": "At the doctor's: diagnosis and prescription",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "You have flu."
+                },
+                {
+                    "speaker": "B",
+                    "text": "What should I do?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "You need a medicine. Here is the prescription."
+                }
+            ],
+            "note": "'die Grippe' = flu. 'Was soll ich machen?' = what should I do? 'das Rezept' = prescription."
+        },
+        {
+            "id": "health_05",
+            "group": "health_doctor",
+            "title": "At the pharmacy",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Good day. I have a prescription."
+                },
+                {
+                    "speaker": "B",
+                    "text": "One moment, please. Would you like something for the pain?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Yes, please."
+                }
+            ],
+            "note": "'etwas gegen + acc.' = something for (pain). 'die Schmerzen' = pain (plural). 'einen Moment' = a moment (acc.)."
+        },
+        {
+            "id": "health_06",
+            "group": "health_doctor",
+            "title": "Emergency: calling 112",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Help! I need a doctor."
+                },
+                {
+                    "speaker": "B",
+                    "text": "What happened?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "My friend has fallen. He can't get up."
+                },
+                {
+                    "speaker": "B",
+                    "text": "I'll call an ambulance right away."
+                }
+            ],
+            "note": "Emergency number 112 in Germany/EU. 'passieren' = to happen ('ist gefallen' = perfect). 'der Krankenwagen' = ambulance."
+        },
+        {
+            "id": "health_07",
+            "group": "health_doctor",
+            "title": "Allergy at the doctor's",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "I'm allergic to penicillin."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Thank you for the information. I'll note that down."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Gladly."
+                }
+            ],
+            "note": "'allergisch gegen + acc.' = allergic to. 'notieren' = to note."
+        },
+        {
+            "id": "health_08",
+            "group": "health_doctor",
+            "title": "Health insurance",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Do you have your insurance card?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Yes, here you are."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Thank you. Please wait in the waiting room."
+                }
+            ],
+            "note": "'die Versichertenkarte' = insurance card (health insurance). 'das Wartezimmer' = waiting room."
+        },
+        {
+            "id": "health_09",
+            "group": "health_doctor",
+            "title": "Sick note / incapacity for work",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Can I get a sick note?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Yes, for three days. You have to stay at home."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Thank you, doctor."
+                }
+            ],
+            "note": "'die Krankschreibung' = sick note (AU certificate). 'zu Hause bleiben' = to stay at home."
+        },
+        {
+            "id": "health_10",
+            "group": "health_doctor",
+            "title": "Appointment with a specialist (formal)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "I'd like an appointment with the eye doctor."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Do you have a referral?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Yes, from my GP."
+                }
+            ],
+            "note": "'der Augenarzt' = eye doctor. 'die Überweisung' = referral. 'der Hausarzt' = GP."
+        },
+        {
+            "id": "hous_01",
+            "group": "housing",
+            "title": "Looking for a flat (advertisement)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Good day. I'm calling about the flat."
+                },
+                {
+                    "speaker": "B",
+                    "text": "The flat has two rooms and a kitchen."
+                },
+                {
+                    "speaker": "A",
+                    "text": "How much is the rent?"
+                }
+            ],
+            "note": "'wegen + genitive' (wegen der Wohnung). 'die Miete' = rent. 'Wie hoch ist …?' = how high is …?"
+        },
+        {
+            "id": "hous_02",
+            "group": "housing",
+            "title": "Flat viewing",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "When can I view the flat?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "On Thursday at fifteen o'clock."
+                },
+                {
+                    "speaker": "A",
+                    "text": "That suits me well. See you Thursday!"
+                }
+            ],
+            "note": "'besichtigen' = to view. 'Das passt mir gut' = dative (mir)."
+        },
+        {
+            "id": "hous_03",
+            "group": "housing",
+            "title": "Asking about additional costs",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Are the additional costs included in the rent?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "No, they come extra."
+                },
+                {
+                    "speaker": "A",
+                    "text": "And how much are they approximately?"
+                }
+            ],
+            "note": "'die Nebenkosten' = additional costs (plural). 'enthalten sein' = to be included. 'extra' = extra."
+        },
+        {
+            "id": "hous_04",
+            "group": "housing",
+            "title": "Greeting neighbours",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Good day! I'm your new neighbour."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Hello! Welcome to the building. My name is Ms. Bauer."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Nice to meet you. I'm Jonas."
+                }
+            ],
+            "note": "'der Nachbar' = neighbour. 'Willkommen im Haus' = welcome to the building. 'Freut mich' = nice to meet you."
+        },
+        {
+            "id": "hous_05",
+            "group": "housing",
+            "title": "Moving house: offering help",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Do you need help with the move?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Yes, gladly. I'm moving on Saturday."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Great, I'll come at nine."
+                }
+            ],
+            "note": "'beim Umzug' = bei + dem (dative masculine). 'umziehen' = to move house (separable: ziehe … um)."
+        },
+        {
+            "id": "hous_06",
+            "group": "housing",
+            "title": "Problem in the flat: heating",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "The heating isn't working."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Since when?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Since yesterday. It's very cold."
+                }
+            ],
+            "note": "'die Heizung' = heating. 'funktionieren' = to work. 'Seit wann?' + dative."
+        },
+        {
+            "id": "hous_07",
+            "group": "housing",
+            "title": "Calling the landlord: repair",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Good day, this is Ms. Klein. The window in the bathroom is broken."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Okay, I'll send a tradesman."
+                },
+                {
+                    "speaker": "A",
+                    "text": "When is he coming?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Tomorrow morning."
+                }
+            ],
+            "note": "'der Vermieter' = landlord. 'kaputt' = broken. 'der Handwerker' = tradesman."
+        },
+        {
+            "id": "hous_08",
+            "group": "housing",
+            "title": "House rules / rubbish",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Where is the rubbish container?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "In the yard, on the right next to the garage."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Thanks. And when is the rubbish collected?"
+                }
+            ],
+            "note": "'der Müllcontainer' = rubbish container. 'im Hof' = in + dem (dative). 'abholen' = to collect (separable: wird … abgeholt)."
+        },
+        {
+            "id": "hous_09",
+            "group": "housing",
+            "title": "Tenancy agreement / deposit",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "How much is the deposit?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Three months' rent."
+                },
+                {
+                    "speaker": "A",
+                    "text": "And when do I sign the contract?"
+                }
+            ],
+            "note": "'die Kaution' = deposit. 'die Monatsmiete' = monthly rent. 'unterschreiben' = to sign."
+        },
+        {
+            "id": "hous_10",
+            "group": "housing",
+            "title": "Formal with the landlord (Sie-form)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Good day, Mr. Weber. I have a question about the flat."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Yes, please? What can I do for you?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Could you have the heating repaired?"
+                }
+            ],
+            "note": "Sie-form. 'eine Frage zur' = zu + der (dative feminine). 'Was kann ich für Sie tun?' = standard service phrase. 'reparieren lassen' = to have repaired (causative)."
+        }
+    ]
+}

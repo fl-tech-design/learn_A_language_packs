@@ -1,0 +1,2059 @@
+{
+    "language": "el",
+    "category": "dialogues",
+    "level": "a1",
+    "entries": [
+        {
+            "id": "greet_01",
+            "group": "greetings",
+            "title": "Ανεπίσημος χαιρετισμός",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Γεια σου, τι κάνεις;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Καλά, ευχαριστώ. Εσύ;"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Κι εγώ καλά."
+                }
+            ],
+            "note": "Ανεπίσημη μορφή (du). Το 'Wie geht's?' είναι καθομιλουμένη."
+        },
+        {
+            "id": "greet_02",
+            "group": "greetings",
+            "title": "Επίσημος χαιρετισμός",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Καλημέρα, κυρία Μίλερ."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Καλημέρα, κύριε Σμιτ. Πώς είστε;"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Καλά, ευχαριστώ."
+                }
+            ],
+            "note": "Επίσημη μορφή (Sie). Επίσημο: 'Frau/Herr + επώνυμο'."
+        },
+        {
+            "id": "greet_03",
+            "group": "greetings",
+            "title": "Πρωινός χαιρετισμός",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Καλημέρα!"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Καλημέρα! Κοιμήθηκες καλά;"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Ναι, ευχαριστώ."
+                }
+            ],
+            "note": "Το 'Guten Morgen' μέχρι περίπου τις 11."
+        },
+        {
+            "id": "greet_04",
+            "group": "greetings",
+            "title": "Βραδινός χαιρετισμός",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Καλησπέρα!"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Καλησπέρα! Πώς ήταν η μέρα σας;"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Μεγάλη, αλλά καλή."
+                }
+            ],
+            "note": "Το 'Guten Abend' από τις 18:00 περίπου. Επίσημη μορφή ('Ihr Tag')."
+        },
+        {
+            "id": "greet_05",
+            "group": "greetings",
+            "title": "Ανεπίσημος αποχαιρετισμός",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Πρέπει να φύγω. Αντίο!"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Αντίο! Τα λέμε αύριο!"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Τα λέμε αύριο!"
+                }
+            ],
+            "note": "Το 'Tschüss' είναι ανεπίσημο. 'Ich muss los' = πρέπει να φύγω."
+        },
+        {
+            "id": "greet_06",
+            "group": "greetings",
+            "title": "Επίσημος αποχαιρετισμός",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Αντίο, κυρία Βέμπερ."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Αντίο, κύριε Κλάιν. Καλή σας μέρα!"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Ευχαριστώ, επίσης."
+                }
+            ],
+            "note": "Το 'Auf Wiedersehen' είναι επίσημο. 'Ihnen auch' = δοτική του 'Sie'."
+        },
+        {
+            "id": "greet_07",
+            "group": "greetings",
+            "title": "Ερώτηση για την υγεία (επίσημα)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Καλημέρα. Πώς είστε;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ευχαριστώ, πολύ καλά. Κι εσείς;"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Κι εγώ καλά, ευχαριστώ."
+                }
+            ],
+            "note": "Επίσημη μορφή (Sie). 'Ihnen' = δοτική του 'Sie'."
+        },
+        {
+            "id": "greet_08",
+            "group": "greetings",
+            "title": "Ερώτηση για την υγεία (ανεπίσημα, ειλικρινής απάντηση)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Γεια σου, πώς είσαι;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Όχι και τόσο καλά. Είμαι κουρασμένος."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Ω, λυπάμαι."
+                }
+            ],
+            "note": "Η ειλικρινής απάντηση είναι αποδεκτή στα γερμανικά. 'Das tut mir leid' = έκφραση συμπάθειας."
+        },
+        {
+            "id": "greet_09",
+            "group": "greetings",
+            "title": "Αποχαιρετισμός: τα λέμε σύντομα",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Τα λέμε σύντομα!"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ναι, τα λέμε σύντομα! Να προσέχεις!"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Κι εσύ!"
+                }
+            ],
+            "note": "Το 'Mach's gut' = ανεπίσημος αποχαιρετισμός. Το 'Du auch' αναφέρεται στο 'Mach's gut'."
+        },
+        {
+            "id": "greet_10",
+            "group": "greetings",
+            "title": "Καλή μέρα",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Καλή μέρα!"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ευχαριστώ, επίσης!"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Αντίο!"
+                }
+            ],
+            "note": "Τυπική φράση αποχαιρετισμού, και σε καταστήματα. 'Gleichfalls' = επίσης / κι εσύ."
+        },
+        {
+            "id": "intro_01",
+            "group": "introductions",
+            "title": "Ερώτηση για το όνομα (ανεπίσημα)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Πώς σε λένε;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Με λένε Άννα. Εσένα;"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Είμαι ο Τομ."
+                }
+            ],
+            "note": "Ανεπίσημη μορφή (du). Το 'Ich heiße …' και το 'Ich bin …' είναι και τα δύο συνηθισμένα."
+        },
+        {
+            "id": "intro_02",
+            "group": "introductions",
+            "title": "Ερώτηση για το όνομα (επίσημα)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Πώς σας λένε;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Με λένε Πέτερ Μπράουν."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Χάρηκα, κύριε Μπράουν."
+                }
+            ],
+            "note": "Επίσημη μορφή (Sie). 'Freut mich' = χάρηκα για τη γνωριμία."
+        },
+        {
+            "id": "intro_03",
+            "group": "introductions",
+            "title": "Καταγωγή",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Από πού είσαι;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Είμαι από την Ισπανία. Εσύ;"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Από τη Γερμανία."
+                }
+            ],
+            "note": "'kommen aus' + χώρα. Ονόματα χωρών χωρίς άρθρο (aus Spanien, aus Deutschland)."
+        },
+        {
+            "id": "intro_04",
+            "group": "introductions",
+            "title": "Τόπος κατοικίας",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Πού μένεις;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Μένω στο Βερολίνο. Εσύ;"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Μένω κι εγώ στο Βερολίνο!"
+                }
+            ],
+            "note": "'wohnen in' + δοτική (in Berlin, in München). Ονόματα πόλεων χωρίς άρθρο."
+        },
+        {
+            "id": "intro_05",
+            "group": "introductions",
+            "title": "Επάγγελμα (ανεπίσημα)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Τι δουλειά κάνεις;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Είμαι δασκάλα. Εσύ;"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Δουλεύω σε γραφείο."
+                }
+            ],
+            "note": "Επάγγελμα χωρίς άρθρο: 'Ich bin Lehrerin.' (όχι 'eine Lehrerin'). 'im Büro' = in + dem."
+        },
+        {
+            "id": "intro_06",
+            "group": "introductions",
+            "title": "Ηλικία",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Πόσο χρονών είσαι;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Είμαι 25 χρονών. Εσύ;"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Είμαι 30."
+                }
+            ],
+            "note": "'Ich bin 25 (Jahre alt).' — το 'Jahre alt' είναι προαιρετικό. Αριθμός + 'Jahre' στον πληθυντικό."
+        },
+        {
+            "id": "intro_07",
+            "group": "introductions",
+            "title": "Γλώσσες",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Ποιες γλώσσες μιλάς;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Μιλάω γερμανικά και αγγλικά. Λίγο ισπανικά."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Τέλεια!"
+                }
+            ],
+            "note": "Γλώσσες με κεφαλαίο (Deutsch, Englisch). 'ein bisschen' = λίγο."
+        },
+        {
+            "id": "intro_08",
+            "group": "introductions",
+            "title": "Επίσημη παρουσίαση (καταγωγή, κατοικία, επάγγελμα)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Από πού είστε, κύριε Γιλμάζ;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Είμαι από την Τουρκία. Τώρα μένω στο Μόναχο."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Και τι δουλειά κάνετε;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Είμαι γιατρός."
+                }
+            ],
+            "note": "Επίσημη μορφή (Sie). 'aus der Türkei' — λίγες χώρες έχουν άρθρο (θηλυκό: die Türkei)."
+        },
+        {
+            "id": "intro_09",
+            "group": "introductions",
+            "title": "Συστήνομαι",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Μπορώ να συστηθώ; Με λένε Λίζα."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Χάρηκα. Είμαι ο Μαρκ."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Χάρηκα κι εγώ."
+                }
+            ],
+            "note": "'Darf ich mich vorstellen?' = τυπική φράση σύστασης. Αυτοπαθές ρήμα 'sich vorstellen'."
+        },
+        {
+            "id": "intro_10",
+            "group": "introductions",
+            "title": "Ερώτηση για το επώνυμο και συλλαβισμός",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Ποιο είναι το επώνυμό σου;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Το επώνυμό μου είναι Μάιερ."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Πώς γράφεται;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "M-E-I-E-R."
+                }
+            ],
+            "note": "'Wie schreibt man das?' = απρόσωπο 'man'. Απαγγελία γραμμάτων ένα-ένα."
+        },
+        {
+            "id": "talk_01",
+            "group": "small_talk",
+            "title": "Μιλάμε για τον καιρό",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Τι καιρό κάνει σήμερα;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Έχει ήλιο και ζέστη."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Ωραία! Μου αρέσει ο ήλιος."
+                }
+            ],
+            "note": "Καιρός με 'es ist …'. 'die Sonne' = θηλυκό."
+        },
+        {
+            "id": "talk_02",
+            "group": "small_talk",
+            "title": "Κακός καιρός",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Βρέχει πάλι."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ναι, και κάνει κρύο."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Χρειάζομαι ομπρέλα."
+                }
+            ],
+            "note": "'es regnet' = ρήμα καιρού. 'einen Regenschirm' = αιτιατική αρσενικού."
+        },
+        {
+            "id": "talk_03",
+            "group": "small_talk",
+            "title": "Χόμπι (ανεπίσημα)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Τι κάνεις στον ελεύθερο χρόνο σου;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Μου αρέσει να διαβάζω και να ακούω μουσική. Εσύ;"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Παίζω ποδόσφαιρο."
+                }
+            ],
+            "note": "'gern' = κάνω κάτι με ευχαρίστηση. 'in meiner Freizeit' = in + δοτική θηλυκού."
+        },
+        {
+            "id": "talk_04",
+            "group": "small_talk",
+            "title": "Αθλητισμός",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Αθλείσαι;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ναι, πηγαίνω για τρέξιμο τρεις φορές την εβδομάδα."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Αυτό είναι πολύ!"
+                }
+            ],
+            "note": "'Sport machen' / 'joggen gehen'. 'dreimal pro Woche' = συχνότητα."
+        },
+        {
+            "id": "talk_05",
+            "group": "small_talk",
+            "title": "Μουσική",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Τι είδους μουσική σου αρέσει;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Μου αρέσει η ποπ και το ροκ."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Κι εμένα!"
+                }
+            ],
+            "note": "'Was für …' = τι είδους. Μουσικά είδη χωρίς άρθρο (Pop, Rock)."
+        },
+        {
+            "id": "talk_06",
+            "group": "small_talk",
+            "title": "Σαββατοκύριακο (ανεπίσημα)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Τι κάνεις το σαββατοκύριακο;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Επισκέπτομαι την οικογένειά μου."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Ωραία. Καλά να περάσεις!"
+                }
+            ],
+            "note": "'am Wochenende' = an + dem. 'meine Familie' = κτητική θηλυκού σε αιτιατική."
+        },
+        {
+            "id": "talk_07",
+            "group": "small_talk",
+            "title": "Οικογένεια",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Έχεις αδέρφια;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ναι, έχω έναν αδερφό και μια αδερφή."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Εγώ δεν έχω αδέρφια."
+                }
+            ],
+            "note": "'einen Bruder' = αιτιατική αρσενικού, 'eine Schwester' = αιτιατική θηλυκού. 'keine' = αρνητικό άρθρο."
+        },
+        {
+            "id": "talk_08",
+            "group": "small_talk",
+            "title": "Μιλάμε για τη δουλειά (ανεπίσημα)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Πώς ήταν η μέρα σου;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Κουραστική. Είχα πολλά να κάνω."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Τότε ξεκουράσου!"
+                }
+            ],
+            "note": "'hatte' = παρελθοντικός χρόνος του 'haben'. 'sich ausruhen' = αυτοπαθές."
+        },
+        {
+            "id": "talk_09",
+            "group": "small_talk",
+            "title": "Ταξίδια",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Πού ήσουν στις διακοπές;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ήμουν στην Ιταλία. Ήταν τέλεια."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Τέλεια! Το καλοκαίρι πάω στην Ισπανία."
+                }
+            ],
+            "note": "'war' = παρελθοντικός χρόνος του 'sein'. 'in Italien' vs. 'nach Spanien' — 'nach' για κατεύθυνση χωρίς άρθρο."
+        },
+        {
+            "id": "talk_10",
+            "group": "small_talk",
+            "title": "Επίσημη κουβέντα (καιρός + σαββατοκύριακο)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Καλημέρα, κυρία Λανγκ. Ωραίος καιρός σήμερα, έτσι δεν είναι;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ναι, επιτέλους! Πώς ήταν το σαββατοκύριακό σας;"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Πολύ καλά, ευχαριστώ. Και το δικό σας;"
+                }
+            ],
+            "note": "Επίσημη μορφή (Sie). 'nicht wahr?' = ερώτηση επιβεβαίωσης. 'Ihres' = το δικό σας (κτητική)."
+        },
+        {
+            "id": "shop_01",
+            "group": "shopping",
+            "title": "Στο φούρνο",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Καλημέρα! Τι θα θέλατε;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Θα ήθελα τρία ψωμάκια."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Με ευχαρίστηση. Κάτι άλλο;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Όχι, ευχαριστώ. Αυτά είναι όλα."
+                }
+            ],
+            "note": "'Ich hätte gern …' = ευγενική παραγγελία (υποτακτική II). 'Noch etwas?' = τυπική ερώτηση στον πάγκο."
+        },
+        {
+            "id": "shop_02",
+            "group": "shopping",
+            "title": "Ερώτηση για την τιμή",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Πόσο κοστίζει το ψωμί;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Το ψωμί κοστίζει δύο ευρώ πενήντα."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Ευχαριστώ, θα το πάρω."
+                }
+            ],
+            "note": "'Was kostet …?' = ρωτάω την τιμή. Τιμές: 'zwei Euro fünfzig' (2,50 €)."
+        },
+        {
+            "id": "shop_03",
+            "group": "shopping",
+            "title": "Στο σούπερ μάρκετ: πού βρίσκω …;",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Συγγνώμη, πού βρίσκω το γάλα;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Το γάλα είναι εκεί πίσω, αριστερά."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Ευχαριστώ πολύ!"
+                }
+            ],
+            "note": "'wo finde ich …?' = ερώτηση προσανατολισμού. 'dort hinten, links' = περιγραφή κατεύθυνσης."
+        },
+        {
+            "id": "shop_04",
+            "group": "shopping",
+            "title": "Έκφραση ποσότητας",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Χρειάζομαι ένα κιλό ντομάτες."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Κάτι άλλο;"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Ναι, ακόμα μισό κιλό πατάτες, παρακαλώ."
+                }
+            ],
+            "note": "Ποσότητες: 'ein Kilo', 'ein halbes Kilo', 'ein Liter'. 'noch' = επιπλέον."
+        },
+        {
+            "id": "shop_05",
+            "group": "shopping",
+            "title": "Μέγεθος στο κατάστημα",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Έχετε αυτό το μπλουζάκι σε μέγεθος M;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ναι, ορίστε. Το δοκιμαστήριο είναι εκεί δεξιά."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Ευχαριστώ!"
+                }
+            ],
+            "note": "'in Größe M' = μέγεθος ρούχου. 'die Umkleidekabine' = δοκιμαστήριο."
+        },
+        {
+            "id": "shop_06",
+            "group": "shopping",
+            "title": "Πληρωμή: μετρητά ή κάρτα",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Μαζί ή χωριστά;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Μαζί, παρακαλώ. Μπορώ να πληρώσω με κάρτα;"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Ναι, φυσικά."
+                }
+            ],
+            "note": "Τυπική ερώτηση στο ταμείο. 'mit Karte zahlen' vs. 'bar zahlen' (πληρωμή με μετρητά)."
+        },
+        {
+            "id": "shop_07",
+            "group": "shopping",
+            "title": "Κάτι δεν υπάρχει / εναλλακτική",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Έχετε κόλα;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Όχι, δυστυχώς όχι. Έχουμε μόνο νερό και χυμό."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Τότε θα πάρω ένα νερό."
+                }
+            ],
+            "note": "'leider nicht' = ευγενική άρνηση. 'Dann nehme ich …' = επιλέγω εναλλακτική."
+        },
+        {
+            "id": "shop_08",
+            "group": "shopping",
+            "title": "Αλλαγή προϊόντος",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Μπορώ να το αλλάξω;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ναι, έχετε την απόδειξη;"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Ναι, ορίστε."
+                }
+            ],
+            "note": "'umtauschen' = επιστροφή/αλλαγή εμπορεύματος. 'der Kassenbon' = απόδειξη."
+        },
+        {
+            "id": "shop_09",
+            "group": "shopping",
+            "title": "Έκπτωση / προσφορά",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Είναι σε προσφορά;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ναι, σήμερα δέκα τοις εκατό έκπτωση."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Τέλεια, τότε θα πάρω δύο."
+                }
+            ],
+            "note": "'im Angebot' = ειδική τιμή. 'Rabatt' = έκπτωση."
+        },
+        {
+            "id": "shop_10",
+            "group": "shopping",
+            "title": "Ρέστα",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Κάνει δώδεκα ευρώ ογδόντα."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ορίστε δεκαπέντε ευρώ."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Ευχαριστώ, δύο ευρώ είκοσι ρέστα."
+                }
+            ],
+            "note": "'Das macht …' = συνολική τιμή. 'zurück' = ρέστα."
+        },
+        {
+            "id": "rest_01",
+            "group": "restaurant_cafe",
+            "title": "Κράτηση τραπεζιού",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Καλησπέρα. Θα ήθελα να κάνω κράτηση για ένα τραπέζι."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Για πόσα άτομα;"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Για δύο άτομα, στις επτά."
+                }
+            ],
+            "note": "'möchte' = ευγενική επιθυμία (υποτακτική II του 'mögen'). 'um sieben Uhr' = ώρα."
+        },
+        {
+            "id": "rest_02",
+            "group": "restaurant_cafe",
+            "title": "Εύρεση τραπεζιού",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Έχετε ακόμα ένα τραπέζι για δύο;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ναι, εκεί δίπλα στο παράθυρο."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Τέλεια, ευχαριστώ."
+                }
+            ],
+            "note": "'für zwei' = για δύο άτομα (άτομα παραλείπεται). 'am Fenster' = an + dem."
+        },
+        {
+            "id": "rest_03",
+            "group": "restaurant_cafe",
+            "title": "Παραγγελία ποτού",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Τι θα θέλατε να πιείτε;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Θα πάρω ένα νερό, παρακαλώ."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Με ή χωρίς ανθρακικό;"
+                }
+            ],
+            "note": "'Ich nehme …' = παραγγέλνω. Στα γερμανικά: 'mit/ohne Kohlensäure' (νερό με/χωρίς ανθρακικό)."
+        },
+        {
+            "id": "rest_04",
+            "group": "restaurant_cafe",
+            "title": "Παραγγελία φαγητού",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Θα ήθελα τη σούπα και μια σαλάτα."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Με ευχαρίστηση. Θέλετε κάτι άλλο;"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Όχι, ευχαριστώ. Αυτά είναι όλα."
+                }
+            ],
+            "note": "'Ich hätte gern …' = ευγενική παραγγελία. 'die Suppe' (θηλ.), 'einen Salat' (αρσ. αιτιατ.)."
+        },
+        {
+            "id": "rest_05",
+            "group": "restaurant_cafe",
+            "title": "Ζητάω σύσταση",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Τι μου προτείνετε;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Το ψάρι είναι πολύ καλό."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Τότε θα πάρω το ψάρι."
+                }
+            ],
+            "note": "'empfehlen' = προτείνω. 'den Fisch' = αιτιατική αρσενικού (der → den)."
+        },
+        {
+            "id": "rest_06",
+            "group": "restaurant_cafe",
+            "title": "Στο καφέ: καφές και τούρτα",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Τι θα θέλατε;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Έναν καφέ και ένα κομμάτι τούρτα, παρακαλώ."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Ποια τούρτα θα θέλατε;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Τη σοκολατένια."
+                }
+            ],
+            "note": "'ein Stück Kuchen' = ένα κομμάτι. 'Welchen Kuchen …?' = ερώτηση σε αιτιατική (welcher → welchen)."
+        },
+        {
+            "id": "rest_07",
+            "group": "restaurant_cafe",
+            "title": "Αλλεργία / δυσανεξία",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Είμαι αλλεργικός στους ξηρούς καρπούς."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Κανένα πρόβλημα. Αυτή η τούρτα δεν έχει ξηρούς καρπούς."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Τέλεια, ευχαριστώ."
+                }
+            ],
+            "note": "'allergisch gegen + αιτιατική'. 'ohne + αιτιατική' (ohne Nüsse)."
+        },
+        {
+            "id": "rest_08",
+            "group": "restaurant_cafe",
+            "title": "Ζητάω τον λογαριασμό",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Συγγνώμη, τον λογαριασμό, παρακαλώ."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Μαζί ή χωριστά;"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Χωριστά, παρακαλώ."
+                }
+            ],
+            "note": "'die Rechnung' = λογαριασμός. 'Zusammen oder getrennt?' = πληρωμή μαζί ή χωριστά."
+        },
+        {
+            "id": "rest_09",
+            "group": "restaurant_cafe",
+            "title": "Φιλοδώρημα",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Κάνει δεκαοκτώ ευρώ."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Κρατήστε τα ρέστα, ευχαριστώ."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Ευχαριστώ πολύ!"
+                }
+            ],
+            "note": "'Stimmt so' = τα ρέστα είναι φιλοδώρημα. Συνηθισμένη φράση κατά την πληρωμή."
+        },
+        {
+            "id": "rest_10",
+            "group": "restaurant_cafe",
+            "title": "Παράπονο / λείπει κάτι",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Συγγνώμη, δεν έχω κουτάλι."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ω, συγγνώμη. Σας φέρνω αμέσως ένα."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Ευχαριστώ."
+                }
+            ],
+            "note": "'ich habe keinen …' = άρνηση αιτιατικής αρσενικού. 'Ich bringe sofort einen' = einer (Löffel παραλείπεται)."
+        },
+        {
+            "id": "dir_01",
+            "group": "directions_transport",
+            "title": "Ρωτάω τον δρόμο",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Συγγνώμη, πού είναι ο σταθμός;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Πηγαίνετε ευθεία, μετά αριστερά."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Ευχαριστώ πολύ!"
+                }
+            ],
+            "note": "'geradeaus', 'links', 'rechts' = οδηγίες. Προστακτική με 'Sie': 'Gehen Sie …'."
+        },
+        {
+            "id": "dir_02",
+            "group": "directions_transport",
+            "title": "Δρόμος προς τη στάση",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Πώς πάω στην πιο κοντινή στάση;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Κατεβείτε τον δρόμο, μετά δεξιά."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Είναι μακριά;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Όχι, μόνο πέντε λεπτά."
+                }
+            ],
+            "note": "'zur' = zu + der (δοτική θηλυκού). 'hinunter' = προς τα κάτω. 'weit' = απόσταση."
+        },
+        {
+            "id": "dir_03",
+            "group": "directions_transport",
+            "title": "Ρωτάω την απόσταση",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Πόσο απέχει από το κέντρο;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Περίπου δέκα λεπτά με τα πόδια."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Εντάξει, ευχαριστώ."
+                }
+            ],
+            "note": "'bis zum' = bis + zu + dem (δοτική αρσ./ουδ.). 'zu Fuß' = με τα πόδια."
+        },
+        {
+            "id": "dir_04",
+            "group": "directions_transport",
+            "title": "Αγορά εισιτηρίου (στο μηχάνημα)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Θα ήθελα ένα εισιτήριο για το Μόναχο."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Απλή ή με επιστροφή;"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Με επιστροφή, παρακαλώ."
+                }
+            ],
+            "note": "'die Fahrkarte' = εισιτήριο. 'einfach' = απλή διαδρομή, 'hin und zurück' = με επιστροφή."
+        },
+        {
+            "id": "dir_05",
+            "group": "directions_transport",
+            "title": "Ρωτάω την αποβάθρα",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Από ποια αποβάθρα φεύγει το τρένο;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Από την αποβάθρα τρία."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Και πότε φεύγει;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Σε δέκα λεπτά."
+                }
+            ],
+            "note": "'von welchem Gleis' = δοτική αρσενικού (welcher → welchem). 'fährt' = 3ο πρόσωπο του 'fahren'."
+        },
+        {
+            "id": "dir_06",
+            "group": "directions_transport",
+            "title": "Ρωτάω για μετεπιβίβαση",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Πρέπει να αλλάξω;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ναι, στον κεντρικό σταθμό στη γραμμή 5."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Ευχαριστώ για την πληροφορία."
+                }
+            ],
+            "note": "'umsteigen' = χωριζόμενο ρήμα (um + steigen). 'in die Linie 5' = αιτιατική θηλυκού."
+        },
+        {
+            "id": "dir_07",
+            "group": "directions_transport",
+            "title": "Στο ταξί",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Στο αεροδρόμιο, παρακαλώ."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Με ευχαρίστηση. Πόσο χρόνο έχετε;"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Μισή ώρα, η πτήση μου φεύγει στις τρεις."
+                }
+            ],
+            "note": "'zum' = zu + dem (δοτική). 'eine halbe Stunde' = 30 λεπτά."
+        },
+        {
+            "id": "dir_08",
+            "group": "directions_transport",
+            "title": "Ρωτάω για το λεωφορείο",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Περνάει λεωφορείο για το κέντρο από εδώ;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ναι, το λεωφορείο νούμερο 12."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Πού είναι η στάση;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ακριβώς εκεί μπροστά."
+                }
+            ],
+            "note": "'Fährt hier …?' = περνάει λεωφορείο εδώ; 'gleich dort vorne' = ακριβώς εκεί μπροστά."
+        },
+        {
+            "id": "dir_09",
+            "group": "directions_transport",
+            "title": "Καθυστέρηση",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Το τρένο έχει είκοσι λεπτά καθυστέρηση."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ωχ όχι, τότε θα χάσω την ανταπόκριση."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Ίσως υπάρχει άλλο τρένο."
+                }
+            ],
+            "note": "'Verspätung haben' = έχω καθυστέρηση. 'der Anschluss' = ανταπόκριση. 'vielleicht' = ίσως."
+        },
+        {
+            "id": "dir_10",
+            "group": "directions_transport",
+            "title": "Ρωτάω τον δρόμο (ευγενικά, επίσημα)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Συγγνώμη, θα μπορούσατε να με βοηθήσετε;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Φυσικά, τι ψάχνετε;"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Ψάχνω τη δημοτική βιβλιοθήκη."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Είναι ακριβώς στη γωνία."
+                }
+            ],
+            "note": "'könnten Sie …?' = ευγενική παράκληση (υποτακτική II). 'um die Ecke' = στη γωνία."
+        },
+        {
+            "id": "appt_01",
+            "group": "appointments_time",
+            "title": "Ραντεβού στον γιατρό",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Καλημέρα. Θα ήθελα να κλείσω ένα ραντεβού."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Πότε σας βολεύει;"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Τη Δευτέρα στις δέκα, παρακαλώ."
+                }
+            ],
+            "note": "'einen Termin machen' = κλείνω ραντεβού. 'Wann passt es Ihnen?' = δοτική (Ihnen)."
+        },
+        {
+            "id": "appt_02",
+            "group": "appointments_time",
+            "title": "Ραντεβού στον γιατρό (βοήθεια)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Χρειάζομαι ένα ραντεβού με τον γιατρό."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Έχετε χρόνο την Τετάρτη;"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Ναι, το απόγευμα."
+                }
+            ],
+            "note": "'beim Arzt' = bei + dem (δοτική αρσενικού). 'Zeit haben' = έχω χρόνο/είμαι διαθέσιμος."
+        },
+        {
+            "id": "appt_03",
+            "group": "appointments_time",
+            "title": "Αλλαγή ραντεβού",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Δυστυχώς δεν μπορώ να έρθω στο ραντεβού μου."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Κανένα πρόβλημα. Πότε θέλετε να έρθετε;"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Θα μπορούσαμε να μεταφέρουμε το ραντεβού στην Παρασκευή;"
+                }
+            ],
+            "note": "'wahrnehmen' = προσέρχομαι. 'verschieben auf + αιτ.' = μεταφέρω σε άλλη ώρα."
+        },
+        {
+            "id": "appt_04",
+            "group": "appointments_time",
+            "title": "Ακύρωση ραντεβού",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Καλημέρα. Δυστυχώς πρέπει να ακυρώσω το ραντεβού μου."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Θέλετε νέο ραντεβού;"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Ναι, την επόμενη εβδομάδα, αν γίνεται."
+                }
+            ],
+            "note": "'absagen' = ακυρώνω. 'nächste Woche' = την επόμενη εβδομάδα. 'wenn möglich' = αν γίνεται."
+        },
+        {
+            "id": "appt_05",
+            "group": "appointments_time",
+            "title": "Ρωτάω την ώρα",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Πότε αρχίζει το μάθημα;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Στις εννιά το πρωί."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Και πόσο διαρκεί;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Δύο ώρες."
+                }
+            ],
+            "note": "'Um wie viel Uhr?' = τι ώρα. 'dauern' = διαρκώ. 'zwei Stunden' = δύο ώρες."
+        },
+        {
+            "id": "appt_06",
+            "group": "appointments_time",
+            "title": "Ρωτάω την ημερομηνία",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Τι ημερομηνία έχουμε σήμερα;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Σήμερα είναι δεκαπέντε Μαΐου."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Ευχαριστώ. Και τι μέρα είναι αύριο;"
+                }
+            ],
+            "note": "Ημερομηνία: 'der fünfzehnte Mai' (τακτικό με -te). 'Der wievielte?' = ερώτηση ημερομηνίας."
+        },
+        {
+            "id": "appt_07",
+            "group": "appointments_time",
+            "title": "Ημέρα της εβδομάδας / καθημερινότητα",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Έχεις χρόνο το Σάββατο;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Το Σάββατο δουλεύω. Αλλά την Κυριακή είμαι ελεύθερος."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Τότε θα συναντηθούμε την Κυριακή."
+                }
+            ],
+            "note": "'am Samstag' = an + dem (δοτική αρσενικού). 'frei sein' = δεν έχω δουλειά. 'sich treffen' = αυτοπαθές."
+        },
+        {
+            "id": "appt_08",
+            "group": "appointments_time",
+            "title": "Κλείσιμο ραντεβού στο γραφείο",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Μπορούμε να κλείσουμε ένα ραντεβού για την επόμενη εβδομάδα;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Με ευχαρίστηση. Τρίτη στις δεκατέσσερις;"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Μου ταιριάζει απόλυτα."
+                }
+            ],
+            "note": "'einen Termin für + αιτ.' = ραντεβού για κάποια στιγμή. 'Das passt mir gut' = δοτική (mir)."
+        },
+        {
+            "id": "appt_09",
+            "group": "appointments_time",
+            "title": "Άργησα",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Συγγνώμη, άργησα."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Κανένα πρόβλημα. Περιμένουμε ήδη."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Θα είμαι εκεί σε δέκα λεπτά."
+                }
+            ],
+            "note": "'zu spät kommen' = αργώ. 'in zehn Minuten' = σε δέκα λεπτά (μέλλον)."
+        },
+        {
+            "id": "appt_10",
+            "group": "appointments_time",
+            "title": "Επίσημο ραντεβού (μορφή Sie)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Θα είχατε χρόνο την επόμενη εβδομάδα για μια συζήτηση;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ναι, η Πέμπτη το πρωί θα ήταν καλή."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Τέλεια. Θα σας στείλω email."
+                }
+            ],
+            "note": "'Hätten Sie …?' = ευγενική ερώτηση (υποτακτική II). 'Donnerstagvormittag' = σύνθετη λέξη χρόνου. 'Ihnen' = δοτική."
+        },
+        {
+            "id": "inv_01",
+            "group": "invitations_plans",
+            "title": "Προσκαλώ κάποιον (ανεπίσημα)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Έχεις χρόνο την Παρασκευή;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ναι, γιατί;"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Θα ήθελα να σε καλέσω για φαγητό."
+                }
+            ],
+            "note": "'jemanden einladen' = προσκαλώ κάποιον. 'zum Essen' = zu + dem (δοτική ουδετέρου). 'dich' = αιτιατική του 'du'."
+        },
+        {
+            "id": "inv_02",
+            "group": "invitations_plans",
+            "title": "Αποδοχή πρόσκλησης",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Έρχεσαι αύριο στο πάρτι;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ναι, με χαρά! Πότε αρχίζει;"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Στις οκτώ στο σπίτι μου."
+                }
+            ],
+            "note": "'zur Party' = zu + der (δοτική θηλυκού). 'anfangen' = αρχίζω (χωριζόμενο: fängt … an). 'bei mir zu Hause' = στο σπίτι μου."
+        },
+        {
+            "id": "inv_03",
+            "group": "invitations_plans",
+            "title": "Ευγενική άρνηση πρόσκλησης",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Θέλεις να έρθεις μαζί;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Πολύ ευγενικό, αλλά δυστυχώς δεν έχω χρόνο."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Κρίμα. Ίσως άλλη φορά."
+                }
+            ],
+            "note": "'mitkommen' = έρχομαι μαζί (χωριζόμενο). Ευγενική άρνηση: 'Das ist nett, aber …'. 'Schade' = έκφραση λύπης."
+        },
+        {
+            "id": "inv_04",
+            "group": "invitations_plans",
+            "title": "Κάνω πρόταση",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Τι θα κάνουμε το σαββατοκύριακο;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Τι θα έλεγες για μια εκδρομή;"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Καλή ιδέα! Πού θα πάμε;"
+                }
+            ],
+            "note": "'Wie wäre es mit + δοτική?' = κάνω πρόταση (υποτακτική II). 'der Ausflug' = εκδρομή. 'Wohin?' = πού (κατεύθυνση);"
+        },
+        {
+            "id": "inv_05",
+            "group": "invitations_plans",
+            "title": "Συμφωνούμε σημείο συνάντησης",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Πότε θα συναντηθούμε;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Στις επτά μπροστά από τον κινηματογράφο;"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Εντάξει, τα λέμε τότε!"
+                }
+            ],
+            "note": "'sich treffen' = συναντιέμαι (αυτοπαθές). 'vor dem Kino' = vor + dem (δοτική ουδετέρου). 'bis dann' = τα λέμε τότε."
+        },
+        {
+            "id": "inv_06",
+            "group": "invitations_plans",
+            "title": "Προτείνω εναλλακτική",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Πάμε σινεμά;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Σήμερα όχι. Μήπως καλύτερα στο εστιατόριο;"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Σύμφωνοι!"
+                }
+            ],
+            "note": "'ins Kino' = in + das (αιτ. κατεύθυνσης). 'Lieber …?' = προτιμώ (συγκριτικός του 'gern'). 'Einverstanden' = σύμφωνοι."
+        },
+        {
+            "id": "inv_07",
+            "group": "invitations_plans",
+            "title": "Πρόσκληση γενεθλίων",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Το Σάββατο έχω τα γενέθλιά μου. Έρχεσαι;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ναι, με μεγάλη χαρά! Να φέρω κάτι;"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Όχι, ευχαριστώ. Απλώς έλα."
+                }
+            ],
+            "note": "'Geburtstag haben' = έχω γενέθλια. 'Soll ich …?' = πρόταση με τροπικό ρήμα. 'vorbeikommen' = περνάω (χωριζόμενο)."
+        },
+        {
+            "id": "inv_08",
+            "group": "invitations_plans",
+            "title": "Επιβεβαίωση συνάντησης",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Λοιπόν, αύριο στις έξι;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ναι, μου ταιριάζει απόλυτα."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Τέλεια, τα λέμε αύριο."
+                }
+            ],
+            "note": "'Also, …?' = επιβεβαίωση. 'Das passt mir gut' = δοτική (mir)."
+        },
+        {
+            "id": "inv_09",
+            "group": "invitations_plans",
+            "title": "Ακύρωση συνάντησης (τελευταία στιγμή)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Λυπάμαι, πρέπει να ακυρώσω τη συνάντησή μας."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ω, συνέβη κάτι;"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Είμαι άρρωστος. Μπορούμε να το αναβάλουμε;"
+                }
+            ],
+            "note": "'Es tut mir leid' = συγγνώμη. 'absagen' = ακυρώνω. 'verschieben' = αναβάλλω. 'es' = η συνάντηση (αντωνυμία)."
+        },
+        {
+            "id": "inv_10",
+            "group": "invitations_plans",
+            "title": "Επίσημη πρόσκληση (μορφή Sie)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Θα θέλαμε να σας καλέσουμε στη γιορτή μας."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ευχαριστώ πολύ! Θα έρθω με μεγάλη χαρά."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Χαιρόμαστε. Η γιορτή αρχίζει στις επτά."
+                }
+            ],
+            "note": "Επίσημη μορφή (Sie). 'Sie einladen' = αιτιατική 'Sie'. 'Das freut uns' = αιτιατική 'uns'. 'beginnen' = αρχίζω."
+        },
+        {
+            "id": "health_01",
+            "group": "health_doctor",
+            "title": "Στον γιατρό: περιγραφή συμπτωμάτων",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Τι σας ενοχλεί;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Έχω πονοκέφαλο και πυρετό."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Από πότε το έχετε αυτό;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Εδώ και δύο μέρες."
+                }
+            ],
+            "note": "'Was fehlt Ihnen?' = τυπική ερώτηση γιατρού (δοτική). 'Seit wann?' = από πότε; + δοτική."
+        },
+        {
+            "id": "health_02",
+            "group": "health_doctor",
+            "title": "Νιώθω άρρωστος",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Δεν νιώθω καλά."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Τι έχετε;"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Έχω ναυτία και είμαι κουρασμένος."
+                }
+            ],
+            "note": "'sich fühlen' = νιώθω (αυτοπαθές). 'Mir ist schlecht' = δοτική (mir) + 'ist schlecht' = έχω ναυτία."
+        },
+        {
+            "id": "health_03",
+            "group": "health_doctor",
+            "title": "Πονόλαιμος / κρύωμα",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Έχω πονόλαιμο."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ανοίξτε το στόμα σας, παρακαλώ."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Είναι σοβαρό;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Όχι, απλώς ένα κρύωμα."
+                }
+            ],
+            "note": "Μέρη σώματος: 'der Hals', 'der Mund'. 'Öffnen Sie den Mund' = αιτιατική αρσενικού. 'die Erkältung' = κρύωμα."
+        },
+        {
+            "id": "health_04",
+            "group": "health_doctor",
+            "title": "Στον γιατρό: διάγνωση και συνταγή",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Έχετε γρίπη."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Τι πρέπει να κάνω;"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Χρειάζεστε ένα φάρμακο. Ορίστε η συνταγή."
+                }
+            ],
+            "note": "'die Grippe' = γρίπη. 'Was soll ich machen?' = τι πρέπει να κάνω; 'das Rezept' = συνταγή."
+        },
+        {
+            "id": "health_05",
+            "group": "health_doctor",
+            "title": "Στο φαρμακείο",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Καλημέρα. Έχω μια συνταγή."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Μια στιγμή, παρακαλώ. Θέλετε κάτι για τον πόνο;"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Ναι, παρακαλώ."
+                }
+            ],
+            "note": "'etwas gegen + αιτ.' = κάτι για (τον πόνο). 'die Schmerzen' = πόνοι (πληθυντικός). 'einen Moment' = μια στιγμή (αιτ.)."
+        },
+        {
+            "id": "health_06",
+            "group": "health_doctor",
+            "title": "Επείγον: κλήση στο 112",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Βοήθεια! Χρειάζομαι γιατρό."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Τι συνέβη;"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Ο φίλος μου έπεσε. Δεν μπορεί να σηκωθεί."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Καλώ αμέσως ασθενοφόρο."
+                }
+            ],
+            "note": "Αριθμός έκτακτης ανάγκης 112 στη Γερμανία/ΕΕ. 'passieren' = συμβαίνω ('ist gefallen' = παρακείμενος). 'der Krankenwagen' = ασθενοφόρο."
+        },
+        {
+            "id": "health_07",
+            "group": "health_doctor",
+            "title": "Αλλεργία στον γιατρό",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Είμαι αλλεργικός στην πενικιλίνη."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ευχαριστώ για την πληροφορία. Το σημειώνω."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Με ευχαρίστηση."
+                }
+            ],
+            "note": "'allergisch gegen + αιτ.' = αλλεργικός σε. 'notieren' = σημειώνω."
+        },
+        {
+            "id": "health_08",
+            "group": "health_doctor",
+            "title": "Ασφάλιση υγείας",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Έχετε την κάρτα ασφάλισής σας;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ναι, ορίστε."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Ευχαριστώ. Περιμένετε στην αίθουσα αναμονής, παρακαλώ."
+                }
+            ],
+            "note": "'die Versichertenkarte' = κάρτα ασφάλισης (υγείας). 'das Wartezimmer' = αίθουσα αναμονής."
+        },
+        {
+            "id": "health_09",
+            "group": "health_doctor",
+            "title": "Αναρρωτική άδεια / ανικανότητα εργασίας",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Μπορώ να πάρω αναρρωτική άδεια;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ναι, για τρεις μέρες. Πρέπει να μείνετε στο σπίτι."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Ευχαριστώ, γιατρέ."
+                }
+            ],
+            "note": "'die Krankschreibung' = αναρρωτική άδεια (AU). 'zu Hause bleiben' = μένω στο σπίτι."
+        },
+        {
+            "id": "health_10",
+            "group": "health_doctor",
+            "title": "Ραντεβού με ειδικό (επίσημα)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Θα ήθελα ένα ραντεβού με τον οφθαλμίατρο."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Έχετε παραπεμπτικό;"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Ναι, από τον οικογενειακό μου γιατρό."
+                }
+            ],
+            "note": "'der Augenarzt' = οφθαλμίατρος. 'die Überweisung' = παραπεμπτικό. 'der Hausarzt' = οικογενειακός γιατρός."
+        },
+        {
+            "id": "hous_01",
+            "group": "housing",
+            "title": "Αναζήτηση διαμερίσματος (αγγελία)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Καλημέρα. Τηλεφωνώ για το διαμέρισμα."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Το διαμέρισμα έχει δύο δωμάτια και μια κουζίνα."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Πόσο είναι το ενοίκιο;"
+                }
+            ],
+            "note": "'wegen + γενική' (wegen der Wohnung). 'die Miete' = ενοίκιο. 'Wie hoch ist …?' = πόσο είναι …;"
+        },
+        {
+            "id": "hous_02",
+            "group": "housing",
+            "title": "Επίσκεψη στο διαμέρισμα",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Πότε μπορώ να δω το διαμέρισμα;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Την Πέμπτη στις δεκαπέντε."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Μου ταιριάζει απόλυτα. Τα λέμε την Πέμπτη!"
+                }
+            ],
+            "note": "'besichtigen' = βλέπω/επισκέπτομαι (ακίνητο). 'Das passt mir gut' = δοτική (mir)."
+        },
+        {
+            "id": "hous_03",
+            "group": "housing",
+            "title": "Ρωτάω για τα κοινόχρηστα",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Τα κοινόχρηστα περιλαμβάνονται στο ενοίκιο;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Όχι, είναι επιπλέον."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Και πόσο είναι περίπου;"
+                }
+            ],
+            "note": "'die Nebenkosten' = κοινόχρηστα (πληθυντικός). 'enthalten sein' = περιλαμβάνομαι. 'extra' = επιπλέον."
+        },
+        {
+            "id": "hous_04",
+            "group": "housing",
+            "title": "Χαιρετάω τους γείτονες",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Καλημέρα! Είμαι ο νέος σας γείτονας."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Γεια σας! Καλώς ήρθατε στο κτίριο. Με λένε κυρία Μπάουερ."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Χάρηκα. Είμαι ο Γιόνας."
+                }
+            ],
+            "note": "'der Nachbar' = γείτονας. 'Willkommen im Haus' = καλώς ήρθατε στο κτίριο. 'Freut mich' = χάρηκα."
+        },
+        {
+            "id": "hous_05",
+            "group": "housing",
+            "title": "Μετακόμιση: προσφορά βοήθειας",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Χρειάζεσαι βοήθεια με τη μετακόμιση;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ναι, με χαρά. Το Σάββατο μετακομίζω."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Τέλεια, θα έρθω στις εννιά."
+                }
+            ],
+            "note": "'beim Umzug' = bei + dem (δοτική αρσενικού). 'umziehen' = μετακομίζω (χωριζόμενο: ziehe … um)."
+        },
+        {
+            "id": "hous_06",
+            "group": "housing",
+            "title": "Πρόβλημα στο διαμέρισμα: θέρμανση",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Η θέρμανση δεν λειτουργεί."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Από πότε;"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Από χθες. Κάνει πολύ κρύο."
+                }
+            ],
+            "note": "'die Heizung' = θέρμανση. 'funktionieren' = λειτουργώ. 'Seit wann?' + δοτική."
+        },
+        {
+            "id": "hous_07",
+            "group": "housing",
+            "title": "Τηλεφωνώ στον ιδιοκτήτη: επισκευή",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Καλημέρα, είμαι η κυρία Κλάιν. Το παράθυρο στο μπάνιο είναι χαλασμένο."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Εντάξει, θα στείλω τεχνίτη."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Πότε έρχεται;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Αύριο το πρωί."
+                }
+            ],
+            "note": "'der Vermieter' = ιδιοκτήτης. 'kaputt' = χαλασμένος. 'der Handwerker' = τεχνίτης."
+        },
+        {
+            "id": "hous_08",
+            "group": "housing",
+            "title": "Κανονισμός κτιρίου / σκουπίδια",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Πού είναι ο κάδος απορριμμάτων;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Στην αυλή, δεξιά δίπλα στο γκαράζ."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Ευχαριστώ. Και πότε μαζεύονται τα σκουπίδια;"
+                }
+            ],
+            "note": "'der Müllcontainer' = κάδος απορριμμάτων. 'im Hof' = in + dem (δοτική). 'abholen' = παραλαμβάνω/μαζεύω (χωριζόμενο: wird … abgeholt)."
+        },
+        {
+            "id": "hous_09",
+            "group": "housing",
+            "title": "Σύμβαση μίσθωσης / εγγύηση",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Πόση είναι η εγγύηση;"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Τρία μηνιαία ενοίκια."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Και πότε υπογράφω τη σύμβαση;"
+                }
+            ],
+            "note": "'die Kaution' = εγγύηση. 'die Monatsmiete' = μηνιαίο ενοίκιο. 'unterschreiben' = υπογράφω."
+        },
+        {
+            "id": "hous_10",
+            "group": "housing",
+            "title": "Επίσημα με τον ιδιοκτήτη (μορφή Sie)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Καλημέρα, κύριε Βέμπερ. Έχω μια ερώτηση για το διαμέρισμα."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ναι, παρακαλώ. Τι μπορώ να κάνω για εσάς;"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Θα μπορούσατε να φροντίσετε να επισκευαστεί η θέρμανση;"
+                }
+            ],
+            "note": "Επίσημη μορφή (Sie). 'eine Frage zur' = zu + der (δοτική θηλυκού). 'Was kann ich für Sie tun?' = τυπική φράση εξυπηρέτησης. 'reparieren lassen' = αναθέτω επισκευή (αιτιατική)."
+        }
+    ]
+}

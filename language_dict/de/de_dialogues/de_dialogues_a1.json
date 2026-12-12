@@ -1,0 +1,2059 @@
+{
+    "language": "de",
+    "category": "dialogues",
+    "level": "a1",
+    "entries": [
+        {
+            "id": "greet_01",
+            "group": "greetings",
+            "title": "Informelle Begrüßung",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Hallo, wie geht's?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Gut, danke. Und dir?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Auch gut."
+                }
+            ],
+            "note": "du-Form unter Freunden. 'Wie geht's?' ist umgangssprachlich."
+        },
+        {
+            "id": "greet_02",
+            "group": "greetings",
+            "title": "Formelle Begrüßung",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Guten Tag, Frau Müller."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Guten Tag, Herr Schmidt. Wie geht es Ihnen?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Danke, gut."
+                }
+            ],
+            "note": "Sie-Form. Formell: 'Frau/Herr + Nachname'."
+        },
+        {
+            "id": "greet_03",
+            "group": "greetings",
+            "title": "Begrüßung am Morgen",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Guten Morgen!"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Guten Morgen! Hast du gut geschlafen?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Ja, danke."
+                }
+            ],
+            "note": "'Guten Morgen' bis ca. 11 Uhr."
+        },
+        {
+            "id": "greet_04",
+            "group": "greetings",
+            "title": "Begrüßung am Abend",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Guten Abend!"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Guten Abend! Wie war Ihr Tag?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Lang, aber gut."
+                }
+            ],
+            "note": "'Guten Abend' ab ca. 18 Uhr. Sie-Form ('Ihr Tag')."
+        },
+        {
+            "id": "greet_05",
+            "group": "greetings",
+            "title": "Informelle Verabschiedung",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Ich muss los. Tschüss!"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Tschüss! Bis morgen!"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Bis morgen!"
+                }
+            ],
+            "note": "'Tschüss' ist informell. 'Ich muss los' = ich muss gehen."
+        },
+        {
+            "id": "greet_06",
+            "group": "greetings",
+            "title": "Formelle Verabschiedung",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Auf Wiedersehen, Frau Weber."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Auf Wiedersehen, Herr Klein. Schönen Tag noch!"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Danke, Ihnen auch."
+                }
+            ],
+            "note": "'Auf Wiedersehen' ist formell. 'Ihnen auch' = Dativ von 'Sie'."
+        },
+        {
+            "id": "greet_07",
+            "group": "greetings",
+            "title": "Nach dem Befinden fragen (formell)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Guten Tag. Wie geht es Ihnen?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Danke, sehr gut. Und Ihnen?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Auch gut, danke."
+                }
+            ],
+            "note": "Sie-Form. 'Ihnen' = Dativ von 'Sie'."
+        },
+        {
+            "id": "greet_08",
+            "group": "greetings",
+            "title": "Nach dem Befinden fragen (informell, ehrliche Antwort)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Hallo, wie geht's dir?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Nicht so gut. Ich bin müde."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Oh, das tut mir leid."
+                }
+            ],
+            "note": "Ehrliche Antwort ist im Deutschen okay. 'Das tut mir leid' = Mitgefühl ausdrücken."
+        },
+        {
+            "id": "greet_09",
+            "group": "greetings",
+            "title": "Abschied: Bis bald",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Bis bald!"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ja, bis bald! Mach's gut!"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Du auch!"
+                }
+            ],
+            "note": "'Mach's gut' = umgangssprachlicher Abschied. 'Du auch' bezieht sich auf 'Mach's gut'."
+        },
+        {
+            "id": "greet_10",
+            "group": "greetings",
+            "title": "Schönen Tag noch",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Schönen Tag noch!"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Danke, gleichfalls!"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Tschüss!"
+                }
+            ],
+            "note": "Standard-Grußformel beim Gehen, auch im Geschäft. 'Gleichfalls' = ebenso / dir auch."
+        },
+        {
+            "id": "intro_01",
+            "group": "introductions",
+            "title": "Nach dem Namen fragen (informell)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Wie heißt du?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ich heiße Anna. Und du?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Ich bin Tom."
+                }
+            ],
+            "note": "du-Form. 'Ich heiße …' und 'Ich bin …' sind beide üblich."
+        },
+        {
+            "id": "intro_02",
+            "group": "introductions",
+            "title": "Nach dem Namen fragen (formell)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Wie heißen Sie?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ich heiße Peter Braun."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Freut mich, Herr Braun."
+                }
+            ],
+            "note": "Sie-Form. 'Freut mich' = erfreut, Sie kennenzulernen."
+        },
+        {
+            "id": "intro_03",
+            "group": "introductions",
+            "title": "Herkunft",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Woher kommst du?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ich komme aus Spanien. Und du?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Aus Deutschland."
+                }
+            ],
+            "note": "'kommen aus' + Land. Ländernamen ohne Artikel (aus Spanien, aus Deutschland)."
+        },
+        {
+            "id": "intro_04",
+            "group": "introductions",
+            "title": "Wohnort",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Wo wohnst du?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ich wohne in Berlin. Und du?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Ich wohne auch in Berlin!"
+                }
+            ],
+            "note": "'wohnen in' + Dativ (in Berlin, in München). Städtenamen ohne Artikel."
+        },
+        {
+            "id": "intro_05",
+            "group": "introductions",
+            "title": "Beruf (informell)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Was machst du?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ich bin Lehrerin. Und du?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Ich arbeite im Büro."
+                }
+            ],
+            "note": "Beruf ohne Artikel: 'Ich bin Lehrerin.' (nicht 'eine Lehrerin'). 'im Büro' = in + dem."
+        },
+        {
+            "id": "intro_06",
+            "group": "introductions",
+            "title": "Alter",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Wie alt bist du?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ich bin 25 Jahre alt. Und du?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Ich bin 30."
+                }
+            ],
+            "note": "'Ich bin 25 (Jahre alt).' — 'Jahre alt' ist optional. Zahl + 'Jahre' im Plural."
+        },
+        {
+            "id": "intro_07",
+            "group": "introductions",
+            "title": "Sprachen",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Welche Sprachen sprichst du?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ich spreche Deutsch und Englisch. Ein bisschen Spanisch."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Super!"
+                }
+            ],
+            "note": "Sprachen groß schreiben (Deutsch, Englisch). 'ein bisschen' = kleine Menge."
+        },
+        {
+            "id": "intro_08",
+            "group": "introductions",
+            "title": "Formelle Vorstellung (Herkunft, Wohnort, Beruf)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Woher kommen Sie, Herr Yilmaz?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ich komme aus der Türkei. Ich wohne jetzt in München."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Und was machen Sie?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ich bin Arzt."
+                }
+            ],
+            "note": "Sie-Form. 'aus der Türkei' — wenige Länder haben einen Artikel (feminin: die Türkei)."
+        },
+        {
+            "id": "intro_09",
+            "group": "introductions",
+            "title": "Sich selbst vorstellen",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Darf ich mich vorstellen? Ich heiße Lisa."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Freut mich. Ich bin Mark."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Freut mich auch."
+                }
+            ],
+            "note": "'Darf ich mich vorstellen?' = formelhafte Einleitung. Reflexivverb 'sich vorstellen'."
+        },
+        {
+            "id": "intro_10",
+            "group": "introductions",
+            "title": "Nach dem Nachnamen fragen und buchstabieren",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Wie ist dein Nachname?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Mein Nachname ist Meier."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Wie schreibt man das?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "M-E-I-E-R."
+                }
+            ],
+            "note": "'Wie schreibt man das?' = unpersönliches 'man'. Buchstaben einzeln nennen."
+        },
+        {
+            "id": "talk_01",
+            "group": "small_talk",
+            "title": "Über das Wetter sprechen",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Wie ist das Wetter heute?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Es ist sonnig und warm."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Schön! Ich mag die Sonne."
+                }
+            ],
+            "note": "Wetter mit 'es ist …'. 'die Sonne' = feminin."
+        },
+        {
+            "id": "talk_02",
+            "group": "small_talk",
+            "title": "Schlechtes Wetter",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Es regnet schon wieder."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ja, und es ist kalt."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Ich brauche einen Regenschirm."
+                }
+            ],
+            "note": "'es regnet' = Wetterverb. 'einen Regenschirm' = Akkusativ maskulin."
+        },
+        {
+            "id": "talk_03",
+            "group": "small_talk",
+            "title": "Hobbys (informell)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Was machst du in deiner Freizeit?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ich lese gern und höre Musik. Und du?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Ich spiele Fußball."
+                }
+            ],
+            "note": "'gern' = gern tun. 'in meiner Freizeit' = in + Dativ feminin."
+        },
+        {
+            "id": "talk_04",
+            "group": "small_talk",
+            "title": "Sport",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Machst du Sport?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ja, ich gehe dreimal pro Woche joggen."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Das ist viel!"
+                }
+            ],
+            "note": "'Sport machen' / 'joggen gehen'. 'dreimal pro Woche' = Häufigkeit."
+        },
+        {
+            "id": "talk_05",
+            "group": "small_talk",
+            "title": "Musik",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Was für Musik hörst du gern?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ich höre gern Pop und Rock."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Ich auch!"
+                }
+            ],
+            "note": "'Was für …' = welche Art von. Musikrichtungen ohne Artikel (Pop, Rock)."
+        },
+        {
+            "id": "talk_06",
+            "group": "small_talk",
+            "title": "Wochenende (informell)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Was machst du am Wochenende?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ich besuche meine Familie."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Schön. Viel Spaß!"
+                }
+            ],
+            "note": "'am Wochenende' = an + dem. 'meine Familie' = Possessiv feminin Akkusativ."
+        },
+        {
+            "id": "talk_07",
+            "group": "small_talk",
+            "title": "Familie",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Hast du Geschwister?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ja, ich habe einen Bruder und eine Schwester."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Ich habe keine Geschwister."
+                }
+            ],
+            "note": "'einen Bruder' = Akkusativ maskulin, 'eine Schwester' = Akkusativ feminin. 'keine' = Negationsartikel."
+        },
+        {
+            "id": "talk_08",
+            "group": "small_talk",
+            "title": "Über die Arbeit (informell)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Wie war dein Tag?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Anstrengend. Ich hatte viel zu tun."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Dann ruh dich aus!"
+                }
+            ],
+            "note": "'hatte' = Präteritum von 'haben'. 'sich ausruhen' = reflexiv."
+        },
+        {
+            "id": "talk_09",
+            "group": "small_talk",
+            "title": "Reisen",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Wo warst du im Urlaub?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ich war in Italien. Es war super."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Toll! Ich fahre im Sommer nach Spanien."
+                }
+            ],
+            "note": "'war' = Präteritum von 'sein'. 'in Italien' vs. 'nach Spanien' — 'nach' bei Richtung ohne Artikel."
+        },
+        {
+            "id": "talk_10",
+            "group": "small_talk",
+            "title": "Formeller Small Talk (Wetter + Wochenende)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Guten Morgen, Frau Lang. Schönes Wetter heute, nicht wahr?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ja, endlich! Wie war Ihr Wochenende?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Sehr gut, danke. Und Ihres?"
+                }
+            ],
+            "note": "Sie-Form. 'nicht wahr?' = Bestätigungsfrage. 'Ihres' = Ihres Wochenende (Possessiv)."
+        },
+        {
+            "id": "shop_01",
+            "group": "shopping",
+            "title": "In der Bäckerei",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Guten Morgen! Was hätten Sie gern?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ich hätte gern drei Brötchen."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Gern. Noch etwas?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Nein, danke. Das ist alles."
+                }
+            ],
+            "note": "'Ich hätte gern …' = höfliche Bestellung (Konjunktiv II). 'Noch etwas?' = Standardfrage an der Theke."
+        },
+        {
+            "id": "shop_02",
+            "group": "shopping",
+            "title": "Nach dem Preis fragen",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Was kostet das Brot?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Das Brot kostet zwei Euro fünfzig."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Danke, ich nehme es."
+                }
+            ],
+            "note": "'Was kostet …?' = Preis erfragen. Preise: 'zwei Euro fünfzig' (2,50 €)."
+        },
+        {
+            "id": "shop_03",
+            "group": "shopping",
+            "title": "Im Supermarkt: Wo finde ich …?",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Entschuldigung, wo finde ich die Milch?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Die Milch ist dort hinten, links."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Danke schön!"
+                }
+            ],
+            "note": "'wo finde ich …?' = Orientierungsfrage. 'dort hinten, links' = Wegbeschreibung."
+        },
+        {
+            "id": "shop_04",
+            "group": "shopping",
+            "title": "Menge ausdrücken",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Ich brauche ein Kilo Tomaten."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Sonst noch etwas?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Ja, noch ein halbes Kilo Kartoffeln, bitte."
+                }
+            ],
+            "note": "Mengen: 'ein Kilo', 'ein halbes Kilo', 'ein Liter'. 'noch' = zusätzlich."
+        },
+        {
+            "id": "shop_05",
+            "group": "shopping",
+            "title": "Größe im Geschäft",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Haben Sie dieses T-Shirt in Größe M?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ja, hier. Die Umkleidekabine ist dort rechts."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Danke!"
+                }
+            ],
+            "note": "'in Größe M' = Kleidergröße. 'die Umkleidekabine' = Anprobe."
+        },
+        {
+            "id": "shop_06",
+            "group": "shopping",
+            "title": "Bezahlen: bar oder Karte",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Zusammen oder getrennt?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Zusammen, bitte. Kann ich mit Karte zahlen?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Ja, natürlich."
+                }
+            ],
+            "note": "Standardfrage an der Kasse. 'mit Karte zahlen' vs. 'bar zahlen' (Barzahlung)."
+        },
+        {
+            "id": "shop_07",
+            "group": "shopping",
+            "title": "Etwas nicht haben / Alternative",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Haben Sie Cola?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Nein, leider nicht. Wir haben nur Wasser und Saft."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Dann nehme ich ein Wasser."
+                }
+            ],
+            "note": "'leider nicht' = höfliche Verneinung. 'Dann nehme ich …' = Alternative wählen."
+        },
+        {
+            "id": "shop_08",
+            "group": "shopping",
+            "title": "Umtausch",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Kann ich das umtauschen?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ja, haben Sie den Kassenbon?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Ja, hier bitte."
+                }
+            ],
+            "note": "'umtauschen' = Ware zurückgeben/tauschen. 'der Kassenbon' = Quittung."
+        },
+        {
+            "id": "shop_09",
+            "group": "shopping",
+            "title": "Rabatt / Sonderangebot",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Ist das im Angebot?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ja, heute zehn Prozent Rabatt."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Super, dann nehme ich zwei."
+                }
+            ],
+            "note": "'im Angebot' = Sonderpreis. 'Rabatt' = Preisnachlass."
+        },
+        {
+            "id": "shop_10",
+            "group": "shopping",
+            "title": "Kleingeld / Wechselgeld",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Das macht zwölf Euro achtzig."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Hier sind fünfzehn Euro."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Danke, zwei Euro zwanzig zurück."
+                }
+            ],
+            "note": "'Das macht …' = Gesamtpreis. 'zurück' = Wechselgeld."
+        },
+        {
+            "id": "rest_01",
+            "group": "restaurant_cafe",
+            "title": "Tisch reservieren",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Guten Abend. Ich möchte einen Tisch reservieren."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Für wie viele Personen?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Für zwei Personen, um sieben Uhr."
+                }
+            ],
+            "note": "'möchte' = höflicher Wunsch (Konjunktiv II von 'mögen'). 'um sieben Uhr' = Uhrzeit."
+        },
+        {
+            "id": "rest_02",
+            "group": "restaurant_cafe",
+            "title": "Einen Tisch bekommen",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Haben Sie noch einen Tisch für zwei?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ja, dort am Fenster."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Perfekt, danke."
+                }
+            ],
+            "note": "'für zwei' = für zwei Personen (Personen weggelassen). 'am Fenster' = an + dem."
+        },
+        {
+            "id": "rest_03",
+            "group": "restaurant_cafe",
+            "title": "Getränk bestellen",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Was möchten Sie trinken?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ich nehme ein Wasser, bitte."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Mit oder ohne Kohlensäure?"
+                }
+            ],
+            "note": "'Ich nehme …' = ich bestelle. Im Deutschen: 'mit/ohne Kohlensäure' (Sprudel)."
+        },
+        {
+            "id": "rest_04",
+            "group": "restaurant_cafe",
+            "title": "Essen bestellen",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Ich hätte gern die Suppe und einen Salat."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Sehr gern. Möchten Sie noch etwas?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Nein, danke. Das ist alles."
+                }
+            ],
+            "note": "'Ich hätte gern …' = höfliche Bestellung. 'die Suppe' (fem.), 'einen Salat' (mask. Akk.)."
+        },
+        {
+            "id": "rest_05",
+            "group": "restaurant_cafe",
+            "title": "Nach Empfehlung fragen",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Was empfehlen Sie?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Der Fisch ist sehr gut."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Dann nehme ich den Fisch."
+                }
+            ],
+            "note": "'empfehlen' = empfehlen. 'den Fisch' = Akkusativ maskulin (der → den)."
+        },
+        {
+            "id": "rest_06",
+            "group": "restaurant_cafe",
+            "title": "Im Café: Kaffee und Kuchen",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Was möchten Sie?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Einen Kaffee und ein Stück Kuchen, bitte."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Welchen Kuchen möchten Sie?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Den Schokoladenkuchen."
+                }
+            ],
+            "note": "'ein Stück Kuchen' = ein Stück. 'Welchen Kuchen …?' = Frage im Akkusativ (welcher → welchen)."
+        },
+        {
+            "id": "rest_07",
+            "group": "restaurant_cafe",
+            "title": "Allergie / Unverträglichkeit",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Ich bin allergisch gegen Nüsse."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Kein Problem. Dieser Kuchen ist ohne Nüsse."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Super, danke."
+                }
+            ],
+            "note": "'allergisch gegen + Akkusativ'. 'ohne + Akkusativ' (ohne Nüsse)."
+        },
+        {
+            "id": "rest_08",
+            "group": "restaurant_cafe",
+            "title": "Nach der Rechnung fragen",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Entschuldigung, die Rechnung, bitte."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Zusammen oder getrennt?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Getrennt, bitte."
+                }
+            ],
+            "note": "'die Rechnung' = Rechnung. 'Zusammen oder getrennt?' = zusammen oder einzeln zahlen."
+        },
+        {
+            "id": "rest_09",
+            "group": "restaurant_cafe",
+            "title": "Trinkgeld geben",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Das macht achtzehn Euro."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Stimmt so, danke."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Vielen Dank!"
+                }
+            ],
+            "note": "'Stimmt so' = der Rest ist Trinkgeld. Übliche Floskel beim Bezahlen."
+        },
+        {
+            "id": "rest_10",
+            "group": "restaurant_cafe",
+            "title": "Beschwerde / etwas fehlt",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Entschuldigung, ich habe keinen Löffel."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Oh, Entschuldigung. Ich bringe sofort einen."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Danke."
+                }
+            ],
+            "note": "'ich habe keinen …' = Akkusativ maskulin Negation. 'Ich bringe sofort einen' = einer (Löffel weggelassen)."
+        },
+        {
+            "id": "dir_01",
+            "group": "directions_transport",
+            "title": "Nach dem Weg fragen",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Entschuldigung, wo ist der Bahnhof?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Gehen Sie geradeaus, dann links."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Danke schön!"
+                }
+            ],
+            "note": "'geradeaus', 'links', 'rechts' = Wegbeschreibung. Imperativ mit 'Sie': 'Gehen Sie …'."
+        },
+        {
+            "id": "dir_02",
+            "group": "directions_transport",
+            "title": "Weg zur Haltestelle",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Wie komme ich zur nächsten Haltestelle?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Gehen Sie die Straße hinunter, dann rechts."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Ist es weit?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Nein, nur fünf Minuten."
+                }
+            ],
+            "note": "'zur' = zu + der (Dativ feminin). 'hinunter' = nach unten. 'weit' = Entfernung."
+        },
+        {
+            "id": "dir_03",
+            "group": "directions_transport",
+            "title": "Entfernung erfragen",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Wie weit ist es bis zum Zentrum?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Etwa zehn Minuten zu Fuß."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Okay, danke."
+                }
+            ],
+            "note": "'bis zum' = bis + zu + dem (Dativ mask./neut.). 'zu Fuß' = zu Fuß gehen."
+        },
+        {
+            "id": "dir_04",
+            "group": "directions_transport",
+            "title": "Ticket kaufen (am Automaten)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Ich möchte eine Fahrkarte nach München."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Einfach oder hin und zurück?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Hin und zurück, bitte."
+                }
+            ],
+            "note": "'die Fahrkarte' = Ticket. 'einfach' = nur eine Richtung, 'hin und zurück' = Rückfahrkarte."
+        },
+        {
+            "id": "dir_05",
+            "group": "directions_transport",
+            "title": "Nach dem Gleis fragen",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Von welchem Gleis fährt der Zug?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Von Gleis drei."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Und wann fährt er?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "In zehn Minuten."
+                }
+            ],
+            "note": "'von welchem Gleis' = Dativ maskulin (welcher → welchem). 'fährt' = 3. Person von 'fahren'."
+        },
+        {
+            "id": "dir_06",
+            "group": "directions_transport",
+            "title": "Umstieg erfragen",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Muss ich umsteigen?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ja, am Hauptbahnhof in die Linie 5."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Danke für die Information."
+                }
+            ],
+            "note": "'umsteigen' = trennbares Verb (um + steigen). 'in die Linie 5' = Akkusativ feminin."
+        },
+        {
+            "id": "dir_07",
+            "group": "directions_transport",
+            "title": "Im Taxi",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Zum Flughafen, bitte."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Gern. Wie viel Zeit haben Sie?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Eine halbe Stunde, mein Flug geht um drei."
+                }
+            ],
+            "note": "'zum' = zu + dem (Dativ). 'eine halbe Stunde' = 30 Minuten."
+        },
+        {
+            "id": "dir_08",
+            "group": "directions_transport",
+            "title": "Nach dem Bus fragen",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Fährt hier ein Bus zum Zentrum?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ja, der Bus Nummer 12."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Wo ist die Haltestelle?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Gleich dort vorne."
+                }
+            ],
+            "note": "'Fährt hier …?' = fährt hier ein Bus. 'gleich dort vorne' = ganz in der Nähe vorne."
+        },
+        {
+            "id": "dir_09",
+            "group": "directions_transport",
+            "title": "Verspätung",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Der Zug hat zwanzig Minuten Verspätung."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Oh nein, dann verpasse ich meinen Anschluss."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Vielleicht gibt es einen anderen Zug."
+                }
+            ],
+            "note": "'Verspätung haben' = verspätet sein. 'der Anschluss' = Anschlusszug. 'vielleicht' = vielleicht."
+        },
+        {
+            "id": "dir_10",
+            "group": "directions_transport",
+            "title": "Nach dem Weg fragen (höflich, formell)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Entschuldigen Sie, könnten Sie mir helfen?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Natürlich, was suchen Sie?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Ich suche die Stadtbibliothek."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Die ist gleich um die Ecke."
+                }
+            ],
+            "note": "'könnten Sie …?' = höfliche Bitte (Konjunktiv II). 'um die Ecke' = ganz in der Nähe."
+        },
+        {
+            "id": "appt_01",
+            "group": "appointments_time",
+            "title": "Arzttermin machen",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Guten Tag. Ich möchte einen Termin machen."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Wann passt es Ihnen?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Am Montag um zehn Uhr, bitte."
+                }
+            ],
+            "note": "'einen Termin machen' = Termin vereinbaren. 'Wann passt es Ihnen?' = Dativ (Ihnen)."
+        },
+        {
+            "id": "appt_02",
+            "group": "appointments_time",
+            "title": "Termin beim Arzt (weiterhelfen)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Ich brauche einen Termin beim Arzt."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Haben Sie am Mittwoch Zeit?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Ja, am Nachmittag."
+                }
+            ],
+            "note": "'beim Arzt' = bei + dem (Dativ maskulin). 'Zeit haben' = verfügbar sein."
+        },
+        {
+            "id": "appt_03",
+            "group": "appointments_time",
+            "title": "Termin verschieben",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Ich kann meinen Termin leider nicht wahrnehmen."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Kein Problem. Wann möchten Sie kommen?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Könnten wir den Termin auf Freitag verschieben?"
+                }
+            ],
+            "note": "'wahrnehmen' = wahrnehmen. 'verschieben auf + Akk.' = auf einen anderen Zeitpunkt legen."
+        },
+        {
+            "id": "appt_04",
+            "group": "appointments_time",
+            "title": "Termin absagen",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Guten Tag. Ich muss meinen Termin leider absagen."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Möchten Sie einen neuen Termin?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Ja, nächste Woche, wenn möglich."
+                }
+            ],
+            "note": "'absagen' = absagen. 'nächste Woche' = nächste Woche. 'wenn möglich' = falls möglich."
+        },
+        {
+            "id": "appt_05",
+            "group": "appointments_time",
+            "title": "Uhrzeit erfragen",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Wann beginnt der Kurs?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Um neun Uhr morgens."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Und wie lange dauert er?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Zwei Stunden."
+                }
+            ],
+            "note": "'Um wie viel Uhr?' = Uhrzeit. 'dauern' = Dauer. 'zwei Stunden' = zwei Stunden."
+        },
+        {
+            "id": "appt_06",
+            "group": "appointments_time",
+            "title": "Datum erfragen",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Der wievielte ist heute?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Heute ist der fünfzehnte Mai."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Danke. Und welcher Tag ist morgen?"
+                }
+            ],
+            "note": "Datum: 'der fünfzehnte Mai' (Ordinalzahl mit -te). 'Der wievielte?' = Datumsfrage."
+        },
+        {
+            "id": "appt_07",
+            "group": "appointments_time",
+            "title": "Wochentag / Tagesablauf",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Hast du am Samstag Zeit?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Am Samstag arbeite ich. Aber am Sonntag bin ich frei."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Dann treffen wir uns am Sonntag."
+                }
+            ],
+            "note": "'am Samstag' = an + dem (Dativ maskulin). 'frei sein' = keine Arbeit haben. 'sich treffen' = reflexiv."
+        },
+        {
+            "id": "appt_08",
+            "group": "appointments_time",
+            "title": "Termin im Büro vereinbaren",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Können wir einen Termin für nächste Woche machen?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Gern. Dienstag um vierzehn Uhr?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Das passt mir gut."
+                }
+            ],
+            "note": "'einen Termin für + Akk.' = Termin für einen Zeitpunkt. 'Das passt mir gut' = Dativ (mir)."
+        },
+        {
+            "id": "appt_09",
+            "group": "appointments_time",
+            "title": "Zu spät kommen",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Entschuldigung, ich komme zu spät."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Kein Problem. Wir warten schon."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Ich bin in zehn Minuten da."
+                }
+            ],
+            "note": "'zu spät kommen' = verspätet sein. 'in zehn Minuten' = in 10 Minuten (Zukunft)."
+        },
+        {
+            "id": "appt_10",
+            "group": "appointments_time",
+            "title": "Formelle Verabredung (Sie-Form)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Hätten Sie nächste Woche Zeit für ein Gespräch?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ja, Donnerstagvormittag wäre gut."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Perfekt. Ich schicke Ihnen eine E-Mail."
+                }
+            ],
+            "note": "'Hätten Sie …?' = höfliche Frage (Konjunktiv II). 'Donnerstagvormittag' = zusammengesetztes Zeitwort. 'Ihnen' = Dativ."
+        },
+        {
+            "id": "inv_01",
+            "group": "invitations_plans",
+            "title": "Jemanden einladen (informell)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Hast du am Freitag Zeit?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ja, warum?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Ich möchte dich zum Essen einladen."
+                }
+            ],
+            "note": "'jemanden einladen' = jemanden einladen. 'zum Essen' = zu + dem (Dativ neutrum). 'dich' = Akkusativ von 'du'."
+        },
+        {
+            "id": "inv_02",
+            "group": "invitations_plans",
+            "title": "Einladung annehmen",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Kommst du morgen zur Party?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ja, gerne! Wann fängt sie an?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Um acht Uhr bei mir zu Hause."
+                }
+            ],
+            "note": "'zur Party' = zu + der (Dativ feminin). 'anfangen' = beginnen (trennbar: fängt … an). 'bei mir zu Hause' = bei mir zu Hause."
+        },
+        {
+            "id": "inv_03",
+            "group": "invitations_plans",
+            "title": "Einladung höflich ablehnen",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Möchtest du mitkommen?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Das ist nett, aber leider habe ich keine Zeit."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Schade. Vielleicht ein anderes Mal."
+                }
+            ],
+            "note": "'mitkommen' = mitkommen (trennbar). Höfliche Ablehnung: 'Das ist nett, aber …'. 'Schade' = Ausdruck des Bedauerns."
+        },
+        {
+            "id": "inv_04",
+            "group": "invitations_plans",
+            "title": "Vorschlag machen",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Was machen wir am Wochenende?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Wie wäre es mit einem Ausflug?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Gute Idee! Wohin fahren wir?"
+                }
+            ],
+            "note": "'Wie wäre es mit + Dativ?' = Vorschlag machen (Konjunktiv II). 'der Ausflug' = Tagesausflug. 'Wohin?' = wohin?"
+        },
+        {
+            "id": "inv_05",
+            "group": "invitations_plans",
+            "title": "Treffpunkt vereinbaren",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Wann treffen wir uns?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Um sieben vor dem Kino?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Okay, bis dann!"
+                }
+            ],
+            "note": "'sich treffen' = sich treffen (reflexiv). 'vor dem Kino' = vor + dem (Dativ neutrum). 'bis dann' = bis dann."
+        },
+        {
+            "id": "inv_06",
+            "group": "invitations_plans",
+            "title": "Alternative vorschlagen",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Gehen wir ins Kino?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Heute nicht. Lieber ins Restaurant?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Einverstanden!"
+                }
+            ],
+            "note": "'ins Kino' = in + das (Akk. Richtung). 'Lieber …?' = bevorzugen (Komparativ von 'gern'). 'Einverstanden' = einverstanden."
+        },
+        {
+            "id": "inv_07",
+            "group": "invitations_plans",
+            "title": "Geburtstagseinladung",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Am Samstag habe ich Geburtstag. Kommst du?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ja, sehr gern! Soll ich etwas mitbringen?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Nein, danke. Komm einfach vorbei."
+                }
+            ],
+            "note": "'Geburtstag haben' = Geburtstag haben. 'Soll ich …?' = Vorschlag mit Modalverb. 'vorbeikommen' = vorbeikommen (trennbar)."
+        },
+        {
+            "id": "inv_08",
+            "group": "invitations_plans",
+            "title": "Verabredung bestätigen",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Also, morgen um sechs?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ja, das passt mir gut."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Super, dann bis morgen."
+                }
+            ],
+            "note": "'Also, …?' = Abschluss/Bestätigung. 'Das passt mir gut' = Dativ (mir)."
+        },
+        {
+            "id": "inv_09",
+            "group": "invitations_plans",
+            "title": "Verabredung absagen (kurzfristig)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Es tut mir leid, ich muss unser Treffen absagen."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Oh, ist etwas passiert?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Ich bin krank. Können wir es verschieben?"
+                }
+            ],
+            "note": "'Es tut mir leid' = Entschuldigung. 'absagen' = absagen. 'verschieben' = verschieben. 'es' = das Treffen (Pronomen)."
+        },
+        {
+            "id": "inv_10",
+            "group": "invitations_plans",
+            "title": "Formelle Einladung (Sie-Form)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Wir möchten Sie zu unserem Fest einladen."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Vielen Dank! Ich komme sehr gern."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Das freut uns. Das Fest beginnt um sieben Uhr."
+                }
+            ],
+            "note": "Sie-Form. 'Sie einladen' = Akkusativ 'Sie'. 'Das freut uns' = Akkusativ 'uns'. 'beginnen' = beginnen."
+        },
+        {
+            "id": "health_01",
+            "group": "health_doctor",
+            "title": "Beim Arzt: Symptome beschreiben",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Was fehlt Ihnen?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ich habe Kopfschmerzen und Fieber."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Seit wann haben Sie das?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Seit zwei Tagen."
+                }
+            ],
+            "note": "'Was fehlt Ihnen?' = Standardfrage des Arztes (Dativ). 'Seit wann?' = seit wann? + Dativ."
+        },
+        {
+            "id": "health_02",
+            "group": "health_doctor",
+            "title": "Sich krank fühlen",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Ich fühle mich nicht gut."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Was haben Sie?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Mir ist schlecht und ich bin müde."
+                }
+            ],
+            "note": "'sich fühlen' = sich fühlen (reflexiv). 'Mir ist schlecht' = Dativ (mir) + 'ist schlecht' = mir ist übel."
+        },
+        {
+            "id": "health_03",
+            "group": "health_doctor",
+            "title": "Halsschmerzen / Erkältung",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Ich habe Halsschmerzen."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Öffnen Sie bitte den Mund."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Ist es schlimm?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Nein, nur eine Erkältung."
+                }
+            ],
+            "note": "Körperteile: 'der Hals', 'der Mund'. 'Öffnen Sie den Mund' = Akkusativ maskulin. 'die Erkältung' = Erkältung."
+        },
+        {
+            "id": "health_04",
+            "group": "health_doctor",
+            "title": "Beim Arzt: Diagnose und Rezept",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Sie haben eine Grippe."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Was soll ich machen?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Sie brauchen ein Medikament. Hier ist das Rezept."
+                }
+            ],
+            "note": "'die Grippe' = Grippe. 'Was soll ich machen?' = was soll ich tun? 'das Rezept' = Rezept."
+        },
+        {
+            "id": "health_05",
+            "group": "health_doctor",
+            "title": "In der Apotheke",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Guten Tag. Ich habe ein Rezept."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Einen Moment, bitte. Möchten Sie etwas gegen die Schmerzen?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Ja, bitte."
+                }
+            ],
+            "note": "'etwas gegen + Akk.' = etwas gegen (Schmerzen). 'die Schmerzen' = Schmerzen (Plural). 'einen Moment' = einen Moment (Akk.)."
+        },
+        {
+            "id": "health_06",
+            "group": "health_doctor",
+            "title": "Notfall: 112 anrufen",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Hilfe! Ich brauche einen Arzt."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Was ist passiert?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Mein Freund ist gefallen. Er kann nicht aufstehen."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ich rufe sofort den Krankenwagen."
+                }
+            ],
+            "note": "Notruf 112 in Deutschland/EU. 'passieren' = geschehen (ist gefallen = Perfekt). 'der Krankenwagen' = Krankenwagen."
+        },
+        {
+            "id": "health_07",
+            "group": "health_doctor",
+            "title": "Allergie beim Arzt",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Ich bin allergisch gegen Penicillin."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Danke für die Information. Ich notiere das."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Gern."
+                }
+            ],
+            "note": "'allergisch gegen + Akk.' = allergisch gegen. 'notieren' = notieren."
+        },
+        {
+            "id": "health_08",
+            "group": "health_doctor",
+            "title": "Krankenkasse / Versicherung",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Haben Sie Ihre Versichertenkarte?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ja, hier bitte."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Danke. Bitte warten Sie im Wartezimmer."
+                }
+            ],
+            "note": "'die Versichertenkarte' = Versichertenkarte (Krankenkasse). 'das Wartezimmer' = Wartezimmer."
+        },
+        {
+            "id": "health_09",
+            "group": "health_doctor",
+            "title": "Krankschreibung / Arbeitsunfähigkeit",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Kann ich eine Krankschreibung bekommen?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ja, für drei Tage. Sie müssen zu Hause bleiben."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Danke, Doktor."
+                }
+            ],
+            "note": "'die Krankschreibung' = Krankschreibung (AU-Bescheinigung). 'zu Hause bleiben' = zu Hause bleiben."
+        },
+        {
+            "id": "health_10",
+            "group": "health_doctor",
+            "title": "Termin beim Facharzt (formell)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Ich möchte einen Termin beim Augenarzt."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Haben Sie eine Überweisung?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Ja, von meinem Hausarzt."
+                }
+            ],
+            "note": "'der Augenarzt' = Augenarzt. 'die Überweisung' = Überweisung. 'der Hausarzt' = Hausarzt."
+        },
+        {
+            "id": "hous_01",
+            "group": "housing",
+            "title": "Wohnung suchen (Anzeige)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Guten Tag. Ich rufe wegen der Wohnung an."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Die Wohnung hat zwei Zimmer und eine Küche."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Wie hoch ist die Miete?"
+                }
+            ],
+            "note": "'wegen + Genitiv' (wegen der Wohnung). 'die Miete' = Miete. 'Wie hoch ist …?' = Wie hoch ist …?"
+        },
+        {
+            "id": "hous_02",
+            "group": "housing",
+            "title": "Wohnungsbesichtigung",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Wann kann ich die Wohnung besichtigen?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Am Donnerstag um fünfzehn Uhr."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Das passt mir gut. Bis Donnerstag!"
+                }
+            ],
+            "note": "'besichtigen' = besichtigen. 'Das passt mir gut' = Dativ (mir)."
+        },
+        {
+            "id": "hous_03",
+            "group": "housing",
+            "title": "Nach Nebenkosten fragen",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Sind die Nebenkosten in der Miete enthalten?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Nein, die kommen extra."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Und wie viel sind das ungefähr?"
+                }
+            ],
+            "note": "'die Nebenkosten' = Nebenkosten (Plural). 'enthalten sein' = enthalten sein. 'extra' = zusätzlich."
+        },
+        {
+            "id": "hous_04",
+            "group": "housing",
+            "title": "Nachbarn begrüßen",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Guten Tag! Ich bin Ihr neuer Nachbar."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Hallo! Willkommen im Haus. Ich heiße Frau Bauer."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Freut mich. Ich bin Jonas."
+                }
+            ],
+            "note": "'der Nachbar' = Nachbar. 'Willkommen im Haus' = willkommen im Haus. 'Freut mich' = freut mich."
+        },
+        {
+            "id": "hous_05",
+            "group": "housing",
+            "title": "Umzug: Hilfe anbieten",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Brauchst du Hilfe beim Umzug?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ja, gern. Am Samstag ziehe ich um."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Super, ich komme um neun."
+                }
+            ],
+            "note": "'beim Umzug' = bei + dem (Dativ maskulin). 'umziehen' = umziehen (trennbar: ziehe … um)."
+        },
+        {
+            "id": "hous_06",
+            "group": "housing",
+            "title": "Problem in der Wohnung: Heizung",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Die Heizung funktioniert nicht."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Seit wann?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Seit gestern. Es ist sehr kalt."
+                }
+            ],
+            "note": "'die Heizung' = Heizung. 'funktionieren' = funktionieren. 'Seit wann?' + Dativ."
+        },
+        {
+            "id": "hous_07",
+            "group": "housing",
+            "title": "Vermieter anrufen: Reparatur",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Guten Tag, hier ist Frau Klein. Das Fenster im Bad ist kaputt."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Okay, ich schicke einen Handwerker."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Wann kommt er?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Morgen Vormittag."
+                }
+            ],
+            "note": "'der Vermieter' = Vermieter. 'kaputt' = kaputt. 'der Handwerker' = Handwerker."
+        },
+        {
+            "id": "hous_08",
+            "group": "housing",
+            "title": "Hausordnung / Müll",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Wo ist der Müllcontainer?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Im Hof, rechts neben der Garage."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Danke. Und wann wird der Müll abgeholt?"
+                }
+            ],
+            "note": "'der Müllcontainer' = Müllcontainer. 'im Hof' = in + dem (Dativ). 'abholen' = abholen (trennbar: wird … abgeholt)."
+        },
+        {
+            "id": "hous_09",
+            "group": "housing",
+            "title": "Mietvertrag / Kaution",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Wie hoch ist die Kaution?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Drei Monatsmieten."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Und wann unterschreibe ich den Vertrag?"
+                }
+            ],
+            "note": "'die Kaution' = Kaution. 'die Monatsmiete' = Monatsmiete. 'unterschreiben' = unterschreiben."
+        },
+        {
+            "id": "hous_10",
+            "group": "housing",
+            "title": "Formell beim Vermieter (Sie-Form)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Guten Tag, Herr Weber. Ich habe eine Frage zur Wohnung."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ja, bitte? Was kann ich für Sie tun?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Könnten Sie die Heizung reparieren lassen?"
+                }
+            ],
+            "note": "Sie-Form. 'eine Frage zur' = zu + der (Dativ feminin). 'Was kann ich für Sie tun?' = Standard-Serviceformel. 'reparieren lassen' = reparieren lassen (Kausativ)."
+        }
+    ]
+}

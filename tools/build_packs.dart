@@ -1,66 +1,60 @@
 // tools/build_packs.dart
 //
-// Build pipeline for the learn_A_language language packs (Ticket #68).
+// Build pipeline for the learn_A_language course packs (Ticket #108).
 //
-// Creates one ZIP per language (`lal-pack-<lang>-<version>.zip`) inside
-// `build/` and regenerates `manifest/manifest.json` with SHA-256 checksums
-// and immutable download URLs.
+// Creates one ZIP per course (`pack_<lang>_<level>.zip`) inside
+// `build/dist/packs-v<version>/packs_<lang>/` and regenerates
+// `manifest/v2/manifest.json` with SHA-256 checksums and immutable
+// GitHub-Release download URLs.
 //
 // Requirements: Dart SDK plus `zip` and `sha256sum` (Linux/macOS).
 //
 // Usage (from the repository root):
 //   dart run tools/build_packs.dart
 //
-// The script is intentionally dependency-free: it orchestrates the standard
-// `zip` and `sha256sum` command-line tools instead of bundling a Dart
-// compression library.
-//
-// ZIP layout (mirrors the app's asset paths, so extracted packs work without
-// path rewrites):
+// ZIP layout (mirrors the app's paths, so extracted packs work unchanged):
 //   pack.json
-//   language_dict/<lang>/<lang>_verbs/<lang>_verbs_a1/...   (Ticket #87)
-//   audio/<lang>/...
-//   grammar/grammar_<lang>/...   (only if present)
+//   language_dict/<lang>/<lang>_<category>/...   only this course's level
+//   audio/<lang>/...                             audio referenced by the level
+//   grammar/grammar_<lang>/...                   grammar of this level
+//
+// A course is language + CEFR level. A course pack contains every file that
+// belongs to that course: its dictionary files, the audio files referenced by
+// them and its grammar files. Audio files that are NOT referenced by any
+// dictionary file of the language are assigned to the lowest level (A1), so no
+// data is lost. Referenced audio files that are missing on disk are reported
+// (build/missing-audio.txt) but do not block the release - the app treats a
+// missing file as "no audio".
 
 import 'dart:convert';
 import 'dart:io';
 
-/// Pack version. Bump this for every content change. The matching GitHub
-/// Release tag is `packs-v<version>` – all download URLs are derived from it
-/// and are therefore immutable.
-const String packVersion = '1.4.0';
+/// Pack version. Bump for every content change. The matching GitHub Release
+/// tag is `packs-v<version>`; all download URLs derive from it (immutable).
+const String packVersion = '1.5.0';
 
-/// Format version of `pack.json` and `manifest/manifest.json`.
-const int schemaVersion = 1;
+/// Format version of `pack.json` and `manifest/v2/manifest.json`.
+const int schemaVersion = 2;
 
 /// All course languages in stable order.
 const List<String> languageCodes = [
   'de', 'en', 'fr', 'es', 'el', 'ru', 'it', 'pt',
 ];
 
-/// Directories that may be part of a pack, in stable order.
-const List<String> packContents = [
-  'language_dict',
-  'audio',
-  'grammar',
-];
+/// CEFR level tokens (folder/file suffixes), lowest first.
+const List<String> levelTokens = ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'];
 
-/// Minimum app version required to install these packs.
-/// The dictionary layout changed in Ticket #87 (`language_dict/<lang>_verbs/
-/// <lang>_verbs_a1/`), so older app versions cannot read these packs.
-/// App release with the new layout: 1.18.0+41.
-/// Ticket #91: the adjective files now carry stable IDs (`adj_<group>_<nr>`);
-/// the matching app release (translation pairing via IDs) is 1.20.0+43.
-/// Ticket #106: noun/function-word audio (`audio`, `plural_audio`,
-/// `examples_audio`) is played by the app from 1.25.0+54 on.
-const String minAppVersion = '1.25.0';
+/// Minimum app version required to install these course packs.
+const String minAppVersion = '1.26.0';
 
-/// Base URL for immutable download assets: versioned paths under `dist/`
-/// in this repository's `main` branch (served via raw.githubusercontent.com).
+/// Base URL for immutable download assets: versioned GitHub Release.
 const String downloadUrlBase =
-    'https://raw.githubusercontent.com/fl-tech-design/learn_A_language_packs/main/dist';
+    'https://github.com/fl-tech-design/learn_A_language_packs/releases/download';
 
 const String licenseNote = 'See repository / app license';
+
+/// Top-level folder of all audio files inside the app data directory.
+const String audioRoot = 'audio';
 
 Future<void> main() async {
   final root = Directory.current;
@@ -71,133 +65,385 @@ Future<void> main() async {
     return;
   }
 
-  final manifestDir = Directory('${root.path}/manifest');
-  await manifestDir.create(recursive: true);
-
   final buildDir = Directory('${root.path}/build');
   if (await buildDir.exists()) await buildDir.delete(recursive: true);
   await buildDir.create(recursive: true);
+  final outRoot = Directory('${buildDir.path}/dist/packs-v$packVersion');
+  await outRoot.create(recursive: true);
 
-  // Veröffentlichtes, versioniertes Ausgabeverzeichnis (wird committet).
-  final distDir = Directory('${root.path}/dist/packs-v$packVersion');
-  await distDir.create(recursive: true);
+  final manifestDir = Directory('${root.path}/manifest/v2');
+  await manifestDir.create(recursive: true);
 
   final packs = <Map<String, dynamic>>[];
+  final sourceFiles = <String>{};
+
+  /// Referenced audio files that do not exist on disk. These are reported
+  /// (the app treats a missing file as "no audio") but do not block a release.
+  final missingAudio = <String>[];
+
+  // Relative path -> SHA-256. Detects the same path with differing content
+  // across course packs (shared files must be byte-identical).
+  final hashByPath = <String, String>{};
 
   for (final lang in languageCodes) {
-    stdout.writeln('-- Building pack "$lang" ...');
+    stdout.writeln('-- $lang');
 
-    final stage = Directory('${buildDir.path}/stage_$lang');
-    await stage.create(recursive: true);
+    final dictByLevel = await _collectDictUnits(root, lang, sourceFiles);
+    final audioFiles = await _listFiles(root, '$audioRoot/$lang');
+    sourceFiles.addAll(audioFiles);
+    final grammarFiles = await _listFiles(root, 'grammar/grammar_$lang');
+    sourceFiles.addAll(grammarFiles);
 
-    final included = <String>[];
-    for (final content in packContents) {
-      final source = _sourceDir(root, content, lang);
-      if (await _isNonEmptyDir(source)) {
-        included.add(content);
-        // Ziel-Ordner VOR dem cp anlegen: erst dann legt `cp -r` den
-        // Quellordner als Unterordner an (sonst würde der Sprachcode-Level
-        // verloren gehen, z. B. audio/de/verbs -> audio/verbs).
-        final parent = Directory('${stage.path}/$content');
-        await parent.create(recursive: true);
-        await _run(['cp', '-r', source.path, parent.path]);
+    final levels = <String>{
+      ...dictByLevel.keys,
+      ...grammarFiles.map(_grammarLevelOf).whereType<String>(),
+    }.toList()
+      ..sort(_byLevel);
+
+    if (levels.isEmpty) {
+      if (audioFiles.isNotEmpty || grammarFiles.isNotEmpty) {
+        _fail('$lang: audio/grammar content without any dictionary level');
       }
-    }
-
-    if (included.isEmpty) {
-      stdout.writeln('  nothing to pack for "$lang" - skipped');
-      await stage.delete(recursive: true);
+      stdout.writeln('  no content - skipped');
       continue;
     }
+    final lowest = levels.first;
 
-    // pack.json
-    final packJson = <String, dynamic>{
-      'id': lang,
-      'version': packVersion,
-      'schema_version': schemaVersion,
-      'contents': included,
-      'license': licenseNote,
-    };
-    await File('${stage.path}/pack.json')
-        .writeAsString(const JsonEncoder.withIndent('  ').convert(packJson));
-    stdout.writeln('  contents: ${included.join(', ')}');
+    final refsByLevel = <String, Set<String>>{};
+    for (final lvl in levels) {
+      final files = await _expandJsonFiles(root, dictByLevel[lvl] ?? const []);
+      refsByLevel[lvl] = await _audioRefs(root, files);
+    }
 
-    // ZIP
-    final zipName = 'lal-pack-$lang-$packVersion.zip';
-    final zipPath = '${distDir.path}/$zipName';
-    await _run(['zip', '-r', '-q', zipPath, '.'], workingDir: stage.path);
+    final allRefs = refsByLevel.values.expand((s) => s).toSet();
+    final missingRefs = <String>{};
+    for (final ref in allRefs) {
+      if (!ref.startsWith('$audioRoot/$lang/')) {
+        _fail('$lang: audio reference points to another language: $ref');
+      }
+      if (!await File('${root.path}/$ref').exists()) missingRefs.add(ref);
+    }
+    if (missingRefs.isNotEmpty) {
+      // The app plays nothing when a referenced file is missing (silent
+      // fallback). Report it instead of blocking the whole release.
+      missingAudio.addAll(missingRefs);
+      final shown = (missingRefs.toList()..sort()).take(5).join(', ');
+      stdout.writeln('  WARNING: ${missingRefs.length} referenced audio '
+          'file(s) missing: $shown${missingRefs.length > 5 ? ', ...' : ''}');
+    }
+    final orphans = audioFiles.difference(allRefs);
+    if (orphans.isNotEmpty) {
+      stdout.writeln('  ${orphans.length} unreferenced audio file(s) -> $lowest');
+      refsByLevel[lowest]!.addAll(orphans);
+    }
 
-    // SHA-256 + size
-    final sha = (await _run(['sha256sum', zipPath])).trim().split(' ').first;
-    final size = await File(zipPath).length();
+    final grammarByLevel = <String, List<String>>{};
+    for (final f in grammarFiles) {
+      final lvl = _grammarLevelOf(f) ?? lowest;
+      (grammarByLevel[lvl] ??= <String>[]).add(f);
+    }
 
-    packs.add(<String, dynamic>{
-      'id': lang,
-      'version': packVersion,
-      'url': '$downloadUrlBase/packs-v$packVersion/$zipName',
-      'size_bytes': size,
-      'sha256': sha,
-      'min_app_version': minAppVersion,
-      'contents': included,
-    });
+    for (final lvl in levels) {
+      final stage = Directory('${buildDir.path}/stage_${lang}_$lvl');
+      await stage.create(recursive: true);
+      final included = <String>{};
 
-    stdout.writeln('  -> $zipName (${_human(size)}, sha256 $sha)');
-    await stage.delete(recursive: true);
+      for (final unit in dictByLevel[lvl] ?? const <_DictUnit>[]) {
+        included.addAll(await _copyDictUnit(root, stage, unit));
+      }
+      final audio = refsByLevel[lvl]!
+          .where((ref) => !missingRefs.contains(ref))
+          .toList()
+        ..sort();
+      await _copyFiles(root, stage, audio);
+      included.addAll(audio);
+      final grammar = grammarByLevel[lvl] ?? const <String>[];
+      await _copyFiles(root, stage, grammar);
+      included.addAll(grammar);
+
+      final contents = <String>[
+        if (await Directory('${stage.path}/language_dict').exists())
+          'language_dict',
+        if (await Directory('${stage.path}/$audioRoot').exists()) audioRoot,
+        if (await Directory('${stage.path}/grammar').exists()) 'grammar',
+      ];
+
+      final packJson = <String, dynamic>{
+        'id': '${lang}_$lvl',
+        'lang': lang,
+        'level': lvl,
+        'version': packVersion,
+        'schema_version': schemaVersion,
+        'contents': contents,
+        'license': licenseNote,
+      };
+      await File('${stage.path}/pack.json').writeAsString(
+          const JsonEncoder.withIndent('  ').convert(packJson));
+
+      for (final rel in included) {
+        final sha = await _sha256File('${stage.path}/$rel');
+        final previous = hashByPath[rel];
+        if (previous != null && previous != sha) {
+          _fail('path $rel differs between course packs');
+        }
+        hashByPath[rel] = sha;
+      }
+
+      final outDir = Directory('${outRoot.path}/packs_$lang');
+      await outDir.create(recursive: true);
+      final zipName = 'pack_${lang}_$lvl.zip';
+      final zipPath = '${outDir.path}/$zipName';
+      await _run(['zip', '-r', '-q', zipPath, '.'],
+          workingDirectory: stage.path);
+      final sha = (await _run(['sha256sum', zipPath])).trim().split(' ').first;
+      final size = await File(zipPath).length();
+
+      packs.add(<String, dynamic>{
+        'id': '${lang}_$lvl',
+        'lang': lang,
+        'level': lvl,
+        'version': packVersion,
+        'url': '$downloadUrlBase/packs-v$packVersion/$zipName',
+        'size_bytes': size,
+        'sha256': sha,
+        'min_app_version': minAppVersion,
+        'contents': contents,
+      });
+
+      stdout.writeln('  -> packs_$lang/$zipName '
+          '(${_human(size)}, ${included.length} files, sha256 $sha)');
+      await stage.delete(recursive: true);
+    }
   }
 
-  // Manifest
+  final missing = sourceFiles.difference(hashByPath.keys.toSet());
+  if (missing.isNotEmpty) {
+    _fail('${missing.length} source file(s) are in no course pack: '
+        '${missing.take(10).join(', ')}');
+  }
+
+  missingAudio.sort();
+  final reportFile = File('${buildDir.path}/missing-audio.txt');
+  await reportFile.writeAsString(
+      missingAudio.isEmpty ? '' : '${missingAudio.join('\n')}\n');
+  if (missingAudio.isNotEmpty) {
+    stdout.writeln('\nWARNING: ${missingAudio.length} referenced audio file(s) '
+        'missing - see ${reportFile.path}');
+  }
+
   final manifest = <String, dynamic>{
     'schema_version': schemaVersion,
     'version': packVersion,
     'packs': packs,
   };
   final manifestPath = '${manifestDir.path}/manifest.json';
-  await File(manifestPath)
-      .writeAsString(const JsonEncoder.withIndent('  ').convert(manifest));
-  stdout.writeln('\nManifest written: $manifestPath (${packs.length} packs)');
+  await File(manifestPath).writeAsString(
+      const JsonEncoder.withIndent('  ').convert(manifest));
+
+  final totalBytes =
+      packs.fold<int>(0, (sum, p) => sum + (p['size_bytes'] as int));
+  stdout.writeln('\nManifest written: $manifestPath (${packs.length} packs, '
+      '${_human(totalBytes)} total)');
 }
 
-/// Quellordner eines Inhalts für eine Sprache.
-///
-/// `language_dict` liegt seit Ticket #87 in der Sprach-/Kategorie-/Level-
-/// Struktur `language_dict/<lang>/<lang>_verbs/<lang>_verbs_a1/` (ein
-/// Hauptordner pro Sprache, darin die Kategorie-Ordner, darin die Level).
-///
-/// Für `language_dict` wird deshalb der komplette Sprach-Hauptordner kopiert
-/// (nicht nur der Level-Ordner): So landen alle Kategorie-Ordner der Sprache
-/// (z. B. `de_adjectives`) automatisch im Paket, ohne dass dieses Skript die
-/// Kategorien kennen muss. Alle anderen Inhalte bleiben beim bisherigen Schema.
-Directory _sourceDir(Directory root, String content, String lang) {
-  if (content == 'language_dict') {
-    return Directory('${root.path}/language_dict/$lang');
+/// One dictionary unit of a course: a level directory (verbs) or a level file
+/// (adjectives/nouns/functions/dialogues).
+class _DictUnit {
+  final String relPath;
+  final bool isDir;
+
+  const _DictUnit(this.relPath, this.isDir);
+}
+
+int _byLevel(String a, String b) =>
+    levelTokens.indexOf(a).compareTo(levelTokens.indexOf(b));
+
+String _lastSegment(String path) => path.split('/').last;
+
+String _dirname(String relPath) {
+  final i = relPath.lastIndexOf('/');
+  return i < 0 ? '.' : relPath.substring(0, i);
+}
+
+String _rel(Directory root, FileSystemEntity entity) {
+  final prefix = '${root.path}/';
+  final path = entity.path.startsWith(prefix)
+      ? entity.path.substring(prefix.length)
+      : entity.path;
+  return path.replaceAll('\\', '/');
+}
+
+/// All (non-hidden) files below [relDir], as root-relative `/`-paths.
+Future<Set<String>> _listFiles(Directory root, String relDir) async {
+  final dir = Directory('${root.path}/$relDir');
+  if (!await dir.exists()) return <String>{};
+  final result = <String>{};
+  await for (final entity in dir.list(recursive: true, followLinks: false)) {
+    if (entity is! File) continue;
+    if (_lastSegment(entity.path).startsWith('.')) continue;
+    result.add(_rel(root, entity));
   }
-  return Directory(
-      '${root.path}/$content/${content == 'grammar' ? 'grammar_$lang' : lang}');
+  return result;
 }
 
-Future<bool> _isNonEmptyDir(Directory dir) async {
-  if (!await dir.exists()) return false;
-  await for (final _ in dir.list()) {
-    return true;
+/// Collects the dictionary units of [lang] by level and registers every
+/// source file. Aborts on layouts without a valid level suffix.
+Future<Map<String, List<_DictUnit>>> _collectDictUnits(
+    Directory root, String lang, Set<String> sourceFiles) async {
+  final result = <String, List<_DictUnit>>{};
+  final langDir = Directory('${root.path}/language_dict/$lang');
+  if (!await langDir.exists()) return result;
+
+  final categoryPrefix = '${lang}_';
+  await for (final category in langDir.list(followLinks: false)) {
+    final categoryName = _lastSegment(category.path);
+    if (category is! Directory) {
+      _fail('language_dict/$lang: unexpected entry $categoryName');
+    }
+    if (!categoryName.startsWith(categoryPrefix)) {
+      _fail('language_dict/$lang: unexpected folder $categoryName');
+    }
+    final categoryKey = categoryName.substring(categoryPrefix.length);
+    final levelPrefix = '${lang}_${categoryKey}_';
+
+    await for (final entry in category.list(followLinks: false)) {
+      final name = _lastSegment(entry.path);
+      if (name.startsWith('.')) continue;
+
+      if (entry is Directory) {
+        final level = name.startsWith(levelPrefix)
+            ? name.substring(levelPrefix.length)
+            : null;
+        if (level == null || !levelTokens.contains(level)) {
+          _fail('language_dict/$lang/$categoryName: folder without valid '
+              'level: $name');
+        }
+        final relPath = 'language_dict/$lang/$categoryName/$name';
+        (result[level] ??= <_DictUnit>[]).add(_DictUnit(relPath, true));
+        sourceFiles.addAll(await _listFiles(root, relPath));
+        continue;
+      }
+
+      if (entry is! File) {
+        _fail('language_dict/$lang/$categoryName: unexpected entry $name');
+      }
+      if (!name.endsWith('.json')) {
+        _fail('language_dict/$lang/$categoryName: unexpected file $name');
+      }
+      final stem = name.substring(0, name.length - 5);
+      final level = stem.startsWith(levelPrefix)
+          ? stem.substring(levelPrefix.length)
+          : null;
+      if (level == null || !levelTokens.contains(level)) {
+        _fail('language_dict/$lang/$categoryName: file without valid level: '
+            '$name');
+      }
+      final relPath = 'language_dict/$lang/$categoryName/$name';
+      (result[level] ??= <_DictUnit>[]).add(_DictUnit(relPath, false));
+      sourceFiles.add(relPath);
+    }
   }
-  return false;
+  return result;
 }
 
-Future<String> _run(List<String> cmd, {String? workingDir}) async {
+/// JSON files of the given units (recursive for level directories).
+Future<Set<String>> _expandJsonFiles(
+    Directory root, List<_DictUnit> units) async {
+  final result = <String>{};
+  for (final unit in units) {
+    if (!unit.isDir) {
+      result.add(unit.relPath);
+      continue;
+    }
+    final dir = Directory('${root.path}/${unit.relPath}');
+    await for (final entity in dir.list(followLinks: false)) {
+      if (entity is! File) continue;
+      final name = _lastSegment(entity.path);
+      if (name.startsWith('.')) continue;
+      if (!name.endsWith('.json')) {
+        _fail('${unit.relPath}: unexpected file $name');
+      }
+      result.add('${unit.relPath}/$name');
+    }
+  }
+  return result;
+}
+
+/// All `"audio/..."` string values inside the given dictionary JSON files.
+Future<Set<String>> _audioRefs(
+    Directory root, Set<String> jsonFiles) async {
+  final pattern = RegExp(r'"(audio/[^"\\]+)"');
+  final refs = <String>{};
+  for (final rel in jsonFiles) {
+    final content = await File('${root.path}/$rel').readAsString();
+    for (final match in pattern.allMatches(content)) {
+      refs.add(match.group(1)!);
+    }
+  }
+  return refs;
+}
+
+/// CEFR level of a grammar file (`grammar_a2_de_en.json` -> `a2`), else null.
+String? _grammarLevelOf(String relPath) {
+  final name = _lastSegment(relPath);
+  for (final level in levelTokens) {
+    if (name.startsWith('grammar_${level}_')) return level;
+  }
+  return null;
+}
+
+/// Copies a dictionary unit into the stage, preserving the app-relative path.
+/// Returns the app-relative paths of the copied files.
+Future<List<String>> _copyDictUnit(
+    Directory root, Directory stage, _DictUnit unit) async {
+  final parent = Directory('${stage.path}/${_dirname(unit.relPath)}');
+  await parent.create(recursive: true);
+  await _run(['cp', '-r', '${root.path}/${unit.relPath}', parent.path]);
+  if (unit.isDir) {
+    return (await _listFiles(root, unit.relPath)).toList();
+  }
+  return [unit.relPath];
+}
+
+/// Copies files into the stage with `cp --parents` (keeps relative paths).
+Future<void> _copyFiles(
+    Directory root, Directory stage, List<String> relPaths) async {
+  const chunkSize = 200;
+  for (var start = 0; start < relPaths.length; start += chunkSize) {
+    final end = start + chunkSize > relPaths.length
+        ? relPaths.length
+        : start + chunkSize;
+    await _run(
+      ['cp', '--parents', ...relPaths.sublist(start, end), stage.path],
+      workingDirectory: root.path,
+    );
+  }
+}
+
+Future<String> _sha256File(String path) async =>
+    (await _run(['sha256sum', path])).trim().split(' ').first;
+
+Future<String> _run(List<String> cmd, {String? workingDirectory}) async {
   final result = await Process.run(cmd.first, cmd.sublist(1),
-      workingDirectory: workingDir);
+      workingDirectory: workingDirectory);
   if (result.exitCode != 0) {
-    stderr.writeln('ERROR: ${cmd.join(' ')} failed with exit ${result.exitCode}');
+    stderr.writeln('ERROR: ${cmd.join(' ')} failed with exit '
+        '${result.exitCode}');
     stderr.writeln(result.stderr);
-    exitCode = 1;
-    throw ProcessException(
-        cmd.first, cmd.sublist(1), result.stderr, result.exitCode);
+    exit(1);
   }
   return (result.stdout as String).trim();
 }
 
+Never _fail(String message) {
+  stderr.writeln('ERROR: $message');
+  exit(1);
+}
+
 String _human(int bytes) {
-  if (bytes >= 1024 * 1024) return '${(bytes / (1024 * 1024)).toStringAsFixed(1)} MB';
+  if (bytes >= 1024 * 1024) {
+    return '${(bytes / (1024 * 1024)).toStringAsFixed(1)} MB';
+  }
   if (bytes >= 1024) return '${(bytes / 1024).toStringAsFixed(1)} KB';
   return '$bytes B';
 }

@@ -1,0 +1,2059 @@
+{
+    "language": "es",
+    "category": "dialogues",
+    "level": "a1",
+    "entries": [
+        {
+            "id": "greet_01",
+            "group": "greetings",
+            "title": "Saludo informal",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Hola, ¿qué tal?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Bien, gracias. ¿Y tú?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "También bien."
+                }
+            ],
+            "note": "Forma informal (du). 'Wie geht's?' es coloquial."
+        },
+        {
+            "id": "greet_02",
+            "group": "greetings",
+            "title": "Saludo formal",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Buenos días, señora Müller."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Buenos días, señor Schmidt. ¿Cómo está usted?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Bien, gracias."
+                }
+            ],
+            "note": "Forma formal (Sie). Trato formal: 'Frau/Herr + apellido'."
+        },
+        {
+            "id": "greet_03",
+            "group": "greetings",
+            "title": "Saludo por la mañana",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¡Buenos días!"
+                },
+                {
+                    "speaker": "B",
+                    "text": "¡Buenos días! ¿Has dormido bien?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Sí, gracias."
+                }
+            ],
+            "note": "'Guten Morgen' hasta aprox. las 11 h."
+        },
+        {
+            "id": "greet_04",
+            "group": "greetings",
+            "title": "Saludo por la noche",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¡Buenas noches!"
+                },
+                {
+                    "speaker": "B",
+                    "text": "¡Buenas noches! ¿Qué tal su día?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Largo, pero bueno."
+                }
+            ],
+            "note": "'Guten Abend' a partir de aprox. las 18 h. Forma formal ('Ihr Tag')."
+        },
+        {
+            "id": "greet_05",
+            "group": "greetings",
+            "title": "Despedida informal",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Tengo que irme. ¡Adiós!"
+                },
+                {
+                    "speaker": "B",
+                    "text": "¡Adiós! ¡Hasta mañana!"
+                },
+                {
+                    "speaker": "A",
+                    "text": "¡Hasta mañana!"
+                }
+            ],
+            "note": "'Tschüss' es informal. 'Ich muss los' = tengo que irme."
+        },
+        {
+            "id": "greet_06",
+            "group": "greetings",
+            "title": "Despedida formal",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Adiós, señora Weber."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Adiós, señor Klein. ¡Que tenga un buen día!"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Gracias, igualmente."
+                }
+            ],
+            "note": "'Auf Wiedersehen' es formal. 'Ihnen auch' = dativo de 'Sie'."
+        },
+        {
+            "id": "greet_07",
+            "group": "greetings",
+            "title": "Preguntar cómo está alguien (formal)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Buenos días. ¿Cómo está usted?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Gracias, muy bien. ¿Y usted?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Bien también, gracias."
+                }
+            ],
+            "note": "Forma formal (Sie). 'Ihnen' = dativo de 'Sie'."
+        },
+        {
+            "id": "greet_08",
+            "group": "greetings",
+            "title": "Preguntar cómo está alguien (informal, respuesta sincera)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Hola, ¿cómo estás?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "No muy bien. Estoy cansado."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Oh, lo siento."
+                }
+            ],
+            "note": "Una respuesta sincera es aceptable en alemán. 'Das tut mir leid' = expresar compasión."
+        },
+        {
+            "id": "greet_09",
+            "group": "greetings",
+            "title": "Despedida: hasta pronto",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¡Hasta pronto!"
+                },
+                {
+                    "speaker": "B",
+                    "text": "¡Sí, hasta pronto! ¡Cuídate!"
+                },
+                {
+                    "speaker": "A",
+                    "text": "¡Tú también!"
+                }
+            ],
+            "note": "'Mach's gut' = despedida coloquial. 'Du auch' se refiere a 'Mach's gut'."
+        },
+        {
+            "id": "greet_10",
+            "group": "greetings",
+            "title": "Que tengas un buen día",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¡Que tengas un buen día!"
+                },
+                {
+                    "speaker": "B",
+                    "text": "¡Gracias, igualmente!"
+                },
+                {
+                    "speaker": "A",
+                    "text": "¡Adiós!"
+                }
+            ],
+            "note": "Fórmula estándar al despedirse, también en tiendas. 'Gleichfalls' = igualmente / tú también."
+        },
+        {
+            "id": "intro_01",
+            "group": "introductions",
+            "title": "Preguntar el nombre (informal)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¿Cómo te llamas?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Me llamo Anna. ¿Y tú?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Soy Tom."
+                }
+            ],
+            "note": "Forma informal (du). 'Ich heiße …' e 'Ich bin …' son ambas habituales."
+        },
+        {
+            "id": "intro_02",
+            "group": "introductions",
+            "title": "Preguntar el nombre (formal)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¿Cómo se llama usted?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Me llamo Peter Braun."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Encantado, señor Braun."
+                }
+            ],
+            "note": "Forma formal (Sie). 'Freut mich' = encantado de conocerle."
+        },
+        {
+            "id": "intro_03",
+            "group": "introductions",
+            "title": "Origen",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¿De dónde eres?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Soy de España. ¿Y tú?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "De Alemania."
+                }
+            ],
+            "note": "'kommen aus' + país. Nombres de países sin artículo (aus Spanien, aus Deutschland)."
+        },
+        {
+            "id": "intro_04",
+            "group": "introductions",
+            "title": "Lugar de residencia",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¿Dónde vives?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Vivo en Berlín. ¿Y tú?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "¡Yo también vivo en Berlín!"
+                }
+            ],
+            "note": "'wohnen in' + dativo (in Berlin, in München). Nombres de ciudades sin artículo."
+        },
+        {
+            "id": "intro_05",
+            "group": "introductions",
+            "title": "Profesión (informal)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¿A qué te dedicas?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Soy profesora. ¿Y tú?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Trabajo en una oficina."
+                }
+            ],
+            "note": "Profesión sin artículo: 'Ich bin Lehrerin.' (no 'eine Lehrerin'). 'im Büro' = in + dem."
+        },
+        {
+            "id": "intro_06",
+            "group": "introductions",
+            "title": "Edad",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¿Cuántos años tienes?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Tengo 25 años. ¿Y tú?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Tengo 30."
+                }
+            ],
+            "note": "'Ich bin 25 (Jahre alt).' — 'Jahre alt' es opcional. Número + 'Jahre' en plural."
+        },
+        {
+            "id": "intro_07",
+            "group": "introductions",
+            "title": "Idiomas",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¿Qué idiomas hablas?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Hablo alemán e inglés. Un poco de español."
+                },
+                {
+                    "speaker": "A",
+                    "text": "¡Genial!"
+                }
+            ],
+            "note": "Idiomas en mayúscula (Deutsch, Englisch). 'ein bisschen' = un poco."
+        },
+        {
+            "id": "intro_08",
+            "group": "introductions",
+            "title": "Presentación formal (origen, residencia, profesión)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¿De dónde es usted, señor Yilmaz?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Soy de Turquía. Ahora vivo en Múnich."
+                },
+                {
+                    "speaker": "A",
+                    "text": "¿Y a qué se dedica usted?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Soy médico."
+                }
+            ],
+            "note": "Forma formal (Sie). 'aus der Türkei' — pocos países llevan artículo (femenino: die Türkei)."
+        },
+        {
+            "id": "intro_09",
+            "group": "introductions",
+            "title": "Presentarse a uno mismo",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¿Puedo presentarme? Me llamo Lisa."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Encantado. Soy Mark."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Encantada también."
+                }
+            ],
+            "note": "'Darf ich mich vorstellen?' = introducción formularia. Verbo reflexivo 'sich vorstellen'."
+        },
+        {
+            "id": "intro_10",
+            "group": "introductions",
+            "title": "Preguntar el apellido y deletrear",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¿Cuál es tu apellido?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Mi apellido es Meier."
+                },
+                {
+                    "speaker": "A",
+                    "text": "¿Cómo se escribe?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "M-E-I-E-R."
+                }
+            ],
+            "note": "'Wie schreibt man das?' = 'man' impersonal. Deletrear las letras una a una."
+        },
+        {
+            "id": "talk_01",
+            "group": "small_talk",
+            "title": "Hablar del tiempo",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¿Qué tiempo hace hoy?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Hace sol y calor."
+                },
+                {
+                    "speaker": "A",
+                    "text": "¡Qué bien! Me gusta el sol."
+                }
+            ],
+            "note": "Tiempo con 'es ist …'. 'die Sonne' = femenino."
+        },
+        {
+            "id": "talk_02",
+            "group": "small_talk",
+            "title": "Mal tiempo",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Otra vez está lloviendo."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Sí, y hace frío."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Necesito un paraguas."
+                }
+            ],
+            "note": "'es regnet' = verbo meteorológico. 'einen Regenschirm' = acusativo masculino."
+        },
+        {
+            "id": "talk_03",
+            "group": "small_talk",
+            "title": "Aficiones (informal)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¿Qué haces en tu tiempo libre?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Me gusta leer y escuchar música. ¿Y tú?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Juego al fútbol."
+                }
+            ],
+            "note": "'gern' = hacer algo con gusto. 'in meiner Freizeit' = in + dativo femenino."
+        },
+        {
+            "id": "talk_04",
+            "group": "small_talk",
+            "title": "Deporte",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¿Haces deporte?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Sí, salgo a correr tres veces por semana."
+                },
+                {
+                    "speaker": "A",
+                    "text": "¡Eso es mucho!"
+                }
+            ],
+            "note": "'Sport machen' / 'joggen gehen'. 'dreimal pro Woche' = frecuencia."
+        },
+        {
+            "id": "talk_05",
+            "group": "small_talk",
+            "title": "Música",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¿Qué tipo de música te gusta?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Me gusta el pop y el rock."
+                },
+                {
+                    "speaker": "A",
+                    "text": "¡A mí también!"
+                }
+            ],
+            "note": "'Was für …' = qué tipo de. Géneros musicales sin artículo (Pop, Rock)."
+        },
+        {
+            "id": "talk_06",
+            "group": "small_talk",
+            "title": "Fin de semana (informal)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¿Qué haces el fin de semana?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Visito a mi familia."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Qué bien. ¡Que te diviertas!"
+                }
+            ],
+            "note": "'am Wochenende' = an + dem. 'meine Familie' = posesivo femenino acusativo."
+        },
+        {
+            "id": "talk_07",
+            "group": "small_talk",
+            "title": "Familia",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¿Tienes hermanos?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Sí, tengo un hermano y una hermana."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Yo no tengo hermanos."
+                }
+            ],
+            "note": "'einen Bruder' = acusativo masculino, 'eine Schwester' = acusativo femenino. 'keine' = artículo de negación."
+        },
+        {
+            "id": "talk_08",
+            "group": "small_talk",
+            "title": "Hablar del trabajo (informal)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¿Qué tal tu día?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Agotador. Tenía mucho que hacer."
+                },
+                {
+                    "speaker": "A",
+                    "text": "¡Entonces descansa!"
+                }
+            ],
+            "note": "'hatte' = pretérito de 'haben'. 'sich ausruhen' = reflexivo."
+        },
+        {
+            "id": "talk_09",
+            "group": "small_talk",
+            "title": "Viajes",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¿Dónde estuviste de vacaciones?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Estuve en Italia. Fue genial."
+                },
+                {
+                    "speaker": "A",
+                    "text": "¡Qué bien! En verano voy a España."
+                }
+            ],
+            "note": "'war' = pretérito de 'sein'. 'in Italien' vs. 'nach Spanien' — 'nach' para dirección sin artículo."
+        },
+        {
+            "id": "talk_10",
+            "group": "small_talk",
+            "title": "Charla formal (tiempo + fin de semana)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Buenos días, señora Lang. Hace buen tiempo hoy, ¿verdad?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "¡Sí, por fin! ¿Qué tal su fin de semana?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Muy bien, gracias. ¿Y el suyo?"
+                }
+            ],
+            "note": "Forma formal (Sie). 'nicht wahr?' = pregunta de confirmación. 'Ihres' = su (posesivo)."
+        },
+        {
+            "id": "shop_01",
+            "group": "shopping",
+            "title": "En la panadería",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¡Buenos días! ¿Qué desea?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Quisiera tres panecillos."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Claro. ¿Algo más?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "No, gracias. Eso es todo."
+                }
+            ],
+            "note": "'Ich hätte gern …' = pedido cortés (subjuntivo II). 'Noch etwas?' = pregunta habitual en el mostrador."
+        },
+        {
+            "id": "shop_02",
+            "group": "shopping",
+            "title": "Preguntar el precio",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¿Cuánto cuesta el pan?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "El pan cuesta dos euros cincuenta."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Gracias, me lo llevo."
+                }
+            ],
+            "note": "'Was kostet …?' = preguntar el precio. Precios: 'zwei Euro fünfzig' (2,50 €)."
+        },
+        {
+            "id": "shop_03",
+            "group": "shopping",
+            "title": "En el supermercado: ¿dónde puedo encontrar …?",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Perdone, ¿dónde puedo encontrar la leche?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "La leche está allí al fondo, a la izquierda."
+                },
+                {
+                    "speaker": "A",
+                    "text": "¡Muchas gracias!"
+                }
+            ],
+            "note": "'wo finde ich …?' = pregunta de orientación. 'dort hinten, links' = indicación de dirección."
+        },
+        {
+            "id": "shop_04",
+            "group": "shopping",
+            "title": "Expresar cantidad",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Necesito un kilo de tomates."
+                },
+                {
+                    "speaker": "B",
+                    "text": "¿Algo más?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Sí, medio kilo de patatas, por favor."
+                }
+            ],
+            "note": "Cantidades: 'ein Kilo', 'ein halbes Kilo', 'ein Liter'. 'noch' = además."
+        },
+        {
+            "id": "shop_05",
+            "group": "shopping",
+            "title": "Talla en la tienda",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¿Tiene esta camiseta en talla M?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Sí, aquí. El probador está allí a la derecha."
+                },
+                {
+                    "speaker": "A",
+                    "text": "¡Gracias!"
+                }
+            ],
+            "note": "'in Größe M' = talla de ropa. 'die Umkleidekabine' = probador."
+        },
+        {
+            "id": "shop_06",
+            "group": "shopping",
+            "title": "Pagar: en efectivo o con tarjeta",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¿Juntos o por separado?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Juntos, por favor. ¿Puedo pagar con tarjeta?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Sí, por supuesto."
+                }
+            ],
+            "note": "Pregunta habitual en caja. 'mit Karte zahlen' vs. 'bar zahlen' (pago en efectivo)."
+        },
+        {
+            "id": "shop_07",
+            "group": "shopping",
+            "title": "No tener algo / alternativa",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¿Tienen cola?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "No, lo siento. Solo tenemos agua y zumo."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Entonces tomaré un agua."
+                }
+            ],
+            "note": "'leider nicht' = negación cortés. 'Dann nehme ich …' = elegir una alternativa."
+        },
+        {
+            "id": "shop_08",
+            "group": "shopping",
+            "title": "Cambio de producto",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¿Puedo cambiarlo?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Sí, ¿tiene el ticket de compra?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Sí, aquí está."
+                }
+            ],
+            "note": "'umtauschen' = devolver/cambiar mercancía. 'der Kassenbon' = ticket de compra."
+        },
+        {
+            "id": "shop_09",
+            "group": "shopping",
+            "title": "Descuento / oferta",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¿Está en oferta?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Sí, hoy hay un diez por ciento de descuento."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Genial, entonces tomo dos."
+                }
+            ],
+            "note": "'im Angebot' = precio especial. 'Rabatt' = descuento."
+        },
+        {
+            "id": "shop_10",
+            "group": "shopping",
+            "title": "Cambio (vuelta)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Son doce euros con ochenta."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Aquí tiene quince euros."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Gracias, dos euros con veinte de cambio."
+                }
+            ],
+            "note": "'Das macht …' = precio total. 'zurück' = cambio (vuelta)."
+        },
+        {
+            "id": "rest_01",
+            "group": "restaurant_cafe",
+            "title": "Reservar una mesa",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Buenas noches. Quisiera reservar una mesa."
+                },
+                {
+                    "speaker": "B",
+                    "text": "¿Para cuántas personas?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Para dos personas, a las siete."
+                }
+            ],
+            "note": "'möchte' = deseo cortés (subjuntivo II de 'mögen'). 'um sieben Uhr' = hora."
+        },
+        {
+            "id": "rest_02",
+            "group": "restaurant_cafe",
+            "title": "Conseguir una mesa",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¿Tienen todavía una mesa para dos?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Sí, allí junto a la ventana."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Perfecto, gracias."
+                }
+            ],
+            "note": "'für zwei' = para dos personas (personas omitido). 'am Fenster' = an + dem."
+        },
+        {
+            "id": "rest_03",
+            "group": "restaurant_cafe",
+            "title": "Pedir una bebida",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¿Qué desea beber?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Tomaré un agua, por favor."
+                },
+                {
+                    "speaker": "A",
+                    "text": "¿Con o sin gas?"
+                }
+            ],
+            "note": "'Ich nehme …' = voy a pedir. En alemán: 'mit/ohne Kohlensäure' (agua con/sin gas)."
+        },
+        {
+            "id": "rest_04",
+            "group": "restaurant_cafe",
+            "title": "Pedir comida",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Quisiera la sopa y una ensalada."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Muy bien. ¿Desea algo más?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "No, gracias. Eso es todo."
+                }
+            ],
+            "note": "'Ich hätte gern …' = pedido cortés. 'die Suppe' (fem.), 'einen Salat' (masc. acus.)."
+        },
+        {
+            "id": "rest_05",
+            "group": "restaurant_cafe",
+            "title": "Pedir una recomendación",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¿Qué me recomienda?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "El pescado está muy bueno."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Entonces tomaré el pescado."
+                }
+            ],
+            "note": "'empfehlen' = recomendar. 'den Fisch' = acusativo masculino (der → den)."
+        },
+        {
+            "id": "rest_06",
+            "group": "restaurant_cafe",
+            "title": "En el café: café y tarta",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¿Qué desea?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Un café y un trozo de tarta, por favor."
+                },
+                {
+                    "speaker": "A",
+                    "text": "¿Qué tarta desea?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "La de chocolate."
+                }
+            ],
+            "note": "'ein Stück Kuchen' = un trozo. 'Welchen Kuchen …?' = pregunta en acusativo (welcher → welchen)."
+        },
+        {
+            "id": "rest_07",
+            "group": "restaurant_cafe",
+            "title": "Alergia / intolerancia",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Soy alérgico a los frutos secos."
+                },
+                {
+                    "speaker": "B",
+                    "text": "No hay problema. Esta tarta no lleva frutos secos."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Genial, gracias."
+                }
+            ],
+            "note": "'allergisch gegen + acusativo'. 'ohne + acusativo' (ohne Nüsse)."
+        },
+        {
+            "id": "rest_08",
+            "group": "restaurant_cafe",
+            "title": "Pedir la cuenta",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Perdone, la cuenta, por favor."
+                },
+                {
+                    "speaker": "B",
+                    "text": "¿Juntos o por separado?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Por separado, por favor."
+                }
+            ],
+            "note": "'die Rechnung' = cuenta. 'Zusammen oder getrennt?' = pagar juntos o por separado."
+        },
+        {
+            "id": "rest_09",
+            "group": "restaurant_cafe",
+            "title": "Dar propina",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Son dieciocho euros."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Quede con el cambio, gracias."
+                },
+                {
+                    "speaker": "A",
+                    "text": "¡Muchas gracias!"
+                }
+            ],
+            "note": "'Stimmt so' = el resto es propina. Frase habitual al pagar."
+        },
+        {
+            "id": "rest_10",
+            "group": "restaurant_cafe",
+            "title": "Queja / falta algo",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Perdone, no tengo cuchara."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Oh, perdón. Le traigo una enseguida."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Gracias."
+                }
+            ],
+            "note": "'ich habe keinen …' = negación acusativo masculino. 'Ich bringe sofort einen' = einer (Löffel omitido)."
+        },
+        {
+            "id": "dir_01",
+            "group": "directions_transport",
+            "title": "Preguntar el camino",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Perdone, ¿dónde está la estación?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Siga todo recto, luego a la izquierda."
+                },
+                {
+                    "speaker": "A",
+                    "text": "¡Muchas gracias!"
+                }
+            ],
+            "note": "'geradeaus', 'links', 'rechts' = indicaciones. Imperativo con 'Sie': 'Gehen Sie …'."
+        },
+        {
+            "id": "dir_02",
+            "group": "directions_transport",
+            "title": "Camino hasta la parada",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¿Cómo llego a la parada más cercana?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Baje por la calle, luego a la derecha."
+                },
+                {
+                    "speaker": "A",
+                    "text": "¿Está lejos?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "No, solo cinco minutos."
+                }
+            ],
+            "note": "'zur' = zu + der (dativo femenino). 'hinunter' = hacia abajo. 'weit' = distancia."
+        },
+        {
+            "id": "dir_03",
+            "group": "directions_transport",
+            "title": "Preguntar la distancia",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¿Qué distancia hay hasta el centro?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Unos diez minutos a pie."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Vale, gracias."
+                }
+            ],
+            "note": "'bis zum' = bis + zu + dem (dativo masc./neut.). 'zu Fuß' = a pie."
+        },
+        {
+            "id": "dir_04",
+            "group": "directions_transport",
+            "title": "Comprar un billete (en la máquina)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Quisiera un billete a Múnich."
+                },
+                {
+                    "speaker": "B",
+                    "text": "¿Solo ida o ida y vuelta?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Ida y vuelta, por favor."
+                }
+            ],
+            "note": "'die Fahrkarte' = billete. 'einfach' = solo ida, 'hin und zurück' = billete de ida y vuelta."
+        },
+        {
+            "id": "dir_05",
+            "group": "directions_transport",
+            "title": "Preguntar el andén",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¿De qué andén sale el tren?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Del andén tres."
+                },
+                {
+                    "speaker": "A",
+                    "text": "¿Y cuándo sale?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "En diez minutos."
+                }
+            ],
+            "note": "'von welchem Gleis' = dativo masculino (welcher → welchem). 'fährt' = 3.ª persona de 'fahren'."
+        },
+        {
+            "id": "dir_06",
+            "group": "directions_transport",
+            "title": "Preguntar por el transbordo",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¿Tengo que hacer transbordo?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Sí, en la estación central a la línea 5."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Gracias por la información."
+                }
+            ],
+            "note": "'umsteigen' = verbo separable (um + steigen). 'in die Linie 5' = acusativo femenino."
+        },
+        {
+            "id": "dir_07",
+            "group": "directions_transport",
+            "title": "En el taxi",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Al aeropuerto, por favor."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Claro. ¿Cuánto tiempo tiene?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Media hora, mi vuelo sale a las tres."
+                }
+            ],
+            "note": "'zum' = zu + dem (dativo). 'eine halbe Stunde' = 30 minutos."
+        },
+        {
+            "id": "dir_08",
+            "group": "directions_transport",
+            "title": "Preguntar por el autobús",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¿Pasa por aquí un autobús al centro?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Sí, el autobús número 12."
+                },
+                {
+                    "speaker": "A",
+                    "text": "¿Dónde está la parada?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Justo ahí delante."
+                }
+            ],
+            "note": "'Fährt hier …?' = ¿pasa un autobús aquí? 'gleich dort vorne' = justo ahí delante."
+        },
+        {
+            "id": "dir_09",
+            "group": "directions_transport",
+            "title": "Retraso",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "El tren lleva veinte minutos de retraso."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Oh no, entonces perderé mi enlace."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Quizá haya otro tren."
+                }
+            ],
+            "note": "'Verspätung haben' = llevar retraso. 'der Anschluss' = enlace. 'vielleicht' = quizá."
+        },
+        {
+            "id": "dir_10",
+            "group": "directions_transport",
+            "title": "Preguntar el camino (cortés, formal)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Disculpe, ¿podría ayudarme?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Por supuesto, ¿qué busca?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Busco la biblioteca municipal."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Está justo a la vuelta de la esquina."
+                }
+            ],
+            "note": "'könnten Sie …?' = petición cortés (subjuntivo II). 'um die Ecke' = a la vuelta de la esquina."
+        },
+        {
+            "id": "appt_01",
+            "group": "appointments_time",
+            "title": "Pedir cita con el médico",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Buenos días. Quisiera pedir una cita."
+                },
+                {
+                    "speaker": "B",
+                    "text": "¿Cuándo le viene bien?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "El lunes a las diez, por favor."
+                }
+            ],
+            "note": "'einen Termin machen' = pedir cita. 'Wann passt es Ihnen?' = dativo (Ihnen)."
+        },
+        {
+            "id": "appt_02",
+            "group": "appointments_time",
+            "title": "Cita con el médico (ayudar)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Necesito una cita con el médico."
+                },
+                {
+                    "speaker": "B",
+                    "text": "¿Tiene tiempo el miércoles?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Sí, por la tarde."
+                }
+            ],
+            "note": "'beim Arzt' = bei + dem (dativo masculino). 'Zeit haben' = estar disponible."
+        },
+        {
+            "id": "appt_03",
+            "group": "appointments_time",
+            "title": "Cambiar una cita",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Lamentablemente no puedo acudir a mi cita."
+                },
+                {
+                    "speaker": "B",
+                    "text": "No hay problema. ¿Cuándo quiere venir?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "¿Podríamos cambiar la cita al viernes?"
+                }
+            ],
+            "note": "'wahrnehmen' = acudir. 'verschieben auf + acus.' = trasladar a otro momento."
+        },
+        {
+            "id": "appt_04",
+            "group": "appointments_time",
+            "title": "Cancelar una cita",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Buenos días. Lamentablemente tengo que cancelar mi cita."
+                },
+                {
+                    "speaker": "B",
+                    "text": "¿Desea una cita nueva?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Sí, la próxima semana, si es posible."
+                }
+            ],
+            "note": "'absagen' = cancelar. 'nächste Woche' = la próxima semana. 'wenn möglich' = si es posible."
+        },
+        {
+            "id": "appt_05",
+            "group": "appointments_time",
+            "title": "Preguntar la hora",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¿Cuándo empieza el curso?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "A las nueve de la mañana."
+                },
+                {
+                    "speaker": "A",
+                    "text": "¿Y cuánto dura?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Dos horas."
+                }
+            ],
+            "note": "'Um wie viel Uhr?' = a qué hora. 'dauern' = durar. 'zwei Stunden' = dos horas."
+        },
+        {
+            "id": "appt_06",
+            "group": "appointments_time",
+            "title": "Preguntar la fecha",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¿A qué día estamos hoy?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Hoy es quince de mayo."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Gracias. ¿Y qué día es mañana?"
+                }
+            ],
+            "note": "Fecha: 'der fünfzehnte Mai' (ordinal con -te). 'Der wievielte?' = pregunta por la fecha."
+        },
+        {
+            "id": "appt_07",
+            "group": "appointments_time",
+            "title": "Día de la semana / rutina diaria",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¿Tienes tiempo el sábado?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "El sábado trabajo. Pero el domingo estoy libre."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Entonces nos vemos el domingo."
+                }
+            ],
+            "note": "'am Samstag' = an + dem (dativo masculino). 'frei sein' = no tener trabajo. 'sich treffen' = reflexivo."
+        },
+        {
+            "id": "appt_08",
+            "group": "appointments_time",
+            "title": "Fijar una cita en la oficina",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¿Podemos fijar una cita para la próxima semana?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Claro. ¿El martes a las catorce?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Me viene muy bien."
+                }
+            ],
+            "note": "'einen Termin für + acus.' = cita para un momento. 'Das passt mir gut' = dativo (mir)."
+        },
+        {
+            "id": "appt_09",
+            "group": "appointments_time",
+            "title": "Llegar tarde",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Perdón, llego tarde."
+                },
+                {
+                    "speaker": "B",
+                    "text": "No hay problema. Ya estamos esperando."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Estaré allí en diez minutos."
+                }
+            ],
+            "note": "'zu spät kommen' = llegar tarde. 'in zehn Minuten' = en diez minutos (futuro)."
+        },
+        {
+            "id": "appt_10",
+            "group": "appointments_time",
+            "title": "Cita formal (forma Sie)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¿Tendría tiempo la próxima semana para una conversación?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Sí, el jueves por la mañana estaría bien."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Perfecto. Le envío un correo electrónico."
+                }
+            ],
+            "note": "'Hätten Sie …?' = pregunta cortés (subjuntivo II). 'Donnerstagvormittag' = palabra compuesta de tiempo. 'Ihnen' = dativo."
+        },
+        {
+            "id": "inv_01",
+            "group": "invitations_plans",
+            "title": "Invitar a alguien (informal)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¿Tienes tiempo el viernes?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Sí, ¿por qué?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Quisiera invitarte a comer."
+                }
+            ],
+            "note": "'jemanden einladen' = invitar a alguien. 'zum Essen' = zu + dem (dativo neutro). 'dich' = acusativo de 'du'."
+        },
+        {
+            "id": "inv_02",
+            "group": "invitations_plans",
+            "title": "Aceptar una invitación",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¿Vienes mañana a la fiesta?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "¡Sí, con gusto! ¿Cuándo empieza?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "A las ocho en mi casa."
+                }
+            ],
+            "note": "'zur Party' = zu + der (dativo femenino). 'anfangen' = empezar (separable: fängt … an). 'bei mir zu Hause' = en mi casa."
+        },
+        {
+            "id": "inv_03",
+            "group": "invitations_plans",
+            "title": "Rechazar una invitación cortésmente",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¿Quieres venir?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Es muy amable, pero lamentablemente no tengo tiempo."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Qué lástima. Quizá en otra ocasión."
+                }
+            ],
+            "note": "'mitkommen' = venir con alguien (separable). Negativa cortés: 'Das ist nett, aber …'. 'Schade' = expresión de lástima."
+        },
+        {
+            "id": "inv_04",
+            "group": "invitations_plans",
+            "title": "Hacer una propuesta",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¿Qué hacemos el fin de semana?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "¿Qué tal una excursión?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "¡Buena idea! ¿Adónde vamos?"
+                }
+            ],
+            "note": "'Wie wäre es mit + dativo?' = hacer una propuesta (subjuntivo II). 'der Ausflug' = excursión. 'Wohin?' = ¿adónde?"
+        },
+        {
+            "id": "inv_05",
+            "group": "invitations_plans",
+            "title": "Acordar un punto de encuentro",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¿Cuándo nos vemos?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "¿A las siete delante del cine?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Vale, ¡hasta entonces!"
+                }
+            ],
+            "note": "'sich treffen' = quedar (reflexivo). 'vor dem Kino' = vor + dem (dativo neutro). 'bis dann' = hasta entonces."
+        },
+        {
+            "id": "inv_06",
+            "group": "invitations_plans",
+            "title": "Proponer una alternativa",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¿Vamos al cine?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Hoy no. ¿Mejor al restaurante?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "¡De acuerdo!"
+                }
+            ],
+            "note": "'ins Kino' = in + das (acus. dirección). 'Lieber …?' = preferir (comparativo de 'gern'). 'Einverstanden' = de acuerdo."
+        },
+        {
+            "id": "inv_07",
+            "group": "invitations_plans",
+            "title": "Invitación de cumpleaños",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "El sábado es mi cumpleaños. ¿Vienes?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "¡Sí, con mucho gusto! ¿Traigo algo?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "No, gracias. Ven sin más."
+                }
+            ],
+            "note": "'Geburtstag haben' = cumplir años. 'Soll ich …?' = propuesta con verbo modal. 'vorbeikommen' = pasarse (separable)."
+        },
+        {
+            "id": "inv_08",
+            "group": "invitations_plans",
+            "title": "Confirmar una cita",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Entonces, ¿mañana a las seis?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Sí, me viene muy bien."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Genial, hasta mañana."
+                }
+            ],
+            "note": "'Also, …?' = confirmación. 'Das passt mir gut' = dativo (mir)."
+        },
+        {
+            "id": "inv_09",
+            "group": "invitations_plans",
+            "title": "Cancelar una cita (a última hora)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Lo siento, tengo que cancelar nuestro encuentro."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Oh, ¿ha pasado algo?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Estoy enfermo. ¿Podemos posponerlo?"
+                }
+            ],
+            "note": "'Es tut mir leid' = disculpa. 'absagen' = cancelar. 'verschieben' = posponer. 'es' = el encuentro (pronombre)."
+        },
+        {
+            "id": "inv_10",
+            "group": "invitations_plans",
+            "title": "Invitación formal (forma Sie)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Quisiéramos invitarle a nuestra fiesta."
+                },
+                {
+                    "speaker": "B",
+                    "text": "¡Muchas gracias! Iré con mucho gusto."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Nos alegramos. La fiesta empieza a las siete."
+                }
+            ],
+            "note": "Forma formal (Sie). 'Sie einladen' = acusativo 'Sie'. 'Das freut uns' = acusativo 'uns'. 'beginnen' = empezar."
+        },
+        {
+            "id": "health_01",
+            "group": "health_doctor",
+            "title": "En el médico: describir síntomas",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¿Qué le pasa?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Tengo dolor de cabeza y fiebre."
+                },
+                {
+                    "speaker": "A",
+                    "text": "¿Desde cuándo tiene eso?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Desde hace dos días."
+                }
+            ],
+            "note": "'Was fehlt Ihnen?' = pregunta estándar del médico (dativo). 'Seit wann?' = ¿desde cuándo? + dativo."
+        },
+        {
+            "id": "health_02",
+            "group": "health_doctor",
+            "title": "Sentirse enfermo",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "No me siento bien."
+                },
+                {
+                    "speaker": "B",
+                    "text": "¿Qué tiene?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Tengo náuseas y estoy cansado."
+                }
+            ],
+            "note": "'sich fühlen' = sentirse (reflexivo). 'Mir ist schlecht' = dativo (mir) + 'ist schlecht' = tengo náuseas."
+        },
+        {
+            "id": "health_03",
+            "group": "health_doctor",
+            "title": "Dolor de garganta / resfriado",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Tengo dolor de garganta."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Abra la boca, por favor."
+                },
+                {
+                    "speaker": "A",
+                    "text": "¿Es grave?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "No, solo un resfriado."
+                }
+            ],
+            "note": "Partes del cuerpo: 'der Hals', 'der Mund'. 'Öffnen Sie den Mund' = acusativo masculino. 'die Erkältung' = resfriado."
+        },
+        {
+            "id": "health_04",
+            "group": "health_doctor",
+            "title": "En el médico: diagnóstico y receta",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Tiene usted gripe."
+                },
+                {
+                    "speaker": "B",
+                    "text": "¿Qué debo hacer?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Necesita un medicamento. Aquí está la receta."
+                }
+            ],
+            "note": "'die Grippe' = gripe. 'Was soll ich machen?' = ¿qué debo hacer? 'das Rezept' = receta."
+        },
+        {
+            "id": "health_05",
+            "group": "health_doctor",
+            "title": "En la farmacia",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Buenos días. Tengo una receta."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Un momento, por favor. ¿Desea algo contra el dolor?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Sí, por favor."
+                }
+            ],
+            "note": "'etwas gegen + acus.' = algo contra (el dolor). 'die Schmerzen' = dolores (plural). 'einen Moment' = un momento (acus.)."
+        },
+        {
+            "id": "health_06",
+            "group": "health_doctor",
+            "title": "Emergencia: llamar al 112",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¡Ayuda! Necesito un médico."
+                },
+                {
+                    "speaker": "B",
+                    "text": "¿Qué ha pasado?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Mi amigo se ha caído. No puede levantarse."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Llamo a una ambulancia enseguida."
+                }
+            ],
+            "note": "Número de emergencia 112 en Alemania/UE. 'passieren' = ocurrir ('ist gefallen' = perfecto). 'der Krankenwagen' = ambulancia."
+        },
+        {
+            "id": "health_07",
+            "group": "health_doctor",
+            "title": "Alergia en el médico",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Soy alérgico a la penicilina."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Gracias por la información. Lo anoto."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Con gusto."
+                }
+            ],
+            "note": "'allergisch gegen + acus.' = alérgico a. 'notieren' = anotar."
+        },
+        {
+            "id": "health_08",
+            "group": "health_doctor",
+            "title": "Seguro médico",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¿Tiene su tarjeta del seguro?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Sí, aquí está."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Gracias. Espere en la sala de espera, por favor."
+                }
+            ],
+            "note": "'die Versichertenkarte' = tarjeta del seguro (seguro médico). 'das Wartezimmer' = sala de espera."
+        },
+        {
+            "id": "health_09",
+            "group": "health_doctor",
+            "title": "Baja médica / incapacidad laboral",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¿Puedo obtener una baja médica?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Sí, por tres días. Tiene que quedarse en casa."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Gracias, doctor."
+                }
+            ],
+            "note": "'die Krankschreibung' = baja médica (certificado de incapacidad). 'zu Hause bleiben' = quedarse en casa."
+        },
+        {
+            "id": "health_10",
+            "group": "health_doctor",
+            "title": "Cita con el especialista (formal)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Quisiera una cita con el oftalmólogo."
+                },
+                {
+                    "speaker": "B",
+                    "text": "¿Tiene un volante de derivación?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Sí, de mi médico de cabecera."
+                }
+            ],
+            "note": "'der Augenarzt' = oftalmólogo. 'die Überweisung' = volante de derivación. 'der Hausarzt' = médico de cabecera."
+        },
+        {
+            "id": "hous_01",
+            "group": "housing",
+            "title": "Buscar piso (anuncio)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Buenos días. Llamo por el piso."
+                },
+                {
+                    "speaker": "B",
+                    "text": "El piso tiene dos habitaciones y una cocina."
+                },
+                {
+                    "speaker": "A",
+                    "text": "¿A cuánto asciende el alquiler?"
+                }
+            ],
+            "note": "'wegen + genitivo' (wegen der Wohnung). 'die Miete' = alquiler. 'Wie hoch ist …?' = ¿a cuánto asciende …?"
+        },
+        {
+            "id": "hous_02",
+            "group": "housing",
+            "title": "Visita del piso",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¿Cuándo puedo visitar el piso?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "El jueves a las quince."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Me viene muy bien. ¡Hasta el jueves!"
+                }
+            ],
+            "note": "'besichtigen' = visitar (un inmueble). 'Das passt mir gut' = dativo (mir)."
+        },
+        {
+            "id": "hous_03",
+            "group": "housing",
+            "title": "Preguntar por los gastos adicionales",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¿Están incluidos los gastos adicionales en el alquiler?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "No, van aparte."
+                },
+                {
+                    "speaker": "A",
+                    "text": "¿Y cuánto son aproximadamente?"
+                }
+            ],
+            "note": "'die Nebenkosten' = gastos adicionales (plural). 'enthalten sein' = estar incluido. 'extra' = aparte."
+        },
+        {
+            "id": "hous_04",
+            "group": "housing",
+            "title": "Saludar a los vecinos",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¡Buenos días! Soy su nuevo vecino."
+                },
+                {
+                    "speaker": "B",
+                    "text": "¡Hola! Bienvenido al edificio. Me llamo señora Bauer."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Encantado. Soy Jonas."
+                }
+            ],
+            "note": "'der Nachbar' = vecino. 'Willkommen im Haus' = bienvenido al edificio. 'Freut mich' = encantado."
+        },
+        {
+            "id": "hous_05",
+            "group": "housing",
+            "title": "Mudanza: ofrecer ayuda",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¿Necesitas ayuda con la mudanza?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Sí, con gusto. El sábado me mudo."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Genial, vengo a las nueve."
+                }
+            ],
+            "note": "'beim Umzug' = bei + dem (dativo masculino). 'umziehen' = mudarse (separable: ziehe … um)."
+        },
+        {
+            "id": "hous_06",
+            "group": "housing",
+            "title": "Problema en el piso: calefacción",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "La calefacción no funciona."
+                },
+                {
+                    "speaker": "B",
+                    "text": "¿Desde cuándo?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Desde ayer. Hace mucho frío."
+                }
+            ],
+            "note": "'die Heizung' = calefacción. 'funktionieren' = funcionar. 'Seit wann?' + dativo."
+        },
+        {
+            "id": "hous_07",
+            "group": "housing",
+            "title": "Llamar al casero: reparación",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Buenos días, soy la señora Klein. La ventana del baño está rota."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Vale, envío a un técnico."
+                },
+                {
+                    "speaker": "A",
+                    "text": "¿Cuándo viene?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Mañana por la mañana."
+                }
+            ],
+            "note": "'der Vermieter' = casero. 'kaputt' = roto. 'der Handwerker' = técnico/operario."
+        },
+        {
+            "id": "hous_08",
+            "group": "housing",
+            "title": "Normas de la casa / basura",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¿Dónde está el contenedor de basura?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "En el patio, a la derecha junto al garaje."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Gracias. ¿Y cuándo se recoge la basura?"
+                }
+            ],
+            "note": "'der Müllcontainer' = contenedor de basura. 'im Hof' = in + dem (dativo). 'abholen' = recoger (separable: wird … abgeholt)."
+        },
+        {
+            "id": "hous_09",
+            "group": "housing",
+            "title": "Contrato de alquiler / fianza",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "¿A cuánto asciende la fianza?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Tres mensualidades."
+                },
+                {
+                    "speaker": "A",
+                    "text": "¿Y cuándo firmo el contrato?"
+                }
+            ],
+            "note": "'die Kaution' = fianza. 'die Monatsmiete' = mensualidad. 'unterschreiben' = firmar."
+        },
+        {
+            "id": "hous_10",
+            "group": "housing",
+            "title": "Formal con el casero (forma Sie)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Buenos días, señor Weber. Tengo una pregunta sobre el piso."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Sí, dígame. ¿Qué puedo hacer por usted?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "¿Podría hacer que arreglen la calefacción?"
+                }
+            ],
+            "note": "Forma formal (Sie). 'eine Frage zur' = zu + der (dativo femenino). 'Was kann ich für Sie tun?' = fórmula estándar de servicio. 'reparieren lassen' = hacer reparar (causativo)."
+        }
+    ]
+}
