@@ -1,827 +1,2245 @@
 {
-    "language": "el",
-    "category": "nouns",
-    "level": "a1",
-    "entries": [
-        {
-            "id": "people_01",
-            "group": "people",
-            "word": "ο άντρας",
-            "plural": "οι άντρες",
-            "examples": [
-                "Ο άντρας είναι ψηλός.",
-                "Ξέρω τον άντρα."
-            ]
-        },
-        {
-            "id": "people_02",
-            "group": "people",
-            "word": "η γυναίκα",
-            "plural": "οι γυναίκες",
-            "examples": [
-                "Η γυναίκα είναι δασκάλα.",
-                "Η γυναίκα μένει εδώ."
-            ]
-        },
-        {
-            "id": "people_03",
-            "group": "people",
-            "word": "το παιδί",
-            "plural": "τα παιδιά",
-            "examples": [
-                "Το παιδί παίζει στον κήπο.",
-                "Βλέπω ένα παιδί."
-            ]
-        },
-        {
-            "id": "people_04",
-            "group": "people",
-            "word": "η οικογένεια",
-            "plural": "οι οικογένειες",
-            "examples": [
-                "Η οικογένειά μου είναι μεγάλη.",
-                "Η οικογένεια μένει στο Βερολίνο."
-            ]
-        },
-        {
-            "id": "people_05",
-            "group": "people",
-            "word": "ο φίλος",
-            "plural": "οι φίλοι",
-            "examples": [
-                "Αυτός είναι ο φίλος μου.",
-                "Ο φίλος μου κατάγεται από την Ισπανία."
-            ]
-        },
-        {
-            "id": "people_06",
-            "group": "people",
-            "word": "η φίλη",
-            "plural": "οι φίλες",
-            "examples": [
-                "Η φίλη μου λέγεται Άννα.",
-                "Συναντώ τη φίλη μου."
-            ]
-        },
-        {
-            "id": "people_07",
-            "group": "people",
-            "word": "ο πατέρας",
-            "plural": "οι πατέρες",
-            "examples": [
-                "Ο πατέρας μου δουλεύει πολύ.",
-                "Ο πατέρας μαγειρεύει σήμερα."
-            ]
-        },
-        {
-            "id": "people_08",
-            "group": "people",
-            "word": "η μητέρα",
-            "plural": "οι μητέρες",
-            "examples": [
-                "Η μητέρα μου είναι γιατρός.",
-                "Η μητέρα διαβάζει ένα βιβλίο."
-            ]
-        },
-        {
-            "id": "people_09",
-            "group": "people",
-            "word": "ο αδελφός",
-            "plural": "οι αδελφοί",
-            "examples": [
-                "Ο αδελφός μου είναι δέκα χρονών.",
-                "Έχω έναν αδελφό."
-            ]
-        },
-        {
-            "id": "people_10",
-            "group": "people",
-            "word": "η αδελφή",
-            "plural": "οι αδελφές",
-            "examples": [
-                "Η αδελφή μου μένει στο Αμβούργο.",
-                "Αγαπώ την αδελφή μου."
-            ]
-        },
-        {
-            "id": "people_11",
-            "group": "people",
-            "word": "ο γιος",
-            "plural": "οι γιοι",
-            "examples": [
-                "Ο γιος παίζει ποδόσφαιρο.",
-                "Αυτός είναι ο γιος μου."
-            ]
-        },
-        {
-            "id": "people_12",
-            "group": "people",
-            "word": "η κόρη",
-            "plural": "οι κόρες",
-            "examples": [
-                "Η κόρη μου πηγαίνει στο σχολείο.",
-                "Αυτή έχει μια κόρη."
-            ]
-        },
-        {
-            "id": "people_13",
-            "group": "people",
-            "word": "το αγόρι",
-            "plural": "τα αγόρια",
-            "examples": [
-                "Το αγόρι είναι πολύ συμπαθητικό.",
-                "Στο αγόρι αρέσει να παίζει."
-            ]
-        },
-        {
-            "id": "people_14",
-            "group": "people",
-            "word": "το κορίτσι",
-            "plural": "τα κορίτσια",
-            "examples": [
-                "Το κορίτσι τραγουδάει όμορφα.",
-                "Ξέρω το κορίτσι."
-            ]
-        },
-        {
-            "id": "people_15",
-            "group": "people",
-            "word": "ο γείτονας",
-            "plural": "οι γείτονες",
-            "examples": [
-                "Ο γείτονάς μου είναι φιλικός.",
-                "Ο γείτονας με βοηθάει."
-            ]
-        },
-        {
-            "id": "home_01",
-            "group": "home",
-            "word": "το διαμέρισμα",
-            "plural": "τα διαμερίσματα",
-            "examples": [
-                "Το διαμέρισμα είναι μικρό.",
-                "Ψάχνω ένα διαμέρισμα."
-            ]
-        },
-        {
-            "id": "home_02",
-            "group": "home",
-            "word": "το σπίτι",
-            "plural": "τα σπίτια",
-            "examples": [
-                "Το σπίτι είναι παλιό.",
-                "Έχουμε ένα σπίτι."
-            ]
-        },
-        {
-            "id": "home_03",
-            "group": "home",
-            "word": "το δωμάτιο",
-            "plural": "τα δωμάτια",
-            "examples": [
-                "Το δωμάτιό μου είναι μεγάλο.",
-                "Το δωμάτιο έχει ένα παράθυρο."
-            ]
-        },
-        {
-            "id": "home_04",
-            "group": "home",
-            "word": "η κουζίνα",
-            "plural": "οι κουζίνες",
-            "examples": [
-                "Η κουζίνα είναι μοντέρνα.",
-                "Μαγειρεύω στην κουζίνα."
-            ]
-        },
-        {
-            "id": "home_05",
-            "group": "home",
-            "word": "το μπάνιο",
-            "plural": "τα μπάνια",
-            "examples": [
-                "Το μπάνιο είναι καθαρό.",
-                "Καθαρίζω το μπάνιο."
-            ]
-        },
-        {
-            "id": "home_06",
-            "group": "home",
-            "word": "η κρεβατοκάμαρα",
-            "plural": "οι κρεβατοκάμαρες",
-            "examples": [
-                "Η κρεβατοκάμαρα είναι πάνω.",
-                "Κοιμάμαι στην κρεβατοκάμαρα."
-            ]
-        },
-        {
-            "id": "home_07",
-            "group": "home",
-            "word": "το σαλόνι",
-            "plural": "τα σαλόνια",
-            "examples": [
-                "Στο σαλόνι υπάρχει ένας καναπές.",
-                "Καθόμαστε στο σαλόνι."
-            ]
-        },
-        {
-            "id": "home_08",
-            "group": "home",
-            "word": "το τραπέζι",
-            "plural": "τα τραπέζια",
-            "examples": [
-                "Το τραπέζι είναι μεγάλο.",
-                "Το βιβλίο είναι πάνω στο τραπέζι."
-            ]
-        },
-        {
-            "id": "home_09",
-            "group": "home",
-            "word": "η καρέκλα",
-            "plural": "οι καρέκλες",
-            "examples": [
-                "Η καρέκλα είναι άνετη.",
-                "Κάθομαι στην καρέκλα."
-            ]
-        },
-        {
-            "id": "home_10",
-            "group": "home",
-            "word": "το κρεβάτι",
-            "plural": "τα κρεβάτια",
-            "examples": [
-                "Το κρεβάτι είναι μαλακό.",
-                "Πηγαίνω στο κρεβάτι."
-            ]
-        },
-        {
-            "id": "home_11",
-            "group": "home",
-            "word": "η ντουλάπα",
-            "plural": "οι ντουλάπες",
-            "examples": [
-                "Η ντουλάπα είναι καινούργια.",
-                "Τα ρούχα είναι στην ντουλάπα."
-            ]
-        },
-        {
-            "id": "home_12",
-            "group": "home",
-            "word": "ο καναπές",
-            "plural": "οι καναπέδες",
-            "examples": [
-                "Ο καναπές είναι γκρι.",
-                "Καθόμαστε στον καναπέ."
-            ]
-        },
-        {
-            "id": "home_13",
-            "group": "home",
-            "word": "η λάμπα",
-            "plural": "οι λάμπες",
-            "examples": [
-                "Η λάμπα είναι χαλασμένη.",
-                "Η λάμπα είναι πάνω στο τραπέζι."
-            ]
-        },
-        {
-            "id": "home_14",
-            "group": "home",
-            "word": "η πόρτα",
-            "plural": "οι πόρτες",
-            "examples": [
-                "Η πόρτα είναι ανοιχτή.",
-                "Παρακαλώ, κλείσε την πόρτα."
-            ]
-        },
-        {
-            "id": "home_15",
-            "group": "home",
-            "word": "το παράθυρο",
-            "plural": "τα παράθυρα",
-            "examples": [
-                "Το παράθυρο είναι μεγάλο.",
-                "Παρακαλώ, άνοιξε το παράθυρο."
-            ]
-        },
-        {
-            "id": "home_16",
-            "group": "home",
-            "word": "το μπαλκόνι",
-            "plural": "τα μπαλκόνια",
-            "examples": [
-                "Έχουμε ένα μπαλκόνι.",
-                "Μου αρέσει να κάθομαι στο μπαλκόνι."
-            ]
-        },
-        {
-            "id": "home_17",
-            "group": "home",
-            "word": "ο κήπος",
-            "plural": "οι κήποι",
-            "examples": [
-                "Ο κήπος είναι όμορφος.",
-                "Τα παιδιά παίζουν στον κήπο."
-            ]
-        },
-        {
-            "id": "home_18",
-            "group": "home",
-            "word": "το ενοίκιο",
-            "plural": "τα ενοίκια",
-            "examples": [
-                "Το ενοίκιο είναι ακριβό.",
-                "Πληρώνω το ενοίκιο στο τέλος του μήνα."
-            ]
-        },
-        {
-            "id": "food_01",
-            "group": "food",
-            "word": "το ψωμί",
-            "plural": "τα ψωμιά",
-            "examples": [
-                "Το ψωμί είναι φρέσκο.",
-                "Αγοράζω ψωμί από τον φούρνο."
-            ]
-        },
-        {
-            "id": "food_02",
-            "group": "food",
-            "word": "το τυρί",
-            "plural": "τα τυριά",
-            "examples": [
-                "Το τυρί είναι νόστιμο.",
-                "Τρώω ψωμί με τυρί."
-            ]
-        },
-        {
-            "id": "food_03",
-            "group": "food",
-            "word": "το μήλο",
-            "plural": "τα μήλα",
-            "examples": [
-                "Το μήλο είναι κόκκινο.",
-                "Τρώω ένα μήλο κάθε μέρα."
-            ]
-        },
-        {
-            "id": "food_04",
-            "group": "food",
-            "word": "η μπανάνα",
-            "plural": "οι μπανάνες",
-            "examples": [
-                "Η μπανάνα είναι κίτρινη.",
-                "Αγοράζω τρεις μπανάνες."
-            ]
-        },
-        {
-            "id": "food_05",
-            "group": "food",
-            "word": "το νερό",
-            "plural": null,
-            "note": "usually singular",
-            "examples": [
-                "Το νερό είναι κρύο.",
-                "Πίνω πολύ νερό."
-            ]
-        },
-        {
-            "id": "food_06",
-            "group": "food",
-            "word": "ο καφές",
-            "plural": null,
-            "note": "usually singular",
-            "examples": [
-                "Ο καφές είναι ζεστός.",
-                "Θα ήθελα έναν καφέ, παρακαλώ."
-            ]
-        },
-        {
-            "id": "food_07",
-            "group": "food",
-            "word": "το τσάι",
-            "plural": "τα τσάγια",
-            "examples": [
-                "Το τσάι είναι νόστιμο.",
-                "Μου αρέσει να πίνω τσάι."
-            ]
-        },
-        {
-            "id": "food_08",
-            "group": "food",
-            "word": "το γάλα",
-            "plural": null,
-            "note": "usually no plural",
-            "examples": [
-                "Το γάλα είναι φρέσκο.",
-                "Χρειάζομαι γάλα για το κέικ."
-            ]
-        },
-        {
-            "id": "food_09",
-            "group": "food",
-            "word": "το αυγό",
-            "plural": "τα αυγά",
-            "examples": [
-                "Το αυγό είναι βραστό.",
-                "Τρώω δύο αυγά για πρωινό."
-            ]
-        },
-        {
-            "id": "food_10",
-            "group": "food",
-            "word": "το ψάρι",
-            "plural": "τα ψάρια",
-            "examples": [
-                "Το ψάρι είναι νόστιμο.",
-                "Μου αρέσει να τρώω ψάρι."
-            ]
-        },
-        {
-            "id": "food_11",
-            "group": "food",
-            "word": "το κρέας",
-            "plural": null,
-            "note": "usually singular",
-            "examples": [
-                "Το κρέας είναι ακριβό.",
-                "Δεν τρώω κρέας."
-            ]
-        },
-        {
-            "id": "food_12",
-            "group": "food",
-            "word": "η σαλάτα",
-            "plural": "οι σαλάτες",
-            "examples": [
-                "Η σαλάτα είναι φρέσκια.",
-                "Παίρνω τη σαλάτα."
-            ]
-        },
-        {
-            "id": "food_13",
-            "group": "food",
-            "word": "η σούπα",
-            "plural": "οι σούπες",
-            "examples": [
-                "Η σούπα είναι ζεστή.",
-                "Η σούπα είναι νόστιμη."
-            ]
-        },
-        {
-            "id": "food_14",
-            "group": "food",
-            "word": "το γλυκό",
-            "plural": "τα γλυκά",
-            "examples": [
-                "Το γλυκό είναι γλυκό.",
-                "Φτιάχνω ένα γλυκό."
-            ]
-        },
-        {
-            "id": "food_15",
-            "group": "food",
-            "word": "το παγωτό",
-            "plural": null,
-            "note": "usually singular",
-            "examples": [
-                "Το παγωτό είναι κρύο.",
-                "Θα ήθελα ένα παγωτό, παρακαλώ."
-            ]
-        },
-        {
-            "id": "food_16",
-            "group": "food",
-            "word": "τα φρούτα",
-            "plural": null,
-            "note": "usually plural",
-            "examples": [
-                "Τα φρούτα είναι φρέσκα.",
-                "Τρώω πολλά φρούτα."
-            ]
-        },
-        {
-            "id": "food_17",
-            "group": "food",
-            "word": "τα λαχανικά",
-            "plural": null,
-            "note": "usually plural",
-            "examples": [
-                "Τα λαχανικά είναι υγιεινά.",
-                "Αγοράζω λαχανικά από την αγορά."
-            ]
-        },
-        {
-            "id": "food_18",
-            "group": "food",
-            "word": "ο χυμός",
-            "plural": "οι χυμοί",
-            "examples": [
-                "Ο χυμός είναι γλυκός.",
-                "Πίνω έναν χυμό."
-            ]
-        },
-        {
-            "id": "work_01",
-            "group": "work",
-            "word": "η δουλειά",
-            "plural": "οι δουλειές",
-            "examples": [
-                "Η δουλειά μου αρέσει.",
-                "Πηγαίνω στη δουλειά."
-            ]
-        },
-        {
-            "id": "work_02",
-            "group": "work",
-            "word": "το επάγγελμα",
-            "plural": "τα επαγγέλματα",
-            "examples": [
-                "Ποιο είναι το επάγγελμά σου;",
-                "Το επάγγελμά μου είναι δάσκαλος."
-            ]
-        },
-        {
-            "id": "work_03",
-            "group": "work",
-            "word": "το γραφείο",
-            "plural": "τα γραφεία",
-            "examples": [
-                "Το γραφείο είναι στον τρίτο όροφο.",
-                "Δουλεύω στο γραφείο."
-            ]
-        },
-        {
-            "id": "work_04",
-            "group": "work",
-            "word": "το ραντεβού",
-            "plural": "τα ραντεβού",
-            "examples": [
-                "Έχω ένα ραντεβού στις 10.",
-                "Το ραντεβού είναι σημαντικό."
-            ]
-        },
-        {
-            "id": "work_05",
-            "group": "work",
-            "word": "το διάλειμμα",
-            "plural": "τα διαλείμματα",
-            "examples": [
-                "Κάνουμε ένα διάλειμμα.",
-                "Το διάλειμμα είναι στις 12."
-            ]
-        },
-        {
-            "id": "work_06",
-            "group": "work",
-            "word": "ο υπολογιστής",
-            "plural": "οι υπολογιστές",
-            "examples": [
-                "Ο υπολογιστής είναι καινούργιος.",
-                "Δουλεύω στον υπολογιστή."
-            ]
-        },
-        {
-            "id": "work_07",
-            "group": "work",
-            "word": "το τηλέφωνο",
-            "plural": "τα τηλέφωνα",
-            "examples": [
-                "Το τηλέφωνο χτυπάει.",
-                "Το τηλέφωνό μου είναι χαλασμένο."
-            ]
-        },
-        {
-            "id": "work_08",
-            "group": "work",
-            "word": "το email",
-            "plural": "τα email",
-            "examples": [
-                "Γράφω ένα email.",
-                "Έλαβα ένα email."
-            ]
-        },
-        {
-            "id": "work_09",
-            "group": "work",
-            "word": "η μέρα",
-            "plural": "οι μέρες",
-            "examples": [
-                "Η μέρα είναι όμορφη.",
-                "Έχω μια καλή μέρα."
-            ]
-        },
-        {
-            "id": "work_10",
-            "group": "work",
-            "word": "η εβδομάδα",
-            "plural": "οι εβδομάδες",
-            "examples": [
-                "Η εβδομάδα είναι μεγάλη.",
-                "Δουλεύω πέντε μέρες την εβδομάδα."
-            ]
-        },
-        {
-            "id": "work_11",
-            "group": "work",
-            "word": "ο μήνας",
-            "plural": "οι μήνες",
-            "examples": [
-                "Ο μήνας τελειώνει σχεδόν.",
-                "Πληρώνω το ενοίκιο κάθε μήνα."
-            ]
-        },
-        {
-            "id": "work_12",
-            "group": "work",
-            "word": "το έτος",
-            "plural": "τα έτη",
-            "examples": [
-                "Το έτος έχει δώδεκα μήνες.",
-                "Μαθαίνω γερμανικά εδώ και ένα χρόνο."
-            ]
-        },
-        {
-            "id": "work_13",
-            "group": "work",
-            "word": "το ρολόι",
-            "plural": "τα ρολόγια",
-            "examples": [
-                "Το ρολόι είναι χαλασμένο.",
-                "Τι ώρα είναι;"
-            ]
-        },
-        {
-            "id": "work_14",
-            "group": "work",
-            "word": "το πρωί",
-            "plural": "τα πρωινά",
-            "examples": [
-                "Το πρωί είναι ήσυχο.",
-                "Το πρωί πίνω καφέ."
-            ]
-        },
-        {
-            "id": "work_15",
-            "group": "work",
-            "word": "το βράδυ",
-            "plural": "τα βράδια",
-            "examples": [
-                "Το βράδυ είναι όμορφο.",
-                "Το βράδυ βλέπω τηλεόραση."
-            ]
-        },
-        {
-            "id": "leisure_01",
-            "group": "leisure",
-            "word": "ο αθλητισμός",
-            "plural": null,
-            "note": "usually singular",
-            "examples": [
-                "Ο αθλητισμός είναι υγιεινός.",
-                "Κάνω αθλητισμό κάθε μέρα."
-            ]
-        },
-        {
-            "id": "leisure_02",
-            "group": "leisure",
-            "word": "ο κινηματογράφος",
-            "plural": "οι κινηματογράφοι",
-            "examples": [
-                "Ο κινηματογράφος είναι καινούργιος.",
-                "Πηγαίνουμε στον κινηματογράφο."
-            ]
-        },
-        {
-            "id": "leisure_03",
-            "group": "leisure",
-            "word": "η μουσική",
-            "plural": null,
-            "note": "usually singular",
-            "examples": [
-                "Η μουσική είναι δυνατή.",
-                "Μου αρέσει να ακούω μουσική."
-            ]
-        },
-        {
-            "id": "leisure_04",
-            "group": "leisure",
-            "word": "το πάρκο",
-            "plural": "τα πάρκα",
-            "examples": [
-                "Το πάρκο είναι μεγάλο.",
-                "Πηγαίνουμε στο πάρκο."
-            ]
-        },
-        {
-            "id": "leisure_05",
-            "group": "leisure",
-            "word": "ο καιρός",
-            "plural": null,
-            "note": "usually singular",
-            "examples": [
-                "Ο καιρός είναι καλός.",
-                "Πώς είναι ο καιρός σήμερα;"
-            ]
-        },
-        {
-            "id": "leisure_06",
-            "group": "leisure",
-            "word": "το βιβλίο",
-            "plural": "τα βιβλία",
-            "examples": [
-                "Το βιβλίο είναι ενδιαφέρον.",
-                "Διαβάζω ένα βιβλίο."
-            ]
-        },
-        {
-            "id": "leisure_07",
-            "group": "leisure",
-            "word": "η ταινία",
-            "plural": "οι ταινίες",
-            "examples": [
-                "Η ταινία είναι καλή.",
-                "Βλέπω μια ταινία."
-            ]
-        },
-        {
-            "id": "leisure_08",
-            "group": "leisure",
-            "word": "το παιχνίδι",
-            "plural": "τα παιχνίδια",
-            "examples": [
-                "Το παιχνίδι είναι διασκεδαστικό.",
-                "Παίζουμε ένα παιχνίδι."
-            ]
-        },
-        {
-            "id": "leisure_09",
-            "group": "leisure",
-            "word": "η μπάλα",
-            "plural": "οι μπάλες",
-            "examples": [
-                "Η μπάλα είναι στρογγυλή.",
-                "Τα παιδιά παίζουν με την μπάλα."
-            ]
-        },
-        {
-            "id": "leisure_10",
-            "group": "leisure",
-            "word": "το ποδήλατο",
-            "plural": "τα ποδήλατα",
-            "examples": [
-                "Το ποδήλατο είναι καινούργιο.",
-                "Πηγαίνω με το ποδήλατο."
-            ]
-        },
-        {
-            "id": "leisure_11",
-            "group": "leisure",
-            "word": "η λίμνη",
-            "plural": "οι λίμνες",
-            "examples": [
-                "Η λίμνη είναι βαθιά.",
-                "Κολυμπάμε στη λίμνη."
-            ]
-        },
-        {
-            "id": "leisure_12",
-            "group": "leisure",
-            "word": "το βουνό",
-            "plural": "τα βουνά",
-            "examples": [
-                "Το βουνό είναι ψηλό.",
-                "Περπατάμε στα βουνά."
-            ]
-        },
-        {
-            "id": "leisure_13",
-            "group": "leisure",
-            "word": "η πόλη",
-            "plural": "οι πόλεις",
-            "examples": [
-                "Η πόλη είναι μεγάλη.",
-                "Μένω σε μια μικρή πόλη."
-            ]
-        },
-        {
-            "id": "leisure_14",
-            "group": "leisure",
-            "word": "η χώρα",
-            "plural": "οι χώρες",
-            "examples": [
-                "Η χώρα είναι όμορφη.",
-                "Κατάγομαι από μια ζεστή χώρα."
-            ]
-        },
-        {
-            "id": "leisure_15",
-            "group": "leisure",
-            "word": "ο δρόμος",
-            "plural": "οι δρόμοι",
-            "examples": [
-                "Ο δρόμος είναι μακρύς.",
-                "Μένω σε αυτόν τον δρόμο."
-            ]
-        }
-    ]
+  "language": "el",
+  "category": "nouns",
+  "level": "a1",
+  "entries": [
+    {
+      "id": "people_01",
+      "group": "people",
+      "word": "ο άντρας",
+      "plural": "οι άντρες",
+      "examples": [
+        "Ο άντρας είναι ψηλός.",
+        "Ξέρω τον άντρα."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_o_antras_m.mp3",
+        "female": "audio/el/nouns/el_noun_o_antras_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_oi_antres_m.mp3",
+        "female": "audio/el/nouns/el_noun_oi_antres_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_o_antras_ex1_m.mp3",
+          "audio/el/nouns/el_noun_o_antras_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_o_antras_ex1_f.mp3",
+          "audio/el/nouns/el_noun_o_antras_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_02",
+      "group": "people",
+      "word": "η γυναίκα",
+      "plural": "οι γυναίκες",
+      "examples": [
+        "Η γυναίκα είναι δασκάλα.",
+        "Η γυναίκα μένει εδώ."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_i_gynaika_m.mp3",
+        "female": "audio/el/nouns/el_noun_i_gynaika_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_oi_gynaikes_m.mp3",
+        "female": "audio/el/nouns/el_noun_oi_gynaikes_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_i_gynaika_ex1_m.mp3",
+          "audio/el/nouns/el_noun_i_gynaika_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_i_gynaika_ex1_f.mp3",
+          "audio/el/nouns/el_noun_i_gynaika_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_03",
+      "group": "people",
+      "word": "το παιδί",
+      "plural": "τα παιδιά",
+      "examples": [
+        "Το παιδί παίζει στον κήπο.",
+        "Βλέπω ένα παιδί."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_to_paidi_m.mp3",
+        "female": "audio/el/nouns/el_noun_to_paidi_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_ta_paidia_m.mp3",
+        "female": "audio/el/nouns/el_noun_ta_paidia_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_to_paidi_ex1_m.mp3",
+          "audio/el/nouns/el_noun_to_paidi_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_to_paidi_ex1_f.mp3",
+          "audio/el/nouns/el_noun_to_paidi_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_04",
+      "group": "people",
+      "word": "η οικογένεια",
+      "plural": "οι οικογένειες",
+      "examples": [
+        "Η οικογένειά μου είναι μεγάλη.",
+        "Η οικογένεια μένει στο Βερολίνο."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_i_oikogeneia_m.mp3",
+        "female": "audio/el/nouns/el_noun_i_oikogeneia_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_oi_oikogeneies_m.mp3",
+        "female": "audio/el/nouns/el_noun_oi_oikogeneies_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_i_oikogeneia_ex1_m.mp3",
+          "audio/el/nouns/el_noun_i_oikogeneia_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_i_oikogeneia_ex1_f.mp3",
+          "audio/el/nouns/el_noun_i_oikogeneia_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_05",
+      "group": "people",
+      "word": "ο φίλος",
+      "plural": "οι φίλοι",
+      "examples": [
+        "Αυτός είναι ο φίλος μου.",
+        "Ο φίλος μου κατάγεται από την Ισπανία."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_o_filos_m.mp3",
+        "female": "audio/el/nouns/el_noun_o_filos_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_oi_filoi_m.mp3",
+        "female": "audio/el/nouns/el_noun_oi_filoi_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_o_filos_ex1_m.mp3",
+          "audio/el/nouns/el_noun_o_filos_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_o_filos_ex1_f.mp3",
+          "audio/el/nouns/el_noun_o_filos_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_06",
+      "group": "people",
+      "word": "η φίλη",
+      "plural": "οι φίλες",
+      "examples": [
+        "Η φίλη μου λέγεται Άννα.",
+        "Συναντώ τη φίλη μου."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_i_fili_m.mp3",
+        "female": "audio/el/nouns/el_noun_i_fili_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_oi_files_m.mp3",
+        "female": "audio/el/nouns/el_noun_oi_files_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_i_fili_ex1_m.mp3",
+          "audio/el/nouns/el_noun_i_fili_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_i_fili_ex1_f.mp3",
+          "audio/el/nouns/el_noun_i_fili_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_07",
+      "group": "people",
+      "word": "ο πατέρας",
+      "plural": "οι πατέρες",
+      "examples": [
+        "Ο πατέρας μου δουλεύει πολύ.",
+        "Ο πατέρας μαγειρεύει σήμερα."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_o_pateras_m.mp3",
+        "female": "audio/el/nouns/el_noun_o_pateras_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_oi_pateres_m.mp3",
+        "female": "audio/el/nouns/el_noun_oi_pateres_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_o_pateras_ex1_m.mp3",
+          "audio/el/nouns/el_noun_o_pateras_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_o_pateras_ex1_f.mp3",
+          "audio/el/nouns/el_noun_o_pateras_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_08",
+      "group": "people",
+      "word": "η μητέρα",
+      "plural": "οι μητέρες",
+      "examples": [
+        "Η μητέρα μου είναι γιατρός.",
+        "Η μητέρα διαβάζει ένα βιβλίο."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_i_mitera_m.mp3",
+        "female": "audio/el/nouns/el_noun_i_mitera_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_oi_miteres_m.mp3",
+        "female": "audio/el/nouns/el_noun_oi_miteres_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_i_mitera_ex1_m.mp3",
+          "audio/el/nouns/el_noun_i_mitera_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_i_mitera_ex1_f.mp3",
+          "audio/el/nouns/el_noun_i_mitera_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_09",
+      "group": "people",
+      "word": "ο αδελφός",
+      "plural": "οι αδελφοί",
+      "examples": [
+        "Ο αδελφός μου είναι δέκα χρονών.",
+        "Έχω έναν αδελφό."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_o_adelfos_m.mp3",
+        "female": "audio/el/nouns/el_noun_o_adelfos_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_oi_adelfoi_m.mp3",
+        "female": "audio/el/nouns/el_noun_oi_adelfoi_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_o_adelfos_ex1_m.mp3",
+          "audio/el/nouns/el_noun_o_adelfos_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_o_adelfos_ex1_f.mp3",
+          "audio/el/nouns/el_noun_o_adelfos_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_10",
+      "group": "people",
+      "word": "η αδελφή",
+      "plural": "οι αδελφές",
+      "examples": [
+        "Η αδελφή μου μένει στο Αμβούργο.",
+        "Αγαπώ την αδελφή μου."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_i_adelfi_m.mp3",
+        "female": "audio/el/nouns/el_noun_i_adelfi_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_oi_adelfes_m.mp3",
+        "female": "audio/el/nouns/el_noun_oi_adelfes_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_i_adelfi_ex1_m.mp3",
+          "audio/el/nouns/el_noun_i_adelfi_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_i_adelfi_ex1_f.mp3",
+          "audio/el/nouns/el_noun_i_adelfi_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_11",
+      "group": "people",
+      "word": "ο γιος",
+      "plural": "οι γιοι",
+      "examples": [
+        "Ο γιος παίζει ποδόσφαιρο.",
+        "Αυτός είναι ο γιος μου."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_o_gios_m.mp3",
+        "female": "audio/el/nouns/el_noun_o_gios_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_oi_gioi_m.mp3",
+        "female": "audio/el/nouns/el_noun_oi_gioi_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_o_gios_ex1_m.mp3",
+          "audio/el/nouns/el_noun_o_gios_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_o_gios_ex1_f.mp3",
+          "audio/el/nouns/el_noun_o_gios_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_12",
+      "group": "people",
+      "word": "η κόρη",
+      "plural": "οι κόρες",
+      "examples": [
+        "Η κόρη μου πηγαίνει στο σχολείο.",
+        "Αυτή έχει μια κόρη."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_i_kori_m.mp3",
+        "female": "audio/el/nouns/el_noun_i_kori_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_oi_kores_m.mp3",
+        "female": "audio/el/nouns/el_noun_oi_kores_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_i_kori_ex1_m.mp3",
+          "audio/el/nouns/el_noun_i_kori_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_i_kori_ex1_f.mp3",
+          "audio/el/nouns/el_noun_i_kori_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_13",
+      "group": "people",
+      "word": "το αγόρι",
+      "plural": "τα αγόρια",
+      "examples": [
+        "Το αγόρι είναι πολύ συμπαθητικό.",
+        "Στο αγόρι αρέσει να παίζει."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_to_agori_m.mp3",
+        "female": "audio/el/nouns/el_noun_to_agori_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_ta_agoria_m.mp3",
+        "female": "audio/el/nouns/el_noun_ta_agoria_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_to_agori_ex1_m.mp3",
+          "audio/el/nouns/el_noun_to_agori_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_to_agori_ex1_f.mp3",
+          "audio/el/nouns/el_noun_to_agori_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_14",
+      "group": "people",
+      "word": "το κορίτσι",
+      "plural": "τα κορίτσια",
+      "examples": [
+        "Το κορίτσι τραγουδάει όμορφα.",
+        "Ξέρω το κορίτσι."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_to_koritsi_m.mp3",
+        "female": "audio/el/nouns/el_noun_to_koritsi_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_ta_koritsia_m.mp3",
+        "female": "audio/el/nouns/el_noun_ta_koritsia_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_to_koritsi_ex1_m.mp3",
+          "audio/el/nouns/el_noun_to_koritsi_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_to_koritsi_ex1_f.mp3",
+          "audio/el/nouns/el_noun_to_koritsi_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_15",
+      "group": "people",
+      "word": "ο γείτονας",
+      "plural": "οι γείτονες",
+      "examples": [
+        "Ο γείτονάς μου είναι φιλικός.",
+        "Ο γείτονας με βοηθάει."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_o_geitonas_m.mp3",
+        "female": "audio/el/nouns/el_noun_o_geitonas_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_oi_geitones_m.mp3",
+        "female": "audio/el/nouns/el_noun_oi_geitones_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_o_geitonas_ex1_m.mp3",
+          "audio/el/nouns/el_noun_o_geitonas_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_o_geitonas_ex1_f.mp3",
+          "audio/el/nouns/el_noun_o_geitonas_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_01",
+      "group": "home",
+      "word": "το διαμέρισμα",
+      "plural": "τα διαμερίσματα",
+      "examples": [
+        "Το διαμέρισμα είναι μικρό.",
+        "Ψάχνω ένα διαμέρισμα."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_to_diamerisma_m.mp3",
+        "female": "audio/el/nouns/el_noun_to_diamerisma_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_ta_diamerismata_m.mp3",
+        "female": "audio/el/nouns/el_noun_ta_diamerismata_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_to_diamerisma_ex1_m.mp3",
+          "audio/el/nouns/el_noun_to_diamerisma_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_to_diamerisma_ex1_f.mp3",
+          "audio/el/nouns/el_noun_to_diamerisma_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_02",
+      "group": "home",
+      "word": "το σπίτι",
+      "plural": "τα σπίτια",
+      "examples": [
+        "Το σπίτι είναι παλιό.",
+        "Έχουμε ένα σπίτι."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_to_spiti_m.mp3",
+        "female": "audio/el/nouns/el_noun_to_spiti_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_ta_spitia_m.mp3",
+        "female": "audio/el/nouns/el_noun_ta_spitia_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_to_spiti_ex1_m.mp3",
+          "audio/el/nouns/el_noun_to_spiti_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_to_spiti_ex1_f.mp3",
+          "audio/el/nouns/el_noun_to_spiti_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_03",
+      "group": "home",
+      "word": "το δωμάτιο",
+      "plural": "τα δωμάτια",
+      "examples": [
+        "Το δωμάτιό μου είναι μεγάλο.",
+        "Το δωμάτιο έχει ένα παράθυρο."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_to_domatio_m.mp3",
+        "female": "audio/el/nouns/el_noun_to_domatio_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_ta_domatia_m.mp3",
+        "female": "audio/el/nouns/el_noun_ta_domatia_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_to_domatio_ex1_m.mp3",
+          "audio/el/nouns/el_noun_to_domatio_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_to_domatio_ex1_f.mp3",
+          "audio/el/nouns/el_noun_to_domatio_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_04",
+      "group": "home",
+      "word": "η κουζίνα",
+      "plural": "οι κουζίνες",
+      "examples": [
+        "Η κουζίνα είναι μοντέρνα.",
+        "Μαγειρεύω στην κουζίνα."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_i_koyzina_m.mp3",
+        "female": "audio/el/nouns/el_noun_i_koyzina_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_oi_koyzines_m.mp3",
+        "female": "audio/el/nouns/el_noun_oi_koyzines_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_i_koyzina_ex1_m.mp3",
+          "audio/el/nouns/el_noun_i_koyzina_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_i_koyzina_ex1_f.mp3",
+          "audio/el/nouns/el_noun_i_koyzina_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_05",
+      "group": "home",
+      "word": "το μπάνιο",
+      "plural": "τα μπάνια",
+      "examples": [
+        "Το μπάνιο είναι καθαρό.",
+        "Καθαρίζω το μπάνιο."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_to_mpanio_m.mp3",
+        "female": "audio/el/nouns/el_noun_to_mpanio_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_ta_mpania_m.mp3",
+        "female": "audio/el/nouns/el_noun_ta_mpania_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_to_mpanio_ex1_m.mp3",
+          "audio/el/nouns/el_noun_to_mpanio_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_to_mpanio_ex1_f.mp3",
+          "audio/el/nouns/el_noun_to_mpanio_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_06",
+      "group": "home",
+      "word": "η κρεβατοκάμαρα",
+      "plural": "οι κρεβατοκάμαρες",
+      "examples": [
+        "Η κρεβατοκάμαρα είναι πάνω.",
+        "Κοιμάμαι στην κρεβατοκάμαρα."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_i_krevatokamara_m.mp3",
+        "female": "audio/el/nouns/el_noun_i_krevatokamara_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_oi_krevatokamares_m.mp3",
+        "female": "audio/el/nouns/el_noun_oi_krevatokamares_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_i_krevatokamara_ex1_m.mp3",
+          "audio/el/nouns/el_noun_i_krevatokamara_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_i_krevatokamara_ex1_f.mp3",
+          "audio/el/nouns/el_noun_i_krevatokamara_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_07",
+      "group": "home",
+      "word": "το σαλόνι",
+      "plural": "τα σαλόνια",
+      "examples": [
+        "Στο σαλόνι υπάρχει ένας καναπές.",
+        "Καθόμαστε στο σαλόνι."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_to_saloni_m.mp3",
+        "female": "audio/el/nouns/el_noun_to_saloni_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_ta_salonia_m.mp3",
+        "female": "audio/el/nouns/el_noun_ta_salonia_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_to_saloni_ex1_m.mp3",
+          "audio/el/nouns/el_noun_to_saloni_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_to_saloni_ex1_f.mp3",
+          "audio/el/nouns/el_noun_to_saloni_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_08",
+      "group": "home",
+      "word": "το τραπέζι",
+      "plural": "τα τραπέζια",
+      "examples": [
+        "Το τραπέζι είναι μεγάλο.",
+        "Το βιβλίο είναι πάνω στο τραπέζι."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_to_trapezi_m.mp3",
+        "female": "audio/el/nouns/el_noun_to_trapezi_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_ta_trapezia_m.mp3",
+        "female": "audio/el/nouns/el_noun_ta_trapezia_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_to_trapezi_ex1_m.mp3",
+          "audio/el/nouns/el_noun_to_trapezi_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_to_trapezi_ex1_f.mp3",
+          "audio/el/nouns/el_noun_to_trapezi_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_09",
+      "group": "home",
+      "word": "η καρέκλα",
+      "plural": "οι καρέκλες",
+      "examples": [
+        "Η καρέκλα είναι άνετη.",
+        "Κάθομαι στην καρέκλα."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_i_karekla_m.mp3",
+        "female": "audio/el/nouns/el_noun_i_karekla_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_oi_karekles_m.mp3",
+        "female": "audio/el/nouns/el_noun_oi_karekles_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_i_karekla_ex1_m.mp3",
+          "audio/el/nouns/el_noun_i_karekla_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_i_karekla_ex1_f.mp3",
+          "audio/el/nouns/el_noun_i_karekla_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_10",
+      "group": "home",
+      "word": "το κρεβάτι",
+      "plural": "τα κρεβάτια",
+      "examples": [
+        "Το κρεβάτι είναι μαλακό.",
+        "Πηγαίνω στο κρεβάτι."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_to_krevati_m.mp3",
+        "female": "audio/el/nouns/el_noun_to_krevati_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_ta_krevatia_m.mp3",
+        "female": "audio/el/nouns/el_noun_ta_krevatia_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_to_krevati_ex1_m.mp3",
+          "audio/el/nouns/el_noun_to_krevati_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_to_krevati_ex1_f.mp3",
+          "audio/el/nouns/el_noun_to_krevati_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_11",
+      "group": "home",
+      "word": "η ντουλάπα",
+      "plural": "οι ντουλάπες",
+      "examples": [
+        "Η ντουλάπα είναι καινούργια.",
+        "Τα ρούχα είναι στην ντουλάπα."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_i_ntoylapa_m.mp3",
+        "female": "audio/el/nouns/el_noun_i_ntoylapa_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_oi_ntoylapes_m.mp3",
+        "female": "audio/el/nouns/el_noun_oi_ntoylapes_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_i_ntoylapa_ex1_m.mp3",
+          "audio/el/nouns/el_noun_i_ntoylapa_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_i_ntoylapa_ex1_f.mp3",
+          "audio/el/nouns/el_noun_i_ntoylapa_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_12",
+      "group": "home",
+      "word": "ο καναπές",
+      "plural": "οι καναπέδες",
+      "examples": [
+        "Ο καναπές είναι γκρι.",
+        "Καθόμαστε στον καναπέ."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_o_kanapes_m.mp3",
+        "female": "audio/el/nouns/el_noun_o_kanapes_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_oi_kanapedes_m.mp3",
+        "female": "audio/el/nouns/el_noun_oi_kanapedes_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_o_kanapes_ex1_m.mp3",
+          "audio/el/nouns/el_noun_o_kanapes_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_o_kanapes_ex1_f.mp3",
+          "audio/el/nouns/el_noun_o_kanapes_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_13",
+      "group": "home",
+      "word": "η λάμπα",
+      "plural": "οι λάμπες",
+      "examples": [
+        "Η λάμπα είναι χαλασμένη.",
+        "Η λάμπα είναι πάνω στο τραπέζι."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_i_lampa_m.mp3",
+        "female": "audio/el/nouns/el_noun_i_lampa_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_oi_lampes_m.mp3",
+        "female": "audio/el/nouns/el_noun_oi_lampes_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_i_lampa_ex1_m.mp3",
+          "audio/el/nouns/el_noun_i_lampa_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_i_lampa_ex1_f.mp3",
+          "audio/el/nouns/el_noun_i_lampa_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_14",
+      "group": "home",
+      "word": "η πόρτα",
+      "plural": "οι πόρτες",
+      "examples": [
+        "Η πόρτα είναι ανοιχτή.",
+        "Παρακαλώ, κλείσε την πόρτα."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_i_porta_m.mp3",
+        "female": "audio/el/nouns/el_noun_i_porta_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_oi_portes_m.mp3",
+        "female": "audio/el/nouns/el_noun_oi_portes_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_i_porta_ex1_m.mp3",
+          "audio/el/nouns/el_noun_i_porta_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_i_porta_ex1_f.mp3",
+          "audio/el/nouns/el_noun_i_porta_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_15",
+      "group": "home",
+      "word": "το παράθυρο",
+      "plural": "τα παράθυρα",
+      "examples": [
+        "Το παράθυρο είναι μεγάλο.",
+        "Παρακαλώ, άνοιξε το παράθυρο."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_to_parathyro_m.mp3",
+        "female": "audio/el/nouns/el_noun_to_parathyro_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_ta_parathyra_m.mp3",
+        "female": "audio/el/nouns/el_noun_ta_parathyra_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_to_parathyro_ex1_m.mp3",
+          "audio/el/nouns/el_noun_to_parathyro_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_to_parathyro_ex1_f.mp3",
+          "audio/el/nouns/el_noun_to_parathyro_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_16",
+      "group": "home",
+      "word": "το μπαλκόνι",
+      "plural": "τα μπαλκόνια",
+      "examples": [
+        "Έχουμε ένα μπαλκόνι.",
+        "Μου αρέσει να κάθομαι στο μπαλκόνι."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_to_mpalkoni_m.mp3",
+        "female": "audio/el/nouns/el_noun_to_mpalkoni_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_ta_mpalkonia_m.mp3",
+        "female": "audio/el/nouns/el_noun_ta_mpalkonia_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_to_mpalkoni_ex1_m.mp3",
+          "audio/el/nouns/el_noun_to_mpalkoni_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_to_mpalkoni_ex1_f.mp3",
+          "audio/el/nouns/el_noun_to_mpalkoni_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_17",
+      "group": "home",
+      "word": "ο κήπος",
+      "plural": "οι κήποι",
+      "examples": [
+        "Ο κήπος είναι όμορφος.",
+        "Τα παιδιά παίζουν στον κήπο."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_o_kipos_m.mp3",
+        "female": "audio/el/nouns/el_noun_o_kipos_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_oi_kipoi_m.mp3",
+        "female": "audio/el/nouns/el_noun_oi_kipoi_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_o_kipos_ex1_m.mp3",
+          "audio/el/nouns/el_noun_o_kipos_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_o_kipos_ex1_f.mp3",
+          "audio/el/nouns/el_noun_o_kipos_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_18",
+      "group": "home",
+      "word": "το ενοίκιο",
+      "plural": "τα ενοίκια",
+      "examples": [
+        "Το ενοίκιο είναι ακριβό.",
+        "Πληρώνω το ενοίκιο στο τέλος του μήνα."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_to_enoikio_m.mp3",
+        "female": "audio/el/nouns/el_noun_to_enoikio_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_ta_enoikia_m.mp3",
+        "female": "audio/el/nouns/el_noun_ta_enoikia_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_to_enoikio_ex1_m.mp3",
+          "audio/el/nouns/el_noun_to_enoikio_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_to_enoikio_ex1_f.mp3",
+          "audio/el/nouns/el_noun_to_enoikio_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_01",
+      "group": "food",
+      "word": "το ψωμί",
+      "plural": "τα ψωμιά",
+      "examples": [
+        "Το ψωμί είναι φρέσκο.",
+        "Αγοράζω ψωμί από τον φούρνο."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_to_psomi_m.mp3",
+        "female": "audio/el/nouns/el_noun_to_psomi_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_ta_psomia_m.mp3",
+        "female": "audio/el/nouns/el_noun_ta_psomia_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_to_psomi_ex1_m.mp3",
+          "audio/el/nouns/el_noun_to_psomi_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_to_psomi_ex1_f.mp3",
+          "audio/el/nouns/el_noun_to_psomi_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_02",
+      "group": "food",
+      "word": "το τυρί",
+      "plural": "τα τυριά",
+      "examples": [
+        "Το τυρί είναι νόστιμο.",
+        "Τρώω ψωμί με τυρί."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_to_tyri_m.mp3",
+        "female": "audio/el/nouns/el_noun_to_tyri_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_ta_tyria_m.mp3",
+        "female": "audio/el/nouns/el_noun_ta_tyria_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_to_tyri_ex1_m.mp3",
+          "audio/el/nouns/el_noun_to_tyri_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_to_tyri_ex1_f.mp3",
+          "audio/el/nouns/el_noun_to_tyri_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_03",
+      "group": "food",
+      "word": "το μήλο",
+      "plural": "τα μήλα",
+      "examples": [
+        "Το μήλο είναι κόκκινο.",
+        "Τρώω ένα μήλο κάθε μέρα."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_to_milo_m.mp3",
+        "female": "audio/el/nouns/el_noun_to_milo_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_ta_mila_m.mp3",
+        "female": "audio/el/nouns/el_noun_ta_mila_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_to_milo_ex1_m.mp3",
+          "audio/el/nouns/el_noun_to_milo_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_to_milo_ex1_f.mp3",
+          "audio/el/nouns/el_noun_to_milo_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_04",
+      "group": "food",
+      "word": "η μπανάνα",
+      "plural": "οι μπανάνες",
+      "examples": [
+        "Η μπανάνα είναι κίτρινη.",
+        "Αγοράζω τρεις μπανάνες."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_i_mpanana_m.mp3",
+        "female": "audio/el/nouns/el_noun_i_mpanana_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_oi_mpananes_m.mp3",
+        "female": "audio/el/nouns/el_noun_oi_mpananes_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_i_mpanana_ex1_m.mp3",
+          "audio/el/nouns/el_noun_i_mpanana_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_i_mpanana_ex1_f.mp3",
+          "audio/el/nouns/el_noun_i_mpanana_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_05",
+      "group": "food",
+      "word": "το νερό",
+      "plural": null,
+      "note": "usually singular",
+      "examples": [
+        "Το νερό είναι κρύο.",
+        "Πίνω πολύ νερό."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_to_nero_m.mp3",
+        "female": "audio/el/nouns/el_noun_to_nero_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_to_nero_ex1_m.mp3",
+          "audio/el/nouns/el_noun_to_nero_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_to_nero_ex1_f.mp3",
+          "audio/el/nouns/el_noun_to_nero_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_06",
+      "group": "food",
+      "word": "ο καφές",
+      "plural": null,
+      "note": "usually singular",
+      "examples": [
+        "Ο καφές είναι ζεστός.",
+        "Θα ήθελα έναν καφέ, παρακαλώ."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_o_kafes_m.mp3",
+        "female": "audio/el/nouns/el_noun_o_kafes_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_o_kafes_ex1_m.mp3",
+          "audio/el/nouns/el_noun_o_kafes_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_o_kafes_ex1_f.mp3",
+          "audio/el/nouns/el_noun_o_kafes_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_07",
+      "group": "food",
+      "word": "το τσάι",
+      "plural": "τα τσάγια",
+      "examples": [
+        "Το τσάι είναι νόστιμο.",
+        "Μου αρέσει να πίνω τσάι."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_to_tsai_m.mp3",
+        "female": "audio/el/nouns/el_noun_to_tsai_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_ta_tsagia_m.mp3",
+        "female": "audio/el/nouns/el_noun_ta_tsagia_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_to_tsai_ex1_m.mp3",
+          "audio/el/nouns/el_noun_to_tsai_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_to_tsai_ex1_f.mp3",
+          "audio/el/nouns/el_noun_to_tsai_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_08",
+      "group": "food",
+      "word": "το γάλα",
+      "plural": null,
+      "note": "usually no plural",
+      "examples": [
+        "Το γάλα είναι φρέσκο.",
+        "Χρειάζομαι γάλα για το κέικ."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_to_gala_m.mp3",
+        "female": "audio/el/nouns/el_noun_to_gala_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_to_gala_ex1_m.mp3",
+          "audio/el/nouns/el_noun_to_gala_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_to_gala_ex1_f.mp3",
+          "audio/el/nouns/el_noun_to_gala_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_09",
+      "group": "food",
+      "word": "το αυγό",
+      "plural": "τα αυγά",
+      "examples": [
+        "Το αυγό είναι βραστό.",
+        "Τρώω δύο αυγά για πρωινό."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_to_aygo_m.mp3",
+        "female": "audio/el/nouns/el_noun_to_aygo_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_ta_ayga_m.mp3",
+        "female": "audio/el/nouns/el_noun_ta_ayga_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_to_aygo_ex1_m.mp3",
+          "audio/el/nouns/el_noun_to_aygo_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_to_aygo_ex1_f.mp3",
+          "audio/el/nouns/el_noun_to_aygo_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_10",
+      "group": "food",
+      "word": "το ψάρι",
+      "plural": "τα ψάρια",
+      "examples": [
+        "Το ψάρι είναι νόστιμο.",
+        "Μου αρέσει να τρώω ψάρι."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_to_psari_m.mp3",
+        "female": "audio/el/nouns/el_noun_to_psari_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_ta_psaria_m.mp3",
+        "female": "audio/el/nouns/el_noun_ta_psaria_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_to_psari_ex1_m.mp3",
+          "audio/el/nouns/el_noun_to_psari_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_to_psari_ex1_f.mp3",
+          "audio/el/nouns/el_noun_to_psari_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_11",
+      "group": "food",
+      "word": "το κρέας",
+      "plural": null,
+      "note": "usually singular",
+      "examples": [
+        "Το κρέας είναι ακριβό.",
+        "Δεν τρώω κρέας."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_to_kreas_m.mp3",
+        "female": "audio/el/nouns/el_noun_to_kreas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_to_kreas_ex1_m.mp3",
+          "audio/el/nouns/el_noun_to_kreas_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_to_kreas_ex1_f.mp3",
+          "audio/el/nouns/el_noun_to_kreas_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_12",
+      "group": "food",
+      "word": "η σαλάτα",
+      "plural": "οι σαλάτες",
+      "examples": [
+        "Η σαλάτα είναι φρέσκια.",
+        "Παίρνω τη σαλάτα."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_i_salata_m.mp3",
+        "female": "audio/el/nouns/el_noun_i_salata_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_oi_salates_m.mp3",
+        "female": "audio/el/nouns/el_noun_oi_salates_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_i_salata_ex1_m.mp3",
+          "audio/el/nouns/el_noun_i_salata_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_i_salata_ex1_f.mp3",
+          "audio/el/nouns/el_noun_i_salata_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_13",
+      "group": "food",
+      "word": "η σούπα",
+      "plural": "οι σούπες",
+      "examples": [
+        "Η σούπα είναι ζεστή.",
+        "Η σούπα είναι νόστιμη."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_i_soypa_m.mp3",
+        "female": "audio/el/nouns/el_noun_i_soypa_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_oi_soypes_m.mp3",
+        "female": "audio/el/nouns/el_noun_oi_soypes_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_i_soypa_ex1_m.mp3",
+          "audio/el/nouns/el_noun_i_soypa_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_i_soypa_ex1_f.mp3",
+          "audio/el/nouns/el_noun_i_soypa_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_14",
+      "group": "food",
+      "word": "το γλυκό",
+      "plural": "τα γλυκά",
+      "examples": [
+        "Το γλυκό είναι γλυκό.",
+        "Φτιάχνω ένα γλυκό."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_to_glyko_m.mp3",
+        "female": "audio/el/nouns/el_noun_to_glyko_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_ta_glyka_m.mp3",
+        "female": "audio/el/nouns/el_noun_ta_glyka_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_to_glyko_ex1_m.mp3",
+          "audio/el/nouns/el_noun_to_glyko_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_to_glyko_ex1_f.mp3",
+          "audio/el/nouns/el_noun_to_glyko_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_15",
+      "group": "food",
+      "word": "το παγωτό",
+      "plural": null,
+      "note": "usually singular",
+      "examples": [
+        "Το παγωτό είναι κρύο.",
+        "Θα ήθελα ένα παγωτό, παρακαλώ."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_to_pagoto_m.mp3",
+        "female": "audio/el/nouns/el_noun_to_pagoto_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_to_pagoto_ex1_m.mp3",
+          "audio/el/nouns/el_noun_to_pagoto_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_to_pagoto_ex1_f.mp3",
+          "audio/el/nouns/el_noun_to_pagoto_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_16",
+      "group": "food",
+      "word": "τα φρούτα",
+      "plural": null,
+      "note": "usually plural",
+      "examples": [
+        "Τα φρούτα είναι φρέσκα.",
+        "Τρώω πολλά φρούτα."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_ta_froyta_m.mp3",
+        "female": "audio/el/nouns/el_noun_ta_froyta_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_ta_froyta_ex1_m.mp3",
+          "audio/el/nouns/el_noun_ta_froyta_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_ta_froyta_ex1_f.mp3",
+          "audio/el/nouns/el_noun_ta_froyta_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_17",
+      "group": "food",
+      "word": "τα λαχανικά",
+      "plural": null,
+      "note": "usually plural",
+      "examples": [
+        "Τα λαχανικά είναι υγιεινά.",
+        "Αγοράζω λαχανικά από την αγορά."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_ta_lachanika_m.mp3",
+        "female": "audio/el/nouns/el_noun_ta_lachanika_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_ta_lachanika_ex1_m.mp3",
+          "audio/el/nouns/el_noun_ta_lachanika_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_ta_lachanika_ex1_f.mp3",
+          "audio/el/nouns/el_noun_ta_lachanika_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_18",
+      "group": "food",
+      "word": "ο χυμός",
+      "plural": "οι χυμοί",
+      "examples": [
+        "Ο χυμός είναι γλυκός.",
+        "Πίνω έναν χυμό."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_o_chymos_m.mp3",
+        "female": "audio/el/nouns/el_noun_o_chymos_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_oi_chymoi_m.mp3",
+        "female": "audio/el/nouns/el_noun_oi_chymoi_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_o_chymos_ex1_m.mp3",
+          "audio/el/nouns/el_noun_o_chymos_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_o_chymos_ex1_f.mp3",
+          "audio/el/nouns/el_noun_o_chymos_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_01",
+      "group": "work",
+      "word": "η δουλειά",
+      "plural": "οι δουλειές",
+      "examples": [
+        "Η δουλειά μου αρέσει.",
+        "Πηγαίνω στη δουλειά."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_i_doyleia_m.mp3",
+        "female": "audio/el/nouns/el_noun_i_doyleia_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_oi_doyleies_m.mp3",
+        "female": "audio/el/nouns/el_noun_oi_doyleies_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_i_doyleia_ex1_m.mp3",
+          "audio/el/nouns/el_noun_i_doyleia_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_i_doyleia_ex1_f.mp3",
+          "audio/el/nouns/el_noun_i_doyleia_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_02",
+      "group": "work",
+      "word": "το επάγγελμα",
+      "plural": "τα επαγγέλματα",
+      "examples": [
+        "Ποιο είναι το επάγγελμά σου;",
+        "Το επάγγελμά μου είναι δάσκαλος."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_to_epaggelma_m.mp3",
+        "female": "audio/el/nouns/el_noun_to_epaggelma_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_ta_epaggelmata_m.mp3",
+        "female": "audio/el/nouns/el_noun_ta_epaggelmata_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_to_epaggelma_ex1_m.mp3",
+          "audio/el/nouns/el_noun_to_epaggelma_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_to_epaggelma_ex1_f.mp3",
+          "audio/el/nouns/el_noun_to_epaggelma_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_03",
+      "group": "work",
+      "word": "το γραφείο",
+      "plural": "τα γραφεία",
+      "examples": [
+        "Το γραφείο είναι στον τρίτο όροφο.",
+        "Δουλεύω στο γραφείο."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_to_grafeio_m.mp3",
+        "female": "audio/el/nouns/el_noun_to_grafeio_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_ta_grafeia_m.mp3",
+        "female": "audio/el/nouns/el_noun_ta_grafeia_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_to_grafeio_ex1_m.mp3",
+          "audio/el/nouns/el_noun_to_grafeio_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_to_grafeio_ex1_f.mp3",
+          "audio/el/nouns/el_noun_to_grafeio_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_04",
+      "group": "work",
+      "word": "το ραντεβού",
+      "plural": "τα ραντεβού",
+      "examples": [
+        "Έχω ένα ραντεβού στις 10.",
+        "Το ραντεβού είναι σημαντικό."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_to_rantevoy_m.mp3",
+        "female": "audio/el/nouns/el_noun_to_rantevoy_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_ta_rantevoy_m.mp3",
+        "female": "audio/el/nouns/el_noun_ta_rantevoy_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_to_rantevoy_ex1_m.mp3",
+          "audio/el/nouns/el_noun_to_rantevoy_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_to_rantevoy_ex1_f.mp3",
+          "audio/el/nouns/el_noun_to_rantevoy_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_05",
+      "group": "work",
+      "word": "το διάλειμμα",
+      "plural": "τα διαλείμματα",
+      "examples": [
+        "Κάνουμε ένα διάλειμμα.",
+        "Το διάλειμμα είναι στις 12."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_to_dialeimma_m.mp3",
+        "female": "audio/el/nouns/el_noun_to_dialeimma_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_ta_dialeimmata_m.mp3",
+        "female": "audio/el/nouns/el_noun_ta_dialeimmata_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_to_dialeimma_ex1_m.mp3",
+          "audio/el/nouns/el_noun_to_dialeimma_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_to_dialeimma_ex1_f.mp3",
+          "audio/el/nouns/el_noun_to_dialeimma_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_06",
+      "group": "work",
+      "word": "ο υπολογιστής",
+      "plural": "οι υπολογιστές",
+      "examples": [
+        "Ο υπολογιστής είναι καινούργιος.",
+        "Δουλεύω στον υπολογιστή."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_o_ypologistis_m.mp3",
+        "female": "audio/el/nouns/el_noun_o_ypologistis_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_oi_ypologistes_m.mp3",
+        "female": "audio/el/nouns/el_noun_oi_ypologistes_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_o_ypologistis_ex1_m.mp3",
+          "audio/el/nouns/el_noun_o_ypologistis_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_o_ypologistis_ex1_f.mp3",
+          "audio/el/nouns/el_noun_o_ypologistis_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_07",
+      "group": "work",
+      "word": "το τηλέφωνο",
+      "plural": "τα τηλέφωνα",
+      "examples": [
+        "Το τηλέφωνο χτυπάει.",
+        "Το τηλέφωνό μου είναι χαλασμένο."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_to_tilefono_m.mp3",
+        "female": "audio/el/nouns/el_noun_to_tilefono_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_ta_tilefona_m.mp3",
+        "female": "audio/el/nouns/el_noun_ta_tilefona_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_to_tilefono_ex1_m.mp3",
+          "audio/el/nouns/el_noun_to_tilefono_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_to_tilefono_ex1_f.mp3",
+          "audio/el/nouns/el_noun_to_tilefono_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_08",
+      "group": "work",
+      "word": "το email",
+      "plural": "τα email",
+      "examples": [
+        "Γράφω ένα email.",
+        "Έλαβα ένα email."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_to_email_m.mp3",
+        "female": "audio/el/nouns/el_noun_to_email_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_ta_email_m.mp3",
+        "female": "audio/el/nouns/el_noun_ta_email_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_to_email_ex1_m.mp3",
+          "audio/el/nouns/el_noun_to_email_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_to_email_ex1_f.mp3",
+          "audio/el/nouns/el_noun_to_email_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_09",
+      "group": "work",
+      "word": "η μέρα",
+      "plural": "οι μέρες",
+      "examples": [
+        "Η μέρα είναι όμορφη.",
+        "Έχω μια καλή μέρα."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_i_mera_m.mp3",
+        "female": "audio/el/nouns/el_noun_i_mera_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_oi_meres_m.mp3",
+        "female": "audio/el/nouns/el_noun_oi_meres_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_i_mera_ex1_m.mp3",
+          "audio/el/nouns/el_noun_i_mera_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_i_mera_ex1_f.mp3",
+          "audio/el/nouns/el_noun_i_mera_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_10",
+      "group": "work",
+      "word": "η εβδομάδα",
+      "plural": "οι εβδομάδες",
+      "examples": [
+        "Η εβδομάδα είναι μεγάλη.",
+        "Δουλεύω πέντε μέρες την εβδομάδα."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_i_evdomada_m.mp3",
+        "female": "audio/el/nouns/el_noun_i_evdomada_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_oi_evdomades_m.mp3",
+        "female": "audio/el/nouns/el_noun_oi_evdomades_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_i_evdomada_ex1_m.mp3",
+          "audio/el/nouns/el_noun_i_evdomada_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_i_evdomada_ex1_f.mp3",
+          "audio/el/nouns/el_noun_i_evdomada_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_11",
+      "group": "work",
+      "word": "ο μήνας",
+      "plural": "οι μήνες",
+      "examples": [
+        "Ο μήνας τελειώνει σχεδόν.",
+        "Πληρώνω το ενοίκιο κάθε μήνα."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_o_minas_m.mp3",
+        "female": "audio/el/nouns/el_noun_o_minas_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_oi_mines_m.mp3",
+        "female": "audio/el/nouns/el_noun_oi_mines_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_o_minas_ex1_m.mp3",
+          "audio/el/nouns/el_noun_o_minas_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_o_minas_ex1_f.mp3",
+          "audio/el/nouns/el_noun_o_minas_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_12",
+      "group": "work",
+      "word": "το έτος",
+      "plural": "τα έτη",
+      "examples": [
+        "Το έτος έχει δώδεκα μήνες.",
+        "Μαθαίνω γερμανικά εδώ και ένα χρόνο."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_to_etos_m.mp3",
+        "female": "audio/el/nouns/el_noun_to_etos_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_ta_eti_m.mp3",
+        "female": "audio/el/nouns/el_noun_ta_eti_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_to_etos_ex1_m.mp3",
+          "audio/el/nouns/el_noun_to_etos_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_to_etos_ex1_f.mp3",
+          "audio/el/nouns/el_noun_to_etos_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_13",
+      "group": "work",
+      "word": "το ρολόι",
+      "plural": "τα ρολόγια",
+      "examples": [
+        "Το ρολόι είναι χαλασμένο.",
+        "Τι ώρα είναι;"
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_to_roloi_m.mp3",
+        "female": "audio/el/nouns/el_noun_to_roloi_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_ta_rologia_m.mp3",
+        "female": "audio/el/nouns/el_noun_ta_rologia_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_to_roloi_ex1_m.mp3",
+          "audio/el/nouns/el_noun_to_roloi_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_to_roloi_ex1_f.mp3",
+          "audio/el/nouns/el_noun_to_roloi_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_14",
+      "group": "work",
+      "word": "το πρωί",
+      "plural": "τα πρωινά",
+      "examples": [
+        "Το πρωί είναι ήσυχο.",
+        "Το πρωί πίνω καφέ."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_to_proi_m.mp3",
+        "female": "audio/el/nouns/el_noun_to_proi_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_ta_proina_m.mp3",
+        "female": "audio/el/nouns/el_noun_ta_proina_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_to_proi_ex1_m.mp3",
+          "audio/el/nouns/el_noun_to_proi_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_to_proi_ex1_f.mp3",
+          "audio/el/nouns/el_noun_to_proi_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_15",
+      "group": "work",
+      "word": "το βράδυ",
+      "plural": "τα βράδια",
+      "examples": [
+        "Το βράδυ είναι όμορφο.",
+        "Το βράδυ βλέπω τηλεόραση."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_to_vrady_m.mp3",
+        "female": "audio/el/nouns/el_noun_to_vrady_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_ta_vradia_m.mp3",
+        "female": "audio/el/nouns/el_noun_ta_vradia_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_to_vrady_ex1_m.mp3",
+          "audio/el/nouns/el_noun_to_vrady_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_to_vrady_ex1_f.mp3",
+          "audio/el/nouns/el_noun_to_vrady_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_01",
+      "group": "leisure",
+      "word": "ο αθλητισμός",
+      "plural": null,
+      "note": "usually singular",
+      "examples": [
+        "Ο αθλητισμός είναι υγιεινός.",
+        "Κάνω αθλητισμό κάθε μέρα."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_o_athlitismos_m.mp3",
+        "female": "audio/el/nouns/el_noun_o_athlitismos_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_o_athlitismos_ex1_m.mp3",
+          "audio/el/nouns/el_noun_o_athlitismos_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_o_athlitismos_ex1_f.mp3",
+          "audio/el/nouns/el_noun_o_athlitismos_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_02",
+      "group": "leisure",
+      "word": "ο κινηματογράφος",
+      "plural": "οι κινηματογράφοι",
+      "examples": [
+        "Ο κινηματογράφος είναι καινούργιος.",
+        "Πηγαίνουμε στον κινηματογράφο."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_o_kinimatografos_m.mp3",
+        "female": "audio/el/nouns/el_noun_o_kinimatografos_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_oi_kinimatografoi_m.mp3",
+        "female": "audio/el/nouns/el_noun_oi_kinimatografoi_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_o_kinimatografos_ex1_m.mp3",
+          "audio/el/nouns/el_noun_o_kinimatografos_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_o_kinimatografos_ex1_f.mp3",
+          "audio/el/nouns/el_noun_o_kinimatografos_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_03",
+      "group": "leisure",
+      "word": "η μουσική",
+      "plural": null,
+      "note": "usually singular",
+      "examples": [
+        "Η μουσική είναι δυνατή.",
+        "Μου αρέσει να ακούω μουσική."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_i_moysiki_m.mp3",
+        "female": "audio/el/nouns/el_noun_i_moysiki_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_i_moysiki_ex1_m.mp3",
+          "audio/el/nouns/el_noun_i_moysiki_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_i_moysiki_ex1_f.mp3",
+          "audio/el/nouns/el_noun_i_moysiki_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_04",
+      "group": "leisure",
+      "word": "το πάρκο",
+      "plural": "τα πάρκα",
+      "examples": [
+        "Το πάρκο είναι μεγάλο.",
+        "Πηγαίνουμε στο πάρκο."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_to_parko_m.mp3",
+        "female": "audio/el/nouns/el_noun_to_parko_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_ta_parka_m.mp3",
+        "female": "audio/el/nouns/el_noun_ta_parka_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_to_parko_ex1_m.mp3",
+          "audio/el/nouns/el_noun_to_parko_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_to_parko_ex1_f.mp3",
+          "audio/el/nouns/el_noun_to_parko_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_05",
+      "group": "leisure",
+      "word": "ο καιρός",
+      "plural": null,
+      "note": "usually singular",
+      "examples": [
+        "Ο καιρός είναι καλός.",
+        "Πώς είναι ο καιρός σήμερα;"
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_o_kairos_m.mp3",
+        "female": "audio/el/nouns/el_noun_o_kairos_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_o_kairos_ex1_m.mp3",
+          "audio/el/nouns/el_noun_o_kairos_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_o_kairos_ex1_f.mp3",
+          "audio/el/nouns/el_noun_o_kairos_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_06",
+      "group": "leisure",
+      "word": "το βιβλίο",
+      "plural": "τα βιβλία",
+      "examples": [
+        "Το βιβλίο είναι ενδιαφέρον.",
+        "Διαβάζω ένα βιβλίο."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_to_vivlio_m.mp3",
+        "female": "audio/el/nouns/el_noun_to_vivlio_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_ta_vivlia_m.mp3",
+        "female": "audio/el/nouns/el_noun_ta_vivlia_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_to_vivlio_ex1_m.mp3",
+          "audio/el/nouns/el_noun_to_vivlio_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_to_vivlio_ex1_f.mp3",
+          "audio/el/nouns/el_noun_to_vivlio_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_07",
+      "group": "leisure",
+      "word": "η ταινία",
+      "plural": "οι ταινίες",
+      "examples": [
+        "Η ταινία είναι καλή.",
+        "Βλέπω μια ταινία."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_i_tainia_m.mp3",
+        "female": "audio/el/nouns/el_noun_i_tainia_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_oi_tainies_m.mp3",
+        "female": "audio/el/nouns/el_noun_oi_tainies_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_i_tainia_ex1_m.mp3",
+          "audio/el/nouns/el_noun_i_tainia_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_i_tainia_ex1_f.mp3",
+          "audio/el/nouns/el_noun_i_tainia_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_08",
+      "group": "leisure",
+      "word": "το παιχνίδι",
+      "plural": "τα παιχνίδια",
+      "examples": [
+        "Το παιχνίδι είναι διασκεδαστικό.",
+        "Παίζουμε ένα παιχνίδι."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_to_paichnidi_m.mp3",
+        "female": "audio/el/nouns/el_noun_to_paichnidi_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_ta_paichnidia_m.mp3",
+        "female": "audio/el/nouns/el_noun_ta_paichnidia_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_to_paichnidi_ex1_m.mp3",
+          "audio/el/nouns/el_noun_to_paichnidi_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_to_paichnidi_ex1_f.mp3",
+          "audio/el/nouns/el_noun_to_paichnidi_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_09",
+      "group": "leisure",
+      "word": "η μπάλα",
+      "plural": "οι μπάλες",
+      "examples": [
+        "Η μπάλα είναι στρογγυλή.",
+        "Τα παιδιά παίζουν με την μπάλα."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_i_mpala_m.mp3",
+        "female": "audio/el/nouns/el_noun_i_mpala_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_oi_mpales_m.mp3",
+        "female": "audio/el/nouns/el_noun_oi_mpales_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_i_mpala_ex1_m.mp3",
+          "audio/el/nouns/el_noun_i_mpala_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_i_mpala_ex1_f.mp3",
+          "audio/el/nouns/el_noun_i_mpala_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_10",
+      "group": "leisure",
+      "word": "το ποδήλατο",
+      "plural": "τα ποδήλατα",
+      "examples": [
+        "Το ποδήλατο είναι καινούργιο.",
+        "Πηγαίνω με το ποδήλατο."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_to_podilato_m.mp3",
+        "female": "audio/el/nouns/el_noun_to_podilato_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_ta_podilata_m.mp3",
+        "female": "audio/el/nouns/el_noun_ta_podilata_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_to_podilato_ex1_m.mp3",
+          "audio/el/nouns/el_noun_to_podilato_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_to_podilato_ex1_f.mp3",
+          "audio/el/nouns/el_noun_to_podilato_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_11",
+      "group": "leisure",
+      "word": "η λίμνη",
+      "plural": "οι λίμνες",
+      "examples": [
+        "Η λίμνη είναι βαθιά.",
+        "Κολυμπάμε στη λίμνη."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_i_limni_m.mp3",
+        "female": "audio/el/nouns/el_noun_i_limni_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_oi_limnes_m.mp3",
+        "female": "audio/el/nouns/el_noun_oi_limnes_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_i_limni_ex1_m.mp3",
+          "audio/el/nouns/el_noun_i_limni_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_i_limni_ex1_f.mp3",
+          "audio/el/nouns/el_noun_i_limni_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_12",
+      "group": "leisure",
+      "word": "το βουνό",
+      "plural": "τα βουνά",
+      "examples": [
+        "Το βουνό είναι ψηλό.",
+        "Περπατάμε στα βουνά."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_to_voyno_m.mp3",
+        "female": "audio/el/nouns/el_noun_to_voyno_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_ta_voyna_m.mp3",
+        "female": "audio/el/nouns/el_noun_ta_voyna_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_to_voyno_ex1_m.mp3",
+          "audio/el/nouns/el_noun_to_voyno_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_to_voyno_ex1_f.mp3",
+          "audio/el/nouns/el_noun_to_voyno_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_13",
+      "group": "leisure",
+      "word": "η πόλη",
+      "plural": "οι πόλεις",
+      "examples": [
+        "Η πόλη είναι μεγάλη.",
+        "Μένω σε μια μικρή πόλη."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_i_poli_m.mp3",
+        "female": "audio/el/nouns/el_noun_i_poli_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_oi_poleis_m.mp3",
+        "female": "audio/el/nouns/el_noun_oi_poleis_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_i_poli_ex1_m.mp3",
+          "audio/el/nouns/el_noun_i_poli_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_i_poli_ex1_f.mp3",
+          "audio/el/nouns/el_noun_i_poli_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_14",
+      "group": "leisure",
+      "word": "η χώρα",
+      "plural": "οι χώρες",
+      "examples": [
+        "Η χώρα είναι όμορφη.",
+        "Κατάγομαι από μια ζεστή χώρα."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_i_chora_m.mp3",
+        "female": "audio/el/nouns/el_noun_i_chora_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_oi_chores_m.mp3",
+        "female": "audio/el/nouns/el_noun_oi_chores_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_i_chora_ex1_m.mp3",
+          "audio/el/nouns/el_noun_i_chora_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_i_chora_ex1_f.mp3",
+          "audio/el/nouns/el_noun_i_chora_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_15",
+      "group": "leisure",
+      "word": "ο δρόμος",
+      "plural": "οι δρόμοι",
+      "examples": [
+        "Ο δρόμος είναι μακρύς.",
+        "Μένω σε αυτόν τον δρόμο."
+      ],
+      "audio": {
+        "male": "audio/el/nouns/el_noun_o_dromos_m.mp3",
+        "female": "audio/el/nouns/el_noun_o_dromos_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/el/nouns/el_noun_oi_dromoi_m.mp3",
+        "female": "audio/el/nouns/el_noun_oi_dromoi_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/el/nouns/el_noun_o_dromos_ex1_m.mp3",
+          "audio/el/nouns/el_noun_o_dromos_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/el/nouns/el_noun_o_dromos_ex1_f.mp3",
+          "audio/el/nouns/el_noun_o_dromos_ex2_f.mp3"
+        ]
+      }
+    }
+  ]
 }

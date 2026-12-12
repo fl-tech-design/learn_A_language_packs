@@ -1,827 +1,2245 @@
 {
-    "language": "de",
-    "category": "nouns",
-    "level": "a1",
-    "entries": [
-        {
-            "id": "people_01",
-            "group": "people",
-            "word": "der Mann",
-            "plural": "die Männer",
-            "examples": [
-                "Der Mann ist groß.",
-                "Ich kenne den Mann."
-            ]
-        },
-        {
-            "id": "people_02",
-            "group": "people",
-            "word": "die Frau",
-            "plural": "die Frauen",
-            "examples": [
-                "Die Frau ist Lehrerin.",
-                "Die Frau wohnt hier."
-            ]
-        },
-        {
-            "id": "people_03",
-            "group": "people",
-            "word": "das Kind",
-            "plural": "die Kinder",
-            "examples": [
-                "Das Kind spielt im Garten.",
-                "Ich sehe ein Kind."
-            ]
-        },
-        {
-            "id": "people_04",
-            "group": "people",
-            "word": "die Familie",
-            "plural": "die Familien",
-            "examples": [
-                "Meine Familie ist groß.",
-                "Die Familie wohnt in Berlin."
-            ]
-        },
-        {
-            "id": "people_05",
-            "group": "people",
-            "word": "der Freund",
-            "plural": "die Freunde",
-            "examples": [
-                "Das ist mein Freund.",
-                "Mein Freund kommt aus Spanien."
-            ]
-        },
-        {
-            "id": "people_06",
-            "group": "people",
-            "word": "die Freundin",
-            "plural": "die Freundinnen",
-            "examples": [
-                "Meine Freundin heißt Anna.",
-                "Ich treffe meine Freundin."
-            ]
-        },
-        {
-            "id": "people_07",
-            "group": "people",
-            "word": "der Vater",
-            "plural": "die Väter",
-            "examples": [
-                "Mein Vater arbeitet viel.",
-                "Der Vater kocht heute."
-            ]
-        },
-        {
-            "id": "people_08",
-            "group": "people",
-            "word": "die Mutter",
-            "plural": "die Mütter",
-            "examples": [
-                "Meine Mutter ist Ärztin.",
-                "Die Mutter liest ein Buch."
-            ]
-        },
-        {
-            "id": "people_09",
-            "group": "people",
-            "word": "der Bruder",
-            "plural": "die Brüder",
-            "examples": [
-                "Mein Bruder ist zehn Jahre alt.",
-                "Ich habe einen Bruder."
-            ]
-        },
-        {
-            "id": "people_10",
-            "group": "people",
-            "word": "die Schwester",
-            "plural": "die Schwestern",
-            "examples": [
-                "Meine Schwester wohnt in Hamburg.",
-                "Ich liebe meine Schwester."
-            ]
-        },
-        {
-            "id": "people_11",
-            "group": "people",
-            "word": "der Sohn",
-            "plural": "die Söhne",
-            "examples": [
-                "Der Sohn spielt Fußball.",
-                "Das ist mein Sohn."
-            ]
-        },
-        {
-            "id": "people_12",
-            "group": "people",
-            "word": "die Tochter",
-            "plural": "die Töchter",
-            "examples": [
-                "Meine Tochter geht zur Schule.",
-                "Sie hat eine Tochter."
-            ]
-        },
-        {
-            "id": "people_13",
-            "group": "people",
-            "word": "der Junge",
-            "plural": "die Jungen",
-            "examples": [
-                "Der Junge ist sehr nett.",
-                "Der Junge spielt gern."
-            ]
-        },
-        {
-            "id": "people_14",
-            "group": "people",
-            "word": "das Mädchen",
-            "plural": "die Mädchen",
-            "examples": [
-                "Das Mädchen singt schön.",
-                "Ich kenne das Mädchen."
-            ]
-        },
-        {
-            "id": "people_15",
-            "group": "people",
-            "word": "der Nachbar",
-            "plural": "die Nachbarn",
-            "examples": [
-                "Mein Nachbar ist freundlich.",
-                "Der Nachbar hilft mir."
-            ]
-        },
-        {
-            "id": "home_01",
-            "group": "home",
-            "word": "die Wohnung",
-            "plural": "die Wohnungen",
-            "examples": [
-                "Die Wohnung ist klein.",
-                "Ich suche eine Wohnung."
-            ]
-        },
-        {
-            "id": "home_02",
-            "group": "home",
-            "word": "das Haus",
-            "plural": "die Häuser",
-            "examples": [
-                "Das Haus ist alt.",
-                "Wir haben ein Haus."
-            ]
-        },
-        {
-            "id": "home_03",
-            "group": "home",
-            "word": "das Zimmer",
-            "plural": "die Zimmer",
-            "examples": [
-                "Mein Zimmer ist groß.",
-                "Das Zimmer hat ein Fenster."
-            ]
-        },
-        {
-            "id": "home_04",
-            "group": "home",
-            "word": "die Küche",
-            "plural": "die Küchen",
-            "examples": [
-                "Die Küche ist modern.",
-                "Ich koche in der Küche."
-            ]
-        },
-        {
-            "id": "home_05",
-            "group": "home",
-            "word": "das Bad",
-            "plural": "die Bäder",
-            "examples": [
-                "Das Bad ist sauber.",
-                "Ich putze das Bad."
-            ]
-        },
-        {
-            "id": "home_06",
-            "group": "home",
-            "word": "das Schlafzimmer",
-            "plural": "die Schlafzimmer",
-            "examples": [
-                "Das Schlafzimmer ist oben.",
-                "Ich schlafe im Schlafzimmer."
-            ]
-        },
-        {
-            "id": "home_07",
-            "group": "home",
-            "word": "das Wohnzimmer",
-            "plural": "die Wohnzimmer",
-            "examples": [
-                "Im Wohnzimmer steht ein Sofa.",
-                "Wir sitzen im Wohnzimmer."
-            ]
-        },
-        {
-            "id": "home_08",
-            "group": "home",
-            "word": "der Tisch",
-            "plural": "die Tische",
-            "examples": [
-                "Der Tisch ist groß.",
-                "Das Buch liegt auf dem Tisch."
-            ]
-        },
-        {
-            "id": "home_09",
-            "group": "home",
-            "word": "der Stuhl",
-            "plural": "die Stühle",
-            "examples": [
-                "Der Stuhl ist bequem.",
-                "Ich sitze auf dem Stuhl."
-            ]
-        },
-        {
-            "id": "home_10",
-            "group": "home",
-            "word": "das Bett",
-            "plural": "die Betten",
-            "examples": [
-                "Das Bett ist weich.",
-                "Ich gehe ins Bett."
-            ]
-        },
-        {
-            "id": "home_11",
-            "group": "home",
-            "word": "der Schrank",
-            "plural": "die Schränke",
-            "examples": [
-                "Der Schrank ist neu.",
-                "Die Kleidung ist im Schrank."
-            ]
-        },
-        {
-            "id": "home_12",
-            "group": "home",
-            "word": "das Sofa",
-            "plural": "die Sofas",
-            "examples": [
-                "Das Sofa ist grau.",
-                "Wir sitzen auf dem Sofa."
-            ]
-        },
-        {
-            "id": "home_13",
-            "group": "home",
-            "word": "die Lampe",
-            "plural": "die Lampen",
-            "examples": [
-                "Die Lampe ist kaputt.",
-                "Die Lampe steht auf dem Tisch."
-            ]
-        },
-        {
-            "id": "home_14",
-            "group": "home",
-            "word": "die Tür",
-            "plural": "die Türen",
-            "examples": [
-                "Die Tür ist offen.",
-                "Bitte schließe die Tür."
-            ]
-        },
-        {
-            "id": "home_15",
-            "group": "home",
-            "word": "das Fenster",
-            "plural": "die Fenster",
-            "examples": [
-                "Das Fenster ist groß.",
-                "Öffne bitte das Fenster."
-            ]
-        },
-        {
-            "id": "home_16",
-            "group": "home",
-            "word": "der Balkon",
-            "plural": "die Balkone",
-            "examples": [
-                "Wir haben einen Balkon.",
-                "Ich sitze gern auf dem Balkon."
-            ]
-        },
-        {
-            "id": "home_17",
-            "group": "home",
-            "word": "der Garten",
-            "plural": "die Gärten",
-            "examples": [
-                "Der Garten ist schön.",
-                "Die Kinder spielen im Garten."
-            ]
-        },
-        {
-            "id": "home_18",
-            "group": "home",
-            "word": "die Miete",
-            "plural": "die Mieten",
-            "examples": [
-                "Die Miete ist teuer.",
-                "Ich zahle die Miete am Monatsende."
-            ]
-        },
-        {
-            "id": "food_01",
-            "group": "food",
-            "word": "das Brot",
-            "plural": "die Brote",
-            "examples": [
-                "Das Brot ist frisch.",
-                "Ich kaufe Brot beim Bäcker."
-            ]
-        },
-        {
-            "id": "food_02",
-            "group": "food",
-            "word": "der Käse",
-            "plural": "die Käse",
-            "examples": [
-                "Der Käse schmeckt gut.",
-                "Ich esse Brot mit Käse."
-            ]
-        },
-        {
-            "id": "food_03",
-            "group": "food",
-            "word": "der Apfel",
-            "plural": "die Äpfel",
-            "examples": [
-                "Der Apfel ist rot.",
-                "Ich esse jeden Tag einen Apfel."
-            ]
-        },
-        {
-            "id": "food_04",
-            "group": "food",
-            "word": "die Banane",
-            "plural": "die Bananen",
-            "examples": [
-                "Die Banane ist gelb.",
-                "Ich kaufe drei Bananen."
-            ]
-        },
-        {
-            "id": "food_05",
-            "group": "food",
-            "word": "das Wasser",
-            "plural": null,
-            "note": "meist Singular",
-            "examples": [
-                "Das Wasser ist kalt.",
-                "Ich trinke viel Wasser."
-            ]
-        },
-        {
-            "id": "food_06",
-            "group": "food",
-            "word": "der Kaffee",
-            "plural": null,
-            "note": "meist Singular",
-            "examples": [
-                "Der Kaffee ist heiß.",
-                "Ich möchte einen Kaffee, bitte."
-            ]
-        },
-        {
-            "id": "food_07",
-            "group": "food",
-            "word": "der Tee",
-            "plural": "die Tees",
-            "examples": [
-                "Der Tee schmeckt gut.",
-                "Ich trinke gern Tee."
-            ]
-        },
-        {
-            "id": "food_08",
-            "group": "food",
-            "word": "die Milch",
-            "plural": null,
-            "note": "meist ohne Plural",
-            "examples": [
-                "Die Milch ist frisch.",
-                "Ich brauche Milch für den Kuchen."
-            ]
-        },
-        {
-            "id": "food_09",
-            "group": "food",
-            "word": "das Ei",
-            "plural": "die Eier",
-            "examples": [
-                "Das Ei ist gekocht.",
-                "Ich esse zwei Eier zum Frühstück."
-            ]
-        },
-        {
-            "id": "food_10",
-            "group": "food",
-            "word": "der Fisch",
-            "plural": "die Fische",
-            "examples": [
-                "Der Fisch ist lecker.",
-                "Ich esse gern Fisch."
-            ]
-        },
-        {
-            "id": "food_11",
-            "group": "food",
-            "word": "das Fleisch",
-            "plural": null,
-            "note": "meist Singular",
-            "examples": [
-                "Das Fleisch ist teuer.",
-                "Ich esse kein Fleisch."
-            ]
-        },
-        {
-            "id": "food_12",
-            "group": "food",
-            "word": "der Salat",
-            "plural": "die Salate",
-            "examples": [
-                "Der Salat ist frisch.",
-                "Ich nehme den Salat."
-            ]
-        },
-        {
-            "id": "food_13",
-            "group": "food",
-            "word": "die Suppe",
-            "plural": "die Suppen",
-            "examples": [
-                "Die Suppe ist warm.",
-                "Die Suppe schmeckt gut."
-            ]
-        },
-        {
-            "id": "food_14",
-            "group": "food",
-            "word": "der Kuchen",
-            "plural": "die Kuchen",
-            "examples": [
-                "Der Kuchen ist süß.",
-                "Ich backe einen Kuchen."
-            ]
-        },
-        {
-            "id": "food_15",
-            "group": "food",
-            "word": "das Eis",
-            "plural": null,
-            "note": "meist Singular",
-            "examples": [
-                "Das Eis ist kalt.",
-                "Ich möchte ein Eis, bitte."
-            ]
-        },
-        {
-            "id": "food_16",
-            "group": "food",
-            "word": "das Obst",
-            "plural": null,
-            "note": "meist Singular",
-            "examples": [
-                "Das Obst ist frisch.",
-                "Ich esse viel Obst."
-            ]
-        },
-        {
-            "id": "food_17",
-            "group": "food",
-            "word": "das Gemüse",
-            "plural": null,
-            "note": "meist Singular",
-            "examples": [
-                "Das Gemüse ist gesund.",
-                "Ich kaufe Gemüse auf dem Markt."
-            ]
-        },
-        {
-            "id": "food_18",
-            "group": "food",
-            "word": "der Saft",
-            "plural": "die Säfte",
-            "examples": [
-                "Der Saft ist süß.",
-                "Ich trinke einen Saft."
-            ]
-        },
-        {
-            "id": "work_01",
-            "group": "work",
-            "word": "die Arbeit",
-            "plural": "die Arbeiten",
-            "examples": [
-                "Die Arbeit macht mir Spaß.",
-                "Ich gehe zur Arbeit."
-            ]
-        },
-        {
-            "id": "work_02",
-            "group": "work",
-            "word": "der Beruf",
-            "plural": "die Berufe",
-            "examples": [
-                "Was ist dein Beruf?",
-                "Mein Beruf ist Lehrer."
-            ]
-        },
-        {
-            "id": "work_03",
-            "group": "work",
-            "word": "das Büro",
-            "plural": "die Büros",
-            "examples": [
-                "Das Büro ist im dritten Stock.",
-                "Ich arbeite im Büro."
-            ]
-        },
-        {
-            "id": "work_04",
-            "group": "work",
-            "word": "der Termin",
-            "plural": "die Termine",
-            "examples": [
-                "Ich habe einen Termin um 10 Uhr.",
-                "Der Termin ist wichtig."
-            ]
-        },
-        {
-            "id": "work_05",
-            "group": "work",
-            "word": "die Pause",
-            "plural": "die Pausen",
-            "examples": [
-                "Wir machen eine Pause.",
-                "Die Pause ist um 12 Uhr."
-            ]
-        },
-        {
-            "id": "work_06",
-            "group": "work",
-            "word": "der Computer",
-            "plural": "die Computer",
-            "examples": [
-                "Der Computer ist neu.",
-                "Ich arbeite am Computer."
-            ]
-        },
-        {
-            "id": "work_07",
-            "group": "work",
-            "word": "das Telefon",
-            "plural": "die Telefone",
-            "examples": [
-                "Das Telefon klingelt.",
-                "Mein Telefon ist kaputt."
-            ]
-        },
-        {
-            "id": "work_08",
-            "group": "work",
-            "word": "die E-Mail",
-            "plural": "die E-Mails",
-            "examples": [
-                "Ich schreibe eine E-Mail.",
-                "Ich habe eine E-Mail bekommen."
-            ]
-        },
-        {
-            "id": "work_09",
-            "group": "work",
-            "word": "der Tag",
-            "plural": "die Tage",
-            "examples": [
-                "Der Tag ist schön.",
-                "Ich habe einen guten Tag."
-            ]
-        },
-        {
-            "id": "work_10",
-            "group": "work",
-            "word": "die Woche",
-            "plural": "die Wochen",
-            "examples": [
-                "Die Woche ist lang.",
-                "Ich arbeite fünf Tage pro Woche."
-            ]
-        },
-        {
-            "id": "work_11",
-            "group": "work",
-            "word": "der Monat",
-            "plural": "die Monate",
-            "examples": [
-                "Der Monat ist fast vorbei.",
-                "Ich zahle die Miete jeden Monat."
-            ]
-        },
-        {
-            "id": "work_12",
-            "group": "work",
-            "word": "das Jahr",
-            "plural": "die Jahre",
-            "examples": [
-                "Das Jahr hat zwölf Monate.",
-                "Ich lerne seit einem Jahr Deutsch."
-            ]
-        },
-        {
-            "id": "work_13",
-            "group": "work",
-            "word": "die Uhr",
-            "plural": "die Uhren",
-            "examples": [
-                "Die Uhr ist kaputt.",
-                "Wie viel Uhr ist es?"
-            ]
-        },
-        {
-            "id": "work_14",
-            "group": "work",
-            "word": "der Morgen",
-            "plural": "die Morgen",
-            "examples": [
-                "Der Morgen ist ruhig.",
-                "Am Morgen trinke ich Kaffee."
-            ]
-        },
-        {
-            "id": "work_15",
-            "group": "work",
-            "word": "der Abend",
-            "plural": "die Abende",
-            "examples": [
-                "Der Abend ist schön.",
-                "Am Abend sehe ich fern."
-            ]
-        },
-        {
-            "id": "leisure_01",
-            "group": "leisure",
-            "word": "der Sport",
-            "plural": null,
-            "note": "meist Singular",
-            "examples": [
-                "Sport ist gesund.",
-                "Ich mache jeden Tag Sport."
-            ]
-        },
-        {
-            "id": "leisure_02",
-            "group": "leisure",
-            "word": "das Kino",
-            "plural": "die Kinos",
-            "examples": [
-                "Das Kino ist neu.",
-                "Wir gehen ins Kino."
-            ]
-        },
-        {
-            "id": "leisure_03",
-            "group": "leisure",
-            "word": "die Musik",
-            "plural": null,
-            "note": "meist Singular",
-            "examples": [
-                "Die Musik ist laut.",
-                "Ich höre gern Musik."
-            ]
-        },
-        {
-            "id": "leisure_04",
-            "group": "leisure",
-            "word": "der Park",
-            "plural": "die Parks",
-            "examples": [
-                "Der Park ist groß.",
-                "Wir gehen in den Park."
-            ]
-        },
-        {
-            "id": "leisure_05",
-            "group": "leisure",
-            "word": "das Wetter",
-            "plural": null,
-            "note": "meist Singular",
-            "examples": [
-                "Das Wetter ist schön.",
-                "Wie ist das Wetter heute?"
-            ]
-        },
-        {
-            "id": "leisure_06",
-            "group": "leisure",
-            "word": "das Buch",
-            "plural": "die Bücher",
-            "examples": [
-                "Das Buch ist interessant.",
-                "Ich lese ein Buch."
-            ]
-        },
-        {
-            "id": "leisure_07",
-            "group": "leisure",
-            "word": "der Film",
-            "plural": "die Filme",
-            "examples": [
-                "Der Film ist gut.",
-                "Ich sehe einen Film."
-            ]
-        },
-        {
-            "id": "leisure_08",
-            "group": "leisure",
-            "word": "das Spiel",
-            "plural": "die Spiele",
-            "examples": [
-                "Das Spiel ist lustig.",
-                "Wir spielen ein Spiel."
-            ]
-        },
-        {
-            "id": "leisure_09",
-            "group": "leisure",
-            "word": "der Ball",
-            "plural": "die Bälle",
-            "examples": [
-                "Der Ball ist rund.",
-                "Die Kinder spielen mit dem Ball."
-            ]
-        },
-        {
-            "id": "leisure_10",
-            "group": "leisure",
-            "word": "das Fahrrad",
-            "plural": "die Fahrräder",
-            "examples": [
-                "Das Fahrrad ist neu.",
-                "Ich fahre mit dem Fahrrad."
-            ]
-        },
-        {
-            "id": "leisure_11",
-            "group": "leisure",
-            "word": "der See",
-            "plural": "die Seen",
-            "examples": [
-                "Der See ist tief.",
-                "Wir schwimmen im See."
-            ]
-        },
-        {
-            "id": "leisure_12",
-            "group": "leisure",
-            "word": "der Berg",
-            "plural": "die Berge",
-            "examples": [
-                "Der Berg ist hoch.",
-                "Wir wandern in den Bergen."
-            ]
-        },
-        {
-            "id": "leisure_13",
-            "group": "leisure",
-            "word": "die Stadt",
-            "plural": "die Städte",
-            "examples": [
-                "Die Stadt ist groß.",
-                "Ich wohne in einer kleinen Stadt."
-            ]
-        },
-        {
-            "id": "leisure_14",
-            "group": "leisure",
-            "word": "das Land",
-            "plural": "die Länder",
-            "examples": [
-                "Das Land ist schön.",
-                "Ich komme aus einem warmen Land."
-            ]
-        },
-        {
-            "id": "leisure_15",
-            "group": "leisure",
-            "word": "die Straße",
-            "plural": "die Straßen",
-            "examples": [
-                "Die Straße ist lang.",
-                "Ich wohne in dieser Straße."
-            ]
-        }
-    ]
+  "language": "de",
+  "category": "nouns",
+  "level": "a1",
+  "entries": [
+    {
+      "id": "people_01",
+      "group": "people",
+      "word": "der Mann",
+      "plural": "die Männer",
+      "examples": [
+        "Der Mann ist groß.",
+        "Ich kenne den Mann."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_der_mann_m.mp3",
+        "female": "audio/de/nouns/de_noun_der_mann_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_maenner_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_maenner_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_der_mann_ex1_m.mp3",
+          "audio/de/nouns/de_noun_der_mann_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_der_mann_ex1_f.mp3",
+          "audio/de/nouns/de_noun_der_mann_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_02",
+      "group": "people",
+      "word": "die Frau",
+      "plural": "die Frauen",
+      "examples": [
+        "Die Frau ist Lehrerin.",
+        "Die Frau wohnt hier."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_die_frau_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_frau_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_frauen_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_frauen_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_die_frau_ex1_m.mp3",
+          "audio/de/nouns/de_noun_die_frau_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_die_frau_ex1_f.mp3",
+          "audio/de/nouns/de_noun_die_frau_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_03",
+      "group": "people",
+      "word": "das Kind",
+      "plural": "die Kinder",
+      "examples": [
+        "Das Kind spielt im Garten.",
+        "Ich sehe ein Kind."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_das_kind_m.mp3",
+        "female": "audio/de/nouns/de_noun_das_kind_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_kinder_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_kinder_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_das_kind_ex1_m.mp3",
+          "audio/de/nouns/de_noun_das_kind_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_das_kind_ex1_f.mp3",
+          "audio/de/nouns/de_noun_das_kind_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_04",
+      "group": "people",
+      "word": "die Familie",
+      "plural": "die Familien",
+      "examples": [
+        "Meine Familie ist groß.",
+        "Die Familie wohnt in Berlin."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_die_familie_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_familie_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_familien_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_familien_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_die_familie_ex1_m.mp3",
+          "audio/de/nouns/de_noun_die_familie_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_die_familie_ex1_f.mp3",
+          "audio/de/nouns/de_noun_die_familie_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_05",
+      "group": "people",
+      "word": "der Freund",
+      "plural": "die Freunde",
+      "examples": [
+        "Das ist mein Freund.",
+        "Mein Freund kommt aus Spanien."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_der_freund_m.mp3",
+        "female": "audio/de/nouns/de_noun_der_freund_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_freunde_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_freunde_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_der_freund_ex1_m.mp3",
+          "audio/de/nouns/de_noun_der_freund_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_der_freund_ex1_f.mp3",
+          "audio/de/nouns/de_noun_der_freund_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_06",
+      "group": "people",
+      "word": "die Freundin",
+      "plural": "die Freundinnen",
+      "examples": [
+        "Meine Freundin heißt Anna.",
+        "Ich treffe meine Freundin."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_die_freundin_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_freundin_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_freundinnen_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_freundinnen_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_die_freundin_ex1_m.mp3",
+          "audio/de/nouns/de_noun_die_freundin_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_die_freundin_ex1_f.mp3",
+          "audio/de/nouns/de_noun_die_freundin_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_07",
+      "group": "people",
+      "word": "der Vater",
+      "plural": "die Väter",
+      "examples": [
+        "Mein Vater arbeitet viel.",
+        "Der Vater kocht heute."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_der_vater_m.mp3",
+        "female": "audio/de/nouns/de_noun_der_vater_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_vaeter_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_vaeter_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_der_vater_ex1_m.mp3",
+          "audio/de/nouns/de_noun_der_vater_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_der_vater_ex1_f.mp3",
+          "audio/de/nouns/de_noun_der_vater_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_08",
+      "group": "people",
+      "word": "die Mutter",
+      "plural": "die Mütter",
+      "examples": [
+        "Meine Mutter ist Ärztin.",
+        "Die Mutter liest ein Buch."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_die_mutter_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_mutter_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_muetter_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_muetter_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_die_mutter_ex1_m.mp3",
+          "audio/de/nouns/de_noun_die_mutter_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_die_mutter_ex1_f.mp3",
+          "audio/de/nouns/de_noun_die_mutter_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_09",
+      "group": "people",
+      "word": "der Bruder",
+      "plural": "die Brüder",
+      "examples": [
+        "Mein Bruder ist zehn Jahre alt.",
+        "Ich habe einen Bruder."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_der_bruder_m.mp3",
+        "female": "audio/de/nouns/de_noun_der_bruder_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_brueder_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_brueder_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_der_bruder_ex1_m.mp3",
+          "audio/de/nouns/de_noun_der_bruder_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_der_bruder_ex1_f.mp3",
+          "audio/de/nouns/de_noun_der_bruder_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_10",
+      "group": "people",
+      "word": "die Schwester",
+      "plural": "die Schwestern",
+      "examples": [
+        "Meine Schwester wohnt in Hamburg.",
+        "Ich liebe meine Schwester."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_die_schwester_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_schwester_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_schwestern_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_schwestern_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_die_schwester_ex1_m.mp3",
+          "audio/de/nouns/de_noun_die_schwester_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_die_schwester_ex1_f.mp3",
+          "audio/de/nouns/de_noun_die_schwester_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_11",
+      "group": "people",
+      "word": "der Sohn",
+      "plural": "die Söhne",
+      "examples": [
+        "Der Sohn spielt Fußball.",
+        "Das ist mein Sohn."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_der_sohn_m.mp3",
+        "female": "audio/de/nouns/de_noun_der_sohn_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_soehne_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_soehne_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_der_sohn_ex1_m.mp3",
+          "audio/de/nouns/de_noun_der_sohn_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_der_sohn_ex1_f.mp3",
+          "audio/de/nouns/de_noun_der_sohn_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_12",
+      "group": "people",
+      "word": "die Tochter",
+      "plural": "die Töchter",
+      "examples": [
+        "Meine Tochter geht zur Schule.",
+        "Sie hat eine Tochter."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_die_tochter_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_tochter_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_toechter_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_toechter_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_die_tochter_ex1_m.mp3",
+          "audio/de/nouns/de_noun_die_tochter_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_die_tochter_ex1_f.mp3",
+          "audio/de/nouns/de_noun_die_tochter_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_13",
+      "group": "people",
+      "word": "der Junge",
+      "plural": "die Jungen",
+      "examples": [
+        "Der Junge ist sehr nett.",
+        "Der Junge spielt gern."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_der_junge_m.mp3",
+        "female": "audio/de/nouns/de_noun_der_junge_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_jungen_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_jungen_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_der_junge_ex1_m.mp3",
+          "audio/de/nouns/de_noun_der_junge_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_der_junge_ex1_f.mp3",
+          "audio/de/nouns/de_noun_der_junge_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_14",
+      "group": "people",
+      "word": "das Mädchen",
+      "plural": "die Mädchen",
+      "examples": [
+        "Das Mädchen singt schön.",
+        "Ich kenne das Mädchen."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_das_maedchen_m.mp3",
+        "female": "audio/de/nouns/de_noun_das_maedchen_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_maedchen_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_maedchen_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_das_maedchen_ex1_m.mp3",
+          "audio/de/nouns/de_noun_das_maedchen_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_das_maedchen_ex1_f.mp3",
+          "audio/de/nouns/de_noun_das_maedchen_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_15",
+      "group": "people",
+      "word": "der Nachbar",
+      "plural": "die Nachbarn",
+      "examples": [
+        "Mein Nachbar ist freundlich.",
+        "Der Nachbar hilft mir."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_der_nachbar_m.mp3",
+        "female": "audio/de/nouns/de_noun_der_nachbar_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_nachbarn_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_nachbarn_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_der_nachbar_ex1_m.mp3",
+          "audio/de/nouns/de_noun_der_nachbar_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_der_nachbar_ex1_f.mp3",
+          "audio/de/nouns/de_noun_der_nachbar_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_01",
+      "group": "home",
+      "word": "die Wohnung",
+      "plural": "die Wohnungen",
+      "examples": [
+        "Die Wohnung ist klein.",
+        "Ich suche eine Wohnung."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_die_wohnung_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_wohnung_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_wohnungen_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_wohnungen_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_die_wohnung_ex1_m.mp3",
+          "audio/de/nouns/de_noun_die_wohnung_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_die_wohnung_ex1_f.mp3",
+          "audio/de/nouns/de_noun_die_wohnung_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_02",
+      "group": "home",
+      "word": "das Haus",
+      "plural": "die Häuser",
+      "examples": [
+        "Das Haus ist alt.",
+        "Wir haben ein Haus."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_das_haus_m.mp3",
+        "female": "audio/de/nouns/de_noun_das_haus_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_haeuser_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_haeuser_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_das_haus_ex1_m.mp3",
+          "audio/de/nouns/de_noun_das_haus_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_das_haus_ex1_f.mp3",
+          "audio/de/nouns/de_noun_das_haus_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_03",
+      "group": "home",
+      "word": "das Zimmer",
+      "plural": "die Zimmer",
+      "examples": [
+        "Mein Zimmer ist groß.",
+        "Das Zimmer hat ein Fenster."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_das_zimmer_m.mp3",
+        "female": "audio/de/nouns/de_noun_das_zimmer_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_zimmer_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_zimmer_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_das_zimmer_ex1_m.mp3",
+          "audio/de/nouns/de_noun_das_zimmer_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_das_zimmer_ex1_f.mp3",
+          "audio/de/nouns/de_noun_das_zimmer_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_04",
+      "group": "home",
+      "word": "die Küche",
+      "plural": "die Küchen",
+      "examples": [
+        "Die Küche ist modern.",
+        "Ich koche in der Küche."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_die_kueche_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_kueche_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_kuechen_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_kuechen_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_die_kueche_ex1_m.mp3",
+          "audio/de/nouns/de_noun_die_kueche_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_die_kueche_ex1_f.mp3",
+          "audio/de/nouns/de_noun_die_kueche_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_05",
+      "group": "home",
+      "word": "das Bad",
+      "plural": "die Bäder",
+      "examples": [
+        "Das Bad ist sauber.",
+        "Ich putze das Bad."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_das_bad_m.mp3",
+        "female": "audio/de/nouns/de_noun_das_bad_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_baeder_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_baeder_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_das_bad_ex1_m.mp3",
+          "audio/de/nouns/de_noun_das_bad_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_das_bad_ex1_f.mp3",
+          "audio/de/nouns/de_noun_das_bad_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_06",
+      "group": "home",
+      "word": "das Schlafzimmer",
+      "plural": "die Schlafzimmer",
+      "examples": [
+        "Das Schlafzimmer ist oben.",
+        "Ich schlafe im Schlafzimmer."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_das_schlafzimmer_m.mp3",
+        "female": "audio/de/nouns/de_noun_das_schlafzimmer_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_schlafzimmer_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_schlafzimmer_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_das_schlafzimmer_ex1_m.mp3",
+          "audio/de/nouns/de_noun_das_schlafzimmer_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_das_schlafzimmer_ex1_f.mp3",
+          "audio/de/nouns/de_noun_das_schlafzimmer_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_07",
+      "group": "home",
+      "word": "das Wohnzimmer",
+      "plural": "die Wohnzimmer",
+      "examples": [
+        "Im Wohnzimmer steht ein Sofa.",
+        "Wir sitzen im Wohnzimmer."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_das_wohnzimmer_m.mp3",
+        "female": "audio/de/nouns/de_noun_das_wohnzimmer_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_wohnzimmer_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_wohnzimmer_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_das_wohnzimmer_ex1_m.mp3",
+          "audio/de/nouns/de_noun_das_wohnzimmer_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_das_wohnzimmer_ex1_f.mp3",
+          "audio/de/nouns/de_noun_das_wohnzimmer_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_08",
+      "group": "home",
+      "word": "der Tisch",
+      "plural": "die Tische",
+      "examples": [
+        "Der Tisch ist groß.",
+        "Das Buch liegt auf dem Tisch."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_der_tisch_m.mp3",
+        "female": "audio/de/nouns/de_noun_der_tisch_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_tische_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_tische_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_der_tisch_ex1_m.mp3",
+          "audio/de/nouns/de_noun_der_tisch_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_der_tisch_ex1_f.mp3",
+          "audio/de/nouns/de_noun_der_tisch_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_09",
+      "group": "home",
+      "word": "der Stuhl",
+      "plural": "die Stühle",
+      "examples": [
+        "Der Stuhl ist bequem.",
+        "Ich sitze auf dem Stuhl."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_der_stuhl_m.mp3",
+        "female": "audio/de/nouns/de_noun_der_stuhl_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_stuehle_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_stuehle_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_der_stuhl_ex1_m.mp3",
+          "audio/de/nouns/de_noun_der_stuhl_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_der_stuhl_ex1_f.mp3",
+          "audio/de/nouns/de_noun_der_stuhl_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_10",
+      "group": "home",
+      "word": "das Bett",
+      "plural": "die Betten",
+      "examples": [
+        "Das Bett ist weich.",
+        "Ich gehe ins Bett."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_das_bett_m.mp3",
+        "female": "audio/de/nouns/de_noun_das_bett_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_betten_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_betten_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_das_bett_ex1_m.mp3",
+          "audio/de/nouns/de_noun_das_bett_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_das_bett_ex1_f.mp3",
+          "audio/de/nouns/de_noun_das_bett_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_11",
+      "group": "home",
+      "word": "der Schrank",
+      "plural": "die Schränke",
+      "examples": [
+        "Der Schrank ist neu.",
+        "Die Kleidung ist im Schrank."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_der_schrank_m.mp3",
+        "female": "audio/de/nouns/de_noun_der_schrank_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_schraenke_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_schraenke_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_der_schrank_ex1_m.mp3",
+          "audio/de/nouns/de_noun_der_schrank_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_der_schrank_ex1_f.mp3",
+          "audio/de/nouns/de_noun_der_schrank_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_12",
+      "group": "home",
+      "word": "das Sofa",
+      "plural": "die Sofas",
+      "examples": [
+        "Das Sofa ist grau.",
+        "Wir sitzen auf dem Sofa."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_das_sofa_m.mp3",
+        "female": "audio/de/nouns/de_noun_das_sofa_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_sofas_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_sofas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_das_sofa_ex1_m.mp3",
+          "audio/de/nouns/de_noun_das_sofa_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_das_sofa_ex1_f.mp3",
+          "audio/de/nouns/de_noun_das_sofa_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_13",
+      "group": "home",
+      "word": "die Lampe",
+      "plural": "die Lampen",
+      "examples": [
+        "Die Lampe ist kaputt.",
+        "Die Lampe steht auf dem Tisch."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_die_lampe_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_lampe_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_lampen_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_lampen_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_die_lampe_ex1_m.mp3",
+          "audio/de/nouns/de_noun_die_lampe_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_die_lampe_ex1_f.mp3",
+          "audio/de/nouns/de_noun_die_lampe_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_14",
+      "group": "home",
+      "word": "die Tür",
+      "plural": "die Türen",
+      "examples": [
+        "Die Tür ist offen.",
+        "Bitte schließe die Tür."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_die_tuer_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_tuer_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_tueren_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_tueren_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_die_tuer_ex1_m.mp3",
+          "audio/de/nouns/de_noun_die_tuer_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_die_tuer_ex1_f.mp3",
+          "audio/de/nouns/de_noun_die_tuer_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_15",
+      "group": "home",
+      "word": "das Fenster",
+      "plural": "die Fenster",
+      "examples": [
+        "Das Fenster ist groß.",
+        "Öffne bitte das Fenster."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_das_fenster_m.mp3",
+        "female": "audio/de/nouns/de_noun_das_fenster_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_fenster_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_fenster_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_das_fenster_ex1_m.mp3",
+          "audio/de/nouns/de_noun_das_fenster_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_das_fenster_ex1_f.mp3",
+          "audio/de/nouns/de_noun_das_fenster_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_16",
+      "group": "home",
+      "word": "der Balkon",
+      "plural": "die Balkone",
+      "examples": [
+        "Wir haben einen Balkon.",
+        "Ich sitze gern auf dem Balkon."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_der_balkon_m.mp3",
+        "female": "audio/de/nouns/de_noun_der_balkon_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_balkone_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_balkone_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_der_balkon_ex1_m.mp3",
+          "audio/de/nouns/de_noun_der_balkon_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_der_balkon_ex1_f.mp3",
+          "audio/de/nouns/de_noun_der_balkon_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_17",
+      "group": "home",
+      "word": "der Garten",
+      "plural": "die Gärten",
+      "examples": [
+        "Der Garten ist schön.",
+        "Die Kinder spielen im Garten."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_der_garten_m.mp3",
+        "female": "audio/de/nouns/de_noun_der_garten_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_gaerten_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_gaerten_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_der_garten_ex1_m.mp3",
+          "audio/de/nouns/de_noun_der_garten_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_der_garten_ex1_f.mp3",
+          "audio/de/nouns/de_noun_der_garten_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_18",
+      "group": "home",
+      "word": "die Miete",
+      "plural": "die Mieten",
+      "examples": [
+        "Die Miete ist teuer.",
+        "Ich zahle die Miete am Monatsende."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_die_miete_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_miete_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_mieten_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_mieten_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_die_miete_ex1_m.mp3",
+          "audio/de/nouns/de_noun_die_miete_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_die_miete_ex1_f.mp3",
+          "audio/de/nouns/de_noun_die_miete_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_01",
+      "group": "food",
+      "word": "das Brot",
+      "plural": "die Brote",
+      "examples": [
+        "Das Brot ist frisch.",
+        "Ich kaufe Brot beim Bäcker."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_das_brot_m.mp3",
+        "female": "audio/de/nouns/de_noun_das_brot_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_brote_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_brote_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_das_brot_ex1_m.mp3",
+          "audio/de/nouns/de_noun_das_brot_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_das_brot_ex1_f.mp3",
+          "audio/de/nouns/de_noun_das_brot_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_02",
+      "group": "food",
+      "word": "der Käse",
+      "plural": "die Käse",
+      "examples": [
+        "Der Käse schmeckt gut.",
+        "Ich esse Brot mit Käse."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_der_kaese_m.mp3",
+        "female": "audio/de/nouns/de_noun_der_kaese_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_kaese_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_kaese_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_der_kaese_ex1_m.mp3",
+          "audio/de/nouns/de_noun_der_kaese_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_der_kaese_ex1_f.mp3",
+          "audio/de/nouns/de_noun_der_kaese_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_03",
+      "group": "food",
+      "word": "der Apfel",
+      "plural": "die Äpfel",
+      "examples": [
+        "Der Apfel ist rot.",
+        "Ich esse jeden Tag einen Apfel."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_der_apfel_m.mp3",
+        "female": "audio/de/nouns/de_noun_der_apfel_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_aepfel_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_aepfel_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_der_apfel_ex1_m.mp3",
+          "audio/de/nouns/de_noun_der_apfel_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_der_apfel_ex1_f.mp3",
+          "audio/de/nouns/de_noun_der_apfel_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_04",
+      "group": "food",
+      "word": "die Banane",
+      "plural": "die Bananen",
+      "examples": [
+        "Die Banane ist gelb.",
+        "Ich kaufe drei Bananen."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_die_banane_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_banane_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_bananen_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_bananen_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_die_banane_ex1_m.mp3",
+          "audio/de/nouns/de_noun_die_banane_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_die_banane_ex1_f.mp3",
+          "audio/de/nouns/de_noun_die_banane_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_05",
+      "group": "food",
+      "word": "das Wasser",
+      "plural": null,
+      "note": "meist Singular",
+      "examples": [
+        "Das Wasser ist kalt.",
+        "Ich trinke viel Wasser."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_das_wasser_m.mp3",
+        "female": "audio/de/nouns/de_noun_das_wasser_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_das_wasser_ex1_m.mp3",
+          "audio/de/nouns/de_noun_das_wasser_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_das_wasser_ex1_f.mp3",
+          "audio/de/nouns/de_noun_das_wasser_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_06",
+      "group": "food",
+      "word": "der Kaffee",
+      "plural": null,
+      "note": "meist Singular",
+      "examples": [
+        "Der Kaffee ist heiß.",
+        "Ich möchte einen Kaffee, bitte."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_der_kaffee_m.mp3",
+        "female": "audio/de/nouns/de_noun_der_kaffee_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_der_kaffee_ex1_m.mp3",
+          "audio/de/nouns/de_noun_der_kaffee_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_der_kaffee_ex1_f.mp3",
+          "audio/de/nouns/de_noun_der_kaffee_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_07",
+      "group": "food",
+      "word": "der Tee",
+      "plural": "die Tees",
+      "examples": [
+        "Der Tee schmeckt gut.",
+        "Ich trinke gern Tee."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_der_tee_m.mp3",
+        "female": "audio/de/nouns/de_noun_der_tee_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_tees_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_tees_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_der_tee_ex1_m.mp3",
+          "audio/de/nouns/de_noun_der_tee_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_der_tee_ex1_f.mp3",
+          "audio/de/nouns/de_noun_der_tee_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_08",
+      "group": "food",
+      "word": "die Milch",
+      "plural": null,
+      "note": "meist ohne Plural",
+      "examples": [
+        "Die Milch ist frisch.",
+        "Ich brauche Milch für den Kuchen."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_die_milch_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_milch_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_die_milch_ex1_m.mp3",
+          "audio/de/nouns/de_noun_die_milch_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_die_milch_ex1_f.mp3",
+          "audio/de/nouns/de_noun_die_milch_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_09",
+      "group": "food",
+      "word": "das Ei",
+      "plural": "die Eier",
+      "examples": [
+        "Das Ei ist gekocht.",
+        "Ich esse zwei Eier zum Frühstück."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_das_ei_m.mp3",
+        "female": "audio/de/nouns/de_noun_das_ei_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_eier_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_eier_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_das_ei_ex1_m.mp3",
+          "audio/de/nouns/de_noun_das_ei_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_das_ei_ex1_f.mp3",
+          "audio/de/nouns/de_noun_das_ei_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_10",
+      "group": "food",
+      "word": "der Fisch",
+      "plural": "die Fische",
+      "examples": [
+        "Der Fisch ist lecker.",
+        "Ich esse gern Fisch."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_der_fisch_m.mp3",
+        "female": "audio/de/nouns/de_noun_der_fisch_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_fische_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_fische_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_der_fisch_ex1_m.mp3",
+          "audio/de/nouns/de_noun_der_fisch_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_der_fisch_ex1_f.mp3",
+          "audio/de/nouns/de_noun_der_fisch_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_11",
+      "group": "food",
+      "word": "das Fleisch",
+      "plural": null,
+      "note": "meist Singular",
+      "examples": [
+        "Das Fleisch ist teuer.",
+        "Ich esse kein Fleisch."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_das_fleisch_m.mp3",
+        "female": "audio/de/nouns/de_noun_das_fleisch_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_das_fleisch_ex1_m.mp3",
+          "audio/de/nouns/de_noun_das_fleisch_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_das_fleisch_ex1_f.mp3",
+          "audio/de/nouns/de_noun_das_fleisch_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_12",
+      "group": "food",
+      "word": "der Salat",
+      "plural": "die Salate",
+      "examples": [
+        "Der Salat ist frisch.",
+        "Ich nehme den Salat."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_der_salat_m.mp3",
+        "female": "audio/de/nouns/de_noun_der_salat_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_salate_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_salate_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_der_salat_ex1_m.mp3",
+          "audio/de/nouns/de_noun_der_salat_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_der_salat_ex1_f.mp3",
+          "audio/de/nouns/de_noun_der_salat_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_13",
+      "group": "food",
+      "word": "die Suppe",
+      "plural": "die Suppen",
+      "examples": [
+        "Die Suppe ist warm.",
+        "Die Suppe schmeckt gut."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_die_suppe_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_suppe_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_suppen_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_suppen_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_die_suppe_ex1_m.mp3",
+          "audio/de/nouns/de_noun_die_suppe_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_die_suppe_ex1_f.mp3",
+          "audio/de/nouns/de_noun_die_suppe_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_14",
+      "group": "food",
+      "word": "der Kuchen",
+      "plural": "die Kuchen",
+      "examples": [
+        "Der Kuchen ist süß.",
+        "Ich backe einen Kuchen."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_der_kuchen_m.mp3",
+        "female": "audio/de/nouns/de_noun_der_kuchen_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_kuchen_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_kuchen_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_der_kuchen_ex1_m.mp3",
+          "audio/de/nouns/de_noun_der_kuchen_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_der_kuchen_ex1_f.mp3",
+          "audio/de/nouns/de_noun_der_kuchen_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_15",
+      "group": "food",
+      "word": "das Eis",
+      "plural": null,
+      "note": "meist Singular",
+      "examples": [
+        "Das Eis ist kalt.",
+        "Ich möchte ein Eis, bitte."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_das_eis_m.mp3",
+        "female": "audio/de/nouns/de_noun_das_eis_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_das_eis_ex1_m.mp3",
+          "audio/de/nouns/de_noun_das_eis_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_das_eis_ex1_f.mp3",
+          "audio/de/nouns/de_noun_das_eis_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_16",
+      "group": "food",
+      "word": "das Obst",
+      "plural": null,
+      "note": "meist Singular",
+      "examples": [
+        "Das Obst ist frisch.",
+        "Ich esse viel Obst."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_das_obst_m.mp3",
+        "female": "audio/de/nouns/de_noun_das_obst_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_das_obst_ex1_m.mp3",
+          "audio/de/nouns/de_noun_das_obst_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_das_obst_ex1_f.mp3",
+          "audio/de/nouns/de_noun_das_obst_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_17",
+      "group": "food",
+      "word": "das Gemüse",
+      "plural": null,
+      "note": "meist Singular",
+      "examples": [
+        "Das Gemüse ist gesund.",
+        "Ich kaufe Gemüse auf dem Markt."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_das_gemuese_m.mp3",
+        "female": "audio/de/nouns/de_noun_das_gemuese_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_das_gemuese_ex1_m.mp3",
+          "audio/de/nouns/de_noun_das_gemuese_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_das_gemuese_ex1_f.mp3",
+          "audio/de/nouns/de_noun_das_gemuese_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_18",
+      "group": "food",
+      "word": "der Saft",
+      "plural": "die Säfte",
+      "examples": [
+        "Der Saft ist süß.",
+        "Ich trinke einen Saft."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_der_saft_m.mp3",
+        "female": "audio/de/nouns/de_noun_der_saft_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_saefte_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_saefte_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_der_saft_ex1_m.mp3",
+          "audio/de/nouns/de_noun_der_saft_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_der_saft_ex1_f.mp3",
+          "audio/de/nouns/de_noun_der_saft_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_01",
+      "group": "work",
+      "word": "die Arbeit",
+      "plural": "die Arbeiten",
+      "examples": [
+        "Die Arbeit macht mir Spaß.",
+        "Ich gehe zur Arbeit."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_die_arbeit_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_arbeit_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_arbeiten_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_arbeiten_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_die_arbeit_ex1_m.mp3",
+          "audio/de/nouns/de_noun_die_arbeit_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_die_arbeit_ex1_f.mp3",
+          "audio/de/nouns/de_noun_die_arbeit_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_02",
+      "group": "work",
+      "word": "der Beruf",
+      "plural": "die Berufe",
+      "examples": [
+        "Was ist dein Beruf?",
+        "Mein Beruf ist Lehrer."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_der_beruf_m.mp3",
+        "female": "audio/de/nouns/de_noun_der_beruf_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_berufe_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_berufe_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_der_beruf_ex1_m.mp3",
+          "audio/de/nouns/de_noun_der_beruf_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_der_beruf_ex1_f.mp3",
+          "audio/de/nouns/de_noun_der_beruf_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_03",
+      "group": "work",
+      "word": "das Büro",
+      "plural": "die Büros",
+      "examples": [
+        "Das Büro ist im dritten Stock.",
+        "Ich arbeite im Büro."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_das_buero_m.mp3",
+        "female": "audio/de/nouns/de_noun_das_buero_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_bueros_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_bueros_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_das_buero_ex1_m.mp3",
+          "audio/de/nouns/de_noun_das_buero_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_das_buero_ex1_f.mp3",
+          "audio/de/nouns/de_noun_das_buero_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_04",
+      "group": "work",
+      "word": "der Termin",
+      "plural": "die Termine",
+      "examples": [
+        "Ich habe einen Termin um 10 Uhr.",
+        "Der Termin ist wichtig."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_der_termin_m.mp3",
+        "female": "audio/de/nouns/de_noun_der_termin_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_termine_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_termine_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_der_termin_ex1_m.mp3",
+          "audio/de/nouns/de_noun_der_termin_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_der_termin_ex1_f.mp3",
+          "audio/de/nouns/de_noun_der_termin_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_05",
+      "group": "work",
+      "word": "die Pause",
+      "plural": "die Pausen",
+      "examples": [
+        "Wir machen eine Pause.",
+        "Die Pause ist um 12 Uhr."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_die_pause_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_pause_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_pausen_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_pausen_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_die_pause_ex1_m.mp3",
+          "audio/de/nouns/de_noun_die_pause_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_die_pause_ex1_f.mp3",
+          "audio/de/nouns/de_noun_die_pause_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_06",
+      "group": "work",
+      "word": "der Computer",
+      "plural": "die Computer",
+      "examples": [
+        "Der Computer ist neu.",
+        "Ich arbeite am Computer."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_der_computer_m.mp3",
+        "female": "audio/de/nouns/de_noun_der_computer_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_computer_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_computer_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_der_computer_ex1_m.mp3",
+          "audio/de/nouns/de_noun_der_computer_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_der_computer_ex1_f.mp3",
+          "audio/de/nouns/de_noun_der_computer_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_07",
+      "group": "work",
+      "word": "das Telefon",
+      "plural": "die Telefone",
+      "examples": [
+        "Das Telefon klingelt.",
+        "Mein Telefon ist kaputt."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_das_telefon_m.mp3",
+        "female": "audio/de/nouns/de_noun_das_telefon_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_telefone_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_telefone_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_das_telefon_ex1_m.mp3",
+          "audio/de/nouns/de_noun_das_telefon_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_das_telefon_ex1_f.mp3",
+          "audio/de/nouns/de_noun_das_telefon_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_08",
+      "group": "work",
+      "word": "die E-Mail",
+      "plural": "die E-Mails",
+      "examples": [
+        "Ich schreibe eine E-Mail.",
+        "Ich habe eine E-Mail bekommen."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_die_e_mail_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_e_mail_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_e_mails_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_e_mails_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_die_e_mail_ex1_m.mp3",
+          "audio/de/nouns/de_noun_die_e_mail_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_die_e_mail_ex1_f.mp3",
+          "audio/de/nouns/de_noun_die_e_mail_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_09",
+      "group": "work",
+      "word": "der Tag",
+      "plural": "die Tage",
+      "examples": [
+        "Der Tag ist schön.",
+        "Ich habe einen guten Tag."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_der_tag_m.mp3",
+        "female": "audio/de/nouns/de_noun_der_tag_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_tage_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_tage_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_der_tag_ex1_m.mp3",
+          "audio/de/nouns/de_noun_der_tag_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_der_tag_ex1_f.mp3",
+          "audio/de/nouns/de_noun_der_tag_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_10",
+      "group": "work",
+      "word": "die Woche",
+      "plural": "die Wochen",
+      "examples": [
+        "Die Woche ist lang.",
+        "Ich arbeite fünf Tage pro Woche."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_die_woche_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_woche_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_wochen_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_wochen_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_die_woche_ex1_m.mp3",
+          "audio/de/nouns/de_noun_die_woche_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_die_woche_ex1_f.mp3",
+          "audio/de/nouns/de_noun_die_woche_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_11",
+      "group": "work",
+      "word": "der Monat",
+      "plural": "die Monate",
+      "examples": [
+        "Der Monat ist fast vorbei.",
+        "Ich zahle die Miete jeden Monat."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_der_monat_m.mp3",
+        "female": "audio/de/nouns/de_noun_der_monat_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_monate_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_monate_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_der_monat_ex1_m.mp3",
+          "audio/de/nouns/de_noun_der_monat_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_der_monat_ex1_f.mp3",
+          "audio/de/nouns/de_noun_der_monat_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_12",
+      "group": "work",
+      "word": "das Jahr",
+      "plural": "die Jahre",
+      "examples": [
+        "Das Jahr hat zwölf Monate.",
+        "Ich lerne seit einem Jahr Deutsch."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_das_jahr_m.mp3",
+        "female": "audio/de/nouns/de_noun_das_jahr_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_jahre_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_jahre_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_das_jahr_ex1_m.mp3",
+          "audio/de/nouns/de_noun_das_jahr_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_das_jahr_ex1_f.mp3",
+          "audio/de/nouns/de_noun_das_jahr_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_13",
+      "group": "work",
+      "word": "die Uhr",
+      "plural": "die Uhren",
+      "examples": [
+        "Die Uhr ist kaputt.",
+        "Wie viel Uhr ist es?"
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_die_uhr_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_uhr_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_uhren_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_uhren_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_die_uhr_ex1_m.mp3",
+          "audio/de/nouns/de_noun_die_uhr_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_die_uhr_ex1_f.mp3",
+          "audio/de/nouns/de_noun_die_uhr_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_14",
+      "group": "work",
+      "word": "der Morgen",
+      "plural": "die Morgen",
+      "examples": [
+        "Der Morgen ist ruhig.",
+        "Am Morgen trinke ich Kaffee."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_der_morgen_m.mp3",
+        "female": "audio/de/nouns/de_noun_der_morgen_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_morgen_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_morgen_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_der_morgen_ex1_m.mp3",
+          "audio/de/nouns/de_noun_der_morgen_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_der_morgen_ex1_f.mp3",
+          "audio/de/nouns/de_noun_der_morgen_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_15",
+      "group": "work",
+      "word": "der Abend",
+      "plural": "die Abende",
+      "examples": [
+        "Der Abend ist schön.",
+        "Am Abend sehe ich fern."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_der_abend_m.mp3",
+        "female": "audio/de/nouns/de_noun_der_abend_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_abende_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_abende_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_der_abend_ex1_m.mp3",
+          "audio/de/nouns/de_noun_der_abend_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_der_abend_ex1_f.mp3",
+          "audio/de/nouns/de_noun_der_abend_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_01",
+      "group": "leisure",
+      "word": "der Sport",
+      "plural": null,
+      "note": "meist Singular",
+      "examples": [
+        "Sport ist gesund.",
+        "Ich mache jeden Tag Sport."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_der_sport_m.mp3",
+        "female": "audio/de/nouns/de_noun_der_sport_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_der_sport_ex1_m.mp3",
+          "audio/de/nouns/de_noun_der_sport_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_der_sport_ex1_f.mp3",
+          "audio/de/nouns/de_noun_der_sport_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_02",
+      "group": "leisure",
+      "word": "das Kino",
+      "plural": "die Kinos",
+      "examples": [
+        "Das Kino ist neu.",
+        "Wir gehen ins Kino."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_das_kino_m.mp3",
+        "female": "audio/de/nouns/de_noun_das_kino_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_kinos_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_kinos_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_das_kino_ex1_m.mp3",
+          "audio/de/nouns/de_noun_das_kino_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_das_kino_ex1_f.mp3",
+          "audio/de/nouns/de_noun_das_kino_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_03",
+      "group": "leisure",
+      "word": "die Musik",
+      "plural": null,
+      "note": "meist Singular",
+      "examples": [
+        "Die Musik ist laut.",
+        "Ich höre gern Musik."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_die_musik_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_musik_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_die_musik_ex1_m.mp3",
+          "audio/de/nouns/de_noun_die_musik_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_die_musik_ex1_f.mp3",
+          "audio/de/nouns/de_noun_die_musik_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_04",
+      "group": "leisure",
+      "word": "der Park",
+      "plural": "die Parks",
+      "examples": [
+        "Der Park ist groß.",
+        "Wir gehen in den Park."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_der_park_m.mp3",
+        "female": "audio/de/nouns/de_noun_der_park_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_parks_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_parks_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_der_park_ex1_m.mp3",
+          "audio/de/nouns/de_noun_der_park_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_der_park_ex1_f.mp3",
+          "audio/de/nouns/de_noun_der_park_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_05",
+      "group": "leisure",
+      "word": "das Wetter",
+      "plural": null,
+      "note": "meist Singular",
+      "examples": [
+        "Das Wetter ist schön.",
+        "Wie ist das Wetter heute?"
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_das_wetter_m.mp3",
+        "female": "audio/de/nouns/de_noun_das_wetter_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_das_wetter_ex1_m.mp3",
+          "audio/de/nouns/de_noun_das_wetter_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_das_wetter_ex1_f.mp3",
+          "audio/de/nouns/de_noun_das_wetter_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_06",
+      "group": "leisure",
+      "word": "das Buch",
+      "plural": "die Bücher",
+      "examples": [
+        "Das Buch ist interessant.",
+        "Ich lese ein Buch."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_das_buch_m.mp3",
+        "female": "audio/de/nouns/de_noun_das_buch_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_buecher_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_buecher_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_das_buch_ex1_m.mp3",
+          "audio/de/nouns/de_noun_das_buch_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_das_buch_ex1_f.mp3",
+          "audio/de/nouns/de_noun_das_buch_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_07",
+      "group": "leisure",
+      "word": "der Film",
+      "plural": "die Filme",
+      "examples": [
+        "Der Film ist gut.",
+        "Ich sehe einen Film."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_der_film_m.mp3",
+        "female": "audio/de/nouns/de_noun_der_film_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_filme_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_filme_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_der_film_ex1_m.mp3",
+          "audio/de/nouns/de_noun_der_film_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_der_film_ex1_f.mp3",
+          "audio/de/nouns/de_noun_der_film_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_08",
+      "group": "leisure",
+      "word": "das Spiel",
+      "plural": "die Spiele",
+      "examples": [
+        "Das Spiel ist lustig.",
+        "Wir spielen ein Spiel."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_das_spiel_m.mp3",
+        "female": "audio/de/nouns/de_noun_das_spiel_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_spiele_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_spiele_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_das_spiel_ex1_m.mp3",
+          "audio/de/nouns/de_noun_das_spiel_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_das_spiel_ex1_f.mp3",
+          "audio/de/nouns/de_noun_das_spiel_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_09",
+      "group": "leisure",
+      "word": "der Ball",
+      "plural": "die Bälle",
+      "examples": [
+        "Der Ball ist rund.",
+        "Die Kinder spielen mit dem Ball."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_der_ball_m.mp3",
+        "female": "audio/de/nouns/de_noun_der_ball_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_baelle_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_baelle_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_der_ball_ex1_m.mp3",
+          "audio/de/nouns/de_noun_der_ball_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_der_ball_ex1_f.mp3",
+          "audio/de/nouns/de_noun_der_ball_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_10",
+      "group": "leisure",
+      "word": "das Fahrrad",
+      "plural": "die Fahrräder",
+      "examples": [
+        "Das Fahrrad ist neu.",
+        "Ich fahre mit dem Fahrrad."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_das_fahrrad_m.mp3",
+        "female": "audio/de/nouns/de_noun_das_fahrrad_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_fahrraeder_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_fahrraeder_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_das_fahrrad_ex1_m.mp3",
+          "audio/de/nouns/de_noun_das_fahrrad_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_das_fahrrad_ex1_f.mp3",
+          "audio/de/nouns/de_noun_das_fahrrad_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_11",
+      "group": "leisure",
+      "word": "der See",
+      "plural": "die Seen",
+      "examples": [
+        "Der See ist tief.",
+        "Wir schwimmen im See."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_der_see_m.mp3",
+        "female": "audio/de/nouns/de_noun_der_see_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_seen_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_seen_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_der_see_ex1_m.mp3",
+          "audio/de/nouns/de_noun_der_see_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_der_see_ex1_f.mp3",
+          "audio/de/nouns/de_noun_der_see_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_12",
+      "group": "leisure",
+      "word": "der Berg",
+      "plural": "die Berge",
+      "examples": [
+        "Der Berg ist hoch.",
+        "Wir wandern in den Bergen."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_der_berg_m.mp3",
+        "female": "audio/de/nouns/de_noun_der_berg_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_berge_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_berge_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_der_berg_ex1_m.mp3",
+          "audio/de/nouns/de_noun_der_berg_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_der_berg_ex1_f.mp3",
+          "audio/de/nouns/de_noun_der_berg_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_13",
+      "group": "leisure",
+      "word": "die Stadt",
+      "plural": "die Städte",
+      "examples": [
+        "Die Stadt ist groß.",
+        "Ich wohne in einer kleinen Stadt."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_die_stadt_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_stadt_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_staedte_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_staedte_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_die_stadt_ex1_m.mp3",
+          "audio/de/nouns/de_noun_die_stadt_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_die_stadt_ex1_f.mp3",
+          "audio/de/nouns/de_noun_die_stadt_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_14",
+      "group": "leisure",
+      "word": "das Land",
+      "plural": "die Länder",
+      "examples": [
+        "Das Land ist schön.",
+        "Ich komme aus einem warmen Land."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_das_land_m.mp3",
+        "female": "audio/de/nouns/de_noun_das_land_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_laender_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_laender_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_das_land_ex1_m.mp3",
+          "audio/de/nouns/de_noun_das_land_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_das_land_ex1_f.mp3",
+          "audio/de/nouns/de_noun_das_land_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_15",
+      "group": "leisure",
+      "word": "die Straße",
+      "plural": "die Straßen",
+      "examples": [
+        "Die Straße ist lang.",
+        "Ich wohne in dieser Straße."
+      ],
+      "audio": {
+        "male": "audio/de/nouns/de_noun_die_strasse_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_strasse_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/de/nouns/de_noun_die_strassen_m.mp3",
+        "female": "audio/de/nouns/de_noun_die_strassen_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/de/nouns/de_noun_die_strasse_ex1_m.mp3",
+          "audio/de/nouns/de_noun_die_strasse_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/de/nouns/de_noun_die_strasse_ex1_f.mp3",
+          "audio/de/nouns/de_noun_die_strasse_ex2_f.mp3"
+        ]
+      }
+    }
+  ]
 }

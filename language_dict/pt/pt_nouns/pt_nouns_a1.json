@@ -1,827 +1,2245 @@
 {
-    "language": "pt",
-    "category": "nouns",
-    "level": "a1",
-    "entries": [
-        {
-            "id": "people_01",
-            "group": "people",
-            "word": "o homem",
-            "plural": "os homens",
-            "examples": [
-                "O homem é alto.",
-                "Conheço o homem."
-            ]
-        },
-        {
-            "id": "people_02",
-            "group": "people",
-            "word": "a mulher",
-            "plural": "as mulheres",
-            "examples": [
-                "A mulher é professora.",
-                "A mulher mora aqui."
-            ]
-        },
-        {
-            "id": "people_03",
-            "group": "people",
-            "word": "a criança",
-            "plural": "as crianças",
-            "examples": [
-                "A criança brinca no jardim.",
-                "Vejo uma criança."
-            ]
-        },
-        {
-            "id": "people_04",
-            "group": "people",
-            "word": "a família",
-            "plural": "as famílias",
-            "examples": [
-                "Minha família é grande.",
-                "A família mora em Berlim."
-            ]
-        },
-        {
-            "id": "people_05",
-            "group": "people",
-            "word": "o amigo",
-            "plural": "os amigos",
-            "examples": [
-                "Este é meu amigo.",
-                "Meu amigo vem da Espanha."
-            ]
-        },
-        {
-            "id": "people_06",
-            "group": "people",
-            "word": "a amiga",
-            "plural": "as amigas",
-            "examples": [
-                "Minha amiga se chama Anna.",
-                "Encontro minha amiga."
-            ]
-        },
-        {
-            "id": "people_07",
-            "group": "people",
-            "word": "o pai",
-            "plural": "os pais",
-            "examples": [
-                "Meu pai trabalha muito.",
-                "O pai cozinha hoje."
-            ]
-        },
-        {
-            "id": "people_08",
-            "group": "people",
-            "word": "a mãe",
-            "plural": "as mães",
-            "examples": [
-                "Minha mãe é médica.",
-                "A mãe lê um livro."
-            ]
-        },
-        {
-            "id": "people_09",
-            "group": "people",
-            "word": "o irmão",
-            "plural": "os irmãos",
-            "examples": [
-                "Meu irmão tem dez anos.",
-                "Tenho um irmão."
-            ]
-        },
-        {
-            "id": "people_10",
-            "group": "people",
-            "word": "a irmã",
-            "plural": "as irmãs",
-            "examples": [
-                "Minha irmã mora em Hamburgo.",
-                "Amo minha irmã."
-            ]
-        },
-        {
-            "id": "people_11",
-            "group": "people",
-            "word": "o filho",
-            "plural": "os filhos",
-            "examples": [
-                "O filho joga futebol.",
-                "Este é meu filho."
-            ]
-        },
-        {
-            "id": "people_12",
-            "group": "people",
-            "word": "a filha",
-            "plural": "as filhas",
-            "examples": [
-                "Minha filha vai à escola.",
-                "Ela tem uma filha."
-            ]
-        },
-        {
-            "id": "people_13",
-            "group": "people",
-            "word": "o menino",
-            "plural": "os meninos",
-            "examples": [
-                "O menino é muito simpático.",
-                "O menino gosta de brincar."
-            ]
-        },
-        {
-            "id": "people_14",
-            "group": "people",
-            "word": "a menina",
-            "plural": "as meninas",
-            "examples": [
-                "A menina canta bem.",
-                "Conheço a menina."
-            ]
-        },
-        {
-            "id": "people_15",
-            "group": "people",
-            "word": "o vizinho",
-            "plural": "os vizinhos",
-            "examples": [
-                "Meu vizinho é simpático.",
-                "O vizinho me ajuda."
-            ]
-        },
-        {
-            "id": "home_01",
-            "group": "home",
-            "word": "o apartamento",
-            "plural": "os apartamentos",
-            "examples": [
-                "O apartamento é pequeno.",
-                "Procuro um apartamento."
-            ]
-        },
-        {
-            "id": "home_02",
-            "group": "home",
-            "word": "a casa",
-            "plural": "as casas",
-            "examples": [
-                "A casa é velha.",
-                "Temos uma casa."
-            ]
-        },
-        {
-            "id": "home_03",
-            "group": "home",
-            "word": "o quarto",
-            "plural": "os quartos",
-            "examples": [
-                "Meu quarto é grande.",
-                "O quarto tem uma janela."
-            ]
-        },
-        {
-            "id": "home_04",
-            "group": "home",
-            "word": "a cozinha",
-            "plural": "as cozinhas",
-            "examples": [
-                "A cozinha é moderna.",
-                "Cozinho na cozinha."
-            ]
-        },
-        {
-            "id": "home_05",
-            "group": "home",
-            "word": "o banheiro",
-            "plural": "os banheiros",
-            "examples": [
-                "O banheiro está limpo.",
-                "Limpo o banheiro."
-            ]
-        },
-        {
-            "id": "home_06",
-            "group": "home",
-            "word": "o quarto de dormir",
-            "plural": "os quartos de dormir",
-            "examples": [
-                "O quarto de dormir é lá em cima.",
-                "Durmo no quarto de dormir."
-            ]
-        },
-        {
-            "id": "home_07",
-            "group": "home",
-            "word": "a sala de estar",
-            "plural": "as salas de estar",
-            "examples": [
-                "Na sala de estar há um sofá.",
-                "Sentamos na sala de estar."
-            ]
-        },
-        {
-            "id": "home_08",
-            "group": "home",
-            "word": "a mesa",
-            "plural": "as mesas",
-            "examples": [
-                "A mesa é grande.",
-                "O livro está sobre a mesa."
-            ]
-        },
-        {
-            "id": "home_09",
-            "group": "home",
-            "word": "a cadeira",
-            "plural": "as cadeiras",
-            "examples": [
-                "A cadeira é confortável.",
-                "Sento-me na cadeira."
-            ]
-        },
-        {
-            "id": "home_10",
-            "group": "home",
-            "word": "a cama",
-            "plural": "as camas",
-            "examples": [
-                "A cama é macia.",
-                "Vou para a cama."
-            ]
-        },
-        {
-            "id": "home_11",
-            "group": "home",
-            "word": "o armário",
-            "plural": "os armários",
-            "examples": [
-                "O armário é novo.",
-                "As roupas estão no armário."
-            ]
-        },
-        {
-            "id": "home_12",
-            "group": "home",
-            "word": "o sofá",
-            "plural": "os sofás",
-            "examples": [
-                "O sofá é cinza.",
-                "Sentamos no sofá."
-            ]
-        },
-        {
-            "id": "home_13",
-            "group": "home",
-            "word": "a lâmpada",
-            "plural": "as lâmpadas",
-            "examples": [
-                "A lâmpada está quebrada.",
-                "A lâmpada está sobre a mesa."
-            ]
-        },
-        {
-            "id": "home_14",
-            "group": "home",
-            "word": "a porta",
-            "plural": "as portas",
-            "examples": [
-                "A porta está aberta.",
-                "Por favor, feche a porta."
-            ]
-        },
-        {
-            "id": "home_15",
-            "group": "home",
-            "word": "a janela",
-            "plural": "as janelas",
-            "examples": [
-                "A janela é grande.",
-                "Por favor, abra a janela."
-            ]
-        },
-        {
-            "id": "home_16",
-            "group": "home",
-            "word": "a varanda",
-            "plural": "as varandas",
-            "examples": [
-                "Temos uma varanda.",
-                "Gosto de me sentar na varanda."
-            ]
-        },
-        {
-            "id": "home_17",
-            "group": "home",
-            "word": "o jardim",
-            "plural": "os jardins",
-            "examples": [
-                "O jardim é bonito.",
-                "As crianças brincam no jardim."
-            ]
-        },
-        {
-            "id": "home_18",
-            "group": "home",
-            "word": "o aluguel",
-            "plural": "os aluguéis",
-            "examples": [
-                "O aluguel é caro.",
-                "Pago o aluguel no fim do mês."
-            ]
-        },
-        {
-            "id": "food_01",
-            "group": "food",
-            "word": "o pão",
-            "plural": "os pães",
-            "examples": [
-                "O pão está fresco.",
-                "Compro pão na padaria."
-            ]
-        },
-        {
-            "id": "food_02",
-            "group": "food",
-            "word": "o queijo",
-            "plural": "os queijos",
-            "examples": [
-                "O queijo é bom.",
-                "Como pão com queijo."
-            ]
-        },
-        {
-            "id": "food_03",
-            "group": "food",
-            "word": "a maçã",
-            "plural": "as maçãs",
-            "examples": [
-                "A maçã é vermelha.",
-                "Como uma maçã todos os dias."
-            ]
-        },
-        {
-            "id": "food_04",
-            "group": "food",
-            "word": "a banana",
-            "plural": "as bananas",
-            "examples": [
-                "A banana é amarela.",
-                "Compro três bananas."
-            ]
-        },
-        {
-            "id": "food_05",
-            "group": "food",
-            "word": "a água",
-            "plural": null,
-            "note": "usually singular",
-            "examples": [
-                "A água está fria.",
-                "Bebo muita água."
-            ]
-        },
-        {
-            "id": "food_06",
-            "group": "food",
-            "word": "o café",
-            "plural": null,
-            "note": "usually singular",
-            "examples": [
-                "O café está quente.",
-                "Queria um café, por favor."
-            ]
-        },
-        {
-            "id": "food_07",
-            "group": "food",
-            "word": "o chá",
-            "plural": "os chás",
-            "examples": [
-                "O chá é bom.",
-                "Gosto de beber chá."
-            ]
-        },
-        {
-            "id": "food_08",
-            "group": "food",
-            "word": "o leite",
-            "plural": null,
-            "note": "usually no plural",
-            "examples": [
-                "O leite está fresco.",
-                "Preciso de leite para o bolo."
-            ]
-        },
-        {
-            "id": "food_09",
-            "group": "food",
-            "word": "o ovo",
-            "plural": "os ovos",
-            "examples": [
-                "O ovo está cozido.",
-                "Como dois ovos no café da manhã."
-            ]
-        },
-        {
-            "id": "food_10",
-            "group": "food",
-            "word": "o peixe",
-            "plural": "os peixes",
-            "examples": [
-                "O peixe está delicioso.",
-                "Gosto de comer peixe."
-            ]
-        },
-        {
-            "id": "food_11",
-            "group": "food",
-            "word": "a carne",
-            "plural": null,
-            "note": "usually singular",
-            "examples": [
-                "A carne é cara.",
-                "Não como carne."
-            ]
-        },
-        {
-            "id": "food_12",
-            "group": "food",
-            "word": "a salada",
-            "plural": "as saladas",
-            "examples": [
-                "A salada está fresca.",
-                "Vou querer a salada."
-            ]
-        },
-        {
-            "id": "food_13",
-            "group": "food",
-            "word": "a sopa",
-            "plural": "as sopas",
-            "examples": [
-                "A sopa está quente.",
-                "A sopa é boa."
-            ]
-        },
-        {
-            "id": "food_14",
-            "group": "food",
-            "word": "o bolo",
-            "plural": "os bolos",
-            "examples": [
-                "O bolo é doce.",
-                "Faço um bolo."
-            ]
-        },
-        {
-            "id": "food_15",
-            "group": "food",
-            "word": "o sorvete",
-            "plural": null,
-            "note": "usually singular",
-            "examples": [
-                "O sorvete está frio.",
-                "Queria um sorvete, por favor."
-            ]
-        },
-        {
-            "id": "food_16",
-            "group": "food",
-            "word": "a fruta",
-            "plural": null,
-            "note": "usually singular",
-            "examples": [
-                "A fruta está fresca.",
-                "Como muita fruta."
-            ]
-        },
-        {
-            "id": "food_17",
-            "group": "food",
-            "word": "os legumes",
-            "plural": null,
-            "note": "usually plural",
-            "examples": [
-                "Os legumes são saudáveis.",
-                "Compro legumes no mercado."
-            ]
-        },
-        {
-            "id": "food_18",
-            "group": "food",
-            "word": "o suco",
-            "plural": "os sucos",
-            "examples": [
-                "O suco é doce.",
-                "Bebo um suco."
-            ]
-        },
-        {
-            "id": "work_01",
-            "group": "work",
-            "word": "o trabalho",
-            "plural": "os trabalhos",
-            "examples": [
-                "Gosto do trabalho.",
-                "Vou ao trabalho."
-            ]
-        },
-        {
-            "id": "work_02",
-            "group": "work",
-            "word": "a profissão",
-            "plural": "as profissões",
-            "examples": [
-                "Qual é a sua profissão?",
-                "Minha profissão é professor."
-            ]
-        },
-        {
-            "id": "work_03",
-            "group": "work",
-            "word": "o escritório",
-            "plural": "os escritórios",
-            "examples": [
-                "O escritório é no terceiro andar.",
-                "Trabalho no escritório."
-            ]
-        },
-        {
-            "id": "work_04",
-            "group": "work",
-            "word": "o compromisso",
-            "plural": "os compromissos",
-            "examples": [
-                "Tenho um compromisso às 10 horas.",
-                "O compromisso é importante."
-            ]
-        },
-        {
-            "id": "work_05",
-            "group": "work",
-            "word": "a pausa",
-            "plural": "as pausas",
-            "examples": [
-                "Fazemos uma pausa.",
-                "A pausa é às 12 horas."
-            ]
-        },
-        {
-            "id": "work_06",
-            "group": "work",
-            "word": "o computador",
-            "plural": "os computadores",
-            "examples": [
-                "O computador é novo.",
-                "Trabalho no computador."
-            ]
-        },
-        {
-            "id": "work_07",
-            "group": "work",
-            "word": "o telefone",
-            "plural": "os telefones",
-            "examples": [
-                "O telefone está tocando.",
-                "Meu telefone está quebrado."
-            ]
-        },
-        {
-            "id": "work_08",
-            "group": "work",
-            "word": "o e-mail",
-            "plural": "os e-mails",
-            "examples": [
-                "Escrevo um e-mail.",
-                "Recebi um e-mail."
-            ]
-        },
-        {
-            "id": "work_09",
-            "group": "work",
-            "word": "o dia",
-            "plural": "os dias",
-            "examples": [
-                "O dia está bonito.",
-                "Tenho um bom dia."
-            ]
-        },
-        {
-            "id": "work_10",
-            "group": "work",
-            "word": "a semana",
-            "plural": "as semanas",
-            "examples": [
-                "A semana é longa.",
-                "Trabalho cinco dias por semana."
-            ]
-        },
-        {
-            "id": "work_11",
-            "group": "work",
-            "word": "o mês",
-            "plural": "os meses",
-            "examples": [
-                "O mês está quase acabando.",
-                "Pago o aluguel todo mês."
-            ]
-        },
-        {
-            "id": "work_12",
-            "group": "work",
-            "word": "o ano",
-            "plural": "os anos",
-            "examples": [
-                "O ano tem doze meses.",
-                "Estudo alemão há um ano."
-            ]
-        },
-        {
-            "id": "work_13",
-            "group": "work",
-            "word": "o relógio",
-            "plural": "os relógios",
-            "examples": [
-                "O relógio está quebrado.",
-                "Que horas são?"
-            ]
-        },
-        {
-            "id": "work_14",
-            "group": "work",
-            "word": "a manhã",
-            "plural": "as manhãs",
-            "examples": [
-                "A manhã é tranquila.",
-                "De manhã bebo café."
-            ]
-        },
-        {
-            "id": "work_15",
-            "group": "work",
-            "word": "a noite",
-            "plural": "as noites",
-            "examples": [
-                "A noite é bonita.",
-                "À noite assisto TV."
-            ]
-        },
-        {
-            "id": "leisure_01",
-            "group": "leisure",
-            "word": "o esporte",
-            "plural": null,
-            "note": "usually singular",
-            "examples": [
-                "O esporte é saudável.",
-                "Pratico esporte todos os dias."
-            ]
-        },
-        {
-            "id": "leisure_02",
-            "group": "leisure",
-            "word": "o cinema",
-            "plural": "os cinemas",
-            "examples": [
-                "O cinema é novo.",
-                "Vamos ao cinema."
-            ]
-        },
-        {
-            "id": "leisure_03",
-            "group": "leisure",
-            "word": "a música",
-            "plural": null,
-            "note": "usually singular",
-            "examples": [
-                "A música está alta.",
-                "Gosto de ouvir música."
-            ]
-        },
-        {
-            "id": "leisure_04",
-            "group": "leisure",
-            "word": "o parque",
-            "plural": "os parques",
-            "examples": [
-                "O parque é grande.",
-                "Vamos ao parque."
-            ]
-        },
-        {
-            "id": "leisure_05",
-            "group": "leisure",
-            "word": "o tempo",
-            "plural": null,
-            "note": "usually singular",
-            "examples": [
-                "O tempo está bom.",
-                "Como está o tempo hoje?"
-            ]
-        },
-        {
-            "id": "leisure_06",
-            "group": "leisure",
-            "word": "o livro",
-            "plural": "os livros",
-            "examples": [
-                "O livro é interessante.",
-                "Leio um livro."
-            ]
-        },
-        {
-            "id": "leisure_07",
-            "group": "leisure",
-            "word": "o filme",
-            "plural": "os filmes",
-            "examples": [
-                "O filme é bom.",
-                "Assisto a um filme."
-            ]
-        },
-        {
-            "id": "leisure_08",
-            "group": "leisure",
-            "word": "o jogo",
-            "plural": "os jogos",
-            "examples": [
-                "O jogo é divertido.",
-                "Jogamos um jogo."
-            ]
-        },
-        {
-            "id": "leisure_09",
-            "group": "leisure",
-            "word": "a bola",
-            "plural": "as bolas",
-            "examples": [
-                "A bola é redonda.",
-                "As crianças brincam com a bola."
-            ]
-        },
-        {
-            "id": "leisure_10",
-            "group": "leisure",
-            "word": "a bicicleta",
-            "plural": "as bicicletas",
-            "examples": [
-                "A bicicleta é nova.",
-                "Ando de bicicleta."
-            ]
-        },
-        {
-            "id": "leisure_11",
-            "group": "leisure",
-            "word": "o lago",
-            "plural": "os lagos",
-            "examples": [
-                "O lago é profundo.",
-                "Nadamos no lago."
-            ]
-        },
-        {
-            "id": "leisure_12",
-            "group": "leisure",
-            "word": "a montanha",
-            "plural": "as montanhas",
-            "examples": [
-                "A montanha é alta.",
-                "Fazemos trilhas nas montanhas."
-            ]
-        },
-        {
-            "id": "leisure_13",
-            "group": "leisure",
-            "word": "a cidade",
-            "plural": "as cidades",
-            "examples": [
-                "A cidade é grande.",
-                "Moro numa cidade pequena."
-            ]
-        },
-        {
-            "id": "leisure_14",
-            "group": "leisure",
-            "word": "o país",
-            "plural": "os países",
-            "examples": [
-                "O país é bonito.",
-                "Venho de um país quente."
-            ]
-        },
-        {
-            "id": "leisure_15",
-            "group": "leisure",
-            "word": "a rua",
-            "plural": "as ruas",
-            "examples": [
-                "A rua é longa.",
-                "Moro nesta rua."
-            ]
-        }
-    ]
+  "language": "pt",
+  "category": "nouns",
+  "level": "a1",
+  "entries": [
+    {
+      "id": "people_01",
+      "group": "people",
+      "word": "o homem",
+      "plural": "os homens",
+      "examples": [
+        "O homem é alto.",
+        "Conheço o homem."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_o_homem_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_o_homem_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_os_homens_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_os_homens_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_o_homem_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_o_homem_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_o_homem_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_o_homem_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_02",
+      "group": "people",
+      "word": "a mulher",
+      "plural": "as mulheres",
+      "examples": [
+        "A mulher é professora.",
+        "A mulher mora aqui."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_a_mulher_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_a_mulher_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_as_mulheres_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_as_mulheres_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_a_mulher_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_a_mulher_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_a_mulher_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_a_mulher_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_03",
+      "group": "people",
+      "word": "a criança",
+      "plural": "as crianças",
+      "examples": [
+        "A criança brinca no jardim.",
+        "Vejo uma criança."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_a_crianca_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_a_crianca_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_as_criancas_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_as_criancas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_a_crianca_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_a_crianca_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_a_crianca_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_a_crianca_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_04",
+      "group": "people",
+      "word": "a família",
+      "plural": "as famílias",
+      "examples": [
+        "Minha família é grande.",
+        "A família mora em Berlim."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_a_familia_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_a_familia_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_as_familias_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_as_familias_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_a_familia_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_a_familia_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_a_familia_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_a_familia_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_05",
+      "group": "people",
+      "word": "o amigo",
+      "plural": "os amigos",
+      "examples": [
+        "Este é meu amigo.",
+        "Meu amigo vem da Espanha."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_o_amigo_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_o_amigo_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_os_amigos_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_os_amigos_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_o_amigo_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_o_amigo_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_o_amigo_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_o_amigo_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_06",
+      "group": "people",
+      "word": "a amiga",
+      "plural": "as amigas",
+      "examples": [
+        "Minha amiga se chama Anna.",
+        "Encontro minha amiga."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_a_amiga_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_a_amiga_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_as_amigas_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_as_amigas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_a_amiga_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_a_amiga_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_a_amiga_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_a_amiga_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_07",
+      "group": "people",
+      "word": "o pai",
+      "plural": "os pais",
+      "examples": [
+        "Meu pai trabalha muito.",
+        "O pai cozinha hoje."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_o_pai_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_o_pai_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_os_pais_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_os_pais_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_o_pai_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_o_pai_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_o_pai_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_o_pai_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_08",
+      "group": "people",
+      "word": "a mãe",
+      "plural": "as mães",
+      "examples": [
+        "Minha mãe é médica.",
+        "A mãe lê um livro."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_a_mae_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_a_mae_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_as_maes_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_as_maes_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_a_mae_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_a_mae_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_a_mae_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_a_mae_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_09",
+      "group": "people",
+      "word": "o irmão",
+      "plural": "os irmãos",
+      "examples": [
+        "Meu irmão tem dez anos.",
+        "Tenho um irmão."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_o_irmao_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_o_irmao_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_os_irmaos_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_os_irmaos_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_o_irmao_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_o_irmao_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_o_irmao_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_o_irmao_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_10",
+      "group": "people",
+      "word": "a irmã",
+      "plural": "as irmãs",
+      "examples": [
+        "Minha irmã mora em Hamburgo.",
+        "Amo minha irmã."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_a_irma_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_a_irma_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_as_irmas_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_as_irmas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_a_irma_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_a_irma_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_a_irma_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_a_irma_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_11",
+      "group": "people",
+      "word": "o filho",
+      "plural": "os filhos",
+      "examples": [
+        "O filho joga futebol.",
+        "Este é meu filho."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_o_filho_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_o_filho_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_os_filhos_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_os_filhos_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_o_filho_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_o_filho_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_o_filho_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_o_filho_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_12",
+      "group": "people",
+      "word": "a filha",
+      "plural": "as filhas",
+      "examples": [
+        "Minha filha vai à escola.",
+        "Ela tem uma filha."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_a_filha_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_a_filha_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_as_filhas_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_as_filhas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_a_filha_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_a_filha_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_a_filha_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_a_filha_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_13",
+      "group": "people",
+      "word": "o menino",
+      "plural": "os meninos",
+      "examples": [
+        "O menino é muito simpático.",
+        "O menino gosta de brincar."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_o_menino_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_o_menino_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_os_meninos_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_os_meninos_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_o_menino_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_o_menino_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_o_menino_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_o_menino_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_14",
+      "group": "people",
+      "word": "a menina",
+      "plural": "as meninas",
+      "examples": [
+        "A menina canta bem.",
+        "Conheço a menina."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_a_menina_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_a_menina_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_as_meninas_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_as_meninas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_a_menina_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_a_menina_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_a_menina_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_a_menina_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_15",
+      "group": "people",
+      "word": "o vizinho",
+      "plural": "os vizinhos",
+      "examples": [
+        "Meu vizinho é simpático.",
+        "O vizinho me ajuda."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_o_vizinho_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_o_vizinho_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_os_vizinhos_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_os_vizinhos_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_o_vizinho_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_o_vizinho_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_o_vizinho_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_o_vizinho_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_01",
+      "group": "home",
+      "word": "o apartamento",
+      "plural": "os apartamentos",
+      "examples": [
+        "O apartamento é pequeno.",
+        "Procuro um apartamento."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_o_apartamento_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_o_apartamento_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_os_apartamentos_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_os_apartamentos_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_o_apartamento_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_o_apartamento_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_o_apartamento_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_o_apartamento_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_02",
+      "group": "home",
+      "word": "a casa",
+      "plural": "as casas",
+      "examples": [
+        "A casa é velha.",
+        "Temos uma casa."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_a_casa_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_a_casa_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_as_casas_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_as_casas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_a_casa_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_a_casa_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_a_casa_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_a_casa_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_03",
+      "group": "home",
+      "word": "o quarto",
+      "plural": "os quartos",
+      "examples": [
+        "Meu quarto é grande.",
+        "O quarto tem uma janela."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_o_quarto_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_o_quarto_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_os_quartos_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_os_quartos_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_o_quarto_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_o_quarto_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_o_quarto_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_o_quarto_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_04",
+      "group": "home",
+      "word": "a cozinha",
+      "plural": "as cozinhas",
+      "examples": [
+        "A cozinha é moderna.",
+        "Cozinho na cozinha."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_a_cozinha_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_a_cozinha_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_as_cozinhas_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_as_cozinhas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_a_cozinha_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_a_cozinha_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_a_cozinha_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_a_cozinha_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_05",
+      "group": "home",
+      "word": "o banheiro",
+      "plural": "os banheiros",
+      "examples": [
+        "O banheiro está limpo.",
+        "Limpo o banheiro."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_o_banheiro_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_o_banheiro_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_os_banheiros_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_os_banheiros_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_o_banheiro_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_o_banheiro_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_o_banheiro_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_o_banheiro_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_06",
+      "group": "home",
+      "word": "o quarto de dormir",
+      "plural": "os quartos de dormir",
+      "examples": [
+        "O quarto de dormir é lá em cima.",
+        "Durmo no quarto de dormir."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_o_quarto_de_dormir_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_o_quarto_de_dormir_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_os_quartos_de_dormir_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_os_quartos_de_dormir_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_o_quarto_de_dormir_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_o_quarto_de_dormir_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_o_quarto_de_dormir_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_o_quarto_de_dormir_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_07",
+      "group": "home",
+      "word": "a sala de estar",
+      "plural": "as salas de estar",
+      "examples": [
+        "Na sala de estar há um sofá.",
+        "Sentamos na sala de estar."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_a_sala_de_estar_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_a_sala_de_estar_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_as_salas_de_estar_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_as_salas_de_estar_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_a_sala_de_estar_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_a_sala_de_estar_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_a_sala_de_estar_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_a_sala_de_estar_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_08",
+      "group": "home",
+      "word": "a mesa",
+      "plural": "as mesas",
+      "examples": [
+        "A mesa é grande.",
+        "O livro está sobre a mesa."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_a_mesa_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_a_mesa_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_as_mesas_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_as_mesas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_a_mesa_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_a_mesa_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_a_mesa_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_a_mesa_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_09",
+      "group": "home",
+      "word": "a cadeira",
+      "plural": "as cadeiras",
+      "examples": [
+        "A cadeira é confortável.",
+        "Sento-me na cadeira."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_a_cadeira_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_a_cadeira_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_as_cadeiras_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_as_cadeiras_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_a_cadeira_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_a_cadeira_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_a_cadeira_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_a_cadeira_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_10",
+      "group": "home",
+      "word": "a cama",
+      "plural": "as camas",
+      "examples": [
+        "A cama é macia.",
+        "Vou para a cama."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_a_cama_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_a_cama_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_as_camas_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_as_camas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_a_cama_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_a_cama_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_a_cama_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_a_cama_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_11",
+      "group": "home",
+      "word": "o armário",
+      "plural": "os armários",
+      "examples": [
+        "O armário é novo.",
+        "As roupas estão no armário."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_o_armario_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_o_armario_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_os_armarios_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_os_armarios_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_o_armario_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_o_armario_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_o_armario_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_o_armario_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_12",
+      "group": "home",
+      "word": "o sofá",
+      "plural": "os sofás",
+      "examples": [
+        "O sofá é cinza.",
+        "Sentamos no sofá."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_o_sofa_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_o_sofa_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_os_sofas_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_os_sofas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_o_sofa_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_o_sofa_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_o_sofa_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_o_sofa_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_13",
+      "group": "home",
+      "word": "a lâmpada",
+      "plural": "as lâmpadas",
+      "examples": [
+        "A lâmpada está quebrada.",
+        "A lâmpada está sobre a mesa."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_a_lampada_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_a_lampada_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_as_lampadas_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_as_lampadas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_a_lampada_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_a_lampada_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_a_lampada_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_a_lampada_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_14",
+      "group": "home",
+      "word": "a porta",
+      "plural": "as portas",
+      "examples": [
+        "A porta está aberta.",
+        "Por favor, feche a porta."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_a_porta_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_a_porta_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_as_portas_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_as_portas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_a_porta_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_a_porta_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_a_porta_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_a_porta_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_15",
+      "group": "home",
+      "word": "a janela",
+      "plural": "as janelas",
+      "examples": [
+        "A janela é grande.",
+        "Por favor, abra a janela."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_a_janela_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_a_janela_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_as_janelas_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_as_janelas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_a_janela_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_a_janela_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_a_janela_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_a_janela_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_16",
+      "group": "home",
+      "word": "a varanda",
+      "plural": "as varandas",
+      "examples": [
+        "Temos uma varanda.",
+        "Gosto de me sentar na varanda."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_a_varanda_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_a_varanda_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_as_varandas_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_as_varandas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_a_varanda_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_a_varanda_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_a_varanda_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_a_varanda_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_17",
+      "group": "home",
+      "word": "o jardim",
+      "plural": "os jardins",
+      "examples": [
+        "O jardim é bonito.",
+        "As crianças brincam no jardim."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_o_jardim_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_o_jardim_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_os_jardins_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_os_jardins_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_o_jardim_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_o_jardim_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_o_jardim_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_o_jardim_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_18",
+      "group": "home",
+      "word": "o aluguel",
+      "plural": "os aluguéis",
+      "examples": [
+        "O aluguel é caro.",
+        "Pago o aluguel no fim do mês."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_o_aluguel_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_o_aluguel_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_os_alugueis_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_os_alugueis_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_o_aluguel_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_o_aluguel_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_o_aluguel_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_o_aluguel_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_01",
+      "group": "food",
+      "word": "o pão",
+      "plural": "os pães",
+      "examples": [
+        "O pão está fresco.",
+        "Compro pão na padaria."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_o_pao_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_o_pao_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_os_paes_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_os_paes_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_o_pao_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_o_pao_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_o_pao_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_o_pao_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_02",
+      "group": "food",
+      "word": "o queijo",
+      "plural": "os queijos",
+      "examples": [
+        "O queijo é bom.",
+        "Como pão com queijo."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_o_queijo_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_o_queijo_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_os_queijos_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_os_queijos_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_o_queijo_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_o_queijo_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_o_queijo_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_o_queijo_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_03",
+      "group": "food",
+      "word": "a maçã",
+      "plural": "as maçãs",
+      "examples": [
+        "A maçã é vermelha.",
+        "Como uma maçã todos os dias."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_a_maca_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_a_maca_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_as_macas_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_as_macas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_a_maca_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_a_maca_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_a_maca_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_a_maca_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_04",
+      "group": "food",
+      "word": "a banana",
+      "plural": "as bananas",
+      "examples": [
+        "A banana é amarela.",
+        "Compro três bananas."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_a_banana_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_a_banana_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_as_bananas_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_as_bananas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_a_banana_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_a_banana_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_a_banana_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_a_banana_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_05",
+      "group": "food",
+      "word": "a água",
+      "plural": null,
+      "note": "usually singular",
+      "examples": [
+        "A água está fria.",
+        "Bebo muita água."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_a_agua_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_a_agua_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_a_agua_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_a_agua_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_a_agua_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_a_agua_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_06",
+      "group": "food",
+      "word": "o café",
+      "plural": null,
+      "note": "usually singular",
+      "examples": [
+        "O café está quente.",
+        "Queria um café, por favor."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_o_cafe_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_o_cafe_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_o_cafe_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_o_cafe_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_o_cafe_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_o_cafe_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_07",
+      "group": "food",
+      "word": "o chá",
+      "plural": "os chás",
+      "examples": [
+        "O chá é bom.",
+        "Gosto de beber chá."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_o_cha_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_o_cha_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_os_chas_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_os_chas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_o_cha_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_o_cha_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_o_cha_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_o_cha_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_08",
+      "group": "food",
+      "word": "o leite",
+      "plural": null,
+      "note": "usually no plural",
+      "examples": [
+        "O leite está fresco.",
+        "Preciso de leite para o bolo."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_o_leite_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_o_leite_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_o_leite_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_o_leite_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_o_leite_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_o_leite_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_09",
+      "group": "food",
+      "word": "o ovo",
+      "plural": "os ovos",
+      "examples": [
+        "O ovo está cozido.",
+        "Como dois ovos no café da manhã."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_o_ovo_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_o_ovo_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_os_ovos_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_os_ovos_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_o_ovo_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_o_ovo_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_o_ovo_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_o_ovo_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_10",
+      "group": "food",
+      "word": "o peixe",
+      "plural": "os peixes",
+      "examples": [
+        "O peixe está delicioso.",
+        "Gosto de comer peixe."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_o_peixe_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_o_peixe_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_os_peixes_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_os_peixes_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_o_peixe_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_o_peixe_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_o_peixe_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_o_peixe_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_11",
+      "group": "food",
+      "word": "a carne",
+      "plural": null,
+      "note": "usually singular",
+      "examples": [
+        "A carne é cara.",
+        "Não como carne."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_a_carne_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_a_carne_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_a_carne_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_a_carne_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_a_carne_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_a_carne_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_12",
+      "group": "food",
+      "word": "a salada",
+      "plural": "as saladas",
+      "examples": [
+        "A salada está fresca.",
+        "Vou querer a salada."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_a_salada_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_a_salada_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_as_saladas_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_as_saladas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_a_salada_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_a_salada_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_a_salada_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_a_salada_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_13",
+      "group": "food",
+      "word": "a sopa",
+      "plural": "as sopas",
+      "examples": [
+        "A sopa está quente.",
+        "A sopa é boa."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_a_sopa_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_a_sopa_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_as_sopas_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_as_sopas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_a_sopa_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_a_sopa_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_a_sopa_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_a_sopa_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_14",
+      "group": "food",
+      "word": "o bolo",
+      "plural": "os bolos",
+      "examples": [
+        "O bolo é doce.",
+        "Faço um bolo."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_o_bolo_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_o_bolo_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_os_bolos_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_os_bolos_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_o_bolo_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_o_bolo_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_o_bolo_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_o_bolo_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_15",
+      "group": "food",
+      "word": "o sorvete",
+      "plural": null,
+      "note": "usually singular",
+      "examples": [
+        "O sorvete está frio.",
+        "Queria um sorvete, por favor."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_o_sorvete_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_o_sorvete_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_o_sorvete_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_o_sorvete_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_o_sorvete_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_o_sorvete_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_16",
+      "group": "food",
+      "word": "a fruta",
+      "plural": null,
+      "note": "usually singular",
+      "examples": [
+        "A fruta está fresca.",
+        "Como muita fruta."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_a_fruta_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_a_fruta_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_a_fruta_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_a_fruta_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_a_fruta_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_a_fruta_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_17",
+      "group": "food",
+      "word": "os legumes",
+      "plural": null,
+      "note": "usually plural",
+      "examples": [
+        "Os legumes são saudáveis.",
+        "Compro legumes no mercado."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_os_legumes_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_os_legumes_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_os_legumes_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_os_legumes_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_os_legumes_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_os_legumes_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_18",
+      "group": "food",
+      "word": "o suco",
+      "plural": "os sucos",
+      "examples": [
+        "O suco é doce.",
+        "Bebo um suco."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_o_suco_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_o_suco_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_os_sucos_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_os_sucos_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_o_suco_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_o_suco_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_o_suco_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_o_suco_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_01",
+      "group": "work",
+      "word": "o trabalho",
+      "plural": "os trabalhos",
+      "examples": [
+        "Gosto do trabalho.",
+        "Vou ao trabalho."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_o_trabalho_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_o_trabalho_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_os_trabalhos_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_os_trabalhos_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_o_trabalho_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_o_trabalho_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_o_trabalho_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_o_trabalho_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_02",
+      "group": "work",
+      "word": "a profissão",
+      "plural": "as profissões",
+      "examples": [
+        "Qual é a sua profissão?",
+        "Minha profissão é professor."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_a_profissao_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_a_profissao_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_as_profissoes_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_as_profissoes_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_a_profissao_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_a_profissao_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_a_profissao_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_a_profissao_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_03",
+      "group": "work",
+      "word": "o escritório",
+      "plural": "os escritórios",
+      "examples": [
+        "O escritório é no terceiro andar.",
+        "Trabalho no escritório."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_o_escritorio_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_o_escritorio_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_os_escritorios_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_os_escritorios_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_o_escritorio_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_o_escritorio_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_o_escritorio_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_o_escritorio_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_04",
+      "group": "work",
+      "word": "o compromisso",
+      "plural": "os compromissos",
+      "examples": [
+        "Tenho um compromisso às 10 horas.",
+        "O compromisso é importante."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_o_compromisso_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_o_compromisso_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_os_compromissos_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_os_compromissos_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_o_compromisso_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_o_compromisso_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_o_compromisso_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_o_compromisso_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_05",
+      "group": "work",
+      "word": "a pausa",
+      "plural": "as pausas",
+      "examples": [
+        "Fazemos uma pausa.",
+        "A pausa é às 12 horas."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_a_pausa_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_a_pausa_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_as_pausas_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_as_pausas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_a_pausa_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_a_pausa_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_a_pausa_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_a_pausa_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_06",
+      "group": "work",
+      "word": "o computador",
+      "plural": "os computadores",
+      "examples": [
+        "O computador é novo.",
+        "Trabalho no computador."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_o_computador_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_o_computador_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_os_computadores_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_os_computadores_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_o_computador_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_o_computador_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_o_computador_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_o_computador_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_07",
+      "group": "work",
+      "word": "o telefone",
+      "plural": "os telefones",
+      "examples": [
+        "O telefone está tocando.",
+        "Meu telefone está quebrado."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_o_telefone_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_o_telefone_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_os_telefones_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_os_telefones_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_o_telefone_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_o_telefone_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_o_telefone_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_o_telefone_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_08",
+      "group": "work",
+      "word": "o e-mail",
+      "plural": "os e-mails",
+      "examples": [
+        "Escrevo um e-mail.",
+        "Recebi um e-mail."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_o_e_mail_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_o_e_mail_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_os_e_mails_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_os_e_mails_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_o_e_mail_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_o_e_mail_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_o_e_mail_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_o_e_mail_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_09",
+      "group": "work",
+      "word": "o dia",
+      "plural": "os dias",
+      "examples": [
+        "O dia está bonito.",
+        "Tenho um bom dia."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_o_dia_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_o_dia_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_os_dias_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_os_dias_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_o_dia_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_o_dia_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_o_dia_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_o_dia_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_10",
+      "group": "work",
+      "word": "a semana",
+      "plural": "as semanas",
+      "examples": [
+        "A semana é longa.",
+        "Trabalho cinco dias por semana."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_a_semana_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_a_semana_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_as_semanas_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_as_semanas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_a_semana_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_a_semana_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_a_semana_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_a_semana_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_11",
+      "group": "work",
+      "word": "o mês",
+      "plural": "os meses",
+      "examples": [
+        "O mês está quase acabando.",
+        "Pago o aluguel todo mês."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_o_mes_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_o_mes_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_os_meses_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_os_meses_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_o_mes_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_o_mes_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_o_mes_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_o_mes_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_12",
+      "group": "work",
+      "word": "o ano",
+      "plural": "os anos",
+      "examples": [
+        "O ano tem doze meses.",
+        "Estudo alemão há um ano."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_o_ano_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_o_ano_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_os_anos_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_os_anos_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_o_ano_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_o_ano_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_o_ano_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_o_ano_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_13",
+      "group": "work",
+      "word": "o relógio",
+      "plural": "os relógios",
+      "examples": [
+        "O relógio está quebrado.",
+        "Que horas são?"
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_o_relogio_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_o_relogio_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_os_relogios_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_os_relogios_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_o_relogio_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_o_relogio_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_o_relogio_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_o_relogio_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_14",
+      "group": "work",
+      "word": "a manhã",
+      "plural": "as manhãs",
+      "examples": [
+        "A manhã é tranquila.",
+        "De manhã bebo café."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_a_manha_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_a_manha_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_as_manhas_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_as_manhas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_a_manha_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_a_manha_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_a_manha_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_a_manha_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_15",
+      "group": "work",
+      "word": "a noite",
+      "plural": "as noites",
+      "examples": [
+        "A noite é bonita.",
+        "À noite assisto TV."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_a_noite_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_a_noite_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_as_noites_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_as_noites_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_a_noite_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_a_noite_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_a_noite_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_a_noite_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_01",
+      "group": "leisure",
+      "word": "o esporte",
+      "plural": null,
+      "note": "usually singular",
+      "examples": [
+        "O esporte é saudável.",
+        "Pratico esporte todos os dias."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_o_esporte_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_o_esporte_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_o_esporte_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_o_esporte_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_o_esporte_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_o_esporte_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_02",
+      "group": "leisure",
+      "word": "o cinema",
+      "plural": "os cinemas",
+      "examples": [
+        "O cinema é novo.",
+        "Vamos ao cinema."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_o_cinema_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_o_cinema_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_os_cinemas_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_os_cinemas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_o_cinema_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_o_cinema_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_o_cinema_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_o_cinema_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_03",
+      "group": "leisure",
+      "word": "a música",
+      "plural": null,
+      "note": "usually singular",
+      "examples": [
+        "A música está alta.",
+        "Gosto de ouvir música."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_a_musica_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_a_musica_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_a_musica_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_a_musica_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_a_musica_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_a_musica_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_04",
+      "group": "leisure",
+      "word": "o parque",
+      "plural": "os parques",
+      "examples": [
+        "O parque é grande.",
+        "Vamos ao parque."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_o_parque_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_o_parque_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_os_parques_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_os_parques_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_o_parque_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_o_parque_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_o_parque_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_o_parque_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_05",
+      "group": "leisure",
+      "word": "o tempo",
+      "plural": null,
+      "note": "usually singular",
+      "examples": [
+        "O tempo está bom.",
+        "Como está o tempo hoje?"
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_o_tempo_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_o_tempo_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_o_tempo_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_o_tempo_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_o_tempo_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_o_tempo_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_06",
+      "group": "leisure",
+      "word": "o livro",
+      "plural": "os livros",
+      "examples": [
+        "O livro é interessante.",
+        "Leio um livro."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_o_livro_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_o_livro_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_os_livros_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_os_livros_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_o_livro_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_o_livro_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_o_livro_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_o_livro_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_07",
+      "group": "leisure",
+      "word": "o filme",
+      "plural": "os filmes",
+      "examples": [
+        "O filme é bom.",
+        "Assisto a um filme."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_o_filme_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_o_filme_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_os_filmes_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_os_filmes_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_o_filme_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_o_filme_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_o_filme_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_o_filme_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_08",
+      "group": "leisure",
+      "word": "o jogo",
+      "plural": "os jogos",
+      "examples": [
+        "O jogo é divertido.",
+        "Jogamos um jogo."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_o_jogo_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_o_jogo_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_os_jogos_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_os_jogos_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_o_jogo_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_o_jogo_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_o_jogo_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_o_jogo_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_09",
+      "group": "leisure",
+      "word": "a bola",
+      "plural": "as bolas",
+      "examples": [
+        "A bola é redonda.",
+        "As crianças brincam com a bola."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_a_bola_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_a_bola_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_as_bolas_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_as_bolas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_a_bola_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_a_bola_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_a_bola_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_a_bola_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_10",
+      "group": "leisure",
+      "word": "a bicicleta",
+      "plural": "as bicicletas",
+      "examples": [
+        "A bicicleta é nova.",
+        "Ando de bicicleta."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_a_bicicleta_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_a_bicicleta_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_as_bicicletas_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_as_bicicletas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_a_bicicleta_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_a_bicicleta_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_a_bicicleta_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_a_bicicleta_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_11",
+      "group": "leisure",
+      "word": "o lago",
+      "plural": "os lagos",
+      "examples": [
+        "O lago é profundo.",
+        "Nadamos no lago."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_o_lago_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_o_lago_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_os_lagos_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_os_lagos_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_o_lago_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_o_lago_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_o_lago_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_o_lago_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_12",
+      "group": "leisure",
+      "word": "a montanha",
+      "plural": "as montanhas",
+      "examples": [
+        "A montanha é alta.",
+        "Fazemos trilhas nas montanhas."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_a_montanha_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_a_montanha_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_as_montanhas_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_as_montanhas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_a_montanha_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_a_montanha_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_a_montanha_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_a_montanha_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_13",
+      "group": "leisure",
+      "word": "a cidade",
+      "plural": "as cidades",
+      "examples": [
+        "A cidade é grande.",
+        "Moro numa cidade pequena."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_a_cidade_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_a_cidade_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_as_cidades_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_as_cidades_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_a_cidade_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_a_cidade_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_a_cidade_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_a_cidade_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_14",
+      "group": "leisure",
+      "word": "o país",
+      "plural": "os países",
+      "examples": [
+        "O país é bonito.",
+        "Venho de um país quente."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_o_pais_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_o_pais_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_os_paises_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_os_paises_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_o_pais_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_o_pais_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_o_pais_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_o_pais_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_15",
+      "group": "leisure",
+      "word": "a rua",
+      "plural": "as ruas",
+      "examples": [
+        "A rua é longa.",
+        "Moro nesta rua."
+      ],
+      "audio": {
+        "male": "audio/pt/nouns/pt_noun_a_rua_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_a_rua_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/pt/nouns/pt_noun_as_ruas_m.mp3",
+        "female": "audio/pt/nouns/pt_noun_as_ruas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/pt/nouns/pt_noun_a_rua_ex1_m.mp3",
+          "audio/pt/nouns/pt_noun_a_rua_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/pt/nouns/pt_noun_a_rua_ex1_f.mp3",
+          "audio/pt/nouns/pt_noun_a_rua_ex2_f.mp3"
+        ]
+      }
+    }
+  ]
 }

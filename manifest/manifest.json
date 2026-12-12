@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "version": "1.3.0",
+  "version": "1.4.0",
   "packs": [
     {
       "id": "de",
-      "version": "1.3.0",
-      "url": "https://raw.githubusercontent.com/fl-tech-design/learn_A_language_packs/main/dist/packs-v1.3.0/lal-pack-de-1.3.0.zip",
-      "size_bytes": 36761650,
-      "sha256": "ad594eef0a82a9af846a3ab69182f163d6f7cb432130f53a76ef27b381c1429b",
-      "min_app_version": "1.20.0",
+      "version": "1.4.0",
+      "url": "https://raw.githubusercontent.com/fl-tech-design/learn_A_language_packs/main/dist/packs-v1.4.0/lal-pack-de-1.4.0.zip",
+      "size_bytes": 75102079,
+      "sha256": "f9b195dc52a12e4c22aafc277cee617c33a482013558c4ec74beeb6126138065",
+      "min_app_version": "1.25.0",
       "contents": [
         "language_dict",
         "audio",
@@ -17,11 +17,11 @@
     },
     {
       "id": "en",
-      "version": "1.3.0",
-      "url": "https://raw.githubusercontent.com/fl-tech-design/learn_A_language_packs/main/dist/packs-v1.3.0/lal-pack-en-1.3.0.zip",
-      "size_bytes": 34524782,
-      "sha256": "478b286ca33ad82b64bd07e0886f18eddd84a2176f90ae94383d702efb8d75dd",
-      "min_app_version": "1.20.0",
+      "version": "1.4.0",
+      "url": "https://raw.githubusercontent.com/fl-tech-design/learn_A_language_packs/main/dist/packs-v1.4.0/lal-pack-en-1.4.0.zip",
+      "size_bytes": 74864538,
+      "sha256": "b183330def7099a67dda488b657129e87a9bf188f6ed467b144efadf45b590e9",
+      "min_app_version": "1.25.0",
       "contents": [
         "language_dict",
         "audio"
@@ -29,11 +29,11 @@
     },
     {
       "id": "fr",
-      "version": "1.3.0",
-      "url": "https://raw.githubusercontent.com/fl-tech-design/learn_A_language_packs/main/dist/packs-v1.3.0/lal-pack-fr-1.3.0.zip",
-      "size_bytes": 18970730,
-      "sha256": "97edc6ff1d941af86bd4696887e0d1cc8def812359b65a31bda7b9888a259b57",
-      "min_app_version": "1.20.0",
+      "version": "1.4.0",
+      "url": "https://raw.githubusercontent.com/fl-tech-design/learn_A_language_packs/main/dist/packs-v1.4.0/lal-pack-fr-1.4.0.zip",
+      "size_bytes": 38135101,
+      "sha256": "1a746c3e2e07a1aea3549c38b8632ee0e87873d2610eb7c460e1d58e271e622b",
+      "min_app_version": "1.25.0",
       "contents": [
         "language_dict",
         "audio"
@@ -41,11 +41,11 @@
     },
     {
       "id": "es",
-      "version": "1.3.0",
-      "url": "https://raw.githubusercontent.com/fl-tech-design/learn_A_language_packs/main/dist/packs-v1.3.0/lal-pack-es-1.3.0.zip",
-      "size_bytes": 38512776,
-      "sha256": "8610f3b976d45b650e51418aa47ae61f36594fc1bcf5a748cf4bc5c475bed9f9",
-      "min_app_version": "1.20.0",
+      "version": "1.4.0",
+      "url": "https://raw.githubusercontent.com/fl-tech-design/learn_A_language_packs/main/dist/packs-v1.4.0/lal-pack-es-1.4.0.zip",
+      "size_bytes": 71737256,
+      "sha256": "284b26cd4ac14599888342f3c7f5e376a0d738c7100d9cbafb0b8c7955c95906",
+      "min_app_version": "1.25.0",
       "contents": [
         "language_dict",
         "audio"
@@ -53,11 +53,11 @@
     },
     {
       "id": "el",
-      "version": "1.3.0",
-      "url": "https://raw.githubusercontent.com/fl-tech-design/learn_A_language_packs/main/dist/packs-v1.3.0/lal-pack-el-1.3.0.zip",
-      "size_bytes": 42556972,
-      "sha256": "388cb3b03ceb3f1d636c5c0894f5196fedd47c053d8f52424e4d7a5b8e1d6452",
-      "min_app_version": "1.20.0",
+      "version": "1.4.0",
+      "url": "https://raw.githubusercontent.com/fl-tech-design/learn_A_language_packs/main/dist/packs-v1.4.0/lal-pack-el-1.4.0.zip",
+      "size_bytes": 77516229,
+      "sha256": "9d087bf9b37f0be22bc3808628dc0ab80617403a455ab833ea24cb392a05c22f",
+      "min_app_version": "1.25.0",
       "contents": [
         "language_dict",
         "audio"
@@ -65,11 +65,11 @@
     },
     {
       "id": "ru",
-      "version": "1.3.0",
-      "url": "https://raw.githubusercontent.com/fl-tech-design/learn_A_language_packs/main/dist/packs-v1.3.0/lal-pack-ru-1.3.0.zip",
-      "size_bytes": 46020105,
-      "sha256": "7c3a09fcf4615392e4d86a49bf0ac9d5b8d680b41e045a0ae54b0aa01118d01f",
-      "min_app_version": "1.20.0",
+      "version": "1.4.0",
+      "url": "https://raw.githubusercontent.com/fl-tech-design/learn_A_language_packs/main/dist/packs-v1.4.0/lal-pack-ru-1.4.0.zip",
+      "size_bytes": 90972569,
+      "sha256": "582c0f61b202c2ec88a39074ca2e9c6cb73ea88a0e342420e4d9ef252406d8a8",
+      "min_app_version": "1.25.0",
       "contents": [
         "language_dict",
         "audio"
@@ -77,11 +77,11 @@
     },
     {
       "id": "it",
-      "version": "1.3.0",
-      "url": "https://raw.githubusercontent.com/fl-tech-design/learn_A_language_packs/main/dist/packs-v1.3.0/lal-pack-it-1.3.0.zip",
-      "size_bytes": 41626686,
-      "sha256": "dce8b6c56279a40e214641f2ba7f3deb708d9206927b21c233457d993af95f6f",
-      "min_app_version": "1.20.0",
+      "version": "1.4.0",
+      "url": "https://raw.githubusercontent.com/fl-tech-design/learn_A_language_packs/main/dist/packs-v1.4.0/lal-pack-it-1.4.0.zip",
+      "size_bytes": 81613164,
+      "sha256": "71b82f25b563c646441d6042eeba08ca0186d858a9dbd0c7cc2ae80d5ae97be5",
+      "min_app_version": "1.25.0",
       "contents": [
         "language_dict",
         "audio"
@@ -89,11 +89,11 @@
     },
     {
       "id": "pt",
-      "version": "1.3.0",
-      "url": "https://raw.githubusercontent.com/fl-tech-design/learn_A_language_packs/main/dist/packs-v1.3.0/lal-pack-pt-1.3.0.zip",
-      "size_bytes": 34769116,
-      "sha256": "59dee031fcdf8aa1dbaa8a7118db91bdc74692005c3b3381d0c3d54ab1227789",
-      "min_app_version": "1.20.0",
+      "version": "1.4.0",
+      "url": "https://raw.githubusercontent.com/fl-tech-design/learn_A_language_packs/main/dist/packs-v1.4.0/lal-pack-pt-1.4.0.zip",
+      "size_bytes": 68322831,
+      "sha256": "b8b4b2a92fd3b276541b3da7efef2d6034518dab83ac6b759ab8bcb6697c8ac5",
+      "min_app_version": "1.25.0",
       "contents": [
         "language_dict",
         "audio"

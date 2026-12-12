@@ -1,827 +1,2245 @@
 {
-    "language": "it",
-    "category": "nouns",
-    "level": "a1",
-    "entries": [
-        {
-            "id": "people_01",
-            "group": "people",
-            "word": "l'uomo",
-            "plural": "gli uomini",
-            "examples": [
-                "L'uomo è alto.",
-                "Conosco l'uomo."
-            ]
-        },
-        {
-            "id": "people_02",
-            "group": "people",
-            "word": "la donna",
-            "plural": "le donne",
-            "examples": [
-                "La donna è insegnante.",
-                "La donna abita qui."
-            ]
-        },
-        {
-            "id": "people_03",
-            "group": "people",
-            "word": "il bambino",
-            "plural": "i bambini",
-            "examples": [
-                "Il bambino gioca in giardino.",
-                "Vedo un bambino."
-            ]
-        },
-        {
-            "id": "people_04",
-            "group": "people",
-            "word": "la famiglia",
-            "plural": "le famiglie",
-            "examples": [
-                "La mia famiglia è grande.",
-                "La famiglia abita a Berlino."
-            ]
-        },
-        {
-            "id": "people_05",
-            "group": "people",
-            "word": "l'amico",
-            "plural": "gli amici",
-            "examples": [
-                "Questo è il mio amico.",
-                "Il mio amico viene dalla Spagna."
-            ]
-        },
-        {
-            "id": "people_06",
-            "group": "people",
-            "word": "l'amica",
-            "plural": "le amiche",
-            "examples": [
-                "La mia amica si chiama Anna.",
-                "Incontro la mia amica."
-            ]
-        },
-        {
-            "id": "people_07",
-            "group": "people",
-            "word": "il padre",
-            "plural": "i padri",
-            "examples": [
-                "Mio padre lavora molto.",
-                "Il padre cucina oggi."
-            ]
-        },
-        {
-            "id": "people_08",
-            "group": "people",
-            "word": "la madre",
-            "plural": "le madri",
-            "examples": [
-                "Mia madre è medico.",
-                "La madre legge un libro."
-            ]
-        },
-        {
-            "id": "people_09",
-            "group": "people",
-            "word": "il fratello",
-            "plural": "i fratelli",
-            "examples": [
-                "Mio fratello ha dieci anni.",
-                "Ho un fratello."
-            ]
-        },
-        {
-            "id": "people_10",
-            "group": "people",
-            "word": "la sorella",
-            "plural": "le sorelle",
-            "examples": [
-                "Mia sorella abita ad Amburgo.",
-                "Voglio bene a mia sorella."
-            ]
-        },
-        {
-            "id": "people_11",
-            "group": "people",
-            "word": "il figlio",
-            "plural": "i figli",
-            "examples": [
-                "Il figlio gioca a calcio.",
-                "Questo è mio figlio."
-            ]
-        },
-        {
-            "id": "people_12",
-            "group": "people",
-            "word": "la figlia",
-            "plural": "le figlie",
-            "examples": [
-                "Mia figlia va a scuola.",
-                "Lei ha una figlia."
-            ]
-        },
-        {
-            "id": "people_13",
-            "group": "people",
-            "word": "il ragazzo",
-            "plural": "i ragazzi",
-            "examples": [
-                "Il ragazzo è molto simpatico.",
-                "Al ragazzo piace giocare."
-            ]
-        },
-        {
-            "id": "people_14",
-            "group": "people",
-            "word": "la ragazza",
-            "plural": "le ragazze",
-            "examples": [
-                "La ragazza canta bene.",
-                "Conosco la ragazza."
-            ]
-        },
-        {
-            "id": "people_15",
-            "group": "people",
-            "word": "il vicino",
-            "plural": "i vicini",
-            "examples": [
-                "Il mio vicino è gentile.",
-                "Il vicino mi aiuta."
-            ]
-        },
-        {
-            "id": "home_01",
-            "group": "home",
-            "word": "l'appartamento",
-            "plural": "gli appartamenti",
-            "examples": [
-                "L'appartamento è piccolo.",
-                "Cerco un appartamento."
-            ]
-        },
-        {
-            "id": "home_02",
-            "group": "home",
-            "word": "la casa",
-            "plural": "le case",
-            "examples": [
-                "La casa è vecchia.",
-                "Abbiamo una casa."
-            ]
-        },
-        {
-            "id": "home_03",
-            "group": "home",
-            "word": "la camera",
-            "plural": "le camere",
-            "examples": [
-                "La mia camera è grande.",
-                "La camera ha una finestra."
-            ]
-        },
-        {
-            "id": "home_04",
-            "group": "home",
-            "word": "la cucina",
-            "plural": "le cucine",
-            "examples": [
-                "La cucina è moderna.",
-                "Cucino in cucina."
-            ]
-        },
-        {
-            "id": "home_05",
-            "group": "home",
-            "word": "il bagno",
-            "plural": "i bagni",
-            "examples": [
-                "Il bagno è pulito.",
-                "Pulisco il bagno."
-            ]
-        },
-        {
-            "id": "home_06",
-            "group": "home",
-            "word": "la camera da letto",
-            "plural": "le camere da letto",
-            "examples": [
-                "La camera da letto è al piano di sopra.",
-                "Dormo nella camera da letto."
-            ]
-        },
-        {
-            "id": "home_07",
-            "group": "home",
-            "word": "il soggiorno",
-            "plural": "i soggiorni",
-            "examples": [
-                "In soggiorno c'è un divano.",
-                "Ci sediamo in soggiorno."
-            ]
-        },
-        {
-            "id": "home_08",
-            "group": "home",
-            "word": "il tavolo",
-            "plural": "i tavoli",
-            "examples": [
-                "Il tavolo è grande.",
-                "Il libro è sul tavolo."
-            ]
-        },
-        {
-            "id": "home_09",
-            "group": "home",
-            "word": "la sedia",
-            "plural": "le sedie",
-            "examples": [
-                "La sedia è comoda.",
-                "Mi siedo sulla sedia."
-            ]
-        },
-        {
-            "id": "home_10",
-            "group": "home",
-            "word": "il letto",
-            "plural": "i letti",
-            "examples": [
-                "Il letto è morbido.",
-                "Vado a letto."
-            ]
-        },
-        {
-            "id": "home_11",
-            "group": "home",
-            "word": "l'armadio",
-            "plural": "gli armadi",
-            "examples": [
-                "L'armadio è nuovo.",
-                "I vestiti sono nell'armadio."
-            ]
-        },
-        {
-            "id": "home_12",
-            "group": "home",
-            "word": "il divano",
-            "plural": "i divani",
-            "examples": [
-                "Il divano è grigio.",
-                "Ci sediamo sul divano."
-            ]
-        },
-        {
-            "id": "home_13",
-            "group": "home",
-            "word": "la lampada",
-            "plural": "le lampade",
-            "examples": [
-                "La lampada è rotta.",
-                "La lampada è sul tavolo."
-            ]
-        },
-        {
-            "id": "home_14",
-            "group": "home",
-            "word": "la porta",
-            "plural": "le porte",
-            "examples": [
-                "La porta è aperta.",
-                "Per favore, chiudi la porta."
-            ]
-        },
-        {
-            "id": "home_15",
-            "group": "home",
-            "word": "la finestra",
-            "plural": "le finestre",
-            "examples": [
-                "La finestra è grande.",
-                "Per favore, apri la finestra."
-            ]
-        },
-        {
-            "id": "home_16",
-            "group": "home",
-            "word": "il balcone",
-            "plural": "i balconi",
-            "examples": [
-                "Abbiamo un balcone.",
-                "Mi piace sedermi sul balcone."
-            ]
-        },
-        {
-            "id": "home_17",
-            "group": "home",
-            "word": "il giardino",
-            "plural": "i giardini",
-            "examples": [
-                "Il giardino è bello.",
-                "I bambini giocano in giardino."
-            ]
-        },
-        {
-            "id": "home_18",
-            "group": "home",
-            "word": "l'affitto",
-            "plural": "gli affitti",
-            "examples": [
-                "L'affitto è caro.",
-                "Pago l'affitto alla fine del mese."
-            ]
-        },
-        {
-            "id": "food_01",
-            "group": "food",
-            "word": "il pane",
-            "plural": "i pani",
-            "examples": [
-                "Il pane è fresco.",
-                "Compro il pane al panificio."
-            ]
-        },
-        {
-            "id": "food_02",
-            "group": "food",
-            "word": "il formaggio",
-            "plural": "i formaggi",
-            "examples": [
-                "Il formaggio è buono.",
-                "Mangio pane con formaggio."
-            ]
-        },
-        {
-            "id": "food_03",
-            "group": "food",
-            "word": "la mela",
-            "plural": "le mele",
-            "examples": [
-                "La mela è rossa.",
-                "Mangio una mela ogni giorno."
-            ]
-        },
-        {
-            "id": "food_04",
-            "group": "food",
-            "word": "la banana",
-            "plural": "le banane",
-            "examples": [
-                "La banana è gialla.",
-                "Compro tre banane."
-            ]
-        },
-        {
-            "id": "food_05",
-            "group": "food",
-            "word": "l'acqua",
-            "plural": null,
-            "note": "usually singular",
-            "examples": [
-                "L'acqua è fredda.",
-                "Bevo molta acqua."
-            ]
-        },
-        {
-            "id": "food_06",
-            "group": "food",
-            "word": "il caffè",
-            "plural": null,
-            "note": "usually singular",
-            "examples": [
-                "Il caffè è caldo.",
-                "Vorrei un caffè, per favore."
-            ]
-        },
-        {
-            "id": "food_07",
-            "group": "food",
-            "word": "il tè",
-            "plural": "i tè",
-            "examples": [
-                "Il tè è buono.",
-                "Mi piace bere il tè."
-            ]
-        },
-        {
-            "id": "food_08",
-            "group": "food",
-            "word": "il latte",
-            "plural": null,
-            "note": "usually no plural",
-            "examples": [
-                "Il latte è fresco.",
-                "Ho bisogno di latte per la torta."
-            ]
-        },
-        {
-            "id": "food_09",
-            "group": "food",
-            "word": "l'uovo",
-            "plural": "le uova",
-            "examples": [
-                "L'uovo è sodo.",
-                "Mangio due uova a colazione."
-            ]
-        },
-        {
-            "id": "food_10",
-            "group": "food",
-            "word": "il pesce",
-            "plural": "i pesci",
-            "examples": [
-                "Il pesce è delizioso.",
-                "Mi piace mangiare il pesce."
-            ]
-        },
-        {
-            "id": "food_11",
-            "group": "food",
-            "word": "la carne",
-            "plural": null,
-            "note": "usually singular",
-            "examples": [
-                "La carne è cara.",
-                "Non mangio carne."
-            ]
-        },
-        {
-            "id": "food_12",
-            "group": "food",
-            "word": "l'insalata",
-            "plural": "le insalate",
-            "examples": [
-                "L'insalata è fresca.",
-                "Prendo l'insalata."
-            ]
-        },
-        {
-            "id": "food_13",
-            "group": "food",
-            "word": "la zuppa",
-            "plural": "le zuppe",
-            "examples": [
-                "La zuppa è calda.",
-                "La zuppa è buona."
-            ]
-        },
-        {
-            "id": "food_14",
-            "group": "food",
-            "word": "la torta",
-            "plural": "le torte",
-            "examples": [
-                "La torta è dolce.",
-                "Preparo una torta."
-            ]
-        },
-        {
-            "id": "food_15",
-            "group": "food",
-            "word": "il gelato",
-            "plural": null,
-            "note": "usually singular",
-            "examples": [
-                "Il gelato è freddo.",
-                "Vorrei un gelato, per favore."
-            ]
-        },
-        {
-            "id": "food_16",
-            "group": "food",
-            "word": "la frutta",
-            "plural": null,
-            "note": "usually singular",
-            "examples": [
-                "La frutta è fresca.",
-                "Mangio molta frutta."
-            ]
-        },
-        {
-            "id": "food_17",
-            "group": "food",
-            "word": "la verdura",
-            "plural": null,
-            "note": "usually singular",
-            "examples": [
-                "La verdura è sana.",
-                "Compro la verdura al mercato."
-            ]
-        },
-        {
-            "id": "food_18",
-            "group": "food",
-            "word": "il succo",
-            "plural": "i succhi",
-            "examples": [
-                "Il succo è dolce.",
-                "Bevo un succo."
-            ]
-        },
-        {
-            "id": "work_01",
-            "group": "work",
-            "word": "il lavoro",
-            "plural": "i lavori",
-            "examples": [
-                "Il lavoro mi piace.",
-                "Vado al lavoro."
-            ]
-        },
-        {
-            "id": "work_02",
-            "group": "work",
-            "word": "la professione",
-            "plural": "le professioni",
-            "examples": [
-                "Qual è la tua professione?",
-                "La mia professione è insegnante."
-            ]
-        },
-        {
-            "id": "work_03",
-            "group": "work",
-            "word": "l'ufficio",
-            "plural": "gli uffici",
-            "examples": [
-                "L'ufficio è al terzo piano.",
-                "Lavoro in ufficio."
-            ]
-        },
-        {
-            "id": "work_04",
-            "group": "work",
-            "word": "l'appuntamento",
-            "plural": "gli appuntamenti",
-            "examples": [
-                "Ho un appuntamento alle 10.",
-                "L'appuntamento è importante."
-            ]
-        },
-        {
-            "id": "work_05",
-            "group": "work",
-            "word": "la pausa",
-            "plural": "le pause",
-            "examples": [
-                "Facciamo una pausa.",
-                "La pausa è alle 12."
-            ]
-        },
-        {
-            "id": "work_06",
-            "group": "work",
-            "word": "il computer",
-            "plural": "i computer",
-            "examples": [
-                "Il computer è nuovo.",
-                "Lavoro al computer."
-            ]
-        },
-        {
-            "id": "work_07",
-            "group": "work",
-            "word": "il telefono",
-            "plural": "i telefoni",
-            "examples": [
-                "Il telefono squilla.",
-                "Il mio telefono è rotto."
-            ]
-        },
-        {
-            "id": "work_08",
-            "group": "work",
-            "word": "l'e-mail",
-            "plural": "le e-mail",
-            "examples": [
-                "Scrivo un'e-mail.",
-                "Ho ricevuto un'e-mail."
-            ]
-        },
-        {
-            "id": "work_09",
-            "group": "work",
-            "word": "il giorno",
-            "plural": "i giorni",
-            "examples": [
-                "Il giorno è bello.",
-                "Ho una buona giornata."
-            ]
-        },
-        {
-            "id": "work_10",
-            "group": "work",
-            "word": "la settimana",
-            "plural": "le settimane",
-            "examples": [
-                "La settimana è lunga.",
-                "Lavoro cinque giorni a settimana."
-            ]
-        },
-        {
-            "id": "work_11",
-            "group": "work",
-            "word": "il mese",
-            "plural": "i mesi",
-            "examples": [
-                "Il mese è quasi finito.",
-                "Pago l'affitto ogni mese."
-            ]
-        },
-        {
-            "id": "work_12",
-            "group": "work",
-            "word": "l'anno",
-            "plural": "gli anni",
-            "examples": [
-                "L'anno ha dodici mesi.",
-                "Studio il tedesco da un anno."
-            ]
-        },
-        {
-            "id": "work_13",
-            "group": "work",
-            "word": "l'orologio",
-            "plural": "gli orologi",
-            "examples": [
-                "L'orologio è rotto.",
-                "Che ore sono?"
-            ]
-        },
-        {
-            "id": "work_14",
-            "group": "work",
-            "word": "la mattina",
-            "plural": "le mattine",
-            "examples": [
-                "La mattina è tranquilla.",
-                "La mattina bevo il caffè."
-            ]
-        },
-        {
-            "id": "work_15",
-            "group": "work",
-            "word": "la sera",
-            "plural": "le sere",
-            "examples": [
-                "La sera è bella.",
-                "La sera guardo la TV."
-            ]
-        },
-        {
-            "id": "leisure_01",
-            "group": "leisure",
-            "word": "lo sport",
-            "plural": null,
-            "note": "usually singular",
-            "examples": [
-                "Lo sport fa bene.",
-                "Faccio sport ogni giorno."
-            ]
-        },
-        {
-            "id": "leisure_02",
-            "group": "leisure",
-            "word": "il cinema",
-            "plural": "i cinema",
-            "examples": [
-                "Il cinema è nuovo.",
-                "Andiamo al cinema."
-            ]
-        },
-        {
-            "id": "leisure_03",
-            "group": "leisure",
-            "word": "la musica",
-            "plural": null,
-            "note": "usually singular",
-            "examples": [
-                "La musica è alta.",
-                "Mi piace ascoltare la musica."
-            ]
-        },
-        {
-            "id": "leisure_04",
-            "group": "leisure",
-            "word": "il parco",
-            "plural": "i parchi",
-            "examples": [
-                "Il parco è grande.",
-                "Andiamo al parco."
-            ]
-        },
-        {
-            "id": "leisure_05",
-            "group": "leisure",
-            "word": "il tempo",
-            "plural": null,
-            "note": "usually singular",
-            "examples": [
-                "Il tempo è bello.",
-                "Che tempo fa oggi?"
-            ]
-        },
-        {
-            "id": "leisure_06",
-            "group": "leisure",
-            "word": "il libro",
-            "plural": "i libri",
-            "examples": [
-                "Il libro è interessante.",
-                "Leggo un libro."
-            ]
-        },
-        {
-            "id": "leisure_07",
-            "group": "leisure",
-            "word": "il film",
-            "plural": "i film",
-            "examples": [
-                "Il film è bello.",
-                "Guardo un film."
-            ]
-        },
-        {
-            "id": "leisure_08",
-            "group": "leisure",
-            "word": "il gioco",
-            "plural": "i giochi",
-            "examples": [
-                "Il gioco è divertente.",
-                "Facciamo un gioco."
-            ]
-        },
-        {
-            "id": "leisure_09",
-            "group": "leisure",
-            "word": "la palla",
-            "plural": "le palle",
-            "examples": [
-                "La palla è rotonda.",
-                "I bambini giocano con la palla."
-            ]
-        },
-        {
-            "id": "leisure_10",
-            "group": "leisure",
-            "word": "la bicicletta",
-            "plural": "le biciclette",
-            "examples": [
-                "La bicicletta è nuova.",
-                "Vado in bicicletta."
-            ]
-        },
-        {
-            "id": "leisure_11",
-            "group": "leisure",
-            "word": "il lago",
-            "plural": "i laghi",
-            "examples": [
-                "Il lago è profondo.",
-                "Nuotiamo nel lago."
-            ]
-        },
-        {
-            "id": "leisure_12",
-            "group": "leisure",
-            "word": "la montagna",
-            "plural": "le montagne",
-            "examples": [
-                "La montagna è alta.",
-                "Facciamo escursioni in montagna."
-            ]
-        },
-        {
-            "id": "leisure_13",
-            "group": "leisure",
-            "word": "la città",
-            "plural": "le città",
-            "examples": [
-                "La città è grande.",
-                "Abito in una piccola città."
-            ]
-        },
-        {
-            "id": "leisure_14",
-            "group": "leisure",
-            "word": "il paese",
-            "plural": "i paesi",
-            "examples": [
-                "Il paese è bello.",
-                "Vengo da un paese caldo."
-            ]
-        },
-        {
-            "id": "leisure_15",
-            "group": "leisure",
-            "word": "la strada",
-            "plural": "le strade",
-            "examples": [
-                "La strada è lunga.",
-                "Abito in questa strada."
-            ]
-        }
-    ]
+  "language": "it",
+  "category": "nouns",
+  "level": "a1",
+  "entries": [
+    {
+      "id": "people_01",
+      "group": "people",
+      "word": "l'uomo",
+      "plural": "gli uomini",
+      "examples": [
+        "L'uomo è alto.",
+        "Conosco l'uomo."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_l_uomo_m.mp3",
+        "female": "audio/it/nouns/it_noun_l_uomo_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_gli_uomini_m.mp3",
+        "female": "audio/it/nouns/it_noun_gli_uomini_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_l_uomo_ex1_m.mp3",
+          "audio/it/nouns/it_noun_l_uomo_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_l_uomo_ex1_f.mp3",
+          "audio/it/nouns/it_noun_l_uomo_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_02",
+      "group": "people",
+      "word": "la donna",
+      "plural": "le donne",
+      "examples": [
+        "La donna è insegnante.",
+        "La donna abita qui."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_la_donna_m.mp3",
+        "female": "audio/it/nouns/it_noun_la_donna_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_le_donne_m.mp3",
+        "female": "audio/it/nouns/it_noun_le_donne_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_la_donna_ex1_m.mp3",
+          "audio/it/nouns/it_noun_la_donna_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_la_donna_ex1_f.mp3",
+          "audio/it/nouns/it_noun_la_donna_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_03",
+      "group": "people",
+      "word": "il bambino",
+      "plural": "i bambini",
+      "examples": [
+        "Il bambino gioca in giardino.",
+        "Vedo un bambino."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_il_bambino_m.mp3",
+        "female": "audio/it/nouns/it_noun_il_bambino_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_i_bambini_m.mp3",
+        "female": "audio/it/nouns/it_noun_i_bambini_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_il_bambino_ex1_m.mp3",
+          "audio/it/nouns/it_noun_il_bambino_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_il_bambino_ex1_f.mp3",
+          "audio/it/nouns/it_noun_il_bambino_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_04",
+      "group": "people",
+      "word": "la famiglia",
+      "plural": "le famiglie",
+      "examples": [
+        "La mia famiglia è grande.",
+        "La famiglia abita a Berlino."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_la_famiglia_m.mp3",
+        "female": "audio/it/nouns/it_noun_la_famiglia_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_le_famiglie_m.mp3",
+        "female": "audio/it/nouns/it_noun_le_famiglie_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_la_famiglia_ex1_m.mp3",
+          "audio/it/nouns/it_noun_la_famiglia_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_la_famiglia_ex1_f.mp3",
+          "audio/it/nouns/it_noun_la_famiglia_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_05",
+      "group": "people",
+      "word": "l'amico",
+      "plural": "gli amici",
+      "examples": [
+        "Questo è il mio amico.",
+        "Il mio amico viene dalla Spagna."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_l_amico_m.mp3",
+        "female": "audio/it/nouns/it_noun_l_amico_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_gli_amici_m.mp3",
+        "female": "audio/it/nouns/it_noun_gli_amici_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_l_amico_ex1_m.mp3",
+          "audio/it/nouns/it_noun_l_amico_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_l_amico_ex1_f.mp3",
+          "audio/it/nouns/it_noun_l_amico_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_06",
+      "group": "people",
+      "word": "l'amica",
+      "plural": "le amiche",
+      "examples": [
+        "La mia amica si chiama Anna.",
+        "Incontro la mia amica."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_l_amica_m.mp3",
+        "female": "audio/it/nouns/it_noun_l_amica_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_le_amiche_m.mp3",
+        "female": "audio/it/nouns/it_noun_le_amiche_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_l_amica_ex1_m.mp3",
+          "audio/it/nouns/it_noun_l_amica_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_l_amica_ex1_f.mp3",
+          "audio/it/nouns/it_noun_l_amica_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_07",
+      "group": "people",
+      "word": "il padre",
+      "plural": "i padri",
+      "examples": [
+        "Mio padre lavora molto.",
+        "Il padre cucina oggi."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_il_padre_m.mp3",
+        "female": "audio/it/nouns/it_noun_il_padre_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_i_padri_m.mp3",
+        "female": "audio/it/nouns/it_noun_i_padri_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_il_padre_ex1_m.mp3",
+          "audio/it/nouns/it_noun_il_padre_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_il_padre_ex1_f.mp3",
+          "audio/it/nouns/it_noun_il_padre_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_08",
+      "group": "people",
+      "word": "la madre",
+      "plural": "le madri",
+      "examples": [
+        "Mia madre è medico.",
+        "La madre legge un libro."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_la_madre_m.mp3",
+        "female": "audio/it/nouns/it_noun_la_madre_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_le_madri_m.mp3",
+        "female": "audio/it/nouns/it_noun_le_madri_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_la_madre_ex1_m.mp3",
+          "audio/it/nouns/it_noun_la_madre_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_la_madre_ex1_f.mp3",
+          "audio/it/nouns/it_noun_la_madre_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_09",
+      "group": "people",
+      "word": "il fratello",
+      "plural": "i fratelli",
+      "examples": [
+        "Mio fratello ha dieci anni.",
+        "Ho un fratello."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_il_fratello_m.mp3",
+        "female": "audio/it/nouns/it_noun_il_fratello_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_i_fratelli_m.mp3",
+        "female": "audio/it/nouns/it_noun_i_fratelli_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_il_fratello_ex1_m.mp3",
+          "audio/it/nouns/it_noun_il_fratello_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_il_fratello_ex1_f.mp3",
+          "audio/it/nouns/it_noun_il_fratello_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_10",
+      "group": "people",
+      "word": "la sorella",
+      "plural": "le sorelle",
+      "examples": [
+        "Mia sorella abita ad Amburgo.",
+        "Voglio bene a mia sorella."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_la_sorella_m.mp3",
+        "female": "audio/it/nouns/it_noun_la_sorella_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_le_sorelle_m.mp3",
+        "female": "audio/it/nouns/it_noun_le_sorelle_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_la_sorella_ex1_m.mp3",
+          "audio/it/nouns/it_noun_la_sorella_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_la_sorella_ex1_f.mp3",
+          "audio/it/nouns/it_noun_la_sorella_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_11",
+      "group": "people",
+      "word": "il figlio",
+      "plural": "i figli",
+      "examples": [
+        "Il figlio gioca a calcio.",
+        "Questo è mio figlio."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_il_figlio_m.mp3",
+        "female": "audio/it/nouns/it_noun_il_figlio_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_i_figli_m.mp3",
+        "female": "audio/it/nouns/it_noun_i_figli_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_il_figlio_ex1_m.mp3",
+          "audio/it/nouns/it_noun_il_figlio_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_il_figlio_ex1_f.mp3",
+          "audio/it/nouns/it_noun_il_figlio_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_12",
+      "group": "people",
+      "word": "la figlia",
+      "plural": "le figlie",
+      "examples": [
+        "Mia figlia va a scuola.",
+        "Lei ha una figlia."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_la_figlia_m.mp3",
+        "female": "audio/it/nouns/it_noun_la_figlia_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_le_figlie_m.mp3",
+        "female": "audio/it/nouns/it_noun_le_figlie_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_la_figlia_ex1_m.mp3",
+          "audio/it/nouns/it_noun_la_figlia_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_la_figlia_ex1_f.mp3",
+          "audio/it/nouns/it_noun_la_figlia_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_13",
+      "group": "people",
+      "word": "il ragazzo",
+      "plural": "i ragazzi",
+      "examples": [
+        "Il ragazzo è molto simpatico.",
+        "Al ragazzo piace giocare."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_il_ragazzo_m.mp3",
+        "female": "audio/it/nouns/it_noun_il_ragazzo_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_i_ragazzi_m.mp3",
+        "female": "audio/it/nouns/it_noun_i_ragazzi_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_il_ragazzo_ex1_m.mp3",
+          "audio/it/nouns/it_noun_il_ragazzo_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_il_ragazzo_ex1_f.mp3",
+          "audio/it/nouns/it_noun_il_ragazzo_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_14",
+      "group": "people",
+      "word": "la ragazza",
+      "plural": "le ragazze",
+      "examples": [
+        "La ragazza canta bene.",
+        "Conosco la ragazza."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_la_ragazza_m.mp3",
+        "female": "audio/it/nouns/it_noun_la_ragazza_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_le_ragazze_m.mp3",
+        "female": "audio/it/nouns/it_noun_le_ragazze_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_la_ragazza_ex1_m.mp3",
+          "audio/it/nouns/it_noun_la_ragazza_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_la_ragazza_ex1_f.mp3",
+          "audio/it/nouns/it_noun_la_ragazza_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_15",
+      "group": "people",
+      "word": "il vicino",
+      "plural": "i vicini",
+      "examples": [
+        "Il mio vicino è gentile.",
+        "Il vicino mi aiuta."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_il_vicino_m.mp3",
+        "female": "audio/it/nouns/it_noun_il_vicino_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_i_vicini_m.mp3",
+        "female": "audio/it/nouns/it_noun_i_vicini_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_il_vicino_ex1_m.mp3",
+          "audio/it/nouns/it_noun_il_vicino_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_il_vicino_ex1_f.mp3",
+          "audio/it/nouns/it_noun_il_vicino_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_01",
+      "group": "home",
+      "word": "l'appartamento",
+      "plural": "gli appartamenti",
+      "examples": [
+        "L'appartamento è piccolo.",
+        "Cerco un appartamento."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_l_appartamento_m.mp3",
+        "female": "audio/it/nouns/it_noun_l_appartamento_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_gli_appartamenti_m.mp3",
+        "female": "audio/it/nouns/it_noun_gli_appartamenti_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_l_appartamento_ex1_m.mp3",
+          "audio/it/nouns/it_noun_l_appartamento_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_l_appartamento_ex1_f.mp3",
+          "audio/it/nouns/it_noun_l_appartamento_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_02",
+      "group": "home",
+      "word": "la casa",
+      "plural": "le case",
+      "examples": [
+        "La casa è vecchia.",
+        "Abbiamo una casa."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_la_casa_m.mp3",
+        "female": "audio/it/nouns/it_noun_la_casa_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_le_case_m.mp3",
+        "female": "audio/it/nouns/it_noun_le_case_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_la_casa_ex1_m.mp3",
+          "audio/it/nouns/it_noun_la_casa_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_la_casa_ex1_f.mp3",
+          "audio/it/nouns/it_noun_la_casa_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_03",
+      "group": "home",
+      "word": "la camera",
+      "plural": "le camere",
+      "examples": [
+        "La mia camera è grande.",
+        "La camera ha una finestra."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_la_camera_m.mp3",
+        "female": "audio/it/nouns/it_noun_la_camera_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_le_camere_m.mp3",
+        "female": "audio/it/nouns/it_noun_le_camere_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_la_camera_ex1_m.mp3",
+          "audio/it/nouns/it_noun_la_camera_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_la_camera_ex1_f.mp3",
+          "audio/it/nouns/it_noun_la_camera_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_04",
+      "group": "home",
+      "word": "la cucina",
+      "plural": "le cucine",
+      "examples": [
+        "La cucina è moderna.",
+        "Cucino in cucina."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_la_cucina_m.mp3",
+        "female": "audio/it/nouns/it_noun_la_cucina_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_le_cucine_m.mp3",
+        "female": "audio/it/nouns/it_noun_le_cucine_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_la_cucina_ex1_m.mp3",
+          "audio/it/nouns/it_noun_la_cucina_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_la_cucina_ex1_f.mp3",
+          "audio/it/nouns/it_noun_la_cucina_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_05",
+      "group": "home",
+      "word": "il bagno",
+      "plural": "i bagni",
+      "examples": [
+        "Il bagno è pulito.",
+        "Pulisco il bagno."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_il_bagno_m.mp3",
+        "female": "audio/it/nouns/it_noun_il_bagno_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_i_bagni_m.mp3",
+        "female": "audio/it/nouns/it_noun_i_bagni_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_il_bagno_ex1_m.mp3",
+          "audio/it/nouns/it_noun_il_bagno_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_il_bagno_ex1_f.mp3",
+          "audio/it/nouns/it_noun_il_bagno_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_06",
+      "group": "home",
+      "word": "la camera da letto",
+      "plural": "le camere da letto",
+      "examples": [
+        "La camera da letto è al piano di sopra.",
+        "Dormo nella camera da letto."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_la_camera_da_letto_m.mp3",
+        "female": "audio/it/nouns/it_noun_la_camera_da_letto_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_le_camere_da_letto_m.mp3",
+        "female": "audio/it/nouns/it_noun_le_camere_da_letto_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_la_camera_da_letto_ex1_m.mp3",
+          "audio/it/nouns/it_noun_la_camera_da_letto_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_la_camera_da_letto_ex1_f.mp3",
+          "audio/it/nouns/it_noun_la_camera_da_letto_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_07",
+      "group": "home",
+      "word": "il soggiorno",
+      "plural": "i soggiorni",
+      "examples": [
+        "In soggiorno c'è un divano.",
+        "Ci sediamo in soggiorno."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_il_soggiorno_m.mp3",
+        "female": "audio/it/nouns/it_noun_il_soggiorno_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_i_soggiorni_m.mp3",
+        "female": "audio/it/nouns/it_noun_i_soggiorni_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_il_soggiorno_ex1_m.mp3",
+          "audio/it/nouns/it_noun_il_soggiorno_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_il_soggiorno_ex1_f.mp3",
+          "audio/it/nouns/it_noun_il_soggiorno_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_08",
+      "group": "home",
+      "word": "il tavolo",
+      "plural": "i tavoli",
+      "examples": [
+        "Il tavolo è grande.",
+        "Il libro è sul tavolo."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_il_tavolo_m.mp3",
+        "female": "audio/it/nouns/it_noun_il_tavolo_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_i_tavoli_m.mp3",
+        "female": "audio/it/nouns/it_noun_i_tavoli_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_il_tavolo_ex1_m.mp3",
+          "audio/it/nouns/it_noun_il_tavolo_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_il_tavolo_ex1_f.mp3",
+          "audio/it/nouns/it_noun_il_tavolo_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_09",
+      "group": "home",
+      "word": "la sedia",
+      "plural": "le sedie",
+      "examples": [
+        "La sedia è comoda.",
+        "Mi siedo sulla sedia."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_la_sedia_m.mp3",
+        "female": "audio/it/nouns/it_noun_la_sedia_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_le_sedie_m.mp3",
+        "female": "audio/it/nouns/it_noun_le_sedie_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_la_sedia_ex1_m.mp3",
+          "audio/it/nouns/it_noun_la_sedia_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_la_sedia_ex1_f.mp3",
+          "audio/it/nouns/it_noun_la_sedia_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_10",
+      "group": "home",
+      "word": "il letto",
+      "plural": "i letti",
+      "examples": [
+        "Il letto è morbido.",
+        "Vado a letto."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_il_letto_m.mp3",
+        "female": "audio/it/nouns/it_noun_il_letto_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_i_letti_m.mp3",
+        "female": "audio/it/nouns/it_noun_i_letti_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_il_letto_ex1_m.mp3",
+          "audio/it/nouns/it_noun_il_letto_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_il_letto_ex1_f.mp3",
+          "audio/it/nouns/it_noun_il_letto_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_11",
+      "group": "home",
+      "word": "l'armadio",
+      "plural": "gli armadi",
+      "examples": [
+        "L'armadio è nuovo.",
+        "I vestiti sono nell'armadio."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_l_armadio_m.mp3",
+        "female": "audio/it/nouns/it_noun_l_armadio_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_gli_armadi_m.mp3",
+        "female": "audio/it/nouns/it_noun_gli_armadi_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_l_armadio_ex1_m.mp3",
+          "audio/it/nouns/it_noun_l_armadio_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_l_armadio_ex1_f.mp3",
+          "audio/it/nouns/it_noun_l_armadio_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_12",
+      "group": "home",
+      "word": "il divano",
+      "plural": "i divani",
+      "examples": [
+        "Il divano è grigio.",
+        "Ci sediamo sul divano."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_il_divano_m.mp3",
+        "female": "audio/it/nouns/it_noun_il_divano_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_i_divani_m.mp3",
+        "female": "audio/it/nouns/it_noun_i_divani_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_il_divano_ex1_m.mp3",
+          "audio/it/nouns/it_noun_il_divano_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_il_divano_ex1_f.mp3",
+          "audio/it/nouns/it_noun_il_divano_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_13",
+      "group": "home",
+      "word": "la lampada",
+      "plural": "le lampade",
+      "examples": [
+        "La lampada è rotta.",
+        "La lampada è sul tavolo."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_la_lampada_m.mp3",
+        "female": "audio/it/nouns/it_noun_la_lampada_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_le_lampade_m.mp3",
+        "female": "audio/it/nouns/it_noun_le_lampade_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_la_lampada_ex1_m.mp3",
+          "audio/it/nouns/it_noun_la_lampada_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_la_lampada_ex1_f.mp3",
+          "audio/it/nouns/it_noun_la_lampada_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_14",
+      "group": "home",
+      "word": "la porta",
+      "plural": "le porte",
+      "examples": [
+        "La porta è aperta.",
+        "Per favore, chiudi la porta."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_la_porta_m.mp3",
+        "female": "audio/it/nouns/it_noun_la_porta_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_le_porte_m.mp3",
+        "female": "audio/it/nouns/it_noun_le_porte_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_la_porta_ex1_m.mp3",
+          "audio/it/nouns/it_noun_la_porta_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_la_porta_ex1_f.mp3",
+          "audio/it/nouns/it_noun_la_porta_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_15",
+      "group": "home",
+      "word": "la finestra",
+      "plural": "le finestre",
+      "examples": [
+        "La finestra è grande.",
+        "Per favore, apri la finestra."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_la_finestra_m.mp3",
+        "female": "audio/it/nouns/it_noun_la_finestra_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_le_finestre_m.mp3",
+        "female": "audio/it/nouns/it_noun_le_finestre_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_la_finestra_ex1_m.mp3",
+          "audio/it/nouns/it_noun_la_finestra_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_la_finestra_ex1_f.mp3",
+          "audio/it/nouns/it_noun_la_finestra_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_16",
+      "group": "home",
+      "word": "il balcone",
+      "plural": "i balconi",
+      "examples": [
+        "Abbiamo un balcone.",
+        "Mi piace sedermi sul balcone."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_il_balcone_m.mp3",
+        "female": "audio/it/nouns/it_noun_il_balcone_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_i_balconi_m.mp3",
+        "female": "audio/it/nouns/it_noun_i_balconi_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_il_balcone_ex1_m.mp3",
+          "audio/it/nouns/it_noun_il_balcone_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_il_balcone_ex1_f.mp3",
+          "audio/it/nouns/it_noun_il_balcone_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_17",
+      "group": "home",
+      "word": "il giardino",
+      "plural": "i giardini",
+      "examples": [
+        "Il giardino è bello.",
+        "I bambini giocano in giardino."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_il_giardino_m.mp3",
+        "female": "audio/it/nouns/it_noun_il_giardino_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_i_giardini_m.mp3",
+        "female": "audio/it/nouns/it_noun_i_giardini_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_il_giardino_ex1_m.mp3",
+          "audio/it/nouns/it_noun_il_giardino_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_il_giardino_ex1_f.mp3",
+          "audio/it/nouns/it_noun_il_giardino_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_18",
+      "group": "home",
+      "word": "l'affitto",
+      "plural": "gli affitti",
+      "examples": [
+        "L'affitto è caro.",
+        "Pago l'affitto alla fine del mese."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_l_affitto_m.mp3",
+        "female": "audio/it/nouns/it_noun_l_affitto_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_gli_affitti_m.mp3",
+        "female": "audio/it/nouns/it_noun_gli_affitti_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_l_affitto_ex1_m.mp3",
+          "audio/it/nouns/it_noun_l_affitto_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_l_affitto_ex1_f.mp3",
+          "audio/it/nouns/it_noun_l_affitto_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_01",
+      "group": "food",
+      "word": "il pane",
+      "plural": "i pani",
+      "examples": [
+        "Il pane è fresco.",
+        "Compro il pane al panificio."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_il_pane_m.mp3",
+        "female": "audio/it/nouns/it_noun_il_pane_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_i_pani_m.mp3",
+        "female": "audio/it/nouns/it_noun_i_pani_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_il_pane_ex1_m.mp3",
+          "audio/it/nouns/it_noun_il_pane_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_il_pane_ex1_f.mp3",
+          "audio/it/nouns/it_noun_il_pane_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_02",
+      "group": "food",
+      "word": "il formaggio",
+      "plural": "i formaggi",
+      "examples": [
+        "Il formaggio è buono.",
+        "Mangio pane con formaggio."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_il_formaggio_m.mp3",
+        "female": "audio/it/nouns/it_noun_il_formaggio_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_i_formaggi_m.mp3",
+        "female": "audio/it/nouns/it_noun_i_formaggi_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_il_formaggio_ex1_m.mp3",
+          "audio/it/nouns/it_noun_il_formaggio_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_il_formaggio_ex1_f.mp3",
+          "audio/it/nouns/it_noun_il_formaggio_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_03",
+      "group": "food",
+      "word": "la mela",
+      "plural": "le mele",
+      "examples": [
+        "La mela è rossa.",
+        "Mangio una mela ogni giorno."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_la_mela_m.mp3",
+        "female": "audio/it/nouns/it_noun_la_mela_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_le_mele_m.mp3",
+        "female": "audio/it/nouns/it_noun_le_mele_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_la_mela_ex1_m.mp3",
+          "audio/it/nouns/it_noun_la_mela_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_la_mela_ex1_f.mp3",
+          "audio/it/nouns/it_noun_la_mela_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_04",
+      "group": "food",
+      "word": "la banana",
+      "plural": "le banane",
+      "examples": [
+        "La banana è gialla.",
+        "Compro tre banane."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_la_banana_m.mp3",
+        "female": "audio/it/nouns/it_noun_la_banana_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_le_banane_m.mp3",
+        "female": "audio/it/nouns/it_noun_le_banane_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_la_banana_ex1_m.mp3",
+          "audio/it/nouns/it_noun_la_banana_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_la_banana_ex1_f.mp3",
+          "audio/it/nouns/it_noun_la_banana_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_05",
+      "group": "food",
+      "word": "l'acqua",
+      "plural": null,
+      "note": "usually singular",
+      "examples": [
+        "L'acqua è fredda.",
+        "Bevo molta acqua."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_l_acqua_m.mp3",
+        "female": "audio/it/nouns/it_noun_l_acqua_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_l_acqua_ex1_m.mp3",
+          "audio/it/nouns/it_noun_l_acqua_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_l_acqua_ex1_f.mp3",
+          "audio/it/nouns/it_noun_l_acqua_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_06",
+      "group": "food",
+      "word": "il caffè",
+      "plural": null,
+      "note": "usually singular",
+      "examples": [
+        "Il caffè è caldo.",
+        "Vorrei un caffè, per favore."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_il_caffe_m.mp3",
+        "female": "audio/it/nouns/it_noun_il_caffe_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_il_caffe_ex1_m.mp3",
+          "audio/it/nouns/it_noun_il_caffe_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_il_caffe_ex1_f.mp3",
+          "audio/it/nouns/it_noun_il_caffe_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_07",
+      "group": "food",
+      "word": "il tè",
+      "plural": "i tè",
+      "examples": [
+        "Il tè è buono.",
+        "Mi piace bere il tè."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_il_te_m.mp3",
+        "female": "audio/it/nouns/it_noun_il_te_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_i_te_m.mp3",
+        "female": "audio/it/nouns/it_noun_i_te_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_il_te_ex1_m.mp3",
+          "audio/it/nouns/it_noun_il_te_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_il_te_ex1_f.mp3",
+          "audio/it/nouns/it_noun_il_te_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_08",
+      "group": "food",
+      "word": "il latte",
+      "plural": null,
+      "note": "usually no plural",
+      "examples": [
+        "Il latte è fresco.",
+        "Ho bisogno di latte per la torta."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_il_latte_m.mp3",
+        "female": "audio/it/nouns/it_noun_il_latte_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_il_latte_ex1_m.mp3",
+          "audio/it/nouns/it_noun_il_latte_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_il_latte_ex1_f.mp3",
+          "audio/it/nouns/it_noun_il_latte_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_09",
+      "group": "food",
+      "word": "l'uovo",
+      "plural": "le uova",
+      "examples": [
+        "L'uovo è sodo.",
+        "Mangio due uova a colazione."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_l_uovo_m.mp3",
+        "female": "audio/it/nouns/it_noun_l_uovo_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_le_uova_m.mp3",
+        "female": "audio/it/nouns/it_noun_le_uova_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_l_uovo_ex1_m.mp3",
+          "audio/it/nouns/it_noun_l_uovo_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_l_uovo_ex1_f.mp3",
+          "audio/it/nouns/it_noun_l_uovo_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_10",
+      "group": "food",
+      "word": "il pesce",
+      "plural": "i pesci",
+      "examples": [
+        "Il pesce è delizioso.",
+        "Mi piace mangiare il pesce."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_il_pesce_m.mp3",
+        "female": "audio/it/nouns/it_noun_il_pesce_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_i_pesci_m.mp3",
+        "female": "audio/it/nouns/it_noun_i_pesci_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_il_pesce_ex1_m.mp3",
+          "audio/it/nouns/it_noun_il_pesce_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_il_pesce_ex1_f.mp3",
+          "audio/it/nouns/it_noun_il_pesce_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_11",
+      "group": "food",
+      "word": "la carne",
+      "plural": null,
+      "note": "usually singular",
+      "examples": [
+        "La carne è cara.",
+        "Non mangio carne."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_la_carne_m.mp3",
+        "female": "audio/it/nouns/it_noun_la_carne_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_la_carne_ex1_m.mp3",
+          "audio/it/nouns/it_noun_la_carne_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_la_carne_ex1_f.mp3",
+          "audio/it/nouns/it_noun_la_carne_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_12",
+      "group": "food",
+      "word": "l'insalata",
+      "plural": "le insalate",
+      "examples": [
+        "L'insalata è fresca.",
+        "Prendo l'insalata."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_l_insalata_m.mp3",
+        "female": "audio/it/nouns/it_noun_l_insalata_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_le_insalate_m.mp3",
+        "female": "audio/it/nouns/it_noun_le_insalate_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_l_insalata_ex1_m.mp3",
+          "audio/it/nouns/it_noun_l_insalata_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_l_insalata_ex1_f.mp3",
+          "audio/it/nouns/it_noun_l_insalata_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_13",
+      "group": "food",
+      "word": "la zuppa",
+      "plural": "le zuppe",
+      "examples": [
+        "La zuppa è calda.",
+        "La zuppa è buona."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_la_zuppa_m.mp3",
+        "female": "audio/it/nouns/it_noun_la_zuppa_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_le_zuppe_m.mp3",
+        "female": "audio/it/nouns/it_noun_le_zuppe_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_la_zuppa_ex1_m.mp3",
+          "audio/it/nouns/it_noun_la_zuppa_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_la_zuppa_ex1_f.mp3",
+          "audio/it/nouns/it_noun_la_zuppa_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_14",
+      "group": "food",
+      "word": "la torta",
+      "plural": "le torte",
+      "examples": [
+        "La torta è dolce.",
+        "Preparo una torta."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_la_torta_m.mp3",
+        "female": "audio/it/nouns/it_noun_la_torta_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_le_torte_m.mp3",
+        "female": "audio/it/nouns/it_noun_le_torte_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_la_torta_ex1_m.mp3",
+          "audio/it/nouns/it_noun_la_torta_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_la_torta_ex1_f.mp3",
+          "audio/it/nouns/it_noun_la_torta_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_15",
+      "group": "food",
+      "word": "il gelato",
+      "plural": null,
+      "note": "usually singular",
+      "examples": [
+        "Il gelato è freddo.",
+        "Vorrei un gelato, per favore."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_il_gelato_m.mp3",
+        "female": "audio/it/nouns/it_noun_il_gelato_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_il_gelato_ex1_m.mp3",
+          "audio/it/nouns/it_noun_il_gelato_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_il_gelato_ex1_f.mp3",
+          "audio/it/nouns/it_noun_il_gelato_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_16",
+      "group": "food",
+      "word": "la frutta",
+      "plural": null,
+      "note": "usually singular",
+      "examples": [
+        "La frutta è fresca.",
+        "Mangio molta frutta."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_la_frutta_m.mp3",
+        "female": "audio/it/nouns/it_noun_la_frutta_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_la_frutta_ex1_m.mp3",
+          "audio/it/nouns/it_noun_la_frutta_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_la_frutta_ex1_f.mp3",
+          "audio/it/nouns/it_noun_la_frutta_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_17",
+      "group": "food",
+      "word": "la verdura",
+      "plural": null,
+      "note": "usually singular",
+      "examples": [
+        "La verdura è sana.",
+        "Compro la verdura al mercato."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_la_verdura_m.mp3",
+        "female": "audio/it/nouns/it_noun_la_verdura_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_la_verdura_ex1_m.mp3",
+          "audio/it/nouns/it_noun_la_verdura_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_la_verdura_ex1_f.mp3",
+          "audio/it/nouns/it_noun_la_verdura_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_18",
+      "group": "food",
+      "word": "il succo",
+      "plural": "i succhi",
+      "examples": [
+        "Il succo è dolce.",
+        "Bevo un succo."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_il_succo_m.mp3",
+        "female": "audio/it/nouns/it_noun_il_succo_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_i_succhi_m.mp3",
+        "female": "audio/it/nouns/it_noun_i_succhi_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_il_succo_ex1_m.mp3",
+          "audio/it/nouns/it_noun_il_succo_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_il_succo_ex1_f.mp3",
+          "audio/it/nouns/it_noun_il_succo_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_01",
+      "group": "work",
+      "word": "il lavoro",
+      "plural": "i lavori",
+      "examples": [
+        "Il lavoro mi piace.",
+        "Vado al lavoro."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_il_lavoro_m.mp3",
+        "female": "audio/it/nouns/it_noun_il_lavoro_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_i_lavori_m.mp3",
+        "female": "audio/it/nouns/it_noun_i_lavori_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_il_lavoro_ex1_m.mp3",
+          "audio/it/nouns/it_noun_il_lavoro_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_il_lavoro_ex1_f.mp3",
+          "audio/it/nouns/it_noun_il_lavoro_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_02",
+      "group": "work",
+      "word": "la professione",
+      "plural": "le professioni",
+      "examples": [
+        "Qual è la tua professione?",
+        "La mia professione è insegnante."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_la_professione_m.mp3",
+        "female": "audio/it/nouns/it_noun_la_professione_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_le_professioni_m.mp3",
+        "female": "audio/it/nouns/it_noun_le_professioni_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_la_professione_ex1_m.mp3",
+          "audio/it/nouns/it_noun_la_professione_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_la_professione_ex1_f.mp3",
+          "audio/it/nouns/it_noun_la_professione_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_03",
+      "group": "work",
+      "word": "l'ufficio",
+      "plural": "gli uffici",
+      "examples": [
+        "L'ufficio è al terzo piano.",
+        "Lavoro in ufficio."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_l_ufficio_m.mp3",
+        "female": "audio/it/nouns/it_noun_l_ufficio_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_gli_uffici_m.mp3",
+        "female": "audio/it/nouns/it_noun_gli_uffici_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_l_ufficio_ex1_m.mp3",
+          "audio/it/nouns/it_noun_l_ufficio_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_l_ufficio_ex1_f.mp3",
+          "audio/it/nouns/it_noun_l_ufficio_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_04",
+      "group": "work",
+      "word": "l'appuntamento",
+      "plural": "gli appuntamenti",
+      "examples": [
+        "Ho un appuntamento alle 10.",
+        "L'appuntamento è importante."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_l_appuntamento_m.mp3",
+        "female": "audio/it/nouns/it_noun_l_appuntamento_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_gli_appuntamenti_m.mp3",
+        "female": "audio/it/nouns/it_noun_gli_appuntamenti_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_l_appuntamento_ex1_m.mp3",
+          "audio/it/nouns/it_noun_l_appuntamento_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_l_appuntamento_ex1_f.mp3",
+          "audio/it/nouns/it_noun_l_appuntamento_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_05",
+      "group": "work",
+      "word": "la pausa",
+      "plural": "le pause",
+      "examples": [
+        "Facciamo una pausa.",
+        "La pausa è alle 12."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_la_pausa_m.mp3",
+        "female": "audio/it/nouns/it_noun_la_pausa_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_le_pause_m.mp3",
+        "female": "audio/it/nouns/it_noun_le_pause_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_la_pausa_ex1_m.mp3",
+          "audio/it/nouns/it_noun_la_pausa_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_la_pausa_ex1_f.mp3",
+          "audio/it/nouns/it_noun_la_pausa_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_06",
+      "group": "work",
+      "word": "il computer",
+      "plural": "i computer",
+      "examples": [
+        "Il computer è nuovo.",
+        "Lavoro al computer."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_il_computer_m.mp3",
+        "female": "audio/it/nouns/it_noun_il_computer_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_i_computer_m.mp3",
+        "female": "audio/it/nouns/it_noun_i_computer_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_il_computer_ex1_m.mp3",
+          "audio/it/nouns/it_noun_il_computer_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_il_computer_ex1_f.mp3",
+          "audio/it/nouns/it_noun_il_computer_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_07",
+      "group": "work",
+      "word": "il telefono",
+      "plural": "i telefoni",
+      "examples": [
+        "Il telefono squilla.",
+        "Il mio telefono è rotto."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_il_telefono_m.mp3",
+        "female": "audio/it/nouns/it_noun_il_telefono_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_i_telefoni_m.mp3",
+        "female": "audio/it/nouns/it_noun_i_telefoni_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_il_telefono_ex1_m.mp3",
+          "audio/it/nouns/it_noun_il_telefono_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_il_telefono_ex1_f.mp3",
+          "audio/it/nouns/it_noun_il_telefono_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_08",
+      "group": "work",
+      "word": "l'e-mail",
+      "plural": "le e-mail",
+      "examples": [
+        "Scrivo un'e-mail.",
+        "Ho ricevuto un'e-mail."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_l_e_mail_m.mp3",
+        "female": "audio/it/nouns/it_noun_l_e_mail_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_le_e_mail_m.mp3",
+        "female": "audio/it/nouns/it_noun_le_e_mail_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_l_e_mail_ex1_m.mp3",
+          "audio/it/nouns/it_noun_l_e_mail_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_l_e_mail_ex1_f.mp3",
+          "audio/it/nouns/it_noun_l_e_mail_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_09",
+      "group": "work",
+      "word": "il giorno",
+      "plural": "i giorni",
+      "examples": [
+        "Il giorno è bello.",
+        "Ho una buona giornata."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_il_giorno_m.mp3",
+        "female": "audio/it/nouns/it_noun_il_giorno_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_i_giorni_m.mp3",
+        "female": "audio/it/nouns/it_noun_i_giorni_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_il_giorno_ex1_m.mp3",
+          "audio/it/nouns/it_noun_il_giorno_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_il_giorno_ex1_f.mp3",
+          "audio/it/nouns/it_noun_il_giorno_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_10",
+      "group": "work",
+      "word": "la settimana",
+      "plural": "le settimane",
+      "examples": [
+        "La settimana è lunga.",
+        "Lavoro cinque giorni a settimana."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_la_settimana_m.mp3",
+        "female": "audio/it/nouns/it_noun_la_settimana_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_le_settimane_m.mp3",
+        "female": "audio/it/nouns/it_noun_le_settimane_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_la_settimana_ex1_m.mp3",
+          "audio/it/nouns/it_noun_la_settimana_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_la_settimana_ex1_f.mp3",
+          "audio/it/nouns/it_noun_la_settimana_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_11",
+      "group": "work",
+      "word": "il mese",
+      "plural": "i mesi",
+      "examples": [
+        "Il mese è quasi finito.",
+        "Pago l'affitto ogni mese."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_il_mese_m.mp3",
+        "female": "audio/it/nouns/it_noun_il_mese_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_i_mesi_m.mp3",
+        "female": "audio/it/nouns/it_noun_i_mesi_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_il_mese_ex1_m.mp3",
+          "audio/it/nouns/it_noun_il_mese_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_il_mese_ex1_f.mp3",
+          "audio/it/nouns/it_noun_il_mese_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_12",
+      "group": "work",
+      "word": "l'anno",
+      "plural": "gli anni",
+      "examples": [
+        "L'anno ha dodici mesi.",
+        "Studio il tedesco da un anno."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_l_anno_m.mp3",
+        "female": "audio/it/nouns/it_noun_l_anno_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_gli_anni_m.mp3",
+        "female": "audio/it/nouns/it_noun_gli_anni_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_l_anno_ex1_m.mp3",
+          "audio/it/nouns/it_noun_l_anno_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_l_anno_ex1_f.mp3",
+          "audio/it/nouns/it_noun_l_anno_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_13",
+      "group": "work",
+      "word": "l'orologio",
+      "plural": "gli orologi",
+      "examples": [
+        "L'orologio è rotto.",
+        "Che ore sono?"
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_l_orologio_m.mp3",
+        "female": "audio/it/nouns/it_noun_l_orologio_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_gli_orologi_m.mp3",
+        "female": "audio/it/nouns/it_noun_gli_orologi_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_l_orologio_ex1_m.mp3",
+          "audio/it/nouns/it_noun_l_orologio_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_l_orologio_ex1_f.mp3",
+          "audio/it/nouns/it_noun_l_orologio_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_14",
+      "group": "work",
+      "word": "la mattina",
+      "plural": "le mattine",
+      "examples": [
+        "La mattina è tranquilla.",
+        "La mattina bevo il caffè."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_la_mattina_m.mp3",
+        "female": "audio/it/nouns/it_noun_la_mattina_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_le_mattine_m.mp3",
+        "female": "audio/it/nouns/it_noun_le_mattine_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_la_mattina_ex1_m.mp3",
+          "audio/it/nouns/it_noun_la_mattina_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_la_mattina_ex1_f.mp3",
+          "audio/it/nouns/it_noun_la_mattina_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_15",
+      "group": "work",
+      "word": "la sera",
+      "plural": "le sere",
+      "examples": [
+        "La sera è bella.",
+        "La sera guardo la TV."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_la_sera_m.mp3",
+        "female": "audio/it/nouns/it_noun_la_sera_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_le_sere_m.mp3",
+        "female": "audio/it/nouns/it_noun_le_sere_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_la_sera_ex1_m.mp3",
+          "audio/it/nouns/it_noun_la_sera_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_la_sera_ex1_f.mp3",
+          "audio/it/nouns/it_noun_la_sera_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_01",
+      "group": "leisure",
+      "word": "lo sport",
+      "plural": null,
+      "note": "usually singular",
+      "examples": [
+        "Lo sport fa bene.",
+        "Faccio sport ogni giorno."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_lo_sport_m.mp3",
+        "female": "audio/it/nouns/it_noun_lo_sport_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_lo_sport_ex1_m.mp3",
+          "audio/it/nouns/it_noun_lo_sport_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_lo_sport_ex1_f.mp3",
+          "audio/it/nouns/it_noun_lo_sport_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_02",
+      "group": "leisure",
+      "word": "il cinema",
+      "plural": "i cinema",
+      "examples": [
+        "Il cinema è nuovo.",
+        "Andiamo al cinema."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_il_cinema_m.mp3",
+        "female": "audio/it/nouns/it_noun_il_cinema_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_i_cinema_m.mp3",
+        "female": "audio/it/nouns/it_noun_i_cinema_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_il_cinema_ex1_m.mp3",
+          "audio/it/nouns/it_noun_il_cinema_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_il_cinema_ex1_f.mp3",
+          "audio/it/nouns/it_noun_il_cinema_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_03",
+      "group": "leisure",
+      "word": "la musica",
+      "plural": null,
+      "note": "usually singular",
+      "examples": [
+        "La musica è alta.",
+        "Mi piace ascoltare la musica."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_la_musica_m.mp3",
+        "female": "audio/it/nouns/it_noun_la_musica_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_la_musica_ex1_m.mp3",
+          "audio/it/nouns/it_noun_la_musica_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_la_musica_ex1_f.mp3",
+          "audio/it/nouns/it_noun_la_musica_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_04",
+      "group": "leisure",
+      "word": "il parco",
+      "plural": "i parchi",
+      "examples": [
+        "Il parco è grande.",
+        "Andiamo al parco."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_il_parco_m.mp3",
+        "female": "audio/it/nouns/it_noun_il_parco_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_i_parchi_m.mp3",
+        "female": "audio/it/nouns/it_noun_i_parchi_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_il_parco_ex1_m.mp3",
+          "audio/it/nouns/it_noun_il_parco_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_il_parco_ex1_f.mp3",
+          "audio/it/nouns/it_noun_il_parco_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_05",
+      "group": "leisure",
+      "word": "il tempo",
+      "plural": null,
+      "note": "usually singular",
+      "examples": [
+        "Il tempo è bello.",
+        "Che tempo fa oggi?"
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_il_tempo_m.mp3",
+        "female": "audio/it/nouns/it_noun_il_tempo_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_il_tempo_ex1_m.mp3",
+          "audio/it/nouns/it_noun_il_tempo_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_il_tempo_ex1_f.mp3",
+          "audio/it/nouns/it_noun_il_tempo_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_06",
+      "group": "leisure",
+      "word": "il libro",
+      "plural": "i libri",
+      "examples": [
+        "Il libro è interessante.",
+        "Leggo un libro."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_il_libro_m.mp3",
+        "female": "audio/it/nouns/it_noun_il_libro_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_i_libri_m.mp3",
+        "female": "audio/it/nouns/it_noun_i_libri_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_il_libro_ex1_m.mp3",
+          "audio/it/nouns/it_noun_il_libro_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_il_libro_ex1_f.mp3",
+          "audio/it/nouns/it_noun_il_libro_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_07",
+      "group": "leisure",
+      "word": "il film",
+      "plural": "i film",
+      "examples": [
+        "Il film è bello.",
+        "Guardo un film."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_il_film_m.mp3",
+        "female": "audio/it/nouns/it_noun_il_film_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_i_film_m.mp3",
+        "female": "audio/it/nouns/it_noun_i_film_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_il_film_ex1_m.mp3",
+          "audio/it/nouns/it_noun_il_film_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_il_film_ex1_f.mp3",
+          "audio/it/nouns/it_noun_il_film_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_08",
+      "group": "leisure",
+      "word": "il gioco",
+      "plural": "i giochi",
+      "examples": [
+        "Il gioco è divertente.",
+        "Facciamo un gioco."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_il_gioco_m.mp3",
+        "female": "audio/it/nouns/it_noun_il_gioco_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_i_giochi_m.mp3",
+        "female": "audio/it/nouns/it_noun_i_giochi_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_il_gioco_ex1_m.mp3",
+          "audio/it/nouns/it_noun_il_gioco_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_il_gioco_ex1_f.mp3",
+          "audio/it/nouns/it_noun_il_gioco_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_09",
+      "group": "leisure",
+      "word": "la palla",
+      "plural": "le palle",
+      "examples": [
+        "La palla è rotonda.",
+        "I bambini giocano con la palla."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_la_palla_m.mp3",
+        "female": "audio/it/nouns/it_noun_la_palla_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_le_palle_m.mp3",
+        "female": "audio/it/nouns/it_noun_le_palle_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_la_palla_ex1_m.mp3",
+          "audio/it/nouns/it_noun_la_palla_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_la_palla_ex1_f.mp3",
+          "audio/it/nouns/it_noun_la_palla_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_10",
+      "group": "leisure",
+      "word": "la bicicletta",
+      "plural": "le biciclette",
+      "examples": [
+        "La bicicletta è nuova.",
+        "Vado in bicicletta."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_la_bicicletta_m.mp3",
+        "female": "audio/it/nouns/it_noun_la_bicicletta_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_le_biciclette_m.mp3",
+        "female": "audio/it/nouns/it_noun_le_biciclette_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_la_bicicletta_ex1_m.mp3",
+          "audio/it/nouns/it_noun_la_bicicletta_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_la_bicicletta_ex1_f.mp3",
+          "audio/it/nouns/it_noun_la_bicicletta_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_11",
+      "group": "leisure",
+      "word": "il lago",
+      "plural": "i laghi",
+      "examples": [
+        "Il lago è profondo.",
+        "Nuotiamo nel lago."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_il_lago_m.mp3",
+        "female": "audio/it/nouns/it_noun_il_lago_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_i_laghi_m.mp3",
+        "female": "audio/it/nouns/it_noun_i_laghi_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_il_lago_ex1_m.mp3",
+          "audio/it/nouns/it_noun_il_lago_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_il_lago_ex1_f.mp3",
+          "audio/it/nouns/it_noun_il_lago_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_12",
+      "group": "leisure",
+      "word": "la montagna",
+      "plural": "le montagne",
+      "examples": [
+        "La montagna è alta.",
+        "Facciamo escursioni in montagna."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_la_montagna_m.mp3",
+        "female": "audio/it/nouns/it_noun_la_montagna_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_le_montagne_m.mp3",
+        "female": "audio/it/nouns/it_noun_le_montagne_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_la_montagna_ex1_m.mp3",
+          "audio/it/nouns/it_noun_la_montagna_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_la_montagna_ex1_f.mp3",
+          "audio/it/nouns/it_noun_la_montagna_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_13",
+      "group": "leisure",
+      "word": "la città",
+      "plural": "le città",
+      "examples": [
+        "La città è grande.",
+        "Abito in una piccola città."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_la_citta_m.mp3",
+        "female": "audio/it/nouns/it_noun_la_citta_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_le_citta_m.mp3",
+        "female": "audio/it/nouns/it_noun_le_citta_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_la_citta_ex1_m.mp3",
+          "audio/it/nouns/it_noun_la_citta_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_la_citta_ex1_f.mp3",
+          "audio/it/nouns/it_noun_la_citta_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_14",
+      "group": "leisure",
+      "word": "il paese",
+      "plural": "i paesi",
+      "examples": [
+        "Il paese è bello.",
+        "Vengo da un paese caldo."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_il_paese_m.mp3",
+        "female": "audio/it/nouns/it_noun_il_paese_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_i_paesi_m.mp3",
+        "female": "audio/it/nouns/it_noun_i_paesi_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_il_paese_ex1_m.mp3",
+          "audio/it/nouns/it_noun_il_paese_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_il_paese_ex1_f.mp3",
+          "audio/it/nouns/it_noun_il_paese_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_15",
+      "group": "leisure",
+      "word": "la strada",
+      "plural": "le strade",
+      "examples": [
+        "La strada è lunga.",
+        "Abito in questa strada."
+      ],
+      "audio": {
+        "male": "audio/it/nouns/it_noun_la_strada_m.mp3",
+        "female": "audio/it/nouns/it_noun_la_strada_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/it/nouns/it_noun_le_strade_m.mp3",
+        "female": "audio/it/nouns/it_noun_le_strade_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/it/nouns/it_noun_la_strada_ex1_m.mp3",
+          "audio/it/nouns/it_noun_la_strada_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/it/nouns/it_noun_la_strada_ex1_f.mp3",
+          "audio/it/nouns/it_noun_la_strada_ex2_f.mp3"
+        ]
+      }
+    }
+  ]
 }

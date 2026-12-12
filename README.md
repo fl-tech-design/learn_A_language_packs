@@ -131,6 +131,55 @@ The app side implements exactly this contract:
 `lib/models/vocab_key.dart` (`adj_<id>` keys) and
 `lib/models/app_models.dart` (the five groups).
 
+### Nouns and function words (Ticket #98 / #106)
+
+Nouns and function words use one collection file per language and level with
+an `entries[]` list (not a `{lemma: entry}` map):
+
+```
+language_dict/de/de_nouns/de_nouns_a1.json
+language_dict/de/de_functions/de_functions_a1.json
+```
+
+Every entry carries a language-independent `id` (`people_01`, `num_01`, …);
+the app key is `noun_<id>` / `func_<id>`. `<slug>` in the audio paths below is
+the ASCII-transliterated word/plural in lower case, non-alphanumeric
+characters become `_` (`Männer` → `maenner`, `l'homme` → `l_homme`,
+`мужчина` → `muzhchina`).
+
+Audio fields (Ticket #106) – all paths are relative to the pack root:
+
+| Field | Content |
+| --- | --- |
+| `audio` | `{"male": ..., "female": ...}` – lemma audio: nouns `audio/<lang>/nouns/<lang>_noun_<slug>_m.mp3` / `_f.mp3`, functions `audio/<lang>/functions/<lang>_func_<slug>_m.mp3` / `_f.mp3`. |
+| `plural_audio` | Nouns only: same shape as `audio`, paths use the plural slug (`…_noun_die_maenner_m.mp3`). |
+| `examples_audio` | `{"male": [path, …], "female": [path, …]}` – one path per `examples[]` index (`…_ex1_m.mp3`, `…_ex2_m.mp3`). |
+
+Missing files are allowed: the app only shows an audio button when the
+referenced file exists.
+
+```json
+{
+  "id": "people_01",
+  "group": "people",
+  "word": "der Mann",
+  "plural": "die Männer",
+  "examples": ["Der Mann ist groß.", "Ich kenne den Mann."],
+  "audio": {
+    "male": "audio/de/nouns/de_noun_der_mann_m.mp3",
+    "female": "audio/de/nouns/de_noun_der_mann_f.mp3"
+  },
+  "plural_audio": {
+    "male": "audio/de/nouns/de_noun_die_maenner_m.mp3",
+    "female": "audio/de/nouns/de_noun_die_maenner_f.mp3"
+  },
+  "examples_audio": {
+    "male": ["audio/de/nouns/de_noun_der_mann_ex1_m.mp3", "audio/de/nouns/de_noun_der_mann_ex2_m.mp3"],
+    "female": ["audio/de/nouns/de_noun_der_mann_ex1_f.mp3", "audio/de/nouns/de_noun_der_mann_ex2_f.mp3"]
+  }
+}
+```
+
 ## Pack format
 
 Per language the build pipeline creates a ZIP named

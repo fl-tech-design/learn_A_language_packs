@@ -1,827 +1,2245 @@
 {
-    "language": "es",
-    "category": "nouns",
-    "level": "a1",
-    "entries": [
-        {
-            "id": "people_01",
-            "group": "people",
-            "word": "el hombre",
-            "plural": "los hombres",
-            "examples": [
-                "El hombre es alto.",
-                "Conozco al hombre."
-            ]
-        },
-        {
-            "id": "people_02",
-            "group": "people",
-            "word": "la mujer",
-            "plural": "las mujeres",
-            "examples": [
-                "La mujer es profesora.",
-                "La mujer vive aquí."
-            ]
-        },
-        {
-            "id": "people_03",
-            "group": "people",
-            "word": "el niño",
-            "plural": "los niños",
-            "examples": [
-                "El niño juega en el jardín.",
-                "Veo a un niño."
-            ]
-        },
-        {
-            "id": "people_04",
-            "group": "people",
-            "word": "la familia",
-            "plural": "las familias",
-            "examples": [
-                "Mi familia es grande.",
-                "La familia vive en Berlín."
-            ]
-        },
-        {
-            "id": "people_05",
-            "group": "people",
-            "word": "el amigo",
-            "plural": "los amigos",
-            "examples": [
-                "Este es mi amigo.",
-                "Mi amigo es de España."
-            ]
-        },
-        {
-            "id": "people_06",
-            "group": "people",
-            "word": "la amiga",
-            "plural": "las amigas",
-            "examples": [
-                "Mi amiga se llama Anna.",
-                "Me encuentro con mi amiga."
-            ]
-        },
-        {
-            "id": "people_07",
-            "group": "people",
-            "word": "el padre",
-            "plural": "los padres",
-            "examples": [
-                "Mi padre trabaja mucho.",
-                "El padre cocina hoy."
-            ]
-        },
-        {
-            "id": "people_08",
-            "group": "people",
-            "word": "la madre",
-            "plural": "las madres",
-            "examples": [
-                "Mi madre es médica.",
-                "La madre lee un libro."
-            ]
-        },
-        {
-            "id": "people_09",
-            "group": "people",
-            "word": "el hermano",
-            "plural": "los hermanos",
-            "examples": [
-                "Mi hermano tiene diez años.",
-                "Tengo un hermano."
-            ]
-        },
-        {
-            "id": "people_10",
-            "group": "people",
-            "word": "la hermana",
-            "plural": "las hermanas",
-            "examples": [
-                "Mi hermana vive en Hamburgo.",
-                "Quiero a mi hermana."
-            ]
-        },
-        {
-            "id": "people_11",
-            "group": "people",
-            "word": "el hijo",
-            "plural": "los hijos",
-            "examples": [
-                "El hijo juega al fútbol.",
-                "Este es mi hijo."
-            ]
-        },
-        {
-            "id": "people_12",
-            "group": "people",
-            "word": "la hija",
-            "plural": "las hijas",
-            "examples": [
-                "Mi hija va a la escuela.",
-                "Ella tiene una hija."
-            ]
-        },
-        {
-            "id": "people_13",
-            "group": "people",
-            "word": "el chico",
-            "plural": "los chicos",
-            "examples": [
-                "El chico es muy simpático.",
-                "Al chico le gusta jugar."
-            ]
-        },
-        {
-            "id": "people_14",
-            "group": "people",
-            "word": "la chica",
-            "plural": "las chicas",
-            "examples": [
-                "La chica canta bonito.",
-                "Conozco a la chica."
-            ]
-        },
-        {
-            "id": "people_15",
-            "group": "people",
-            "word": "el vecino",
-            "plural": "los vecinos",
-            "examples": [
-                "Mi vecino es amable.",
-                "El vecino me ayuda."
-            ]
-        },
-        {
-            "id": "home_01",
-            "group": "home",
-            "word": "el piso",
-            "plural": "los pisos",
-            "examples": [
-                "El piso es pequeño.",
-                "Busco un piso."
-            ]
-        },
-        {
-            "id": "home_02",
-            "group": "home",
-            "word": "la casa",
-            "plural": "las casas",
-            "examples": [
-                "La casa es vieja.",
-                "Tenemos una casa."
-            ]
-        },
-        {
-            "id": "home_03",
-            "group": "home",
-            "word": "la habitación",
-            "plural": "las habitaciones",
-            "examples": [
-                "Mi habitación es grande.",
-                "La habitación tiene una ventana."
-            ]
-        },
-        {
-            "id": "home_04",
-            "group": "home",
-            "word": "la cocina",
-            "plural": "las cocinas",
-            "examples": [
-                "La cocina es moderna.",
-                "Cocino en la cocina."
-            ]
-        },
-        {
-            "id": "home_05",
-            "group": "home",
-            "word": "el baño",
-            "plural": "los baños",
-            "examples": [
-                "El baño está limpio.",
-                "Limpio el baño."
-            ]
-        },
-        {
-            "id": "home_06",
-            "group": "home",
-            "word": "el dormitorio",
-            "plural": "los dormitorios",
-            "examples": [
-                "El dormitorio está arriba.",
-                "Duermo en el dormitorio."
-            ]
-        },
-        {
-            "id": "home_07",
-            "group": "home",
-            "word": "el salón",
-            "plural": "los salones",
-            "examples": [
-                "En el salón hay un sofá.",
-                "Nos sentamos en el salón."
-            ]
-        },
-        {
-            "id": "home_08",
-            "group": "home",
-            "word": "la mesa",
-            "plural": "las mesas",
-            "examples": [
-                "La mesa es grande.",
-                "El libro está sobre la mesa."
-            ]
-        },
-        {
-            "id": "home_09",
-            "group": "home",
-            "word": "la silla",
-            "plural": "las sillas",
-            "examples": [
-                "La silla es cómoda.",
-                "Me siento en la silla."
-            ]
-        },
-        {
-            "id": "home_10",
-            "group": "home",
-            "word": "la cama",
-            "plural": "las camas",
-            "examples": [
-                "La cama es blanda.",
-                "Voy a la cama."
-            ]
-        },
-        {
-            "id": "home_11",
-            "group": "home",
-            "word": "el armario",
-            "plural": "los armarios",
-            "examples": [
-                "El armario es nuevo.",
-                "La ropa está en el armario."
-            ]
-        },
-        {
-            "id": "home_12",
-            "group": "home",
-            "word": "el sofá",
-            "plural": "los sofás",
-            "examples": [
-                "El sofá es gris.",
-                "Nos sentamos en el sofá."
-            ]
-        },
-        {
-            "id": "home_13",
-            "group": "home",
-            "word": "la lámpara",
-            "plural": "las lámparas",
-            "examples": [
-                "La lámpara está rota.",
-                "La lámpara está sobre la mesa."
-            ]
-        },
-        {
-            "id": "home_14",
-            "group": "home",
-            "word": "la puerta",
-            "plural": "las puertas",
-            "examples": [
-                "La puerta está abierta.",
-                "Por favor, cierra la puerta."
-            ]
-        },
-        {
-            "id": "home_15",
-            "group": "home",
-            "word": "la ventana",
-            "plural": "las ventanas",
-            "examples": [
-                "La ventana es grande.",
-                "Por favor, abre la ventana."
-            ]
-        },
-        {
-            "id": "home_16",
-            "group": "home",
-            "word": "el balcón",
-            "plural": "los balcones",
-            "examples": [
-                "Tenemos un balcón.",
-                "Me gusta sentarme en el balcón."
-            ]
-        },
-        {
-            "id": "home_17",
-            "group": "home",
-            "word": "el jardín",
-            "plural": "los jardines",
-            "examples": [
-                "El jardín es bonito.",
-                "Los niños juegan en el jardín."
-            ]
-        },
-        {
-            "id": "home_18",
-            "group": "home",
-            "word": "el alquiler",
-            "plural": "los alquileres",
-            "examples": [
-                "El alquiler es caro.",
-                "Pago el alquiler a fin de mes."
-            ]
-        },
-        {
-            "id": "food_01",
-            "group": "food",
-            "word": "el pan",
-            "plural": "los panes",
-            "examples": [
-                "El pan está fresco.",
-                "Compro pan en la panadería."
-            ]
-        },
-        {
-            "id": "food_02",
-            "group": "food",
-            "word": "el queso",
-            "plural": "los quesos",
-            "examples": [
-                "El queso sabe bien.",
-                "Como pan con queso."
-            ]
-        },
-        {
-            "id": "food_03",
-            "group": "food",
-            "word": "la manzana",
-            "plural": "las manzanas",
-            "examples": [
-                "La manzana es roja.",
-                "Como una manzana cada día."
-            ]
-        },
-        {
-            "id": "food_04",
-            "group": "food",
-            "word": "el plátano",
-            "plural": "los plátanos",
-            "examples": [
-                "El plátano es amarillo.",
-                "Compro tres plátanos."
-            ]
-        },
-        {
-            "id": "food_05",
-            "group": "food",
-            "word": "el agua",
-            "plural": null,
-            "note": "usually singular",
-            "examples": [
-                "El agua está fría.",
-                "Bebo mucha agua."
-            ]
-        },
-        {
-            "id": "food_06",
-            "group": "food",
-            "word": "el café",
-            "plural": null,
-            "note": "usually singular",
-            "examples": [
-                "El café está caliente.",
-                "Quisiera un café, por favor."
-            ]
-        },
-        {
-            "id": "food_07",
-            "group": "food",
-            "word": "el té",
-            "plural": "los tés",
-            "examples": [
-                "El té sabe bien.",
-                "Me gusta beber té."
-            ]
-        },
-        {
-            "id": "food_08",
-            "group": "food",
-            "word": "la leche",
-            "plural": null,
-            "note": "usually no plural",
-            "examples": [
-                "La leche está fresca.",
-                "Necesito leche para el pastel."
-            ]
-        },
-        {
-            "id": "food_09",
-            "group": "food",
-            "word": "el huevo",
-            "plural": "los huevos",
-            "examples": [
-                "El huevo está cocido.",
-                "Como dos huevos para desayunar."
-            ]
-        },
-        {
-            "id": "food_10",
-            "group": "food",
-            "word": "el pescado",
-            "plural": "los pescados",
-            "examples": [
-                "El pescado está delicioso.",
-                "Me gusta comer pescado."
-            ]
-        },
-        {
-            "id": "food_11",
-            "group": "food",
-            "word": "la carne",
-            "plural": null,
-            "note": "usually singular",
-            "examples": [
-                "La carne es cara.",
-                "No como carne."
-            ]
-        },
-        {
-            "id": "food_12",
-            "group": "food",
-            "word": "la ensalada",
-            "plural": "las ensaladas",
-            "examples": [
-                "La ensalada está fresca.",
-                "Tomo la ensalada."
-            ]
-        },
-        {
-            "id": "food_13",
-            "group": "food",
-            "word": "la sopa",
-            "plural": "las sopas",
-            "examples": [
-                "La sopa está caliente.",
-                "La sopa sabe bien."
-            ]
-        },
-        {
-            "id": "food_14",
-            "group": "food",
-            "word": "el pastel",
-            "plural": "los pasteles",
-            "examples": [
-                "El pastel es dulce.",
-                "Horneo un pastel."
-            ]
-        },
-        {
-            "id": "food_15",
-            "group": "food",
-            "word": "el helado",
-            "plural": null,
-            "note": "usually singular",
-            "examples": [
-                "El helado está frío.",
-                "Quisiera un helado, por favor."
-            ]
-        },
-        {
-            "id": "food_16",
-            "group": "food",
-            "word": "la fruta",
-            "plural": null,
-            "note": "usually singular",
-            "examples": [
-                "La fruta está fresca.",
-                "Como mucha fruta."
-            ]
-        },
-        {
-            "id": "food_17",
-            "group": "food",
-            "word": "la verdura",
-            "plural": null,
-            "note": "usually singular",
-            "examples": [
-                "La verdura es sana.",
-                "Compro verdura en el mercado."
-            ]
-        },
-        {
-            "id": "food_18",
-            "group": "food",
-            "word": "el zumo",
-            "plural": "los zumos",
-            "examples": [
-                "El zumo es dulce.",
-                "Bebo un zumo."
-            ]
-        },
-        {
-            "id": "work_01",
-            "group": "work",
-            "word": "el trabajo",
-            "plural": "los trabajos",
-            "examples": [
-                "El trabajo me gusta.",
-                "Voy al trabajo."
-            ]
-        },
-        {
-            "id": "work_02",
-            "group": "work",
-            "word": "la profesión",
-            "plural": "las profesiones",
-            "examples": [
-                "¿Cuál es tu profesión?",
-                "Mi profesión es profesor."
-            ]
-        },
-        {
-            "id": "work_03",
-            "group": "work",
-            "word": "la oficina",
-            "plural": "las oficinas",
-            "examples": [
-                "La oficina está en el tercer piso.",
-                "Trabajo en la oficina."
-            ]
-        },
-        {
-            "id": "work_04",
-            "group": "work",
-            "word": "la cita",
-            "plural": "las citas",
-            "examples": [
-                "Tengo una cita a las 10.",
-                "La cita es importante."
-            ]
-        },
-        {
-            "id": "work_05",
-            "group": "work",
-            "word": "la pausa",
-            "plural": "las pausas",
-            "examples": [
-                "Hacemos una pausa.",
-                "La pausa es a las 12."
-            ]
-        },
-        {
-            "id": "work_06",
-            "group": "work",
-            "word": "el ordenador",
-            "plural": "los ordenadores",
-            "examples": [
-                "El ordenador es nuevo.",
-                "Trabajo con el ordenador."
-            ]
-        },
-        {
-            "id": "work_07",
-            "group": "work",
-            "word": "el teléfono",
-            "plural": "los teléfonos",
-            "examples": [
-                "El teléfono suena.",
-                "Mi teléfono está roto."
-            ]
-        },
-        {
-            "id": "work_08",
-            "group": "work",
-            "word": "el correo electrónico",
-            "plural": "los correos electrónicos",
-            "examples": [
-                "Escribo un correo electrónico.",
-                "He recibido un correo electrónico."
-            ]
-        },
-        {
-            "id": "work_09",
-            "group": "work",
-            "word": "el día",
-            "plural": "los días",
-            "examples": [
-                "El día es bonito.",
-                "Tengo un buen día."
-            ]
-        },
-        {
-            "id": "work_10",
-            "group": "work",
-            "word": "la semana",
-            "plural": "las semanas",
-            "examples": [
-                "La semana es larga.",
-                "Trabajo cinco días por semana."
-            ]
-        },
-        {
-            "id": "work_11",
-            "group": "work",
-            "word": "el mes",
-            "plural": "los meses",
-            "examples": [
-                "El mes casi ha terminado.",
-                "Pago el alquiler cada mes."
-            ]
-        },
-        {
-            "id": "work_12",
-            "group": "work",
-            "word": "el año",
-            "plural": "los años",
-            "examples": [
-                "El año tiene doce meses.",
-                "Llevo un año aprendiendo alemán."
-            ]
-        },
-        {
-            "id": "work_13",
-            "group": "work",
-            "word": "el reloj",
-            "plural": "los relojes",
-            "examples": [
-                "El reloj está roto.",
-                "¿Qué hora es?"
-            ]
-        },
-        {
-            "id": "work_14",
-            "group": "work",
-            "word": "la mañana",
-            "plural": "las mañanas",
-            "examples": [
-                "La mañana es tranquila.",
-                "Por la mañana bebo café."
-            ]
-        },
-        {
-            "id": "work_15",
-            "group": "work",
-            "word": "la tarde",
-            "plural": "las tardes",
-            "examples": [
-                "La tarde es bonita.",
-                "Por la tarde veo la tele."
-            ]
-        },
-        {
-            "id": "leisure_01",
-            "group": "leisure",
-            "word": "el deporte",
-            "plural": null,
-            "note": "usually singular",
-            "examples": [
-                "El deporte es sano.",
-                "Hago deporte todos los días."
-            ]
-        },
-        {
-            "id": "leisure_02",
-            "group": "leisure",
-            "word": "el cine",
-            "plural": "los cines",
-            "examples": [
-                "El cine es nuevo.",
-                "Vamos al cine."
-            ]
-        },
-        {
-            "id": "leisure_03",
-            "group": "leisure",
-            "word": "la música",
-            "plural": null,
-            "note": "usually singular",
-            "examples": [
-                "La música está alta.",
-                "Me gusta escuchar música."
-            ]
-        },
-        {
-            "id": "leisure_04",
-            "group": "leisure",
-            "word": "el parque",
-            "plural": "los parques",
-            "examples": [
-                "El parque es grande.",
-                "Vamos al parque."
-            ]
-        },
-        {
-            "id": "leisure_05",
-            "group": "leisure",
-            "word": "el tiempo",
-            "plural": null,
-            "note": "usually singular",
-            "examples": [
-                "El tiempo es bueno.",
-                "¿Qué tiempo hace hoy?"
-            ]
-        },
-        {
-            "id": "leisure_06",
-            "group": "leisure",
-            "word": "el libro",
-            "plural": "los libros",
-            "examples": [
-                "El libro es interesante.",
-                "Leo un libro."
-            ]
-        },
-        {
-            "id": "leisure_07",
-            "group": "leisure",
-            "word": "la película",
-            "plural": "las películas",
-            "examples": [
-                "La película es buena.",
-                "Veo una película."
-            ]
-        },
-        {
-            "id": "leisure_08",
-            "group": "leisure",
-            "word": "el juego",
-            "plural": "los juegos",
-            "examples": [
-                "El juego es divertido.",
-                "Jugamos un juego."
-            ]
-        },
-        {
-            "id": "leisure_09",
-            "group": "leisure",
-            "word": "la pelota",
-            "plural": "las pelotas",
-            "examples": [
-                "La pelota es redonda.",
-                "Los niños juegan con la pelota."
-            ]
-        },
-        {
-            "id": "leisure_10",
-            "group": "leisure",
-            "word": "la bicicleta",
-            "plural": "las bicicletas",
-            "examples": [
-                "La bicicleta es nueva.",
-                "Monto en bicicleta."
-            ]
-        },
-        {
-            "id": "leisure_11",
-            "group": "leisure",
-            "word": "el lago",
-            "plural": "los lagos",
-            "examples": [
-                "El lago es profundo.",
-                "Nadamos en el lago."
-            ]
-        },
-        {
-            "id": "leisure_12",
-            "group": "leisure",
-            "word": "la montaña",
-            "plural": "las montañas",
-            "examples": [
-                "La montaña es alta.",
-                "Hacemos senderismo en las montañas."
-            ]
-        },
-        {
-            "id": "leisure_13",
-            "group": "leisure",
-            "word": "la ciudad",
-            "plural": "las ciudades",
-            "examples": [
-                "La ciudad es grande.",
-                "Vivo en una ciudad pequeña."
-            ]
-        },
-        {
-            "id": "leisure_14",
-            "group": "leisure",
-            "word": "el país",
-            "plural": "los países",
-            "examples": [
-                "El país es bonito.",
-                "Soy de un país cálido."
-            ]
-        },
-        {
-            "id": "leisure_15",
-            "group": "leisure",
-            "word": "la calle",
-            "plural": "las calles",
-            "examples": [
-                "La calle es larga.",
-                "Vivo en esta calle."
-            ]
-        }
-    ]
+  "language": "es",
+  "category": "nouns",
+  "level": "a1",
+  "entries": [
+    {
+      "id": "people_01",
+      "group": "people",
+      "word": "el hombre",
+      "plural": "los hombres",
+      "examples": [
+        "El hombre es alto.",
+        "Conozco al hombre."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_el_hombre_m.mp3",
+        "female": "audio/es/nouns/es_noun_el_hombre_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_los_hombres_m.mp3",
+        "female": "audio/es/nouns/es_noun_los_hombres_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_el_hombre_ex1_m.mp3",
+          "audio/es/nouns/es_noun_el_hombre_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_el_hombre_ex1_f.mp3",
+          "audio/es/nouns/es_noun_el_hombre_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_02",
+      "group": "people",
+      "word": "la mujer",
+      "plural": "las mujeres",
+      "examples": [
+        "La mujer es profesora.",
+        "La mujer vive aquí."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_la_mujer_m.mp3",
+        "female": "audio/es/nouns/es_noun_la_mujer_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_las_mujeres_m.mp3",
+        "female": "audio/es/nouns/es_noun_las_mujeres_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_la_mujer_ex1_m.mp3",
+          "audio/es/nouns/es_noun_la_mujer_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_la_mujer_ex1_f.mp3",
+          "audio/es/nouns/es_noun_la_mujer_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_03",
+      "group": "people",
+      "word": "el niño",
+      "plural": "los niños",
+      "examples": [
+        "El niño juega en el jardín.",
+        "Veo a un niño."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_el_nino_m.mp3",
+        "female": "audio/es/nouns/es_noun_el_nino_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_los_ninos_m.mp3",
+        "female": "audio/es/nouns/es_noun_los_ninos_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_el_nino_ex1_m.mp3",
+          "audio/es/nouns/es_noun_el_nino_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_el_nino_ex1_f.mp3",
+          "audio/es/nouns/es_noun_el_nino_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_04",
+      "group": "people",
+      "word": "la familia",
+      "plural": "las familias",
+      "examples": [
+        "Mi familia es grande.",
+        "La familia vive en Berlín."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_la_familia_m.mp3",
+        "female": "audio/es/nouns/es_noun_la_familia_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_las_familias_m.mp3",
+        "female": "audio/es/nouns/es_noun_las_familias_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_la_familia_ex1_m.mp3",
+          "audio/es/nouns/es_noun_la_familia_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_la_familia_ex1_f.mp3",
+          "audio/es/nouns/es_noun_la_familia_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_05",
+      "group": "people",
+      "word": "el amigo",
+      "plural": "los amigos",
+      "examples": [
+        "Este es mi amigo.",
+        "Mi amigo es de España."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_el_amigo_m.mp3",
+        "female": "audio/es/nouns/es_noun_el_amigo_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_los_amigos_m.mp3",
+        "female": "audio/es/nouns/es_noun_los_amigos_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_el_amigo_ex1_m.mp3",
+          "audio/es/nouns/es_noun_el_amigo_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_el_amigo_ex1_f.mp3",
+          "audio/es/nouns/es_noun_el_amigo_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_06",
+      "group": "people",
+      "word": "la amiga",
+      "plural": "las amigas",
+      "examples": [
+        "Mi amiga se llama Anna.",
+        "Me encuentro con mi amiga."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_la_amiga_m.mp3",
+        "female": "audio/es/nouns/es_noun_la_amiga_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_las_amigas_m.mp3",
+        "female": "audio/es/nouns/es_noun_las_amigas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_la_amiga_ex1_m.mp3",
+          "audio/es/nouns/es_noun_la_amiga_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_la_amiga_ex1_f.mp3",
+          "audio/es/nouns/es_noun_la_amiga_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_07",
+      "group": "people",
+      "word": "el padre",
+      "plural": "los padres",
+      "examples": [
+        "Mi padre trabaja mucho.",
+        "El padre cocina hoy."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_el_padre_m.mp3",
+        "female": "audio/es/nouns/es_noun_el_padre_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_los_padres_m.mp3",
+        "female": "audio/es/nouns/es_noun_los_padres_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_el_padre_ex1_m.mp3",
+          "audio/es/nouns/es_noun_el_padre_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_el_padre_ex1_f.mp3",
+          "audio/es/nouns/es_noun_el_padre_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_08",
+      "group": "people",
+      "word": "la madre",
+      "plural": "las madres",
+      "examples": [
+        "Mi madre es médica.",
+        "La madre lee un libro."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_la_madre_m.mp3",
+        "female": "audio/es/nouns/es_noun_la_madre_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_las_madres_m.mp3",
+        "female": "audio/es/nouns/es_noun_las_madres_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_la_madre_ex1_m.mp3",
+          "audio/es/nouns/es_noun_la_madre_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_la_madre_ex1_f.mp3",
+          "audio/es/nouns/es_noun_la_madre_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_09",
+      "group": "people",
+      "word": "el hermano",
+      "plural": "los hermanos",
+      "examples": [
+        "Mi hermano tiene diez años.",
+        "Tengo un hermano."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_el_hermano_m.mp3",
+        "female": "audio/es/nouns/es_noun_el_hermano_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_los_hermanos_m.mp3",
+        "female": "audio/es/nouns/es_noun_los_hermanos_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_el_hermano_ex1_m.mp3",
+          "audio/es/nouns/es_noun_el_hermano_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_el_hermano_ex1_f.mp3",
+          "audio/es/nouns/es_noun_el_hermano_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_10",
+      "group": "people",
+      "word": "la hermana",
+      "plural": "las hermanas",
+      "examples": [
+        "Mi hermana vive en Hamburgo.",
+        "Quiero a mi hermana."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_la_hermana_m.mp3",
+        "female": "audio/es/nouns/es_noun_la_hermana_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_las_hermanas_m.mp3",
+        "female": "audio/es/nouns/es_noun_las_hermanas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_la_hermana_ex1_m.mp3",
+          "audio/es/nouns/es_noun_la_hermana_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_la_hermana_ex1_f.mp3",
+          "audio/es/nouns/es_noun_la_hermana_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_11",
+      "group": "people",
+      "word": "el hijo",
+      "plural": "los hijos",
+      "examples": [
+        "El hijo juega al fútbol.",
+        "Este es mi hijo."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_el_hijo_m.mp3",
+        "female": "audio/es/nouns/es_noun_el_hijo_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_los_hijos_m.mp3",
+        "female": "audio/es/nouns/es_noun_los_hijos_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_el_hijo_ex1_m.mp3",
+          "audio/es/nouns/es_noun_el_hijo_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_el_hijo_ex1_f.mp3",
+          "audio/es/nouns/es_noun_el_hijo_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_12",
+      "group": "people",
+      "word": "la hija",
+      "plural": "las hijas",
+      "examples": [
+        "Mi hija va a la escuela.",
+        "Ella tiene una hija."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_la_hija_m.mp3",
+        "female": "audio/es/nouns/es_noun_la_hija_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_las_hijas_m.mp3",
+        "female": "audio/es/nouns/es_noun_las_hijas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_la_hija_ex1_m.mp3",
+          "audio/es/nouns/es_noun_la_hija_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_la_hija_ex1_f.mp3",
+          "audio/es/nouns/es_noun_la_hija_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_13",
+      "group": "people",
+      "word": "el chico",
+      "plural": "los chicos",
+      "examples": [
+        "El chico es muy simpático.",
+        "Al chico le gusta jugar."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_el_chico_m.mp3",
+        "female": "audio/es/nouns/es_noun_el_chico_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_los_chicos_m.mp3",
+        "female": "audio/es/nouns/es_noun_los_chicos_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_el_chico_ex1_m.mp3",
+          "audio/es/nouns/es_noun_el_chico_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_el_chico_ex1_f.mp3",
+          "audio/es/nouns/es_noun_el_chico_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_14",
+      "group": "people",
+      "word": "la chica",
+      "plural": "las chicas",
+      "examples": [
+        "La chica canta bonito.",
+        "Conozco a la chica."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_la_chica_m.mp3",
+        "female": "audio/es/nouns/es_noun_la_chica_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_las_chicas_m.mp3",
+        "female": "audio/es/nouns/es_noun_las_chicas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_la_chica_ex1_m.mp3",
+          "audio/es/nouns/es_noun_la_chica_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_la_chica_ex1_f.mp3",
+          "audio/es/nouns/es_noun_la_chica_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_15",
+      "group": "people",
+      "word": "el vecino",
+      "plural": "los vecinos",
+      "examples": [
+        "Mi vecino es amable.",
+        "El vecino me ayuda."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_el_vecino_m.mp3",
+        "female": "audio/es/nouns/es_noun_el_vecino_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_los_vecinos_m.mp3",
+        "female": "audio/es/nouns/es_noun_los_vecinos_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_el_vecino_ex1_m.mp3",
+          "audio/es/nouns/es_noun_el_vecino_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_el_vecino_ex1_f.mp3",
+          "audio/es/nouns/es_noun_el_vecino_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_01",
+      "group": "home",
+      "word": "el piso",
+      "plural": "los pisos",
+      "examples": [
+        "El piso es pequeño.",
+        "Busco un piso."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_el_piso_m.mp3",
+        "female": "audio/es/nouns/es_noun_el_piso_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_los_pisos_m.mp3",
+        "female": "audio/es/nouns/es_noun_los_pisos_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_el_piso_ex1_m.mp3",
+          "audio/es/nouns/es_noun_el_piso_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_el_piso_ex1_f.mp3",
+          "audio/es/nouns/es_noun_el_piso_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_02",
+      "group": "home",
+      "word": "la casa",
+      "plural": "las casas",
+      "examples": [
+        "La casa es vieja.",
+        "Tenemos una casa."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_la_casa_m.mp3",
+        "female": "audio/es/nouns/es_noun_la_casa_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_las_casas_m.mp3",
+        "female": "audio/es/nouns/es_noun_las_casas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_la_casa_ex1_m.mp3",
+          "audio/es/nouns/es_noun_la_casa_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_la_casa_ex1_f.mp3",
+          "audio/es/nouns/es_noun_la_casa_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_03",
+      "group": "home",
+      "word": "la habitación",
+      "plural": "las habitaciones",
+      "examples": [
+        "Mi habitación es grande.",
+        "La habitación tiene una ventana."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_la_habitacion_m.mp3",
+        "female": "audio/es/nouns/es_noun_la_habitacion_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_las_habitaciones_m.mp3",
+        "female": "audio/es/nouns/es_noun_las_habitaciones_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_la_habitacion_ex1_m.mp3",
+          "audio/es/nouns/es_noun_la_habitacion_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_la_habitacion_ex1_f.mp3",
+          "audio/es/nouns/es_noun_la_habitacion_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_04",
+      "group": "home",
+      "word": "la cocina",
+      "plural": "las cocinas",
+      "examples": [
+        "La cocina es moderna.",
+        "Cocino en la cocina."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_la_cocina_m.mp3",
+        "female": "audio/es/nouns/es_noun_la_cocina_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_las_cocinas_m.mp3",
+        "female": "audio/es/nouns/es_noun_las_cocinas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_la_cocina_ex1_m.mp3",
+          "audio/es/nouns/es_noun_la_cocina_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_la_cocina_ex1_f.mp3",
+          "audio/es/nouns/es_noun_la_cocina_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_05",
+      "group": "home",
+      "word": "el baño",
+      "plural": "los baños",
+      "examples": [
+        "El baño está limpio.",
+        "Limpio el baño."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_el_bano_m.mp3",
+        "female": "audio/es/nouns/es_noun_el_bano_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_los_banos_m.mp3",
+        "female": "audio/es/nouns/es_noun_los_banos_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_el_bano_ex1_m.mp3",
+          "audio/es/nouns/es_noun_el_bano_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_el_bano_ex1_f.mp3",
+          "audio/es/nouns/es_noun_el_bano_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_06",
+      "group": "home",
+      "word": "el dormitorio",
+      "plural": "los dormitorios",
+      "examples": [
+        "El dormitorio está arriba.",
+        "Duermo en el dormitorio."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_el_dormitorio_m.mp3",
+        "female": "audio/es/nouns/es_noun_el_dormitorio_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_los_dormitorios_m.mp3",
+        "female": "audio/es/nouns/es_noun_los_dormitorios_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_el_dormitorio_ex1_m.mp3",
+          "audio/es/nouns/es_noun_el_dormitorio_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_el_dormitorio_ex1_f.mp3",
+          "audio/es/nouns/es_noun_el_dormitorio_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_07",
+      "group": "home",
+      "word": "el salón",
+      "plural": "los salones",
+      "examples": [
+        "En el salón hay un sofá.",
+        "Nos sentamos en el salón."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_el_salon_m.mp3",
+        "female": "audio/es/nouns/es_noun_el_salon_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_los_salones_m.mp3",
+        "female": "audio/es/nouns/es_noun_los_salones_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_el_salon_ex1_m.mp3",
+          "audio/es/nouns/es_noun_el_salon_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_el_salon_ex1_f.mp3",
+          "audio/es/nouns/es_noun_el_salon_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_08",
+      "group": "home",
+      "word": "la mesa",
+      "plural": "las mesas",
+      "examples": [
+        "La mesa es grande.",
+        "El libro está sobre la mesa."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_la_mesa_m.mp3",
+        "female": "audio/es/nouns/es_noun_la_mesa_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_las_mesas_m.mp3",
+        "female": "audio/es/nouns/es_noun_las_mesas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_la_mesa_ex1_m.mp3",
+          "audio/es/nouns/es_noun_la_mesa_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_la_mesa_ex1_f.mp3",
+          "audio/es/nouns/es_noun_la_mesa_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_09",
+      "group": "home",
+      "word": "la silla",
+      "plural": "las sillas",
+      "examples": [
+        "La silla es cómoda.",
+        "Me siento en la silla."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_la_silla_m.mp3",
+        "female": "audio/es/nouns/es_noun_la_silla_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_las_sillas_m.mp3",
+        "female": "audio/es/nouns/es_noun_las_sillas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_la_silla_ex1_m.mp3",
+          "audio/es/nouns/es_noun_la_silla_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_la_silla_ex1_f.mp3",
+          "audio/es/nouns/es_noun_la_silla_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_10",
+      "group": "home",
+      "word": "la cama",
+      "plural": "las camas",
+      "examples": [
+        "La cama es blanda.",
+        "Voy a la cama."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_la_cama_m.mp3",
+        "female": "audio/es/nouns/es_noun_la_cama_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_las_camas_m.mp3",
+        "female": "audio/es/nouns/es_noun_las_camas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_la_cama_ex1_m.mp3",
+          "audio/es/nouns/es_noun_la_cama_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_la_cama_ex1_f.mp3",
+          "audio/es/nouns/es_noun_la_cama_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_11",
+      "group": "home",
+      "word": "el armario",
+      "plural": "los armarios",
+      "examples": [
+        "El armario es nuevo.",
+        "La ropa está en el armario."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_el_armario_m.mp3",
+        "female": "audio/es/nouns/es_noun_el_armario_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_los_armarios_m.mp3",
+        "female": "audio/es/nouns/es_noun_los_armarios_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_el_armario_ex1_m.mp3",
+          "audio/es/nouns/es_noun_el_armario_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_el_armario_ex1_f.mp3",
+          "audio/es/nouns/es_noun_el_armario_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_12",
+      "group": "home",
+      "word": "el sofá",
+      "plural": "los sofás",
+      "examples": [
+        "El sofá es gris.",
+        "Nos sentamos en el sofá."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_el_sofa_m.mp3",
+        "female": "audio/es/nouns/es_noun_el_sofa_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_los_sofas_m.mp3",
+        "female": "audio/es/nouns/es_noun_los_sofas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_el_sofa_ex1_m.mp3",
+          "audio/es/nouns/es_noun_el_sofa_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_el_sofa_ex1_f.mp3",
+          "audio/es/nouns/es_noun_el_sofa_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_13",
+      "group": "home",
+      "word": "la lámpara",
+      "plural": "las lámparas",
+      "examples": [
+        "La lámpara está rota.",
+        "La lámpara está sobre la mesa."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_la_lampara_m.mp3",
+        "female": "audio/es/nouns/es_noun_la_lampara_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_las_lamparas_m.mp3",
+        "female": "audio/es/nouns/es_noun_las_lamparas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_la_lampara_ex1_m.mp3",
+          "audio/es/nouns/es_noun_la_lampara_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_la_lampara_ex1_f.mp3",
+          "audio/es/nouns/es_noun_la_lampara_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_14",
+      "group": "home",
+      "word": "la puerta",
+      "plural": "las puertas",
+      "examples": [
+        "La puerta está abierta.",
+        "Por favor, cierra la puerta."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_la_puerta_m.mp3",
+        "female": "audio/es/nouns/es_noun_la_puerta_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_las_puertas_m.mp3",
+        "female": "audio/es/nouns/es_noun_las_puertas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_la_puerta_ex1_m.mp3",
+          "audio/es/nouns/es_noun_la_puerta_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_la_puerta_ex1_f.mp3",
+          "audio/es/nouns/es_noun_la_puerta_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_15",
+      "group": "home",
+      "word": "la ventana",
+      "plural": "las ventanas",
+      "examples": [
+        "La ventana es grande.",
+        "Por favor, abre la ventana."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_la_ventana_m.mp3",
+        "female": "audio/es/nouns/es_noun_la_ventana_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_las_ventanas_m.mp3",
+        "female": "audio/es/nouns/es_noun_las_ventanas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_la_ventana_ex1_m.mp3",
+          "audio/es/nouns/es_noun_la_ventana_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_la_ventana_ex1_f.mp3",
+          "audio/es/nouns/es_noun_la_ventana_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_16",
+      "group": "home",
+      "word": "el balcón",
+      "plural": "los balcones",
+      "examples": [
+        "Tenemos un balcón.",
+        "Me gusta sentarme en el balcón."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_el_balcon_m.mp3",
+        "female": "audio/es/nouns/es_noun_el_balcon_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_los_balcones_m.mp3",
+        "female": "audio/es/nouns/es_noun_los_balcones_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_el_balcon_ex1_m.mp3",
+          "audio/es/nouns/es_noun_el_balcon_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_el_balcon_ex1_f.mp3",
+          "audio/es/nouns/es_noun_el_balcon_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_17",
+      "group": "home",
+      "word": "el jardín",
+      "plural": "los jardines",
+      "examples": [
+        "El jardín es bonito.",
+        "Los niños juegan en el jardín."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_el_jardin_m.mp3",
+        "female": "audio/es/nouns/es_noun_el_jardin_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_los_jardines_m.mp3",
+        "female": "audio/es/nouns/es_noun_los_jardines_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_el_jardin_ex1_m.mp3",
+          "audio/es/nouns/es_noun_el_jardin_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_el_jardin_ex1_f.mp3",
+          "audio/es/nouns/es_noun_el_jardin_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_18",
+      "group": "home",
+      "word": "el alquiler",
+      "plural": "los alquileres",
+      "examples": [
+        "El alquiler es caro.",
+        "Pago el alquiler a fin de mes."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_el_alquiler_m.mp3",
+        "female": "audio/es/nouns/es_noun_el_alquiler_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_los_alquileres_m.mp3",
+        "female": "audio/es/nouns/es_noun_los_alquileres_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_el_alquiler_ex1_m.mp3",
+          "audio/es/nouns/es_noun_el_alquiler_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_el_alquiler_ex1_f.mp3",
+          "audio/es/nouns/es_noun_el_alquiler_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_01",
+      "group": "food",
+      "word": "el pan",
+      "plural": "los panes",
+      "examples": [
+        "El pan está fresco.",
+        "Compro pan en la panadería."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_el_pan_m.mp3",
+        "female": "audio/es/nouns/es_noun_el_pan_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_los_panes_m.mp3",
+        "female": "audio/es/nouns/es_noun_los_panes_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_el_pan_ex1_m.mp3",
+          "audio/es/nouns/es_noun_el_pan_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_el_pan_ex1_f.mp3",
+          "audio/es/nouns/es_noun_el_pan_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_02",
+      "group": "food",
+      "word": "el queso",
+      "plural": "los quesos",
+      "examples": [
+        "El queso sabe bien.",
+        "Como pan con queso."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_el_queso_m.mp3",
+        "female": "audio/es/nouns/es_noun_el_queso_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_los_quesos_m.mp3",
+        "female": "audio/es/nouns/es_noun_los_quesos_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_el_queso_ex1_m.mp3",
+          "audio/es/nouns/es_noun_el_queso_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_el_queso_ex1_f.mp3",
+          "audio/es/nouns/es_noun_el_queso_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_03",
+      "group": "food",
+      "word": "la manzana",
+      "plural": "las manzanas",
+      "examples": [
+        "La manzana es roja.",
+        "Como una manzana cada día."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_la_manzana_m.mp3",
+        "female": "audio/es/nouns/es_noun_la_manzana_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_las_manzanas_m.mp3",
+        "female": "audio/es/nouns/es_noun_las_manzanas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_la_manzana_ex1_m.mp3",
+          "audio/es/nouns/es_noun_la_manzana_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_la_manzana_ex1_f.mp3",
+          "audio/es/nouns/es_noun_la_manzana_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_04",
+      "group": "food",
+      "word": "el plátano",
+      "plural": "los plátanos",
+      "examples": [
+        "El plátano es amarillo.",
+        "Compro tres plátanos."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_el_platano_m.mp3",
+        "female": "audio/es/nouns/es_noun_el_platano_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_los_platanos_m.mp3",
+        "female": "audio/es/nouns/es_noun_los_platanos_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_el_platano_ex1_m.mp3",
+          "audio/es/nouns/es_noun_el_platano_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_el_platano_ex1_f.mp3",
+          "audio/es/nouns/es_noun_el_platano_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_05",
+      "group": "food",
+      "word": "el agua",
+      "plural": null,
+      "note": "usually singular",
+      "examples": [
+        "El agua está fría.",
+        "Bebo mucha agua."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_el_agua_m.mp3",
+        "female": "audio/es/nouns/es_noun_el_agua_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_el_agua_ex1_m.mp3",
+          "audio/es/nouns/es_noun_el_agua_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_el_agua_ex1_f.mp3",
+          "audio/es/nouns/es_noun_el_agua_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_06",
+      "group": "food",
+      "word": "el café",
+      "plural": null,
+      "note": "usually singular",
+      "examples": [
+        "El café está caliente.",
+        "Quisiera un café, por favor."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_el_cafe_m.mp3",
+        "female": "audio/es/nouns/es_noun_el_cafe_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_el_cafe_ex1_m.mp3",
+          "audio/es/nouns/es_noun_el_cafe_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_el_cafe_ex1_f.mp3",
+          "audio/es/nouns/es_noun_el_cafe_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_07",
+      "group": "food",
+      "word": "el té",
+      "plural": "los tés",
+      "examples": [
+        "El té sabe bien.",
+        "Me gusta beber té."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_el_te_m.mp3",
+        "female": "audio/es/nouns/es_noun_el_te_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_los_tes_m.mp3",
+        "female": "audio/es/nouns/es_noun_los_tes_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_el_te_ex1_m.mp3",
+          "audio/es/nouns/es_noun_el_te_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_el_te_ex1_f.mp3",
+          "audio/es/nouns/es_noun_el_te_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_08",
+      "group": "food",
+      "word": "la leche",
+      "plural": null,
+      "note": "usually no plural",
+      "examples": [
+        "La leche está fresca.",
+        "Necesito leche para el pastel."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_la_leche_m.mp3",
+        "female": "audio/es/nouns/es_noun_la_leche_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_la_leche_ex1_m.mp3",
+          "audio/es/nouns/es_noun_la_leche_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_la_leche_ex1_f.mp3",
+          "audio/es/nouns/es_noun_la_leche_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_09",
+      "group": "food",
+      "word": "el huevo",
+      "plural": "los huevos",
+      "examples": [
+        "El huevo está cocido.",
+        "Como dos huevos para desayunar."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_el_huevo_m.mp3",
+        "female": "audio/es/nouns/es_noun_el_huevo_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_los_huevos_m.mp3",
+        "female": "audio/es/nouns/es_noun_los_huevos_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_el_huevo_ex1_m.mp3",
+          "audio/es/nouns/es_noun_el_huevo_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_el_huevo_ex1_f.mp3",
+          "audio/es/nouns/es_noun_el_huevo_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_10",
+      "group": "food",
+      "word": "el pescado",
+      "plural": "los pescados",
+      "examples": [
+        "El pescado está delicioso.",
+        "Me gusta comer pescado."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_el_pescado_m.mp3",
+        "female": "audio/es/nouns/es_noun_el_pescado_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_los_pescados_m.mp3",
+        "female": "audio/es/nouns/es_noun_los_pescados_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_el_pescado_ex1_m.mp3",
+          "audio/es/nouns/es_noun_el_pescado_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_el_pescado_ex1_f.mp3",
+          "audio/es/nouns/es_noun_el_pescado_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_11",
+      "group": "food",
+      "word": "la carne",
+      "plural": null,
+      "note": "usually singular",
+      "examples": [
+        "La carne es cara.",
+        "No como carne."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_la_carne_m.mp3",
+        "female": "audio/es/nouns/es_noun_la_carne_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_la_carne_ex1_m.mp3",
+          "audio/es/nouns/es_noun_la_carne_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_la_carne_ex1_f.mp3",
+          "audio/es/nouns/es_noun_la_carne_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_12",
+      "group": "food",
+      "word": "la ensalada",
+      "plural": "las ensaladas",
+      "examples": [
+        "La ensalada está fresca.",
+        "Tomo la ensalada."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_la_ensalada_m.mp3",
+        "female": "audio/es/nouns/es_noun_la_ensalada_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_las_ensaladas_m.mp3",
+        "female": "audio/es/nouns/es_noun_las_ensaladas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_la_ensalada_ex1_m.mp3",
+          "audio/es/nouns/es_noun_la_ensalada_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_la_ensalada_ex1_f.mp3",
+          "audio/es/nouns/es_noun_la_ensalada_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_13",
+      "group": "food",
+      "word": "la sopa",
+      "plural": "las sopas",
+      "examples": [
+        "La sopa está caliente.",
+        "La sopa sabe bien."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_la_sopa_m.mp3",
+        "female": "audio/es/nouns/es_noun_la_sopa_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_las_sopas_m.mp3",
+        "female": "audio/es/nouns/es_noun_las_sopas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_la_sopa_ex1_m.mp3",
+          "audio/es/nouns/es_noun_la_sopa_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_la_sopa_ex1_f.mp3",
+          "audio/es/nouns/es_noun_la_sopa_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_14",
+      "group": "food",
+      "word": "el pastel",
+      "plural": "los pasteles",
+      "examples": [
+        "El pastel es dulce.",
+        "Horneo un pastel."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_el_pastel_m.mp3",
+        "female": "audio/es/nouns/es_noun_el_pastel_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_los_pasteles_m.mp3",
+        "female": "audio/es/nouns/es_noun_los_pasteles_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_el_pastel_ex1_m.mp3",
+          "audio/es/nouns/es_noun_el_pastel_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_el_pastel_ex1_f.mp3",
+          "audio/es/nouns/es_noun_el_pastel_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_15",
+      "group": "food",
+      "word": "el helado",
+      "plural": null,
+      "note": "usually singular",
+      "examples": [
+        "El helado está frío.",
+        "Quisiera un helado, por favor."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_el_helado_m.mp3",
+        "female": "audio/es/nouns/es_noun_el_helado_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_el_helado_ex1_m.mp3",
+          "audio/es/nouns/es_noun_el_helado_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_el_helado_ex1_f.mp3",
+          "audio/es/nouns/es_noun_el_helado_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_16",
+      "group": "food",
+      "word": "la fruta",
+      "plural": null,
+      "note": "usually singular",
+      "examples": [
+        "La fruta está fresca.",
+        "Como mucha fruta."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_la_fruta_m.mp3",
+        "female": "audio/es/nouns/es_noun_la_fruta_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_la_fruta_ex1_m.mp3",
+          "audio/es/nouns/es_noun_la_fruta_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_la_fruta_ex1_f.mp3",
+          "audio/es/nouns/es_noun_la_fruta_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_17",
+      "group": "food",
+      "word": "la verdura",
+      "plural": null,
+      "note": "usually singular",
+      "examples": [
+        "La verdura es sana.",
+        "Compro verdura en el mercado."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_la_verdura_m.mp3",
+        "female": "audio/es/nouns/es_noun_la_verdura_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_la_verdura_ex1_m.mp3",
+          "audio/es/nouns/es_noun_la_verdura_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_la_verdura_ex1_f.mp3",
+          "audio/es/nouns/es_noun_la_verdura_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_18",
+      "group": "food",
+      "word": "el zumo",
+      "plural": "los zumos",
+      "examples": [
+        "El zumo es dulce.",
+        "Bebo un zumo."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_el_zumo_m.mp3",
+        "female": "audio/es/nouns/es_noun_el_zumo_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_los_zumos_m.mp3",
+        "female": "audio/es/nouns/es_noun_los_zumos_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_el_zumo_ex1_m.mp3",
+          "audio/es/nouns/es_noun_el_zumo_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_el_zumo_ex1_f.mp3",
+          "audio/es/nouns/es_noun_el_zumo_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_01",
+      "group": "work",
+      "word": "el trabajo",
+      "plural": "los trabajos",
+      "examples": [
+        "El trabajo me gusta.",
+        "Voy al trabajo."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_el_trabajo_m.mp3",
+        "female": "audio/es/nouns/es_noun_el_trabajo_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_los_trabajos_m.mp3",
+        "female": "audio/es/nouns/es_noun_los_trabajos_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_el_trabajo_ex1_m.mp3",
+          "audio/es/nouns/es_noun_el_trabajo_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_el_trabajo_ex1_f.mp3",
+          "audio/es/nouns/es_noun_el_trabajo_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_02",
+      "group": "work",
+      "word": "la profesión",
+      "plural": "las profesiones",
+      "examples": [
+        "¿Cuál es tu profesión?",
+        "Mi profesión es profesor."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_la_profesion_m.mp3",
+        "female": "audio/es/nouns/es_noun_la_profesion_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_las_profesiones_m.mp3",
+        "female": "audio/es/nouns/es_noun_las_profesiones_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_la_profesion_ex1_m.mp3",
+          "audio/es/nouns/es_noun_la_profesion_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_la_profesion_ex1_f.mp3",
+          "audio/es/nouns/es_noun_la_profesion_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_03",
+      "group": "work",
+      "word": "la oficina",
+      "plural": "las oficinas",
+      "examples": [
+        "La oficina está en el tercer piso.",
+        "Trabajo en la oficina."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_la_oficina_m.mp3",
+        "female": "audio/es/nouns/es_noun_la_oficina_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_las_oficinas_m.mp3",
+        "female": "audio/es/nouns/es_noun_las_oficinas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_la_oficina_ex1_m.mp3",
+          "audio/es/nouns/es_noun_la_oficina_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_la_oficina_ex1_f.mp3",
+          "audio/es/nouns/es_noun_la_oficina_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_04",
+      "group": "work",
+      "word": "la cita",
+      "plural": "las citas",
+      "examples": [
+        "Tengo una cita a las 10.",
+        "La cita es importante."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_la_cita_m.mp3",
+        "female": "audio/es/nouns/es_noun_la_cita_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_las_citas_m.mp3",
+        "female": "audio/es/nouns/es_noun_las_citas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_la_cita_ex1_m.mp3",
+          "audio/es/nouns/es_noun_la_cita_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_la_cita_ex1_f.mp3",
+          "audio/es/nouns/es_noun_la_cita_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_05",
+      "group": "work",
+      "word": "la pausa",
+      "plural": "las pausas",
+      "examples": [
+        "Hacemos una pausa.",
+        "La pausa es a las 12."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_la_pausa_m.mp3",
+        "female": "audio/es/nouns/es_noun_la_pausa_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_las_pausas_m.mp3",
+        "female": "audio/es/nouns/es_noun_las_pausas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_la_pausa_ex1_m.mp3",
+          "audio/es/nouns/es_noun_la_pausa_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_la_pausa_ex1_f.mp3",
+          "audio/es/nouns/es_noun_la_pausa_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_06",
+      "group": "work",
+      "word": "el ordenador",
+      "plural": "los ordenadores",
+      "examples": [
+        "El ordenador es nuevo.",
+        "Trabajo con el ordenador."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_el_ordenador_m.mp3",
+        "female": "audio/es/nouns/es_noun_el_ordenador_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_los_ordenadores_m.mp3",
+        "female": "audio/es/nouns/es_noun_los_ordenadores_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_el_ordenador_ex1_m.mp3",
+          "audio/es/nouns/es_noun_el_ordenador_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_el_ordenador_ex1_f.mp3",
+          "audio/es/nouns/es_noun_el_ordenador_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_07",
+      "group": "work",
+      "word": "el teléfono",
+      "plural": "los teléfonos",
+      "examples": [
+        "El teléfono suena.",
+        "Mi teléfono está roto."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_el_telefono_m.mp3",
+        "female": "audio/es/nouns/es_noun_el_telefono_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_los_telefonos_m.mp3",
+        "female": "audio/es/nouns/es_noun_los_telefonos_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_el_telefono_ex1_m.mp3",
+          "audio/es/nouns/es_noun_el_telefono_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_el_telefono_ex1_f.mp3",
+          "audio/es/nouns/es_noun_el_telefono_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_08",
+      "group": "work",
+      "word": "el correo electrónico",
+      "plural": "los correos electrónicos",
+      "examples": [
+        "Escribo un correo electrónico.",
+        "He recibido un correo electrónico."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_el_correo_electronico_m.mp3",
+        "female": "audio/es/nouns/es_noun_el_correo_electronico_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_los_correos_electronicos_m.mp3",
+        "female": "audio/es/nouns/es_noun_los_correos_electronicos_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_el_correo_electronico_ex1_m.mp3",
+          "audio/es/nouns/es_noun_el_correo_electronico_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_el_correo_electronico_ex1_f.mp3",
+          "audio/es/nouns/es_noun_el_correo_electronico_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_09",
+      "group": "work",
+      "word": "el día",
+      "plural": "los días",
+      "examples": [
+        "El día es bonito.",
+        "Tengo un buen día."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_el_dia_m.mp3",
+        "female": "audio/es/nouns/es_noun_el_dia_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_los_dias_m.mp3",
+        "female": "audio/es/nouns/es_noun_los_dias_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_el_dia_ex1_m.mp3",
+          "audio/es/nouns/es_noun_el_dia_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_el_dia_ex1_f.mp3",
+          "audio/es/nouns/es_noun_el_dia_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_10",
+      "group": "work",
+      "word": "la semana",
+      "plural": "las semanas",
+      "examples": [
+        "La semana es larga.",
+        "Trabajo cinco días por semana."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_la_semana_m.mp3",
+        "female": "audio/es/nouns/es_noun_la_semana_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_las_semanas_m.mp3",
+        "female": "audio/es/nouns/es_noun_las_semanas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_la_semana_ex1_m.mp3",
+          "audio/es/nouns/es_noun_la_semana_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_la_semana_ex1_f.mp3",
+          "audio/es/nouns/es_noun_la_semana_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_11",
+      "group": "work",
+      "word": "el mes",
+      "plural": "los meses",
+      "examples": [
+        "El mes casi ha terminado.",
+        "Pago el alquiler cada mes."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_el_mes_m.mp3",
+        "female": "audio/es/nouns/es_noun_el_mes_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_los_meses_m.mp3",
+        "female": "audio/es/nouns/es_noun_los_meses_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_el_mes_ex1_m.mp3",
+          "audio/es/nouns/es_noun_el_mes_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_el_mes_ex1_f.mp3",
+          "audio/es/nouns/es_noun_el_mes_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_12",
+      "group": "work",
+      "word": "el año",
+      "plural": "los años",
+      "examples": [
+        "El año tiene doce meses.",
+        "Llevo un año aprendiendo alemán."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_el_ano_m.mp3",
+        "female": "audio/es/nouns/es_noun_el_ano_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_los_anos_m.mp3",
+        "female": "audio/es/nouns/es_noun_los_anos_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_el_ano_ex1_m.mp3",
+          "audio/es/nouns/es_noun_el_ano_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_el_ano_ex1_f.mp3",
+          "audio/es/nouns/es_noun_el_ano_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_13",
+      "group": "work",
+      "word": "el reloj",
+      "plural": "los relojes",
+      "examples": [
+        "El reloj está roto.",
+        "¿Qué hora es?"
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_el_reloj_m.mp3",
+        "female": "audio/es/nouns/es_noun_el_reloj_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_los_relojes_m.mp3",
+        "female": "audio/es/nouns/es_noun_los_relojes_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_el_reloj_ex1_m.mp3",
+          "audio/es/nouns/es_noun_el_reloj_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_el_reloj_ex1_f.mp3",
+          "audio/es/nouns/es_noun_el_reloj_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_14",
+      "group": "work",
+      "word": "la mañana",
+      "plural": "las mañanas",
+      "examples": [
+        "La mañana es tranquila.",
+        "Por la mañana bebo café."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_la_manana_m.mp3",
+        "female": "audio/es/nouns/es_noun_la_manana_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_las_mananas_m.mp3",
+        "female": "audio/es/nouns/es_noun_las_mananas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_la_manana_ex1_m.mp3",
+          "audio/es/nouns/es_noun_la_manana_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_la_manana_ex1_f.mp3",
+          "audio/es/nouns/es_noun_la_manana_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_15",
+      "group": "work",
+      "word": "la tarde",
+      "plural": "las tardes",
+      "examples": [
+        "La tarde es bonita.",
+        "Por la tarde veo la tele."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_la_tarde_m.mp3",
+        "female": "audio/es/nouns/es_noun_la_tarde_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_las_tardes_m.mp3",
+        "female": "audio/es/nouns/es_noun_las_tardes_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_la_tarde_ex1_m.mp3",
+          "audio/es/nouns/es_noun_la_tarde_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_la_tarde_ex1_f.mp3",
+          "audio/es/nouns/es_noun_la_tarde_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_01",
+      "group": "leisure",
+      "word": "el deporte",
+      "plural": null,
+      "note": "usually singular",
+      "examples": [
+        "El deporte es sano.",
+        "Hago deporte todos los días."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_el_deporte_m.mp3",
+        "female": "audio/es/nouns/es_noun_el_deporte_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_el_deporte_ex1_m.mp3",
+          "audio/es/nouns/es_noun_el_deporte_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_el_deporte_ex1_f.mp3",
+          "audio/es/nouns/es_noun_el_deporte_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_02",
+      "group": "leisure",
+      "word": "el cine",
+      "plural": "los cines",
+      "examples": [
+        "El cine es nuevo.",
+        "Vamos al cine."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_el_cine_m.mp3",
+        "female": "audio/es/nouns/es_noun_el_cine_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_los_cines_m.mp3",
+        "female": "audio/es/nouns/es_noun_los_cines_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_el_cine_ex1_m.mp3",
+          "audio/es/nouns/es_noun_el_cine_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_el_cine_ex1_f.mp3",
+          "audio/es/nouns/es_noun_el_cine_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_03",
+      "group": "leisure",
+      "word": "la música",
+      "plural": null,
+      "note": "usually singular",
+      "examples": [
+        "La música está alta.",
+        "Me gusta escuchar música."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_la_musica_m.mp3",
+        "female": "audio/es/nouns/es_noun_la_musica_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_la_musica_ex1_m.mp3",
+          "audio/es/nouns/es_noun_la_musica_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_la_musica_ex1_f.mp3",
+          "audio/es/nouns/es_noun_la_musica_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_04",
+      "group": "leisure",
+      "word": "el parque",
+      "plural": "los parques",
+      "examples": [
+        "El parque es grande.",
+        "Vamos al parque."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_el_parque_m.mp3",
+        "female": "audio/es/nouns/es_noun_el_parque_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_los_parques_m.mp3",
+        "female": "audio/es/nouns/es_noun_los_parques_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_el_parque_ex1_m.mp3",
+          "audio/es/nouns/es_noun_el_parque_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_el_parque_ex1_f.mp3",
+          "audio/es/nouns/es_noun_el_parque_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_05",
+      "group": "leisure",
+      "word": "el tiempo",
+      "plural": null,
+      "note": "usually singular",
+      "examples": [
+        "El tiempo es bueno.",
+        "¿Qué tiempo hace hoy?"
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_el_tiempo_m.mp3",
+        "female": "audio/es/nouns/es_noun_el_tiempo_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_el_tiempo_ex1_m.mp3",
+          "audio/es/nouns/es_noun_el_tiempo_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_el_tiempo_ex1_f.mp3",
+          "audio/es/nouns/es_noun_el_tiempo_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_06",
+      "group": "leisure",
+      "word": "el libro",
+      "plural": "los libros",
+      "examples": [
+        "El libro es interesante.",
+        "Leo un libro."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_el_libro_m.mp3",
+        "female": "audio/es/nouns/es_noun_el_libro_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_los_libros_m.mp3",
+        "female": "audio/es/nouns/es_noun_los_libros_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_el_libro_ex1_m.mp3",
+          "audio/es/nouns/es_noun_el_libro_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_el_libro_ex1_f.mp3",
+          "audio/es/nouns/es_noun_el_libro_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_07",
+      "group": "leisure",
+      "word": "la película",
+      "plural": "las películas",
+      "examples": [
+        "La película es buena.",
+        "Veo una película."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_la_pelicula_m.mp3",
+        "female": "audio/es/nouns/es_noun_la_pelicula_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_las_peliculas_m.mp3",
+        "female": "audio/es/nouns/es_noun_las_peliculas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_la_pelicula_ex1_m.mp3",
+          "audio/es/nouns/es_noun_la_pelicula_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_la_pelicula_ex1_f.mp3",
+          "audio/es/nouns/es_noun_la_pelicula_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_08",
+      "group": "leisure",
+      "word": "el juego",
+      "plural": "los juegos",
+      "examples": [
+        "El juego es divertido.",
+        "Jugamos un juego."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_el_juego_m.mp3",
+        "female": "audio/es/nouns/es_noun_el_juego_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_los_juegos_m.mp3",
+        "female": "audio/es/nouns/es_noun_los_juegos_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_el_juego_ex1_m.mp3",
+          "audio/es/nouns/es_noun_el_juego_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_el_juego_ex1_f.mp3",
+          "audio/es/nouns/es_noun_el_juego_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_09",
+      "group": "leisure",
+      "word": "la pelota",
+      "plural": "las pelotas",
+      "examples": [
+        "La pelota es redonda.",
+        "Los niños juegan con la pelota."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_la_pelota_m.mp3",
+        "female": "audio/es/nouns/es_noun_la_pelota_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_las_pelotas_m.mp3",
+        "female": "audio/es/nouns/es_noun_las_pelotas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_la_pelota_ex1_m.mp3",
+          "audio/es/nouns/es_noun_la_pelota_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_la_pelota_ex1_f.mp3",
+          "audio/es/nouns/es_noun_la_pelota_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_10",
+      "group": "leisure",
+      "word": "la bicicleta",
+      "plural": "las bicicletas",
+      "examples": [
+        "La bicicleta es nueva.",
+        "Monto en bicicleta."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_la_bicicleta_m.mp3",
+        "female": "audio/es/nouns/es_noun_la_bicicleta_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_las_bicicletas_m.mp3",
+        "female": "audio/es/nouns/es_noun_las_bicicletas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_la_bicicleta_ex1_m.mp3",
+          "audio/es/nouns/es_noun_la_bicicleta_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_la_bicicleta_ex1_f.mp3",
+          "audio/es/nouns/es_noun_la_bicicleta_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_11",
+      "group": "leisure",
+      "word": "el lago",
+      "plural": "los lagos",
+      "examples": [
+        "El lago es profundo.",
+        "Nadamos en el lago."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_el_lago_m.mp3",
+        "female": "audio/es/nouns/es_noun_el_lago_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_los_lagos_m.mp3",
+        "female": "audio/es/nouns/es_noun_los_lagos_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_el_lago_ex1_m.mp3",
+          "audio/es/nouns/es_noun_el_lago_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_el_lago_ex1_f.mp3",
+          "audio/es/nouns/es_noun_el_lago_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_12",
+      "group": "leisure",
+      "word": "la montaña",
+      "plural": "las montañas",
+      "examples": [
+        "La montaña es alta.",
+        "Hacemos senderismo en las montañas."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_la_montana_m.mp3",
+        "female": "audio/es/nouns/es_noun_la_montana_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_las_montanas_m.mp3",
+        "female": "audio/es/nouns/es_noun_las_montanas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_la_montana_ex1_m.mp3",
+          "audio/es/nouns/es_noun_la_montana_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_la_montana_ex1_f.mp3",
+          "audio/es/nouns/es_noun_la_montana_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_13",
+      "group": "leisure",
+      "word": "la ciudad",
+      "plural": "las ciudades",
+      "examples": [
+        "La ciudad es grande.",
+        "Vivo en una ciudad pequeña."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_la_ciudad_m.mp3",
+        "female": "audio/es/nouns/es_noun_la_ciudad_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_las_ciudades_m.mp3",
+        "female": "audio/es/nouns/es_noun_las_ciudades_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_la_ciudad_ex1_m.mp3",
+          "audio/es/nouns/es_noun_la_ciudad_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_la_ciudad_ex1_f.mp3",
+          "audio/es/nouns/es_noun_la_ciudad_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_14",
+      "group": "leisure",
+      "word": "el país",
+      "plural": "los países",
+      "examples": [
+        "El país es bonito.",
+        "Soy de un país cálido."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_el_pais_m.mp3",
+        "female": "audio/es/nouns/es_noun_el_pais_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_los_paises_m.mp3",
+        "female": "audio/es/nouns/es_noun_los_paises_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_el_pais_ex1_m.mp3",
+          "audio/es/nouns/es_noun_el_pais_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_el_pais_ex1_f.mp3",
+          "audio/es/nouns/es_noun_el_pais_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_15",
+      "group": "leisure",
+      "word": "la calle",
+      "plural": "las calles",
+      "examples": [
+        "La calle es larga.",
+        "Vivo en esta calle."
+      ],
+      "audio": {
+        "male": "audio/es/nouns/es_noun_la_calle_m.mp3",
+        "female": "audio/es/nouns/es_noun_la_calle_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/es/nouns/es_noun_las_calles_m.mp3",
+        "female": "audio/es/nouns/es_noun_las_calles_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/nouns/es_noun_la_calle_ex1_m.mp3",
+          "audio/es/nouns/es_noun_la_calle_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/nouns/es_noun_la_calle_ex1_f.mp3",
+          "audio/es/nouns/es_noun_la_calle_ex2_f.mp3"
+        ]
+      }
+    }
+  ]
 }

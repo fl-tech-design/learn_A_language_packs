@@ -1,1204 +1,2954 @@
 {
-    "language": "es",
-    "category": "functions",
-    "level": "a1",
-    "entries": [
-        {
-            "id": "num_01",
-            "group": "numbers",
-            "word": "cero",
-            "examples": [
-                "Tengo cero errores.",
-                "La temperatura es cero grados."
-            ]
-        },
-        {
-            "id": "num_02",
-            "group": "numbers",
-            "word": "uno",
-            "note": "antes de sustantivo: un/una",
-            "examples": [
-                "¡Uno, dos, tres!",
-                "Uno más uno son dos."
-            ]
-        },
-        {
-            "id": "num_03",
-            "group": "numbers",
-            "word": "dos",
-            "examples": [
-                "Tengo dos hijos.",
-                "Dos cafés, por favor."
-            ]
-        },
-        {
-            "id": "num_04",
-            "group": "numbers",
-            "word": "tres",
-            "examples": [
-                "Somos tres personas.",
-                "Vivo en la habitación tres."
-            ]
-        },
-        {
-            "id": "num_05",
-            "group": "numbers",
-            "word": "cuatro",
-            "examples": [
-                "La mesa tiene cuatro patas.",
-                "Vengo a las cuatro."
-            ]
-        },
-        {
-            "id": "num_06",
-            "group": "numbers",
-            "word": "cinco",
-            "examples": [
-                "Trabajo cinco días a la semana.",
-                "Cuesta cinco euros."
-            ]
-        },
-        {
-            "id": "num_07",
-            "group": "numbers",
-            "word": "seis",
-            "examples": [
-                "Mi hijo tiene seis años.",
-                "Me levanto a las seis."
-            ]
-        },
-        {
-            "id": "num_08",
-            "group": "numbers",
-            "word": "siete",
-            "examples": [
-                "La semana tiene siete días.",
-                "Me levanto a las siete."
-            ]
-        },
-        {
-            "id": "num_09",
-            "group": "numbers",
-            "word": "ocho",
-            "examples": [
-                "El curso empieza a las ocho.",
-                "Trabajo ocho horas."
-            ]
-        },
-        {
-            "id": "num_10",
-            "group": "numbers",
-            "word": "nueve",
-            "examples": [
-                "La tienda abre a las nueve.",
-                "Las nueve es demasiado tarde."
-            ]
-        },
-        {
-            "id": "num_11",
-            "group": "numbers",
-            "word": "diez",
-            "examples": [
-                "Cuento hasta diez.",
-                "Diez minutos, por favor."
-            ]
-        },
-        {
-            "id": "num_12",
-            "group": "numbers",
-            "word": "once",
-            "examples": [
-                "Son las once.",
-                "Once niños están aquí."
-            ]
-        },
-        {
-            "id": "num_13",
-            "group": "numbers",
-            "word": "doce",
-            "examples": [
-                "El año tiene doce meses.",
-                "Son las doce."
-            ]
-        },
-        {
-            "id": "num_14",
-            "group": "numbers",
-            "word": "trece",
-            "examples": [
-                "Mi hijo tiene trece años.",
-                "Somos trece personas."
-            ]
-        },
-        {
-            "id": "num_15",
-            "group": "numbers",
-            "word": "veinte",
-            "examples": [
-                "Cuesta veinte euros.",
-                "Tengo veinte años."
-            ]
-        },
-        {
-            "id": "num_16",
-            "group": "numbers",
-            "word": "treinta",
-            "examples": [
-                "El mes tiene treinta días.",
-                "Necesito treinta minutos."
-            ]
-        },
-        {
-            "id": "num_17",
-            "group": "numbers",
-            "word": "cien",
-            "examples": [
-                "Cuesta cien euros.",
-                "Cuento hasta cien."
-            ]
-        },
-        {
-            "id": "num_18",
-            "group": "numbers",
-            "word": "mil",
-            "examples": [
-                "Cuesta mil euros.",
-                "¡Mil gracias!"
-            ]
-        },
-        {
-            "id": "num_19",
-            "group": "numbers",
-            "word": "primero",
-            "note": "ordinal, se declina; ante sustantivo masculino: primer",
-            "examples": [
-                "Es mi primer día.",
-                "El primero de enero es fiesta."
-            ]
-        },
-        {
-            "id": "num_20",
-            "group": "numbers",
-            "word": "segundo",
-            "note": "ordinal, se declina",
-            "examples": [
-                "Vivo en el segundo piso.",
-                "Es la segunda pregunta."
-            ]
-        },
-        {
-            "id": "time_01",
-            "group": "time",
-            "word": "¿Qué hora es?",
-            "examples": [
-                "¿Qué hora es?",
-                "¿Qué hora es ahora?"
-            ]
-        },
-        {
-            "id": "time_02",
-            "group": "time",
-            "word": "las ocho",
-            "examples": [
-                "Son las ocho.",
-                "El tren llega a las ocho."
-            ]
-        },
-        {
-            "id": "time_03",
-            "group": "time",
-            "word": "las ocho y media",
-            "note": "= 8:30",
-            "examples": [
-                "Son las ocho y media.",
-                "Vengo a las ocho y media."
-            ]
-        },
-        {
-            "id": "time_04",
-            "group": "time",
-            "word": "las ocho y cuarto",
-            "note": "= 8:15",
-            "examples": [
-                "Son las ocho y cuarto.",
-                "El curso empieza a las ocho y cuarto."
-            ]
-        },
-        {
-            "id": "time_05",
-            "group": "time",
-            "word": "las nueve menos cuarto",
-            "note": "= 8:45",
-            "examples": [
-                "Son las nueve menos cuarto.",
-                "Nos vemos a las nueve menos cuarto."
-            ]
-        },
-        {
-            "id": "time_06",
-            "group": "time",
-            "word": "las ocho en punto",
-            "note": "exactamente 8:00",
-            "examples": [
-                "La cita es a las ocho en punto.",
-                "El tren sale a las ocho en punto."
-            ]
-        },
-        {
-            "id": "time_07",
-            "group": "time",
-            "word": "poco después de las ocho",
-            "note": "aprox. 8:05",
-            "examples": [
-                "Son poco después de las ocho.",
-                "Vengo poco después de las ocho."
-            ]
-        },
-        {
-            "id": "time_08",
-            "group": "time",
-            "word": "poco antes de las ocho",
-            "note": "aprox. 7:55",
-            "examples": [
-                "Son poco antes de las ocho.",
-                "Estamos allí poco antes de las ocho."
-            ]
-        },
-        {
-            "id": "time_09",
-            "group": "time",
-            "word": "el mediodía",
-            "examples": [
-                "Es el mediodía.",
-                "Comemos al mediodía."
-            ]
-        },
-        {
-            "id": "time_10",
-            "group": "time",
-            "word": "la medianoche",
-            "examples": [
-                "Es la medianoche.",
-                "El tren sale a la medianoche."
-            ]
-        },
-        {
-            "id": "time_11",
-            "group": "time",
-            "word": "por la mañana",
-            "note": "temprano",
-            "examples": [
-                "Me levanto a las siete por la mañana.",
-                "Por la mañana tomo café."
-            ]
-        },
-        {
-            "id": "time_12",
-            "group": "time",
-            "word": "por la mañana",
-            "note": "media mañana",
-            "examples": [
-                "El curso es por la mañana.",
-                "Trabajo por la mañana."
-            ]
-        },
-        {
-            "id": "time_13",
-            "group": "time",
-            "word": "al mediodía",
-            "examples": [
-                "Comemos al mediodía.",
-                "Al mediodía la calle está llena."
-            ]
-        },
-        {
-            "id": "time_14",
-            "group": "time",
-            "word": "por la tarde",
-            "examples": [
-                "Por la tarde tengo tiempo.",
-                "Estudio alemán por la tarde."
-            ]
-        },
-        {
-            "id": "time_15",
-            "group": "time",
-            "word": "por la noche",
-            "note": "temprano en la noche",
-            "examples": [
-                "Por la noche veo la tele.",
-                "Nos vemos por la noche."
-            ]
-        },
-        {
-            "id": "time_16",
-            "group": "time",
-            "word": "por la noche",
-            "note": "tarde en la noche",
-            "examples": [
-                "Por la noche hay silencio.",
-                "Trabajo por la noche."
-            ]
-        },
-        {
-            "id": "time_17",
-            "group": "time",
-            "word": "temprano",
-            "examples": [
-                "Me levanto temprano.",
-                "Por la mañana todavía es temprano."
-            ]
-        },
-        {
-            "id": "time_18",
-            "group": "time",
-            "word": "tarde",
-            "examples": [
-                "Ya es tarde.",
-                "Llego tarde a casa."
-            ]
-        },
-        {
-            "id": "weekday_01",
-            "group": "days",
-            "word": "lunes",
-            "examples": [
-                "Hoy es lunes.",
-                "El lunes tengo una cita."
-            ]
-        },
-        {
-            "id": "weekday_02",
-            "group": "days",
-            "word": "martes",
-            "examples": [
-                "Mañana es martes.",
-                "El martes trabajo."
-            ]
-        },
-        {
-            "id": "weekday_03",
-            "group": "days",
-            "word": "miércoles",
-            "examples": [
-                "Hoy es miércoles.",
-                "El miércoles hay curso."
-            ]
-        },
-        {
-            "id": "weekday_04",
-            "group": "days",
-            "word": "jueves",
-            "examples": [
-                "La cita es el jueves.",
-                "El jueves voy a nadar."
-            ]
-        },
-        {
-            "id": "weekday_05",
-            "group": "days",
-            "word": "viernes",
-            "examples": [
-                "El viernes termino el trabajo.",
-                "El viernes es mi día favorito."
-            ]
-        },
-        {
-            "id": "weekday_06",
-            "group": "days",
-            "word": "sábado",
-            "examples": [
-                "El sábado hago la compra.",
-                "Los sábados duermo hasta tarde."
-            ]
-        },
-        {
-            "id": "weekday_07",
-            "group": "days",
-            "word": "domingo",
-            "examples": [
-                "El domingo visito a mi familia.",
-                "Los domingos todo está cerrado."
-            ]
-        },
-        {
-            "id": "weekday_08",
-            "group": "days",
-            "word": "el fin de semana",
-            "examples": [
-                "El fin de semana estoy libre.",
-                "¡Buen fin de semana!"
-            ]
-        },
-        {
-            "id": "weekday_09",
-            "group": "days",
-            "word": "el día laborable",
-            "examples": [
-                "En los días laborables trabajo.",
-                "En días laborables hay mucho ruido aquí."
-            ]
-        },
-        {
-            "id": "weekday_10",
-            "group": "days",
-            "word": "el día festivo",
-            "examples": [
-                "Hoy es un día festivo.",
-                "En el día festivo estoy libre."
-            ]
-        },
-        {
-            "id": "weekday_11",
-            "group": "days",
-            "word": "la vida cotidiana",
-            "examples": [
-                "En la vida cotidiana tengo poco tiempo.",
-                "La vida cotidiana a veces es estresante."
-            ]
-        },
-        {
-            "id": "month_01",
-            "group": "months",
-            "word": "enero",
-            "examples": [
-                "En enero hace frío.",
-                "Mi cumpleaños es en enero."
-            ]
-        },
-        {
-            "id": "month_02",
-            "group": "months",
-            "word": "febrero",
-            "examples": [
-                "En febrero hay carnaval.",
-                "Febrero tiene 28 días."
-            ]
-        },
-        {
-            "id": "month_03",
-            "group": "months",
-            "word": "marzo",
-            "examples": [
-                "En marzo empieza la primavera.",
-                "Mi curso empieza en marzo."
-            ]
-        },
-        {
-            "id": "month_04",
-            "group": "months",
-            "word": "abril",
-            "examples": [
-                "En abril llueve mucho.",
-                "¡Tontos de abril!"
-            ]
-        },
-        {
-            "id": "month_05",
-            "group": "months",
-            "word": "mayo",
-            "examples": [
-                "En mayo hace buen tiempo.",
-                "Mayo tiene 31 días."
-            ]
-        },
-        {
-            "id": "month_06",
-            "group": "months",
-            "word": "junio",
-            "examples": [
-                "En junio llega el verano.",
-                "Mis vacaciones son en junio."
-            ]
-        },
-        {
-            "id": "month_07",
-            "group": "months",
-            "word": "julio",
-            "examples": [
-                "En julio hace calor.",
-                "Las vacaciones son en julio."
-            ]
-        },
-        {
-            "id": "month_08",
-            "group": "months",
-            "word": "agosto",
-            "examples": [
-                "En agosto vamos al mar.",
-                "Agosto es cálido."
-            ]
-        },
-        {
-            "id": "month_09",
-            "group": "months",
-            "word": "septiembre",
-            "examples": [
-                "En septiembre empieza la escuela.",
-                "El otoño empieza en septiembre."
-            ]
-        },
-        {
-            "id": "month_10",
-            "group": "months",
-            "word": "octubre",
-            "examples": [
-                "En octubre es la Oktoberfest.",
-                "Las hojas caen en octubre."
-            ]
-        },
-        {
-            "id": "month_11",
-            "group": "months",
-            "word": "noviembre",
-            "examples": [
-                "En noviembre el cielo está gris.",
-                "Noviembre es frío."
-            ]
-        },
-        {
-            "id": "month_12",
-            "group": "months",
-            "word": "diciembre",
-            "examples": [
-                "En diciembre es Navidad.",
-                "Diciembre es mi mes favorito."
-            ]
-        },
-        {
-            "id": "season_01",
-            "group": "seasons",
-            "word": "la primavera",
-            "examples": [
-                "Ya es primavera.",
-                "En primavera florecen las flores."
-            ]
-        },
-        {
-            "id": "season_02",
-            "group": "seasons",
-            "word": "el verano",
-            "examples": [
-                "El verano es caluroso.",
-                "En verano vamos a nadar."
-            ]
-        },
-        {
-            "id": "season_03",
-            "group": "seasons",
-            "word": "el otoño",
-            "examples": [
-                "El otoño es colorido.",
-                "En otoño llueve mucho."
-            ]
-        },
-        {
-            "id": "season_04",
-            "group": "seasons",
-            "word": "el invierno",
-            "examples": [
-                "El invierno es frío.",
-                "En invierno nieva."
-            ]
-        },
-        {
-            "id": "season_05",
-            "group": "seasons",
-            "word": "en primavera",
-            "note": "en + estación, sin artículo",
-            "examples": [
-                "En primavera hace calor.",
-                "En primavera florecen los árboles."
-            ]
-        },
-        {
-            "id": "season_06",
-            "group": "seasons",
-            "word": "en verano",
-            "note": "en + estación, sin artículo",
-            "examples": [
-                "En verano vamos al mar.",
-                "En verano hace mucho calor."
-            ]
-        },
-        {
-            "id": "season_07",
-            "group": "seasons",
-            "word": "en otoño",
-            "note": "en + estación, sin artículo",
-            "examples": [
-                "En otoño las hojas son coloridas.",
-                "En otoño hace frío."
-            ]
-        },
-        {
-            "id": "season_08",
-            "group": "seasons",
-            "word": "en invierno",
-            "note": "en + estación, sin artículo",
-            "examples": [
-                "En invierno oscurece temprano.",
-                "En invierno llevo chaqueta."
-            ]
-        },
-        {
-            "id": "color_01",
-            "group": "colors",
-            "word": "rojo",
-            "note": "adjetivo de color, se declina",
-            "examples": [
-                "La rosa es roja.",
-                "Me gustan las rosas rojas."
-            ]
-        },
-        {
-            "id": "color_02",
-            "group": "colors",
-            "word": "azul",
-            "note": "adjetivo de color, invariable en género",
-            "examples": [
-                "El cielo es azul.",
-                "Me gustan los vaqueros azules."
-            ]
-        },
-        {
-            "id": "color_03",
-            "group": "colors",
-            "word": "amarillo",
-            "note": "adjetivo de color, se declina",
-            "examples": [
-                "El sol es amarillo.",
-                "Tengo un coche amarillo."
-            ]
-        },
-        {
-            "id": "color_04",
-            "group": "colors",
-            "word": "verde",
-            "note": "adjetivo de color, invariable en género",
-            "examples": [
-                "La hierba es verde.",
-                "Me gusta el té verde."
-            ]
-        },
-        {
-            "id": "color_05",
-            "group": "colors",
-            "word": "negro",
-            "note": "adjetivo de color, se declina",
-            "examples": [
-                "El café es negro.",
-                "Llevo zapatos negros."
-            ]
-        },
-        {
-            "id": "color_06",
-            "group": "colors",
-            "word": "blanco",
-            "note": "adjetivo de color, se declina",
-            "examples": [
-                "La nieve es blanca.",
-                "Tengo una camisa blanca."
-            ]
-        },
-        {
-            "id": "color_07",
-            "group": "colors",
-            "word": "gris",
-            "note": "adjetivo de color, invariable en género",
-            "examples": [
-                "El cielo es gris.",
-                "El ratón es gris."
-            ]
-        },
-        {
-            "id": "color_08",
-            "group": "colors",
-            "word": "marrón",
-            "note": "adjetivo de color, se declina",
-            "examples": [
-                "La mesa es marrón.",
-                "Me gustan los zapatos marrones."
-            ]
-        },
-        {
-            "id": "color_09",
-            "group": "colors",
-            "word": "naranja",
-            "note": "adjetivo de color, invariable en género",
-            "examples": [
-                "La naranja es naranja.",
-                "Me gustan las flores naranjas."
-            ]
-        },
-        {
-            "id": "color_10",
-            "group": "colors",
-            "word": "rosa",
-            "note": "adjetivo de color, invariable en género",
-            "examples": [
-                "El vestido es rosa.",
-                "A ella le gustan los colores rosas."
-            ]
-        },
-        {
-            "id": "color_11",
-            "group": "colors",
-            "word": "morado",
-            "note": "adjetivo de color, se declina",
-            "examples": [
-                "La flor es morada.",
-                "Me gustan los calcetines morados."
-            ]
-        },
-        {
-            "id": "color_12",
-            "group": "colors",
-            "word": "el color",
-            "examples": [
-                "¿Qué color te gusta?",
-                "El azul es mi color favorito."
-            ]
-        },
-        {
-            "id": "prep_01",
-            "group": "prepositions",
-            "word": "en",
-            "note": "lugar dentro de",
-            "examples": [
-                "Estoy en la escuela.",
-                "Vivo en Berlín."
-            ]
-        },
-        {
-            "id": "prep_02",
-            "group": "prepositions",
-            "word": "en",
-            "note": "lugar sobre superficie vertical",
-            "examples": [
-                "El cuadro está en la pared.",
-                "Vivo en el Elba."
-            ]
-        },
-        {
-            "id": "prep_03",
-            "group": "prepositions",
-            "word": "sobre",
-            "note": "lugar sobre",
-            "examples": [
-                "El libro está sobre la mesa.",
-                "Salgo a la calle."
-            ]
-        },
-        {
-            "id": "prep_04",
-            "group": "prepositions",
-            "word": "debajo de",
-            "note": "lugar debajo",
-            "examples": [
-                "El gato está debajo de la mesa.",
-                "Pongo la cesta debajo de la mesa."
-            ]
-        },
-        {
-            "id": "prep_05",
-            "group": "prepositions",
-            "word": "encima de",
-            "note": "lugar arriba",
-            "examples": [
-                "La lámpara cuelga encima de la mesa.",
-                "Vuelo sobre la ciudad."
-            ]
-        },
-        {
-            "id": "prep_06",
-            "group": "prepositions",
-            "word": "delante de",
-            "note": "lugar delante",
-            "examples": [
-                "Estoy delante de la puerta.",
-                "El coche está delante de la casa."
-            ]
-        },
-        {
-            "id": "prep_07",
-            "group": "prepositions",
-            "word": "detrás de",
-            "note": "lugar detrás",
-            "examples": [
-                "El jardín está detrás de la casa.",
-                "Me escondo detrás del árbol."
-            ]
-        },
-        {
-            "id": "prep_08",
-            "group": "prepositions",
-            "word": "al lado de",
-            "note": "lugar al lado",
-            "examples": [
-                "El banco está al lado del árbol.",
-                "Me siento al lado de mi amigo."
-            ]
-        },
-        {
-            "id": "prep_09",
-            "group": "prepositions",
-            "word": "entre",
-            "note": "lugar en medio",
-            "examples": [
-                "El libro está entre los CD.",
-                "Me siento entre Tom y Anna."
-            ]
-        },
-        {
-            "id": "prep_10",
-            "group": "prepositions",
-            "word": "con",
-            "note": "acompañamiento",
-            "examples": [
-                "Voy al cine con mi amigo.",
-                "Tomo café con leche."
-            ]
-        },
-        {
-            "id": "prep_11",
-            "group": "prepositions",
-            "word": "sin",
-            "note": "ausencia",
-            "examples": [
-                "Tomo café sin azúcar.",
-                "Voy sin ti."
-            ]
-        },
-        {
-            "id": "prep_12",
-            "group": "prepositions",
-            "word": "en casa de / en",
-            "note": "en casa de alguien / en una empresa",
-            "examples": [
-                "Vivo en casa de mis padres.",
-                "Trabajo en Siemens."
-            ]
-        },
-        {
-            "id": "prep_13",
-            "group": "prepositions",
-            "word": "a",
-            "note": "dirección",
-            "examples": [
-                "Voy a pie.",
-                "Voy a casa de mi madre."
-            ]
-        },
-        {
-            "id": "prep_14",
-            "group": "prepositions",
-            "word": "de",
-            "note": "origen",
-            "examples": [
-                "Vengo del trabajo.",
-                "El libro es de Anna."
-            ]
-        },
-        {
-            "id": "prep_15",
-            "group": "prepositions",
-            "word": "a / después de",
-            "note": "a (ciudades/países), después de (tiempo)",
-            "examples": [
-                "Viajo a Berlín.",
-                "Después de comer damos un paseo."
-            ]
-        },
-        {
-            "id": "prep_16",
-            "group": "prepositions",
-            "word": "de",
-            "note": "origen",
-            "examples": [
-                "Soy de España.",
-                "Bebo del vaso."
-            ]
-        },
-        {
-            "id": "prep_17",
-            "group": "prepositions",
-            "word": "desde",
-            "note": "desde hace + duración",
-            "examples": [
-                "Estudio alemán desde hace un año.",
-                "Estoy enfermo desde ayer."
-            ]
-        },
-        {
-            "id": "prep_18",
-            "group": "prepositions",
-            "word": "para",
-            "note": "fin / beneficio",
-            "examples": [
-                "El regalo es para ti.",
-                "Te doy las gracias por la ayuda."
-            ]
-        },
-        {
-            "id": "qword_01",
-            "group": "question_words",
-            "word": "quién",
-            "note": "personas",
-            "examples": [
-                "¿Quién es?",
-                "¿Quién viene?"
-            ]
-        },
-        {
-            "id": "qword_02",
-            "group": "question_words",
-            "word": "qué",
-            "note": "cosas",
-            "examples": [
-                "¿Qué es eso?",
-                "¿Qué haces?"
-            ]
-        },
-        {
-            "id": "qword_03",
-            "group": "question_words",
-            "word": "dónde",
-            "note": "lugar",
-            "examples": [
-                "¿Dónde vives?",
-                "¿Dónde está la estación?"
-            ]
-        },
-        {
-            "id": "qword_04",
-            "group": "question_words",
-            "word": "cuándo",
-            "note": "tiempo",
-            "examples": [
-                "¿Cuándo vienes?",
-                "¿Cuándo empieza el curso?"
-            ]
-        },
-        {
-            "id": "qword_05",
-            "group": "question_words",
-            "word": "cómo",
-            "note": "manera",
-            "examples": [
-                "¿Cómo estás?",
-                "¿Cómo te llamas?"
-            ]
-        },
-        {
-            "id": "qword_06",
-            "group": "question_words",
-            "word": "por qué",
-            "note": "razón",
-            "examples": [
-                "¿Por qué estudias alemán?",
-                "¿Por qué es tan caro?"
-            ]
-        },
-        {
-            "id": "qword_07",
-            "group": "question_words",
-            "word": "de dónde",
-            "note": "origen",
-            "examples": [
-                "¿De dónde eres?",
-                "¿De dónde sabes eso?"
-            ]
-        },
-        {
-            "id": "qword_08",
-            "group": "question_words",
-            "word": "adónde",
-            "note": "destino",
-            "examples": [
-                "¿Adónde vas?",
-                "¿Adónde vamos de vacaciones?"
-            ]
-        },
-        {
-            "id": "qword_09",
-            "group": "question_words",
-            "word": "cuánto",
-            "note": "cantidad (singular)",
-            "examples": [
-                "¿Cuánto cuesta?",
-                "¿Qué hora es?"
-            ]
-        },
-        {
-            "id": "qword_10",
-            "group": "question_words",
-            "word": "cuántos",
-            "note": "cantidad (plural)",
-            "examples": [
-                "¿Cuántos hijos tienes?",
-                "¿Cuántos idiomas hablas?"
-            ]
-        },
-        {
-            "id": "qword_11",
-            "group": "question_words",
-            "word": "cuál",
-            "note": "elección",
-            "examples": [
-                "¿Cuál tren va a Berlín?",
-                "¿Qué día es hoy?"
-            ]
-        },
-        {
-            "id": "qword_12",
-            "group": "question_words",
-            "word": "cuánto tiempo",
-            "note": "duración",
-            "examples": [
-                "¿Cuánto tiempo llevas estudiando alemán?",
-                "¿Cuánto tiempo dura la película?"
-            ]
-        },
-        {
-            "id": "qword_13",
-            "group": "question_words",
-            "word": "con qué frecuencia",
-            "note": "frecuencia",
-            "examples": [
-                "¿Con qué frecuencia vas al cine?",
-                "¿Con qué frecuencia tomas café?"
-            ]
-        },
-        {
-            "id": "qword_14",
-            "group": "question_words",
-            "word": "cuántos años",
-            "note": "edad",
-            "examples": [
-                "¿Cuántos años tienes?",
-                "¿Cuántos años tiene tu hijo?"
-            ]
-        },
-        {
-            "id": "poss_01",
-            "group": "possessives",
-            "word": "mi",
-            "note": "yo → mi",
-            "examples": [
-                "Este es mi hermano.",
-                "Mi coche es nuevo."
-            ]
-        },
-        {
-            "id": "poss_02",
-            "group": "possessives",
-            "word": "tu",
-            "note": "tú → tu",
-            "examples": [
-                "¿Es tu libro?",
-                "¿Cómo se llama tu perro?"
-            ]
-        },
-        {
-            "id": "poss_03",
-            "group": "possessives",
-            "word": "su",
-            "note": "él → su",
-            "examples": [
-                "Este es su padre.",
-                "Su coche es viejo."
-            ]
-        },
-        {
-            "id": "poss_04",
-            "group": "possessives",
-            "word": "su",
-            "note": "ella → su",
-            "examples": [
-                "Este es su hermano.",
-                "Su coche es nuevo."
-            ]
-        },
-        {
-            "id": "poss_05",
-            "group": "possessives",
-            "word": "nuestro",
-            "note": "nosotros → nuestro",
-            "examples": [
-                "Esta es nuestra casa.",
-                "Nuestro profesor es simpático."
-            ]
-        },
-        {
-            "id": "poss_06",
-            "group": "possessives",
-            "word": "vuestro",
-            "note": "vosotros → vuestro",
-            "examples": [
-                "¿Es vuestro perro?",
-                "Vuestro coche es bonito."
-            ]
-        },
-        {
-            "id": "poss_07",
-            "group": "possessives",
-            "word": "su",
-            "note": "ellos → su",
-            "examples": [
-                "Esta es su casa.",
-                "Su coche es nuevo."
-            ]
-        },
-        {
-            "id": "poss_08",
-            "group": "possessives",
-            "word": "su",
-            "note": "usted → su (formal)",
-            "examples": [
-                "¿Es su abrigo?",
-                "¿Cómo es su nombre?"
-            ]
-        },
-        {
-            "id": "poss_09",
-            "group": "possessives",
-            "word": "mi",
-            "note": "sustantivo femenino: mi + sustantivo",
-            "examples": [
-                "Mi madre es médica.",
-                "Mis zapatos son nuevos."
-            ]
-        },
-        {
-            "id": "poss_10",
-            "group": "possessives",
-            "word": "tu",
-            "note": "sustantivo femenino: tu + sustantivo",
-            "examples": [
-                "Tu bolso es bonito.",
-                "¿Dónde están tus llaves?"
-            ]
-        },
-        {
-            "id": "poss_11",
-            "group": "possessives",
-            "word": "su",
-            "note": "sustantivo femenino: su + sustantivo",
-            "examples": [
-                "Su hermana es simpática.",
-                "Su mujer trabaja aquí."
-            ]
-        },
-        {
-            "id": "poss_12",
-            "group": "possessives",
-            "word": "su",
-            "note": "sustantivo femenino/plural: su + sustantivo",
-            "examples": [
-                "Su hija va a la escuela.",
-                "Sus padres viven aquí."
-            ]
-        }
-    ]
+  "language": "es",
+  "category": "functions",
+  "level": "a1",
+  "entries": [
+    {
+      "id": "num_01",
+      "group": "numbers",
+      "word": "cero",
+      "examples": [
+        "Tengo cero errores.",
+        "La temperatura es cero grados."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_cero_m.mp3",
+        "female": "audio/es/functions/es_func_cero_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_cero_ex1_m.mp3",
+          "audio/es/functions/es_func_cero_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_cero_ex1_f.mp3",
+          "audio/es/functions/es_func_cero_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "num_02",
+      "group": "numbers",
+      "word": "uno",
+      "note": "antes de sustantivo: un/una",
+      "examples": [
+        "¡Uno, dos, tres!",
+        "Uno más uno son dos."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_uno_m.mp3",
+        "female": "audio/es/functions/es_func_uno_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_uno_ex1_m.mp3",
+          "audio/es/functions/es_func_uno_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_uno_ex1_f.mp3",
+          "audio/es/functions/es_func_uno_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "num_03",
+      "group": "numbers",
+      "word": "dos",
+      "examples": [
+        "Tengo dos hijos.",
+        "Dos cafés, por favor."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_dos_m.mp3",
+        "female": "audio/es/functions/es_func_dos_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_dos_ex1_m.mp3",
+          "audio/es/functions/es_func_dos_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_dos_ex1_f.mp3",
+          "audio/es/functions/es_func_dos_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "num_04",
+      "group": "numbers",
+      "word": "tres",
+      "examples": [
+        "Somos tres personas.",
+        "Vivo en la habitación tres."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_tres_m.mp3",
+        "female": "audio/es/functions/es_func_tres_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_tres_ex1_m.mp3",
+          "audio/es/functions/es_func_tres_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_tres_ex1_f.mp3",
+          "audio/es/functions/es_func_tres_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "num_05",
+      "group": "numbers",
+      "word": "cuatro",
+      "examples": [
+        "La mesa tiene cuatro patas.",
+        "Vengo a las cuatro."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_cuatro_m.mp3",
+        "female": "audio/es/functions/es_func_cuatro_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_cuatro_ex1_m.mp3",
+          "audio/es/functions/es_func_cuatro_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_cuatro_ex1_f.mp3",
+          "audio/es/functions/es_func_cuatro_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "num_06",
+      "group": "numbers",
+      "word": "cinco",
+      "examples": [
+        "Trabajo cinco días a la semana.",
+        "Cuesta cinco euros."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_cinco_m.mp3",
+        "female": "audio/es/functions/es_func_cinco_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_cinco_ex1_m.mp3",
+          "audio/es/functions/es_func_cinco_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_cinco_ex1_f.mp3",
+          "audio/es/functions/es_func_cinco_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "num_07",
+      "group": "numbers",
+      "word": "seis",
+      "examples": [
+        "Mi hijo tiene seis años.",
+        "Me levanto a las seis."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_seis_m.mp3",
+        "female": "audio/es/functions/es_func_seis_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_seis_ex1_m.mp3",
+          "audio/es/functions/es_func_seis_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_seis_ex1_f.mp3",
+          "audio/es/functions/es_func_seis_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "num_08",
+      "group": "numbers",
+      "word": "siete",
+      "examples": [
+        "La semana tiene siete días.",
+        "Me levanto a las siete."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_siete_m.mp3",
+        "female": "audio/es/functions/es_func_siete_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_siete_ex1_m.mp3",
+          "audio/es/functions/es_func_siete_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_siete_ex1_f.mp3",
+          "audio/es/functions/es_func_siete_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "num_09",
+      "group": "numbers",
+      "word": "ocho",
+      "examples": [
+        "El curso empieza a las ocho.",
+        "Trabajo ocho horas."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_ocho_m.mp3",
+        "female": "audio/es/functions/es_func_ocho_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_ocho_ex1_m.mp3",
+          "audio/es/functions/es_func_ocho_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_ocho_ex1_f.mp3",
+          "audio/es/functions/es_func_ocho_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "num_10",
+      "group": "numbers",
+      "word": "nueve",
+      "examples": [
+        "La tienda abre a las nueve.",
+        "Las nueve es demasiado tarde."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_nueve_m.mp3",
+        "female": "audio/es/functions/es_func_nueve_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_nueve_ex1_m.mp3",
+          "audio/es/functions/es_func_nueve_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_nueve_ex1_f.mp3",
+          "audio/es/functions/es_func_nueve_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "num_11",
+      "group": "numbers",
+      "word": "diez",
+      "examples": [
+        "Cuento hasta diez.",
+        "Diez minutos, por favor."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_diez_m.mp3",
+        "female": "audio/es/functions/es_func_diez_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_diez_ex1_m.mp3",
+          "audio/es/functions/es_func_diez_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_diez_ex1_f.mp3",
+          "audio/es/functions/es_func_diez_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "num_12",
+      "group": "numbers",
+      "word": "once",
+      "examples": [
+        "Son las once.",
+        "Once niños están aquí."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_once_m.mp3",
+        "female": "audio/es/functions/es_func_once_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_once_ex1_m.mp3",
+          "audio/es/functions/es_func_once_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_once_ex1_f.mp3",
+          "audio/es/functions/es_func_once_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "num_13",
+      "group": "numbers",
+      "word": "doce",
+      "examples": [
+        "El año tiene doce meses.",
+        "Son las doce."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_doce_m.mp3",
+        "female": "audio/es/functions/es_func_doce_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_doce_ex1_m.mp3",
+          "audio/es/functions/es_func_doce_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_doce_ex1_f.mp3",
+          "audio/es/functions/es_func_doce_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "num_14",
+      "group": "numbers",
+      "word": "trece",
+      "examples": [
+        "Mi hijo tiene trece años.",
+        "Somos trece personas."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_trece_m.mp3",
+        "female": "audio/es/functions/es_func_trece_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_trece_ex1_m.mp3",
+          "audio/es/functions/es_func_trece_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_trece_ex1_f.mp3",
+          "audio/es/functions/es_func_trece_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "num_15",
+      "group": "numbers",
+      "word": "veinte",
+      "examples": [
+        "Cuesta veinte euros.",
+        "Tengo veinte años."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_veinte_m.mp3",
+        "female": "audio/es/functions/es_func_veinte_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_veinte_ex1_m.mp3",
+          "audio/es/functions/es_func_veinte_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_veinte_ex1_f.mp3",
+          "audio/es/functions/es_func_veinte_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "num_16",
+      "group": "numbers",
+      "word": "treinta",
+      "examples": [
+        "El mes tiene treinta días.",
+        "Necesito treinta minutos."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_treinta_m.mp3",
+        "female": "audio/es/functions/es_func_treinta_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_treinta_ex1_m.mp3",
+          "audio/es/functions/es_func_treinta_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_treinta_ex1_f.mp3",
+          "audio/es/functions/es_func_treinta_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "num_17",
+      "group": "numbers",
+      "word": "cien",
+      "examples": [
+        "Cuesta cien euros.",
+        "Cuento hasta cien."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_cien_m.mp3",
+        "female": "audio/es/functions/es_func_cien_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_cien_ex1_m.mp3",
+          "audio/es/functions/es_func_cien_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_cien_ex1_f.mp3",
+          "audio/es/functions/es_func_cien_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "num_18",
+      "group": "numbers",
+      "word": "mil",
+      "examples": [
+        "Cuesta mil euros.",
+        "¡Mil gracias!"
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_mil_m.mp3",
+        "female": "audio/es/functions/es_func_mil_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_mil_ex1_m.mp3",
+          "audio/es/functions/es_func_mil_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_mil_ex1_f.mp3",
+          "audio/es/functions/es_func_mil_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "num_19",
+      "group": "numbers",
+      "word": "primero",
+      "note": "ordinal, se declina; ante sustantivo masculino: primer",
+      "examples": [
+        "Es mi primer día.",
+        "El primero de enero es fiesta."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_primero_m.mp3",
+        "female": "audio/es/functions/es_func_primero_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_primero_ex1_m.mp3",
+          "audio/es/functions/es_func_primero_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_primero_ex1_f.mp3",
+          "audio/es/functions/es_func_primero_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "num_20",
+      "group": "numbers",
+      "word": "segundo",
+      "note": "ordinal, se declina",
+      "examples": [
+        "Vivo en el segundo piso.",
+        "Es la segunda pregunta."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_segundo_m.mp3",
+        "female": "audio/es/functions/es_func_segundo_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_segundo_ex1_m.mp3",
+          "audio/es/functions/es_func_segundo_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_segundo_ex1_f.mp3",
+          "audio/es/functions/es_func_segundo_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "time_01",
+      "group": "time",
+      "word": "¿Qué hora es?",
+      "examples": [
+        "¿Qué hora es?",
+        "¿Qué hora es ahora?"
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_que_hora_es_m.mp3",
+        "female": "audio/es/functions/es_func_que_hora_es_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_que_hora_es_ex1_m.mp3",
+          "audio/es/functions/es_func_que_hora_es_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_que_hora_es_ex1_f.mp3",
+          "audio/es/functions/es_func_que_hora_es_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "time_02",
+      "group": "time",
+      "word": "las ocho",
+      "examples": [
+        "Son las ocho.",
+        "El tren llega a las ocho."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_las_ocho_m.mp3",
+        "female": "audio/es/functions/es_func_las_ocho_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_las_ocho_ex1_m.mp3",
+          "audio/es/functions/es_func_las_ocho_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_las_ocho_ex1_f.mp3",
+          "audio/es/functions/es_func_las_ocho_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "time_03",
+      "group": "time",
+      "word": "las ocho y media",
+      "note": "= 8:30",
+      "examples": [
+        "Son las ocho y media.",
+        "Vengo a las ocho y media."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_las_ocho_y_media_m.mp3",
+        "female": "audio/es/functions/es_func_las_ocho_y_media_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_las_ocho_y_media_ex1_m.mp3",
+          "audio/es/functions/es_func_las_ocho_y_media_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_las_ocho_y_media_ex1_f.mp3",
+          "audio/es/functions/es_func_las_ocho_y_media_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "time_04",
+      "group": "time",
+      "word": "las ocho y cuarto",
+      "note": "= 8:15",
+      "examples": [
+        "Son las ocho y cuarto.",
+        "El curso empieza a las ocho y cuarto."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_las_ocho_y_cuarto_m.mp3",
+        "female": "audio/es/functions/es_func_las_ocho_y_cuarto_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_las_ocho_y_cuarto_ex1_m.mp3",
+          "audio/es/functions/es_func_las_ocho_y_cuarto_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_las_ocho_y_cuarto_ex1_f.mp3",
+          "audio/es/functions/es_func_las_ocho_y_cuarto_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "time_05",
+      "group": "time",
+      "word": "las nueve menos cuarto",
+      "note": "= 8:45",
+      "examples": [
+        "Son las nueve menos cuarto.",
+        "Nos vemos a las nueve menos cuarto."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_las_nueve_menos_cuarto_m.mp3",
+        "female": "audio/es/functions/es_func_las_nueve_menos_cuarto_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_las_nueve_menos_cuarto_ex1_m.mp3",
+          "audio/es/functions/es_func_las_nueve_menos_cuarto_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_las_nueve_menos_cuarto_ex1_f.mp3",
+          "audio/es/functions/es_func_las_nueve_menos_cuarto_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "time_06",
+      "group": "time",
+      "word": "las ocho en punto",
+      "note": "exactamente 8:00",
+      "examples": [
+        "La cita es a las ocho en punto.",
+        "El tren sale a las ocho en punto."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_las_ocho_en_punto_m.mp3",
+        "female": "audio/es/functions/es_func_las_ocho_en_punto_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_las_ocho_en_punto_ex1_m.mp3",
+          "audio/es/functions/es_func_las_ocho_en_punto_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_las_ocho_en_punto_ex1_f.mp3",
+          "audio/es/functions/es_func_las_ocho_en_punto_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "time_07",
+      "group": "time",
+      "word": "poco después de las ocho",
+      "note": "aprox. 8:05",
+      "examples": [
+        "Son poco después de las ocho.",
+        "Vengo poco después de las ocho."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_poco_despues_de_las_ocho_m.mp3",
+        "female": "audio/es/functions/es_func_poco_despues_de_las_ocho_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_poco_despues_de_las_ocho_ex1_m.mp3",
+          "audio/es/functions/es_func_poco_despues_de_las_ocho_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_poco_despues_de_las_ocho_ex1_f.mp3",
+          "audio/es/functions/es_func_poco_despues_de_las_ocho_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "time_08",
+      "group": "time",
+      "word": "poco antes de las ocho",
+      "note": "aprox. 7:55",
+      "examples": [
+        "Son poco antes de las ocho.",
+        "Estamos allí poco antes de las ocho."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_poco_antes_de_las_ocho_m.mp3",
+        "female": "audio/es/functions/es_func_poco_antes_de_las_ocho_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_poco_antes_de_las_ocho_ex1_m.mp3",
+          "audio/es/functions/es_func_poco_antes_de_las_ocho_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_poco_antes_de_las_ocho_ex1_f.mp3",
+          "audio/es/functions/es_func_poco_antes_de_las_ocho_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "time_09",
+      "group": "time",
+      "word": "el mediodía",
+      "examples": [
+        "Es el mediodía.",
+        "Comemos al mediodía."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_el_mediodia_m.mp3",
+        "female": "audio/es/functions/es_func_el_mediodia_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_el_mediodia_ex1_m.mp3",
+          "audio/es/functions/es_func_el_mediodia_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_el_mediodia_ex1_f.mp3",
+          "audio/es/functions/es_func_el_mediodia_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "time_10",
+      "group": "time",
+      "word": "la medianoche",
+      "examples": [
+        "Es la medianoche.",
+        "El tren sale a la medianoche."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_la_medianoche_m.mp3",
+        "female": "audio/es/functions/es_func_la_medianoche_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_la_medianoche_ex1_m.mp3",
+          "audio/es/functions/es_func_la_medianoche_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_la_medianoche_ex1_f.mp3",
+          "audio/es/functions/es_func_la_medianoche_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "time_11",
+      "group": "time",
+      "word": "por la mañana",
+      "note": "temprano",
+      "examples": [
+        "Me levanto a las siete por la mañana.",
+        "Por la mañana tomo café."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_por_la_manana_m.mp3",
+        "female": "audio/es/functions/es_func_por_la_manana_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_por_la_manana_ex1_m.mp3",
+          "audio/es/functions/es_func_por_la_manana_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_por_la_manana_ex1_f.mp3",
+          "audio/es/functions/es_func_por_la_manana_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "time_12",
+      "group": "time",
+      "word": "por la mañana",
+      "note": "media mañana",
+      "examples": [
+        "El curso es por la mañana.",
+        "Trabajo por la mañana."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_por_la_manana_time_12_m.mp3",
+        "female": "audio/es/functions/es_func_por_la_manana_time_12_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_por_la_manana_time_12_ex1_m.mp3",
+          "audio/es/functions/es_func_por_la_manana_time_12_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_por_la_manana_time_12_ex1_f.mp3",
+          "audio/es/functions/es_func_por_la_manana_time_12_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "time_13",
+      "group": "time",
+      "word": "al mediodía",
+      "examples": [
+        "Comemos al mediodía.",
+        "Al mediodía la calle está llena."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_al_mediodia_m.mp3",
+        "female": "audio/es/functions/es_func_al_mediodia_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_al_mediodia_ex1_m.mp3",
+          "audio/es/functions/es_func_al_mediodia_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_al_mediodia_ex1_f.mp3",
+          "audio/es/functions/es_func_al_mediodia_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "time_14",
+      "group": "time",
+      "word": "por la tarde",
+      "examples": [
+        "Por la tarde tengo tiempo.",
+        "Estudio alemán por la tarde."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_por_la_tarde_m.mp3",
+        "female": "audio/es/functions/es_func_por_la_tarde_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_por_la_tarde_ex1_m.mp3",
+          "audio/es/functions/es_func_por_la_tarde_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_por_la_tarde_ex1_f.mp3",
+          "audio/es/functions/es_func_por_la_tarde_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "time_15",
+      "group": "time",
+      "word": "por la noche",
+      "note": "temprano en la noche",
+      "examples": [
+        "Por la noche veo la tele.",
+        "Nos vemos por la noche."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_por_la_noche_m.mp3",
+        "female": "audio/es/functions/es_func_por_la_noche_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_por_la_noche_ex1_m.mp3",
+          "audio/es/functions/es_func_por_la_noche_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_por_la_noche_ex1_f.mp3",
+          "audio/es/functions/es_func_por_la_noche_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "time_16",
+      "group": "time",
+      "word": "por la noche",
+      "note": "tarde en la noche",
+      "examples": [
+        "Por la noche hay silencio.",
+        "Trabajo por la noche."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_por_la_noche_time_16_m.mp3",
+        "female": "audio/es/functions/es_func_por_la_noche_time_16_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_por_la_noche_time_16_ex1_m.mp3",
+          "audio/es/functions/es_func_por_la_noche_time_16_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_por_la_noche_time_16_ex1_f.mp3",
+          "audio/es/functions/es_func_por_la_noche_time_16_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "time_17",
+      "group": "time",
+      "word": "temprano",
+      "examples": [
+        "Me levanto temprano.",
+        "Por la mañana todavía es temprano."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_temprano_m.mp3",
+        "female": "audio/es/functions/es_func_temprano_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_temprano_ex1_m.mp3",
+          "audio/es/functions/es_func_temprano_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_temprano_ex1_f.mp3",
+          "audio/es/functions/es_func_temprano_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "time_18",
+      "group": "time",
+      "word": "tarde",
+      "examples": [
+        "Ya es tarde.",
+        "Llego tarde a casa."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_tarde_m.mp3",
+        "female": "audio/es/functions/es_func_tarde_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_tarde_ex1_m.mp3",
+          "audio/es/functions/es_func_tarde_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_tarde_ex1_f.mp3",
+          "audio/es/functions/es_func_tarde_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "weekday_01",
+      "group": "days",
+      "word": "lunes",
+      "examples": [
+        "Hoy es lunes.",
+        "El lunes tengo una cita."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_lunes_m.mp3",
+        "female": "audio/es/functions/es_func_lunes_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_lunes_ex1_m.mp3",
+          "audio/es/functions/es_func_lunes_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_lunes_ex1_f.mp3",
+          "audio/es/functions/es_func_lunes_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "weekday_02",
+      "group": "days",
+      "word": "martes",
+      "examples": [
+        "Mañana es martes.",
+        "El martes trabajo."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_martes_m.mp3",
+        "female": "audio/es/functions/es_func_martes_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_martes_ex1_m.mp3",
+          "audio/es/functions/es_func_martes_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_martes_ex1_f.mp3",
+          "audio/es/functions/es_func_martes_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "weekday_03",
+      "group": "days",
+      "word": "miércoles",
+      "examples": [
+        "Hoy es miércoles.",
+        "El miércoles hay curso."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_miercoles_m.mp3",
+        "female": "audio/es/functions/es_func_miercoles_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_miercoles_ex1_m.mp3",
+          "audio/es/functions/es_func_miercoles_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_miercoles_ex1_f.mp3",
+          "audio/es/functions/es_func_miercoles_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "weekday_04",
+      "group": "days",
+      "word": "jueves",
+      "examples": [
+        "La cita es el jueves.",
+        "El jueves voy a nadar."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_jueves_m.mp3",
+        "female": "audio/es/functions/es_func_jueves_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_jueves_ex1_m.mp3",
+          "audio/es/functions/es_func_jueves_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_jueves_ex1_f.mp3",
+          "audio/es/functions/es_func_jueves_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "weekday_05",
+      "group": "days",
+      "word": "viernes",
+      "examples": [
+        "El viernes termino el trabajo.",
+        "El viernes es mi día favorito."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_viernes_m.mp3",
+        "female": "audio/es/functions/es_func_viernes_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_viernes_ex1_m.mp3",
+          "audio/es/functions/es_func_viernes_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_viernes_ex1_f.mp3",
+          "audio/es/functions/es_func_viernes_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "weekday_06",
+      "group": "days",
+      "word": "sábado",
+      "examples": [
+        "El sábado hago la compra.",
+        "Los sábados duermo hasta tarde."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_sabado_m.mp3",
+        "female": "audio/es/functions/es_func_sabado_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_sabado_ex1_m.mp3",
+          "audio/es/functions/es_func_sabado_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_sabado_ex1_f.mp3",
+          "audio/es/functions/es_func_sabado_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "weekday_07",
+      "group": "days",
+      "word": "domingo",
+      "examples": [
+        "El domingo visito a mi familia.",
+        "Los domingos todo está cerrado."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_domingo_m.mp3",
+        "female": "audio/es/functions/es_func_domingo_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_domingo_ex1_m.mp3",
+          "audio/es/functions/es_func_domingo_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_domingo_ex1_f.mp3",
+          "audio/es/functions/es_func_domingo_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "weekday_08",
+      "group": "days",
+      "word": "el fin de semana",
+      "examples": [
+        "El fin de semana estoy libre.",
+        "¡Buen fin de semana!"
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_el_fin_de_semana_m.mp3",
+        "female": "audio/es/functions/es_func_el_fin_de_semana_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_el_fin_de_semana_ex1_m.mp3",
+          "audio/es/functions/es_func_el_fin_de_semana_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_el_fin_de_semana_ex1_f.mp3",
+          "audio/es/functions/es_func_el_fin_de_semana_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "weekday_09",
+      "group": "days",
+      "word": "el día laborable",
+      "examples": [
+        "En los días laborables trabajo.",
+        "En días laborables hay mucho ruido aquí."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_el_dia_laborable_m.mp3",
+        "female": "audio/es/functions/es_func_el_dia_laborable_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_el_dia_laborable_ex1_m.mp3",
+          "audio/es/functions/es_func_el_dia_laborable_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_el_dia_laborable_ex1_f.mp3",
+          "audio/es/functions/es_func_el_dia_laborable_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "weekday_10",
+      "group": "days",
+      "word": "el día festivo",
+      "examples": [
+        "Hoy es un día festivo.",
+        "En el día festivo estoy libre."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_el_dia_festivo_m.mp3",
+        "female": "audio/es/functions/es_func_el_dia_festivo_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_el_dia_festivo_ex1_m.mp3",
+          "audio/es/functions/es_func_el_dia_festivo_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_el_dia_festivo_ex1_f.mp3",
+          "audio/es/functions/es_func_el_dia_festivo_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "weekday_11",
+      "group": "days",
+      "word": "la vida cotidiana",
+      "examples": [
+        "En la vida cotidiana tengo poco tiempo.",
+        "La vida cotidiana a veces es estresante."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_la_vida_cotidiana_m.mp3",
+        "female": "audio/es/functions/es_func_la_vida_cotidiana_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_la_vida_cotidiana_ex1_m.mp3",
+          "audio/es/functions/es_func_la_vida_cotidiana_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_la_vida_cotidiana_ex1_f.mp3",
+          "audio/es/functions/es_func_la_vida_cotidiana_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "month_01",
+      "group": "months",
+      "word": "enero",
+      "examples": [
+        "En enero hace frío.",
+        "Mi cumpleaños es en enero."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_enero_m.mp3",
+        "female": "audio/es/functions/es_func_enero_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_enero_ex1_m.mp3",
+          "audio/es/functions/es_func_enero_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_enero_ex1_f.mp3",
+          "audio/es/functions/es_func_enero_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "month_02",
+      "group": "months",
+      "word": "febrero",
+      "examples": [
+        "En febrero hay carnaval.",
+        "Febrero tiene 28 días."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_febrero_m.mp3",
+        "female": "audio/es/functions/es_func_febrero_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_febrero_ex1_m.mp3",
+          "audio/es/functions/es_func_febrero_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_febrero_ex1_f.mp3",
+          "audio/es/functions/es_func_febrero_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "month_03",
+      "group": "months",
+      "word": "marzo",
+      "examples": [
+        "En marzo empieza la primavera.",
+        "Mi curso empieza en marzo."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_marzo_m.mp3",
+        "female": "audio/es/functions/es_func_marzo_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_marzo_ex1_m.mp3",
+          "audio/es/functions/es_func_marzo_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_marzo_ex1_f.mp3",
+          "audio/es/functions/es_func_marzo_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "month_04",
+      "group": "months",
+      "word": "abril",
+      "examples": [
+        "En abril llueve mucho.",
+        "¡Tontos de abril!"
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_abril_m.mp3",
+        "female": "audio/es/functions/es_func_abril_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_abril_ex1_m.mp3",
+          "audio/es/functions/es_func_abril_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_abril_ex1_f.mp3",
+          "audio/es/functions/es_func_abril_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "month_05",
+      "group": "months",
+      "word": "mayo",
+      "examples": [
+        "En mayo hace buen tiempo.",
+        "Mayo tiene 31 días."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_mayo_m.mp3",
+        "female": "audio/es/functions/es_func_mayo_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_mayo_ex1_m.mp3",
+          "audio/es/functions/es_func_mayo_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_mayo_ex1_f.mp3",
+          "audio/es/functions/es_func_mayo_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "month_06",
+      "group": "months",
+      "word": "junio",
+      "examples": [
+        "En junio llega el verano.",
+        "Mis vacaciones son en junio."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_junio_m.mp3",
+        "female": "audio/es/functions/es_func_junio_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_junio_ex1_m.mp3",
+          "audio/es/functions/es_func_junio_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_junio_ex1_f.mp3",
+          "audio/es/functions/es_func_junio_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "month_07",
+      "group": "months",
+      "word": "julio",
+      "examples": [
+        "En julio hace calor.",
+        "Las vacaciones son en julio."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_julio_m.mp3",
+        "female": "audio/es/functions/es_func_julio_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_julio_ex1_m.mp3",
+          "audio/es/functions/es_func_julio_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_julio_ex1_f.mp3",
+          "audio/es/functions/es_func_julio_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "month_08",
+      "group": "months",
+      "word": "agosto",
+      "examples": [
+        "En agosto vamos al mar.",
+        "Agosto es cálido."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_agosto_m.mp3",
+        "female": "audio/es/functions/es_func_agosto_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_agosto_ex1_m.mp3",
+          "audio/es/functions/es_func_agosto_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_agosto_ex1_f.mp3",
+          "audio/es/functions/es_func_agosto_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "month_09",
+      "group": "months",
+      "word": "septiembre",
+      "examples": [
+        "En septiembre empieza la escuela.",
+        "El otoño empieza en septiembre."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_septiembre_m.mp3",
+        "female": "audio/es/functions/es_func_septiembre_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_septiembre_ex1_m.mp3",
+          "audio/es/functions/es_func_septiembre_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_septiembre_ex1_f.mp3",
+          "audio/es/functions/es_func_septiembre_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "month_10",
+      "group": "months",
+      "word": "octubre",
+      "examples": [
+        "En octubre es la Oktoberfest.",
+        "Las hojas caen en octubre."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_octubre_m.mp3",
+        "female": "audio/es/functions/es_func_octubre_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_octubre_ex1_m.mp3",
+          "audio/es/functions/es_func_octubre_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_octubre_ex1_f.mp3",
+          "audio/es/functions/es_func_octubre_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "month_11",
+      "group": "months",
+      "word": "noviembre",
+      "examples": [
+        "En noviembre el cielo está gris.",
+        "Noviembre es frío."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_noviembre_m.mp3",
+        "female": "audio/es/functions/es_func_noviembre_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_noviembre_ex1_m.mp3",
+          "audio/es/functions/es_func_noviembre_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_noviembre_ex1_f.mp3",
+          "audio/es/functions/es_func_noviembre_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "month_12",
+      "group": "months",
+      "word": "diciembre",
+      "examples": [
+        "En diciembre es Navidad.",
+        "Diciembre es mi mes favorito."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_diciembre_m.mp3",
+        "female": "audio/es/functions/es_func_diciembre_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_diciembre_ex1_m.mp3",
+          "audio/es/functions/es_func_diciembre_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_diciembre_ex1_f.mp3",
+          "audio/es/functions/es_func_diciembre_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "season_01",
+      "group": "seasons",
+      "word": "la primavera",
+      "examples": [
+        "Ya es primavera.",
+        "En primavera florecen las flores."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_la_primavera_m.mp3",
+        "female": "audio/es/functions/es_func_la_primavera_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_la_primavera_ex1_m.mp3",
+          "audio/es/functions/es_func_la_primavera_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_la_primavera_ex1_f.mp3",
+          "audio/es/functions/es_func_la_primavera_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "season_02",
+      "group": "seasons",
+      "word": "el verano",
+      "examples": [
+        "El verano es caluroso.",
+        "En verano vamos a nadar."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_el_verano_m.mp3",
+        "female": "audio/es/functions/es_func_el_verano_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_el_verano_ex1_m.mp3",
+          "audio/es/functions/es_func_el_verano_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_el_verano_ex1_f.mp3",
+          "audio/es/functions/es_func_el_verano_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "season_03",
+      "group": "seasons",
+      "word": "el otoño",
+      "examples": [
+        "El otoño es colorido.",
+        "En otoño llueve mucho."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_el_otono_m.mp3",
+        "female": "audio/es/functions/es_func_el_otono_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_el_otono_ex1_m.mp3",
+          "audio/es/functions/es_func_el_otono_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_el_otono_ex1_f.mp3",
+          "audio/es/functions/es_func_el_otono_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "season_04",
+      "group": "seasons",
+      "word": "el invierno",
+      "examples": [
+        "El invierno es frío.",
+        "En invierno nieva."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_el_invierno_m.mp3",
+        "female": "audio/es/functions/es_func_el_invierno_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_el_invierno_ex1_m.mp3",
+          "audio/es/functions/es_func_el_invierno_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_el_invierno_ex1_f.mp3",
+          "audio/es/functions/es_func_el_invierno_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "season_05",
+      "group": "seasons",
+      "word": "en primavera",
+      "note": "en + estación, sin artículo",
+      "examples": [
+        "En primavera hace calor.",
+        "En primavera florecen los árboles."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_en_primavera_m.mp3",
+        "female": "audio/es/functions/es_func_en_primavera_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_en_primavera_ex1_m.mp3",
+          "audio/es/functions/es_func_en_primavera_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_en_primavera_ex1_f.mp3",
+          "audio/es/functions/es_func_en_primavera_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "season_06",
+      "group": "seasons",
+      "word": "en verano",
+      "note": "en + estación, sin artículo",
+      "examples": [
+        "En verano vamos al mar.",
+        "En verano hace mucho calor."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_en_verano_m.mp3",
+        "female": "audio/es/functions/es_func_en_verano_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_en_verano_ex1_m.mp3",
+          "audio/es/functions/es_func_en_verano_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_en_verano_ex1_f.mp3",
+          "audio/es/functions/es_func_en_verano_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "season_07",
+      "group": "seasons",
+      "word": "en otoño",
+      "note": "en + estación, sin artículo",
+      "examples": [
+        "En otoño las hojas son coloridas.",
+        "En otoño hace frío."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_en_otono_m.mp3",
+        "female": "audio/es/functions/es_func_en_otono_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_en_otono_ex1_m.mp3",
+          "audio/es/functions/es_func_en_otono_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_en_otono_ex1_f.mp3",
+          "audio/es/functions/es_func_en_otono_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "season_08",
+      "group": "seasons",
+      "word": "en invierno",
+      "note": "en + estación, sin artículo",
+      "examples": [
+        "En invierno oscurece temprano.",
+        "En invierno llevo chaqueta."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_en_invierno_m.mp3",
+        "female": "audio/es/functions/es_func_en_invierno_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_en_invierno_ex1_m.mp3",
+          "audio/es/functions/es_func_en_invierno_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_en_invierno_ex1_f.mp3",
+          "audio/es/functions/es_func_en_invierno_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "color_01",
+      "group": "colors",
+      "word": "rojo",
+      "note": "adjetivo de color, se declina",
+      "examples": [
+        "La rosa es roja.",
+        "Me gustan las rosas rojas."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_rojo_m.mp3",
+        "female": "audio/es/functions/es_func_rojo_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_rojo_ex1_m.mp3",
+          "audio/es/functions/es_func_rojo_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_rojo_ex1_f.mp3",
+          "audio/es/functions/es_func_rojo_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "color_02",
+      "group": "colors",
+      "word": "azul",
+      "note": "adjetivo de color, invariable en género",
+      "examples": [
+        "El cielo es azul.",
+        "Me gustan los vaqueros azules."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_azul_m.mp3",
+        "female": "audio/es/functions/es_func_azul_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_azul_ex1_m.mp3",
+          "audio/es/functions/es_func_azul_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_azul_ex1_f.mp3",
+          "audio/es/functions/es_func_azul_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "color_03",
+      "group": "colors",
+      "word": "amarillo",
+      "note": "adjetivo de color, se declina",
+      "examples": [
+        "El sol es amarillo.",
+        "Tengo un coche amarillo."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_amarillo_m.mp3",
+        "female": "audio/es/functions/es_func_amarillo_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_amarillo_ex1_m.mp3",
+          "audio/es/functions/es_func_amarillo_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_amarillo_ex1_f.mp3",
+          "audio/es/functions/es_func_amarillo_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "color_04",
+      "group": "colors",
+      "word": "verde",
+      "note": "adjetivo de color, invariable en género",
+      "examples": [
+        "La hierba es verde.",
+        "Me gusta el té verde."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_verde_m.mp3",
+        "female": "audio/es/functions/es_func_verde_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_verde_ex1_m.mp3",
+          "audio/es/functions/es_func_verde_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_verde_ex1_f.mp3",
+          "audio/es/functions/es_func_verde_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "color_05",
+      "group": "colors",
+      "word": "negro",
+      "note": "adjetivo de color, se declina",
+      "examples": [
+        "El café es negro.",
+        "Llevo zapatos negros."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_negro_m.mp3",
+        "female": "audio/es/functions/es_func_negro_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_negro_ex1_m.mp3",
+          "audio/es/functions/es_func_negro_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_negro_ex1_f.mp3",
+          "audio/es/functions/es_func_negro_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "color_06",
+      "group": "colors",
+      "word": "blanco",
+      "note": "adjetivo de color, se declina",
+      "examples": [
+        "La nieve es blanca.",
+        "Tengo una camisa blanca."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_blanco_m.mp3",
+        "female": "audio/es/functions/es_func_blanco_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_blanco_ex1_m.mp3",
+          "audio/es/functions/es_func_blanco_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_blanco_ex1_f.mp3",
+          "audio/es/functions/es_func_blanco_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "color_07",
+      "group": "colors",
+      "word": "gris",
+      "note": "adjetivo de color, invariable en género",
+      "examples": [
+        "El cielo es gris.",
+        "El ratón es gris."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_gris_m.mp3",
+        "female": "audio/es/functions/es_func_gris_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_gris_ex1_m.mp3",
+          "audio/es/functions/es_func_gris_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_gris_ex1_f.mp3",
+          "audio/es/functions/es_func_gris_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "color_08",
+      "group": "colors",
+      "word": "marrón",
+      "note": "adjetivo de color, se declina",
+      "examples": [
+        "La mesa es marrón.",
+        "Me gustan los zapatos marrones."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_marron_m.mp3",
+        "female": "audio/es/functions/es_func_marron_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_marron_ex1_m.mp3",
+          "audio/es/functions/es_func_marron_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_marron_ex1_f.mp3",
+          "audio/es/functions/es_func_marron_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "color_09",
+      "group": "colors",
+      "word": "naranja",
+      "note": "adjetivo de color, invariable en género",
+      "examples": [
+        "La naranja es naranja.",
+        "Me gustan las flores naranjas."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_naranja_m.mp3",
+        "female": "audio/es/functions/es_func_naranja_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_naranja_ex1_m.mp3",
+          "audio/es/functions/es_func_naranja_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_naranja_ex1_f.mp3",
+          "audio/es/functions/es_func_naranja_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "color_10",
+      "group": "colors",
+      "word": "rosa",
+      "note": "adjetivo de color, invariable en género",
+      "examples": [
+        "El vestido es rosa.",
+        "A ella le gustan los colores rosas."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_rosa_m.mp3",
+        "female": "audio/es/functions/es_func_rosa_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_rosa_ex1_m.mp3",
+          "audio/es/functions/es_func_rosa_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_rosa_ex1_f.mp3",
+          "audio/es/functions/es_func_rosa_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "color_11",
+      "group": "colors",
+      "word": "morado",
+      "note": "adjetivo de color, se declina",
+      "examples": [
+        "La flor es morada.",
+        "Me gustan los calcetines morados."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_morado_m.mp3",
+        "female": "audio/es/functions/es_func_morado_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_morado_ex1_m.mp3",
+          "audio/es/functions/es_func_morado_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_morado_ex1_f.mp3",
+          "audio/es/functions/es_func_morado_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "color_12",
+      "group": "colors",
+      "word": "el color",
+      "examples": [
+        "¿Qué color te gusta?",
+        "El azul es mi color favorito."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_el_color_m.mp3",
+        "female": "audio/es/functions/es_func_el_color_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_el_color_ex1_m.mp3",
+          "audio/es/functions/es_func_el_color_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_el_color_ex1_f.mp3",
+          "audio/es/functions/es_func_el_color_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "prep_01",
+      "group": "prepositions",
+      "word": "en",
+      "note": "lugar dentro de",
+      "examples": [
+        "Estoy en la escuela.",
+        "Vivo en Berlín."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_en_m.mp3",
+        "female": "audio/es/functions/es_func_en_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_en_ex1_m.mp3",
+          "audio/es/functions/es_func_en_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_en_ex1_f.mp3",
+          "audio/es/functions/es_func_en_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "prep_02",
+      "group": "prepositions",
+      "word": "en",
+      "note": "lugar sobre superficie vertical",
+      "examples": [
+        "El cuadro está en la pared.",
+        "Vivo en el Elba."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_en_prep_02_m.mp3",
+        "female": "audio/es/functions/es_func_en_prep_02_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_en_prep_02_ex1_m.mp3",
+          "audio/es/functions/es_func_en_prep_02_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_en_prep_02_ex1_f.mp3",
+          "audio/es/functions/es_func_en_prep_02_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "prep_03",
+      "group": "prepositions",
+      "word": "sobre",
+      "note": "lugar sobre",
+      "examples": [
+        "El libro está sobre la mesa.",
+        "Salgo a la calle."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_sobre_m.mp3",
+        "female": "audio/es/functions/es_func_sobre_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_sobre_ex1_m.mp3",
+          "audio/es/functions/es_func_sobre_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_sobre_ex1_f.mp3",
+          "audio/es/functions/es_func_sobre_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "prep_04",
+      "group": "prepositions",
+      "word": "debajo de",
+      "note": "lugar debajo",
+      "examples": [
+        "El gato está debajo de la mesa.",
+        "Pongo la cesta debajo de la mesa."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_debajo_de_m.mp3",
+        "female": "audio/es/functions/es_func_debajo_de_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_debajo_de_ex1_m.mp3",
+          "audio/es/functions/es_func_debajo_de_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_debajo_de_ex1_f.mp3",
+          "audio/es/functions/es_func_debajo_de_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "prep_05",
+      "group": "prepositions",
+      "word": "encima de",
+      "note": "lugar arriba",
+      "examples": [
+        "La lámpara cuelga encima de la mesa.",
+        "Vuelo sobre la ciudad."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_encima_de_m.mp3",
+        "female": "audio/es/functions/es_func_encima_de_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_encima_de_ex1_m.mp3",
+          "audio/es/functions/es_func_encima_de_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_encima_de_ex1_f.mp3",
+          "audio/es/functions/es_func_encima_de_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "prep_06",
+      "group": "prepositions",
+      "word": "delante de",
+      "note": "lugar delante",
+      "examples": [
+        "Estoy delante de la puerta.",
+        "El coche está delante de la casa."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_delante_de_m.mp3",
+        "female": "audio/es/functions/es_func_delante_de_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_delante_de_ex1_m.mp3",
+          "audio/es/functions/es_func_delante_de_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_delante_de_ex1_f.mp3",
+          "audio/es/functions/es_func_delante_de_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "prep_07",
+      "group": "prepositions",
+      "word": "detrás de",
+      "note": "lugar detrás",
+      "examples": [
+        "El jardín está detrás de la casa.",
+        "Me escondo detrás del árbol."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_detras_de_m.mp3",
+        "female": "audio/es/functions/es_func_detras_de_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_detras_de_ex1_m.mp3",
+          "audio/es/functions/es_func_detras_de_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_detras_de_ex1_f.mp3",
+          "audio/es/functions/es_func_detras_de_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "prep_08",
+      "group": "prepositions",
+      "word": "al lado de",
+      "note": "lugar al lado",
+      "examples": [
+        "El banco está al lado del árbol.",
+        "Me siento al lado de mi amigo."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_al_lado_de_m.mp3",
+        "female": "audio/es/functions/es_func_al_lado_de_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_al_lado_de_ex1_m.mp3",
+          "audio/es/functions/es_func_al_lado_de_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_al_lado_de_ex1_f.mp3",
+          "audio/es/functions/es_func_al_lado_de_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "prep_09",
+      "group": "prepositions",
+      "word": "entre",
+      "note": "lugar en medio",
+      "examples": [
+        "El libro está entre los CD.",
+        "Me siento entre Tom y Anna."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_entre_m.mp3",
+        "female": "audio/es/functions/es_func_entre_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_entre_ex1_m.mp3",
+          "audio/es/functions/es_func_entre_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_entre_ex1_f.mp3",
+          "audio/es/functions/es_func_entre_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "prep_10",
+      "group": "prepositions",
+      "word": "con",
+      "note": "acompañamiento",
+      "examples": [
+        "Voy al cine con mi amigo.",
+        "Tomo café con leche."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_con_m.mp3",
+        "female": "audio/es/functions/es_func_con_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_con_ex1_m.mp3",
+          "audio/es/functions/es_func_con_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_con_ex1_f.mp3",
+          "audio/es/functions/es_func_con_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "prep_11",
+      "group": "prepositions",
+      "word": "sin",
+      "note": "ausencia",
+      "examples": [
+        "Tomo café sin azúcar.",
+        "Voy sin ti."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_sin_m.mp3",
+        "female": "audio/es/functions/es_func_sin_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_sin_ex1_m.mp3",
+          "audio/es/functions/es_func_sin_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_sin_ex1_f.mp3",
+          "audio/es/functions/es_func_sin_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "prep_12",
+      "group": "prepositions",
+      "word": "en casa de / en",
+      "note": "en casa de alguien / en una empresa",
+      "examples": [
+        "Vivo en casa de mis padres.",
+        "Trabajo en Siemens."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_en_casa_de_en_m.mp3",
+        "female": "audio/es/functions/es_func_en_casa_de_en_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_en_casa_de_en_ex1_m.mp3",
+          "audio/es/functions/es_func_en_casa_de_en_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_en_casa_de_en_ex1_f.mp3",
+          "audio/es/functions/es_func_en_casa_de_en_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "prep_13",
+      "group": "prepositions",
+      "word": "a",
+      "note": "dirección",
+      "examples": [
+        "Voy a pie.",
+        "Voy a casa de mi madre."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_a_m.mp3",
+        "female": "audio/es/functions/es_func_a_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_a_ex1_m.mp3",
+          "audio/es/functions/es_func_a_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_a_ex1_f.mp3",
+          "audio/es/functions/es_func_a_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "prep_14",
+      "group": "prepositions",
+      "word": "de",
+      "note": "origen",
+      "examples": [
+        "Vengo del trabajo.",
+        "El libro es de Anna."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_de_m.mp3",
+        "female": "audio/es/functions/es_func_de_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_de_ex1_m.mp3",
+          "audio/es/functions/es_func_de_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_de_ex1_f.mp3",
+          "audio/es/functions/es_func_de_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "prep_15",
+      "group": "prepositions",
+      "word": "a / después de",
+      "note": "a (ciudades/países), después de (tiempo)",
+      "examples": [
+        "Viajo a Berlín.",
+        "Después de comer damos un paseo."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_a_despues_de_m.mp3",
+        "female": "audio/es/functions/es_func_a_despues_de_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_a_despues_de_ex1_m.mp3",
+          "audio/es/functions/es_func_a_despues_de_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_a_despues_de_ex1_f.mp3",
+          "audio/es/functions/es_func_a_despues_de_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "prep_16",
+      "group": "prepositions",
+      "word": "de",
+      "note": "origen",
+      "examples": [
+        "Soy de España.",
+        "Bebo del vaso."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_de_prep_16_m.mp3",
+        "female": "audio/es/functions/es_func_de_prep_16_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_de_prep_16_ex1_m.mp3",
+          "audio/es/functions/es_func_de_prep_16_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_de_prep_16_ex1_f.mp3",
+          "audio/es/functions/es_func_de_prep_16_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "prep_17",
+      "group": "prepositions",
+      "word": "desde",
+      "note": "desde hace + duración",
+      "examples": [
+        "Estudio alemán desde hace un año.",
+        "Estoy enfermo desde ayer."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_desde_m.mp3",
+        "female": "audio/es/functions/es_func_desde_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_desde_ex1_m.mp3",
+          "audio/es/functions/es_func_desde_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_desde_ex1_f.mp3",
+          "audio/es/functions/es_func_desde_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "prep_18",
+      "group": "prepositions",
+      "word": "para",
+      "note": "fin / beneficio",
+      "examples": [
+        "El regalo es para ti.",
+        "Te doy las gracias por la ayuda."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_para_m.mp3",
+        "female": "audio/es/functions/es_func_para_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_para_ex1_m.mp3",
+          "audio/es/functions/es_func_para_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_para_ex1_f.mp3",
+          "audio/es/functions/es_func_para_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "qword_01",
+      "group": "question_words",
+      "word": "quién",
+      "note": "personas",
+      "examples": [
+        "¿Quién es?",
+        "¿Quién viene?"
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_quien_m.mp3",
+        "female": "audio/es/functions/es_func_quien_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_quien_ex1_m.mp3",
+          "audio/es/functions/es_func_quien_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_quien_ex1_f.mp3",
+          "audio/es/functions/es_func_quien_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "qword_02",
+      "group": "question_words",
+      "word": "qué",
+      "note": "cosas",
+      "examples": [
+        "¿Qué es eso?",
+        "¿Qué haces?"
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_que_m.mp3",
+        "female": "audio/es/functions/es_func_que_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_que_ex1_m.mp3",
+          "audio/es/functions/es_func_que_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_que_ex1_f.mp3",
+          "audio/es/functions/es_func_que_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "qword_03",
+      "group": "question_words",
+      "word": "dónde",
+      "note": "lugar",
+      "examples": [
+        "¿Dónde vives?",
+        "¿Dónde está la estación?"
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_donde_m.mp3",
+        "female": "audio/es/functions/es_func_donde_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_donde_ex1_m.mp3",
+          "audio/es/functions/es_func_donde_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_donde_ex1_f.mp3",
+          "audio/es/functions/es_func_donde_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "qword_04",
+      "group": "question_words",
+      "word": "cuándo",
+      "note": "tiempo",
+      "examples": [
+        "¿Cuándo vienes?",
+        "¿Cuándo empieza el curso?"
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_cuando_m.mp3",
+        "female": "audio/es/functions/es_func_cuando_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_cuando_ex1_m.mp3",
+          "audio/es/functions/es_func_cuando_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_cuando_ex1_f.mp3",
+          "audio/es/functions/es_func_cuando_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "qword_05",
+      "group": "question_words",
+      "word": "cómo",
+      "note": "manera",
+      "examples": [
+        "¿Cómo estás?",
+        "¿Cómo te llamas?"
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_como_m.mp3",
+        "female": "audio/es/functions/es_func_como_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_como_ex1_m.mp3",
+          "audio/es/functions/es_func_como_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_como_ex1_f.mp3",
+          "audio/es/functions/es_func_como_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "qword_06",
+      "group": "question_words",
+      "word": "por qué",
+      "note": "razón",
+      "examples": [
+        "¿Por qué estudias alemán?",
+        "¿Por qué es tan caro?"
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_por_que_m.mp3",
+        "female": "audio/es/functions/es_func_por_que_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_por_que_ex1_m.mp3",
+          "audio/es/functions/es_func_por_que_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_por_que_ex1_f.mp3",
+          "audio/es/functions/es_func_por_que_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "qword_07",
+      "group": "question_words",
+      "word": "de dónde",
+      "note": "origen",
+      "examples": [
+        "¿De dónde eres?",
+        "¿De dónde sabes eso?"
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_de_donde_m.mp3",
+        "female": "audio/es/functions/es_func_de_donde_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_de_donde_ex1_m.mp3",
+          "audio/es/functions/es_func_de_donde_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_de_donde_ex1_f.mp3",
+          "audio/es/functions/es_func_de_donde_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "qword_08",
+      "group": "question_words",
+      "word": "adónde",
+      "note": "destino",
+      "examples": [
+        "¿Adónde vas?",
+        "¿Adónde vamos de vacaciones?"
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_adonde_m.mp3",
+        "female": "audio/es/functions/es_func_adonde_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_adonde_ex1_m.mp3",
+          "audio/es/functions/es_func_adonde_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_adonde_ex1_f.mp3",
+          "audio/es/functions/es_func_adonde_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "qword_09",
+      "group": "question_words",
+      "word": "cuánto",
+      "note": "cantidad (singular)",
+      "examples": [
+        "¿Cuánto cuesta?",
+        "¿Qué hora es?"
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_cuanto_m.mp3",
+        "female": "audio/es/functions/es_func_cuanto_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_cuanto_ex1_m.mp3",
+          "audio/es/functions/es_func_cuanto_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_cuanto_ex1_f.mp3",
+          "audio/es/functions/es_func_cuanto_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "qword_10",
+      "group": "question_words",
+      "word": "cuántos",
+      "note": "cantidad (plural)",
+      "examples": [
+        "¿Cuántos hijos tienes?",
+        "¿Cuántos idiomas hablas?"
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_cuantos_m.mp3",
+        "female": "audio/es/functions/es_func_cuantos_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_cuantos_ex1_m.mp3",
+          "audio/es/functions/es_func_cuantos_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_cuantos_ex1_f.mp3",
+          "audio/es/functions/es_func_cuantos_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "qword_11",
+      "group": "question_words",
+      "word": "cuál",
+      "note": "elección",
+      "examples": [
+        "¿Cuál tren va a Berlín?",
+        "¿Qué día es hoy?"
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_cual_m.mp3",
+        "female": "audio/es/functions/es_func_cual_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_cual_ex1_m.mp3",
+          "audio/es/functions/es_func_cual_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_cual_ex1_f.mp3",
+          "audio/es/functions/es_func_cual_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "qword_12",
+      "group": "question_words",
+      "word": "cuánto tiempo",
+      "note": "duración",
+      "examples": [
+        "¿Cuánto tiempo llevas estudiando alemán?",
+        "¿Cuánto tiempo dura la película?"
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_cuanto_tiempo_m.mp3",
+        "female": "audio/es/functions/es_func_cuanto_tiempo_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_cuanto_tiempo_ex1_m.mp3",
+          "audio/es/functions/es_func_cuanto_tiempo_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_cuanto_tiempo_ex1_f.mp3",
+          "audio/es/functions/es_func_cuanto_tiempo_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "qword_13",
+      "group": "question_words",
+      "word": "con qué frecuencia",
+      "note": "frecuencia",
+      "examples": [
+        "¿Con qué frecuencia vas al cine?",
+        "¿Con qué frecuencia tomas café?"
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_con_que_frecuencia_m.mp3",
+        "female": "audio/es/functions/es_func_con_que_frecuencia_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_con_que_frecuencia_ex1_m.mp3",
+          "audio/es/functions/es_func_con_que_frecuencia_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_con_que_frecuencia_ex1_f.mp3",
+          "audio/es/functions/es_func_con_que_frecuencia_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "qword_14",
+      "group": "question_words",
+      "word": "cuántos años",
+      "note": "edad",
+      "examples": [
+        "¿Cuántos años tienes?",
+        "¿Cuántos años tiene tu hijo?"
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_cuantos_anos_m.mp3",
+        "female": "audio/es/functions/es_func_cuantos_anos_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_cuantos_anos_ex1_m.mp3",
+          "audio/es/functions/es_func_cuantos_anos_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_cuantos_anos_ex1_f.mp3",
+          "audio/es/functions/es_func_cuantos_anos_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "poss_01",
+      "group": "possessives",
+      "word": "mi",
+      "note": "yo → mi",
+      "examples": [
+        "Este es mi hermano.",
+        "Mi coche es nuevo."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_mi_m.mp3",
+        "female": "audio/es/functions/es_func_mi_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_mi_ex1_m.mp3",
+          "audio/es/functions/es_func_mi_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_mi_ex1_f.mp3",
+          "audio/es/functions/es_func_mi_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "poss_02",
+      "group": "possessives",
+      "word": "tu",
+      "note": "tú → tu",
+      "examples": [
+        "¿Es tu libro?",
+        "¿Cómo se llama tu perro?"
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_tu_m.mp3",
+        "female": "audio/es/functions/es_func_tu_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_tu_ex1_m.mp3",
+          "audio/es/functions/es_func_tu_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_tu_ex1_f.mp3",
+          "audio/es/functions/es_func_tu_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "poss_03",
+      "group": "possessives",
+      "word": "su",
+      "note": "él → su",
+      "examples": [
+        "Este es su padre.",
+        "Su coche es viejo."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_su_m.mp3",
+        "female": "audio/es/functions/es_func_su_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_su_ex1_m.mp3",
+          "audio/es/functions/es_func_su_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_su_ex1_f.mp3",
+          "audio/es/functions/es_func_su_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "poss_04",
+      "group": "possessives",
+      "word": "su",
+      "note": "ella → su",
+      "examples": [
+        "Este es su hermano.",
+        "Su coche es nuevo."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_su_poss_04_m.mp3",
+        "female": "audio/es/functions/es_func_su_poss_04_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_su_poss_04_ex1_m.mp3",
+          "audio/es/functions/es_func_su_poss_04_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_su_poss_04_ex1_f.mp3",
+          "audio/es/functions/es_func_su_poss_04_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "poss_05",
+      "group": "possessives",
+      "word": "nuestro",
+      "note": "nosotros → nuestro",
+      "examples": [
+        "Esta es nuestra casa.",
+        "Nuestro profesor es simpático."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_nuestro_m.mp3",
+        "female": "audio/es/functions/es_func_nuestro_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_nuestro_ex1_m.mp3",
+          "audio/es/functions/es_func_nuestro_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_nuestro_ex1_f.mp3",
+          "audio/es/functions/es_func_nuestro_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "poss_06",
+      "group": "possessives",
+      "word": "vuestro",
+      "note": "vosotros → vuestro",
+      "examples": [
+        "¿Es vuestro perro?",
+        "Vuestro coche es bonito."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_vuestro_m.mp3",
+        "female": "audio/es/functions/es_func_vuestro_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_vuestro_ex1_m.mp3",
+          "audio/es/functions/es_func_vuestro_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_vuestro_ex1_f.mp3",
+          "audio/es/functions/es_func_vuestro_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "poss_07",
+      "group": "possessives",
+      "word": "su",
+      "note": "ellos → su",
+      "examples": [
+        "Esta es su casa.",
+        "Su coche es nuevo."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_su_poss_07_m.mp3",
+        "female": "audio/es/functions/es_func_su_poss_07_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_su_poss_07_ex1_m.mp3",
+          "audio/es/functions/es_func_su_poss_07_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_su_poss_07_ex1_f.mp3",
+          "audio/es/functions/es_func_su_poss_07_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "poss_08",
+      "group": "possessives",
+      "word": "su",
+      "note": "usted → su (formal)",
+      "examples": [
+        "¿Es su abrigo?",
+        "¿Cómo es su nombre?"
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_su_poss_08_m.mp3",
+        "female": "audio/es/functions/es_func_su_poss_08_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_su_poss_08_ex1_m.mp3",
+          "audio/es/functions/es_func_su_poss_08_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_su_poss_08_ex1_f.mp3",
+          "audio/es/functions/es_func_su_poss_08_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "poss_09",
+      "group": "possessives",
+      "word": "mi",
+      "note": "sustantivo femenino: mi + sustantivo",
+      "examples": [
+        "Mi madre es médica.",
+        "Mis zapatos son nuevos."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_mi_poss_09_m.mp3",
+        "female": "audio/es/functions/es_func_mi_poss_09_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_mi_poss_09_ex1_m.mp3",
+          "audio/es/functions/es_func_mi_poss_09_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_mi_poss_09_ex1_f.mp3",
+          "audio/es/functions/es_func_mi_poss_09_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "poss_10",
+      "group": "possessives",
+      "word": "tu",
+      "note": "sustantivo femenino: tu + sustantivo",
+      "examples": [
+        "Tu bolso es bonito.",
+        "¿Dónde están tus llaves?"
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_tu_poss_10_m.mp3",
+        "female": "audio/es/functions/es_func_tu_poss_10_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_tu_poss_10_ex1_m.mp3",
+          "audio/es/functions/es_func_tu_poss_10_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_tu_poss_10_ex1_f.mp3",
+          "audio/es/functions/es_func_tu_poss_10_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "poss_11",
+      "group": "possessives",
+      "word": "su",
+      "note": "sustantivo femenino: su + sustantivo",
+      "examples": [
+        "Su hermana es simpática.",
+        "Su mujer trabaja aquí."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_su_poss_11_m.mp3",
+        "female": "audio/es/functions/es_func_su_poss_11_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_su_poss_11_ex1_m.mp3",
+          "audio/es/functions/es_func_su_poss_11_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_su_poss_11_ex1_f.mp3",
+          "audio/es/functions/es_func_su_poss_11_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "poss_12",
+      "group": "possessives",
+      "word": "su",
+      "note": "sustantivo femenino/plural: su + sustantivo",
+      "examples": [
+        "Su hija va a la escuela.",
+        "Sus padres viven aquí."
+      ],
+      "audio": {
+        "male": "audio/es/functions/es_func_su_poss_12_m.mp3",
+        "female": "audio/es/functions/es_func_su_poss_12_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/es/functions/es_func_su_poss_12_ex1_m.mp3",
+          "audio/es/functions/es_func_su_poss_12_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/es/functions/es_func_su_poss_12_ex1_f.mp3",
+          "audio/es/functions/es_func_su_poss_12_ex2_f.mp3"
+        ]
+      }
+    }
+  ]
 }
