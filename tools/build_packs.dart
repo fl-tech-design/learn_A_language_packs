@@ -47,9 +47,11 @@ const List<String> levelTokens = ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'];
 /// Minimum app version required to install these course packs.
 const String minAppVersion = '1.26.0';
 
-/// Base URL for immutable download assets: versioned GitHub Release.
+/// Base URL for immutable download assets: versioned paths under `dist/` in
+/// this repository's `main` branch (served via raw.githubusercontent.com).
 const String downloadUrlBase =
-    'https://github.com/fl-tech-design/learn_A_language_packs/releases/download';
+    'https://raw.githubusercontent.com/fl-tech-design/learn_A_language_packs'
+    '/main/dist';
 
 const String licenseNote = 'See repository / app license';
 
@@ -68,7 +70,7 @@ Future<void> main() async {
   final buildDir = Directory('${root.path}/build');
   if (await buildDir.exists()) await buildDir.delete(recursive: true);
   await buildDir.create(recursive: true);
-  final outRoot = Directory('${buildDir.path}/dist/packs-v$packVersion');
+  final outRoot = Directory('${root.path}/dist/packs-v$packVersion');
   await outRoot.create(recursive: true);
 
   final manifestDir = Directory('${root.path}/manifest/v2');
@@ -203,7 +205,7 @@ Future<void> main() async {
         'lang': lang,
         'level': lvl,
         'version': packVersion,
-        'url': '$downloadUrlBase/packs-v$packVersion/$zipName',
+        'url': '$downloadUrlBase/packs-v$packVersion/packs_$lang/$zipName',
         'size_bytes': size,
         'sha256': sha,
         'min_app_version': minAppVersion,

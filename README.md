@@ -25,9 +25,8 @@ learn_A_language_packs/
 │                              `audio` field entries inside the dictionary JSONs
 ├── grammar/grammar_<lang>/    Grammar documents (de, es, fr)
 ├── tools/build_packs.dart     Build pipeline: creates the course ZIPs + manifest
-├── build/dist/packs-v<ver>/   Build output (uploaded as GitHub release assets)
+├── dist/packs-v<version>/     Versioned course pack ZIPs (committed, served via raw)
 ├── manifest/v2/manifest.json  Manifest: one entry per course pack (SHA-256 + URL)
-├── dist/packs-v<version>/     Earlier language pack ZIPs (still used by app ≤ 1.25.1)
 ├── manifest/manifest.json     Earlier manifest (still used by app ≤ 1.25.1)
 └── README.md
 ```
@@ -260,14 +259,18 @@ keeps serving app versions ≤ 1.25.1 unchanged.
 
 ## Hosting
 
-- Course packs are **GitHub Release assets**:
-  `https://github.com/fl-tech-design/learn_A_language_packs/releases/download/packs-v<version>/pack_<lang>_<level>.zip`
-  - up to 2 GiB per asset and 1000 assets per release – enough for all 8 × 6
-    courses including audio/video, without growing the Git repository.
-- The manifest is served from the `main` branch via raw content CDN:
+All course packs and the manifest are served directly from this repository
+**via GitHub's raw content CDN** – no release upload and no GitHub Pages
+deployment needed:
+
+- Manifest:
   `https://raw.githubusercontent.com/fl-tech-design/learn_A_language_packs/main/manifest/v2/manifest.json`
-- The earlier language pack ZIPs stay committed under `dist/packs-v<version>/`
-  and stay downloadable via raw.githubusercontent.com.
+- Course packs:
+  `https://raw.githubusercontent.com/fl-tech-design/learn_A_language_packs/main/dist/packs-v<version>/packs_<lang>/pack_<lang>_<level>.zip`
+
+Download URLs are **immutable**: every pack version lives in its own
+`dist/packs-v<version>/` folder and is never overwritten. The earlier language
+pack ZIPs stay committed there and keep serving app versions ≤ 1.25.1.
 
 ## Building
 
@@ -277,27 +280,17 @@ Requirements: Dart SDK plus `zip` and `sha256sum` (available on Linux/macOS).
 dart run tools/build_packs.dart
 ```
 
-The script writes the course ZIPs to `build/dist/packs-v<version>/packs_<lang>/`
-(git-ignored) and regenerates `manifest/v2/manifest.json`. It aborts when a
+The script writes the course ZIPs to `dist/packs-v<version>/packs_<lang>/`
+(committed) and regenerates `manifest/v2/manifest.json`. It aborts when a
 source file cannot be assigned to a course (never silently drops data) and
 lists missing referenced audio files in `build/missing-audio.txt`.
-
-Upload the ZIPs to the release afterwards – the manifest references the release
-URLs, so the assets must exist before the manifest is published.
 
 ## Versioning / Releasing
 
 1. Bump `packVersion` in `tools/build_packs.dart` (content change required) and
    re-run the build.
-2. Create the draft release and upload all course ZIPs (GitHub CLI):
-   ```bash
-   gh release create packs-v<version> --draft --title "Packs v<version>" \
-     --notes "Language packs v<version>"
-   gh release upload packs-v<version> build/dist/packs-v<version>/packs_*/*.zip
-   gh release edit packs-v<version> --draft=false
-   ```
-3. Commit `manifest/v2/manifest.json`, the script and the source data and push
-   to `main`.
+2. Commit `dist/packs-v<version>/`, `manifest/v2/manifest.json`, the script and
+   the source data and push to `main`.
 4. The app reads the manifest from
    `https://raw.githubusercontent.com/fl-tech-design/learn_A_language_packs/main/manifest/v2/manifest.json`.
 
