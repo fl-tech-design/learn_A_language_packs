@@ -1,0 +1,1275 @@
+// tools/validate_packs.dart
+//
+// Read-only Validator fuer die Kurs-Packs der learn_a_language-App (Ticket #130).
+//
+// Prueft alle Sprach-Repos `../packs_<lang>` (de, en, fr, es, el, ru, it, pt):
+// JSON-Struktur, sprachuebergreifende ID-Konsistenz, Audio-Referenzen,
+// Kursstruktur und Manifest. Der Validator aendert KEINE Sprachdaten - die
+// einzige Schreiboperation ist `--update-baseline`.
+//
+// Verwendung (aus learn_A_language_packs/):
+//   dart run tools/validate_packs.dart
+//   dart run tools/validate_packs.dart --lang de --lang fr
+//   dart run tools/validate_packs.dart --repos-root /pfad/zu/den/repos
+//   dart run tools/validate_packs.dart --update-baseline
+//
+// Exit-Codes: 0 = keine Fehler, 1 = Fehler gefunden, 2 = Nutzungsfehler.
+//
+// Regeln (Ist-Stand der Daten, zentral in diesem Kopf konfiguriert):
+//  - Pflicht-/Optionalfelder je Kategorie
+//  - Array-Laengen: 6 Personen (Verben), 3 Unterbeispiele, 2 Sammel-Beispiele
+//  - Stimm-Policy je Sprache+Kategorie (fr hat ausser bei Verben keine
+//    maennliche Stimme)
+//  - Leerer Audio-String "" = bewusst kein Audio (kein Fehler)
+//  - IDs muessen ueber alle Sprachen identisch sein und duerfen sich ohne
+//    `--update-baseline` nicht aendern (tools/id_baseline.json)
+
+import 'dart:convert';
+import 'dart:io';
+
+const List<String> languageCodes = ['de', 'en', 'fr', 'es', 'el', 'ru', 'it', 'pt'];
+const List<String> levelTokens = ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'];
+const String infinitiveKey = 'infinitive';
+const List<String> tenseNames = ['past', 'present', 'future'];
+const List<String> defaultVoices = ['male', 'female'];
+
+/// Pflichtfelder je Eintrag (Sammel-Kategorien).
+const Map<String, List<String>> requiredEntryFields = {
+  'nouns': ['id', 'group', 'word', 'examples', 'audio', 'examples_audio'],
+  'functions': ['id', 'group', 'word', 'examples', 'audio', 'examples_audio'],
+  'adjectives': ['id', 'group', 'word', 'examples', 'audio', 'examples_audio'],
+};
+
+/// Optional zulaessige Felder (fehlend = in Ordnung).
+const Map<String, List<String>> optionalEntryFields = {
+  'nouns': ['plural', 'plural_audio', 'note'],
+  'functions': ['note'],
+  'adjectives': ['opposite', 'comparative', 'superlative', 'note'],
+};
+
+/// Pflichtstimmen je Sprache+Kategorie; alles andere: [defaultVoices].
+const Map<String, Map<String, List<String>>> voicePolicy = {
+  'fr': {
+    'verbs': ['male', 'female'],
+    'adjectives': ['female'],
+    'nouns': ['female'],
+    'functions': ['female'],
+  },
+};
+
+const int expectedPersons = 6;
+const int expectedExampleSubItems = 3;
+const int expectedCollectionExamples = 2;
+const int baselineSchemaVersion = 1;
+const String baselineFileName = 'id_baseline.json';
+
+/// Sammelt Fehler und Warnungen mit Datei und JSON-Pfad.
+class Report {
+  final List<String> errors = <String>[];
+  final List<String> warnings = <String>[];
+  int checks = 0;
+
+  void check() => checks++;
+
+  void error(String file, String where, String message) =>
+      errors.add(where.isEmpty ? '$file: $message' : '$file: $where: $message');
+
+  void warning(String file, String where, String message) =>
+      warnings.add(where.isEmpty ? '$file: $message' : '$file: $where: $message');
+
+  bool get ok => errors.isEmpty;
+}
+
+bool _isNonEmptyString(Object? v) => v is String && v.trim().isNotEmpty;
+bool _isStringList(Object? v) => v is List && v.every((e) => e is String);
+
+String _typeOf(Object? v) {
+  if (v == null) return 'null';
+  if (v is String) return 'string';
+  if (v is List) return 'array';
+  if (v is Map) return 'object';
+  if (v is num) return 'number';
+  if (v is bool) return 'bool';
+  return v.runtimeType.toString();
+}
+
+/// Liest eine JSON-Datei; meldet Syntaxfehler und liefert null.
+Object? _readJson(Report r, String relPath, File file) {
+  r.check();
+  try {
+    final text = file.readAsStringSync();
+    if (text.trim().isEmpty) {
+      r.error(relPath, '', 'Datei ist leer');
+      return null;
+    }
+    return jsonDecode(text);
+  } on FormatException catch (e) {
+    r.error(relPath, '', 'ungueltiges JSON (${e.message}, offset ${e.offset})');
+    return null;
+  } on FileSystemException catch (e) {
+    r.error(relPath, '', 'Datei nicht lesbar (${e.message})');
+    return null;
+  }
+}
+
+List<String> _mandatoryVoices(String lang, String category) =>
+    voicePolicy[lang]?[category] ?? defaultVoices;
+
+void _usage(String message) {
+  stderr.writeln('ERROR: $message');
+  stderr.writeln('Nutze --help fuer die Verwendung.');
+  exit(2);
+}
+
+void _printUsage() {
+  stdout.writeln('dart run tools/validate_packs.dart [Optionen]');
+  stdout.writeln('  --repos-root <pfad>   Elternordner mit packs_<lang> (Default: ..)');
+  stdout.writeln('  --lang <code>         nur diese Sprache pruefen (mehrfach moeglich)');
+  stdout.writeln('  --update-baseline     tools/id_baseline.json neu schreiben');
+  stdout.writeln('  --baseline <pfad>     andere Baseline-Datei verwenden');
+  stdout.writeln('  --help                diese Hilfe');
+}
+
+Future<void> main(List<String> args) async {
+  var reposRoot = '..';
+  var baselineOverride = '';
+  final selected = <String>[];
+  var updateBaseline = false;
+
+  for (var i = 0; i < args.length; i++) {
+    switch (args[i]) {
+      case '--repos-root':
+        if (i + 1 >= args.length) _usage('--repos-root ohne Wert');
+        reposRoot = args[++i];
+      case '--lang':
+        if (i + 1 >= args.length) _usage('--lang ohne Wert');
+        final lang = args[++i];
+        if (!languageCodes.contains(lang)) _usage('unbekannte Sprache "$lang"');
+        selected.add(lang);
+      case '--update-baseline':
+        updateBaseline = true;
+      case '--baseline':
+        if (i + 1 >= args.length) _usage('--baseline ohne Wert');
+        baselineOverride = args[++i];
+      case '--help':
+      case '-h':
+        _printUsage();
+        exit(0);
+      default:
+        _usage('unbekannte Option "${args[i]}"');
+    }
+  }
+
+  final root = Directory(reposRoot).absolute;
+  if (!root.existsSync()) _usage('repos-root existiert nicht: ${root.path}');
+  final langs = selected.isEmpty ? languageCodes : selected;
+
+  final report = Report();
+  final ids = <String, Map<String, Set<String>>>{};
+
+  for (final lang in langs) {
+    await _validateRepo(root, lang, report, ids);
+  }
+  _checkCrossLanguage(langs, ids, report);
+
+  final baselineFile = baselineOverride.isNotEmpty
+      ? File(baselineOverride)
+      : File('${File.fromUri(Platform.script).parent.parent.path}'
+          '/tools/$baselineFileName');
+  final union = _unionIds(ids);
+
+  if (updateBaseline) {
+    _writeBaseline(baselineFile, union);
+    stdout.writeln('Baseline geschrieben: ${baselineFile.path} '
+        '(${union.length} Kategorie-/Level-Schluessel)');
+  } else {
+    _checkBaseline(baselineFile, union, report);
+  }
+
+  _printReport(report, langs);
+  exit(updateBaseline || report.ok ? 0 : 1);
+}
+
+Map<String, Set<String>> _unionIds(Map<String, Map<String, Set<String>>> ids) {
+  final union = <String, Set<String>>{};
+  for (final entry in ids.entries) {
+    final set = union.putIfAbsent(entry.key, () => <String>{});
+    for (final perLang in entry.value.values) {
+      set.addAll(perLang);
+    }
+  }
+  return union;
+}
+
+void _writeBaseline(File file, Map<String, Set<String>> union) {
+  final keys = union.keys.toList()..sort();
+  final data = <String, dynamic>{
+    'schema_version': baselineSchemaVersion,
+    'ids': <String, dynamic>{
+      for (final key in keys) key: (union[key]!.toList()..sort()),
+    },
+  };
+  file.parent.createSync(recursive: true);
+  file.writeAsStringSync(
+      '${const JsonEncoder.withIndent('  ').convert(data)}\n');
+}
+
+void _checkBaseline(
+    File file, Map<String, Set<String>> union, Report report) {
+  if (!file.existsSync()) {
+    report.warning('tools/$baselineFileName', '',
+        'Baseline fehlt - mit --update-baseline anlegen (ID-Stabilitaet ungeprueft)');
+    return;
+  }
+  report.check();
+  Object? decoded;
+  try {
+    decoded = jsonDecode(file.readAsStringSync());
+  } on FormatException catch (e) {
+    report.error('tools/$baselineFileName', '', 'ungueltiges JSON (${e.message})');
+    return;
+  }
+  if (decoded is! Map<String, dynamic>) {
+    report.error('tools/$baselineFileName', '', 'kein JSON-Objekt');
+    return;
+  }
+  final schema = decoded['schema_version'];
+  if (schema != baselineSchemaVersion) {
+    report.error('tools/$baselineFileName', 'schema_version',
+        'erwartet $baselineSchemaVersion, gefunden $schema');
+    return;
+  }
+  final rawIds = decoded['ids'];
+  if (rawIds is! Map<String, dynamic>) {
+    report.error('tools/$baselineFileName', 'ids', 'fehlt oder ist kein Objekt');
+    return;
+  }
+
+  final baseline = <String, Set<String>>{
+    for (final e in rawIds.entries)
+      e.key: {
+        if (e.value is List)
+          for (final id in e.value as List)
+            if (id is String) id,
+      },
+  };
+
+  for (final key in union.keys) {
+    final known = baseline[key] ?? <String>{};
+    final added = union[key]!.difference(known).toList()..sort();
+    final removed = known.difference(union[key]!).toList()..sort();
+    if (added.isNotEmpty) {
+      report.error('tools/$baselineFileName', key,
+          '${added.length} neue ID(s), z. B. ${_first(added)} - '
+          'bewusst freigeben mit --update-baseline');
+    }
+    if (removed.isNotEmpty) {
+      report.error('tools/$baselineFileName', key,
+          '${removed.length} entfernte ID(s), z. B. ${_first(removed)} - '
+          'bewusst freigeben mit --update-baseline');
+    }
+  }
+  for (final key in baseline.keys) {
+    if (!union.containsKey(key)) {
+      report.error('tools/$baselineFileName', key,
+          'Kategorie/Level existiert nicht mehr in den Daten');
+    }
+  }
+}
+
+String _first(List<String> values, {int max = 5}) =>
+    values.take(max).join(', ') + (values.length > max ? ', ...' : '');
+
+void _printReport(Report report, List<String> langs) {
+  for (final e in report.errors) {
+    stdout.writeln('ERROR $e');
+  }
+  const warningLimit = 50;
+  for (final w in report.warnings.take(warningLimit)) {
+    stdout.writeln('WARN  $w');
+  }
+  if (report.warnings.length > warningLimit) {
+    stdout.writeln('WARN  ... ${report.warnings.length - warningLimit} '
+        'weitere Warnung(en) unterdrueckt');
+  }
+  stdout.writeln('');
+  stdout.writeln('Sprachen: ${langs.join(', ')} | '
+      '${report.checks} Pruefungen | '
+      '${report.errors.length} Fehler | ${report.warnings.length} Warnungen');
+  stdout.writeln(report.ok
+      ? 'OK - keine Fehler gefunden.'
+      : 'FEHLER gefunden - siehe Ausgabe oben.');
+}
+
+String _baseName(String p) => p.replaceAll('\\', '/').split('/').last;
+
+Future<void> _validateRepo(Directory root, String lang, Report report,
+    Map<String, Map<String, Set<String>>> ids) async {
+  final repo = Directory('${root.path}/packs_$lang');
+  if (!repo.existsSync()) {
+    report.error('packs_$lang', '', 'Sprach-Repo fehlt');
+    return;
+  }
+  _validateLayout(repo.path, lang, report);
+  for (final category in ['nouns', 'functions']) {
+    _validateCollection(repo.path, lang, category, report, ids);
+  }
+  _validateAdjectives(repo.path, lang, report, ids);
+  _validateDialogues(repo.path, lang, report, ids);
+  _validateReadingTexts(repo.path, lang, report, ids);
+  _validateVerbs(repo.path, lang, report, ids);
+  _validateManifest(repo.path, lang, report);
+  _checkVoiceCoverage(repo.path, lang, report);
+}
+
+void _validateLayout(String repoPath, String lang, Report report) {
+  report.check();
+  final dict = Directory('$repoPath/language_dict');
+  if (!dict.existsSync()) {
+    report.error('packs_$lang/language_dict', '', 'Ordner fehlt');
+    return;
+  }
+  final legacyPath = '$repoPath/language_dict/$lang';
+  if (Directory(legacyPath).existsSync()) {
+    report.error('packs_$lang/language_dict/$lang', '',
+        'Legacy-Doppelordner (flaches Layout erwartet, Ticket #125)');
+  }
+  final entries = dict.listSync()..sort((a, b) => a.path.compareTo(b.path));
+  for (final entry in entries) {
+    final name = _baseName(entry.path);
+    if (entry is! Directory) {
+      report.error('packs_$lang/language_dict/$name', '',
+          'unerwarteter Eintrag (Ordner erwartet)');
+      continue;
+    }
+    if (!name.startsWith('${lang}_')) {
+      report.error('packs_$lang/language_dict/$name', '',
+          'Ordner muss mit "${lang}_" beginnen');
+    }
+  }
+}
+
+void _validateMeta(Report report, String rel, Map<String, dynamic> doc,
+    String lang, String category, String level) {
+  report.check();
+  if (doc['language'] != lang) {
+    report.error(rel, 'language',
+        'erwartet "$lang", gefunden "${doc['language']}"');
+  }
+  if (doc['category'] != category) {
+    report.error(rel, 'category',
+        'erwartet "$category", gefunden "${doc['category']}"');
+  }
+  if (doc['level'] != level) {
+    report.error(rel, 'level',
+        'erwartet "$level", gefunden "${doc['level']}"');
+  }
+}
+
+void _validateRequiredFields(Report report, String rel, String where,
+    Map<String, dynamic> entry, String category) {
+  for (final field in requiredEntryFields[category] ?? const <String>[]) {
+    report.check();
+    if (!entry.containsKey(field)) {
+      report.error(rel, '$where.$field', 'Pflichtfeld fehlt');
+    }
+  }
+  _requireNonEmptyString(report, rel, where, entry, 'id');
+  _requireNonEmptyString(report, rel, where, entry, 'group');
+  _requireNonEmptyString(report, rel, where, entry, 'word');
+  final examples = entry['examples'];
+  if (examples != null && examples is! List) {
+    report.error(rel, '$where.examples',
+        'Liste erwartet, ist ${_typeOf(examples)}');
+  }
+  for (final field in ['audio', 'examples_audio']) {
+    final value = entry[field];
+    if (value != null && value is! Map) {
+      report.error(rel, '$where.$field',
+          'Objekt erwartet, ist ${_typeOf(value)}');
+    }
+  }
+  for (final field in optionalEntryFields[category] ?? const <String>[]) {
+    final value = entry[field];
+    if (value == null) continue;
+    report.check();
+    if (field == 'note' && value is! String) {
+      report.error(rel, '$where.$field',
+          'String erwartet, ist ${_typeOf(value)}');
+    } else if (field == 'plural_audio' && value is! Map) {
+      report.error(rel, '$where.$field',
+          'Objekt erwartet, ist ${_typeOf(value)}');
+    } else if ((field == 'plural' ||
+            field == 'opposite' ||
+            field == 'comparative' ||
+            field == 'superlative') &&
+        !_isNonEmptyString(value)) {
+      report.error(rel, '$where.$field', 'nicht-leerer String erwartet');
+    }
+  }
+}
+
+void _requireNonEmptyString(Report report, String rel, String where,
+    Map<String, dynamic> entry, String field) {
+  report.check();
+  if (!entry.containsKey(field)) return;
+  if (!_isNonEmptyString(entry[field])) {
+    report.error(rel, '$where.$field',
+        'nicht-leerer String erwartet, ist "${entry[field]}"');
+  }
+}
+
+void _validateExamples(
+    Report report, String rel, String where, Object? examples, int expected) {
+  report.check();
+  if (examples is! List) {
+    report.error(rel, '$where.examples',
+        'Liste erwartet, ist ${_typeOf(examples)}');
+    return;
+  }
+  if (examples.length != expected) {
+    report.error(rel, '$where.examples',
+        '${expected} Eintraege erwartet, gefunden ${examples.length}');
+  }
+  for (var i = 0; i < examples.length; i++) {
+    if (!_isNonEmptyString(examples[i])) {
+      report.error(rel, '$where.examples[$i]', 'nicht-leerer String erwartet');
+    }
+  }
+}
+
+void _checkAudioRef(Report report, String repoPath, String rel, String where,
+    Object? value, {required String lang, required bool mandatory}) {
+  report.check();
+  if (value is! String) {
+    report.error(rel, where, 'Pfad als String erwartet, ist ${_typeOf(value)}');
+    return;
+  }
+  if (value.isEmpty) {
+    if (mandatory) {
+      report.error(rel, where, 'Pflicht-Audio fehlt (leerer Pfad)');
+    }
+    return;
+  }
+  var valid = true;
+  if (!value.startsWith('audio/$lang/')) {
+    report.error(rel, where, 'Pfad zeigt nicht auf audio/$lang/ ("$value")');
+    valid = false;
+  }
+  if (!value.endsWith('.mp3')) {
+    report.error(rel, where, 'Datei endet nicht auf .mp3 ("$value")');
+    valid = false;
+  }
+  if (!valid) return;
+  report.check();
+  if (!File('$repoPath/$value').existsSync()) {
+    if (mandatory) {
+      report.error(rel, where, 'Audiodatei fehlt ("$value")');
+    } else {
+      report.warning(rel, where, 'optionale Audiodatei fehlt ("$value")');
+    }
+  }
+}
+
+void _validateAudioMap(Report report, String repoPath, String rel, String where,
+    Object? value, String lang, String category,
+    {required bool mandatory}) {
+  report.check();
+  if (value is! Map<String, dynamic>) {
+    report.error(rel, where,
+        'Objekt (Stimme -> Pfad) erwartet, ist ${_typeOf(value)}');
+    return;
+  }
+  final requiredVoices = _mandatoryVoices(lang, category);
+  for (final voice in requiredVoices) {
+    if (!value.containsKey(voice)) {
+      report.error(rel, '$where.$voice', 'Pflichtstimme fehlt');
+    }
+  }
+  for (final entry in value.entries) {
+    if (!defaultVoices.contains(entry.key)) {
+      report.warning(rel, '$where.${entry.key}',
+          'unbekannte Stimme "${entry.key}" '
+          '(bekannt: ${defaultVoices.join(', ')})');
+      continue;
+    }
+    _checkAudioRef(report, repoPath, rel, '$where.${entry.key}', entry.value,
+        lang: lang, mandatory: mandatory && requiredVoices.contains(entry.key));
+  }
+}
+
+void _validateCollection(String repoPath, String lang, String category,
+    Report report, Map<String, Map<String, Set<String>>> ids) {
+  final relDir = 'packs_$lang/language_dict/${lang}_$category';
+  final dir = Directory('$repoPath/language_dict/${lang}_$category');
+  report.check();
+  if (!dir.existsSync()) {
+    report.warning(relDir, '', 'Kategorie-Ordner fehlt');
+    return;
+  }
+  final prefix = '${lang}_${category}_';
+  final files = dir.listSync().whereType<File>().toList()
+    ..sort((a, b) => a.path.compareTo(b.path));
+  for (final file in files) {
+    final name = _baseName(file.path);
+    final rel = '$relDir/$name';
+    if (!name.endsWith('.json')) {
+      report.error(rel, '', 'unerwartete Datei (JSON erwartet)');
+      continue;
+    }
+    final stem = name.substring(0, name.length - 5);
+    if (!stem.startsWith(prefix)) {
+      report.error(rel, '', 'Dateiname muss mit "$prefix" beginnen');
+      continue;
+    }
+    final level = stem.substring(prefix.length);
+    if (!levelTokens.contains(level)) {
+      report.error(rel, '', 'ungueltiges CEFR-Level "$level"');
+      continue;
+    }
+    final doc = _readJson(report, rel, file);
+    if (doc is! Map<String, dynamic>) {
+      if (doc != null) report.error(rel, '', 'JSON-Objekt erwartet');
+      continue;
+    }
+    _validateMeta(report, rel, doc, lang, category, level);
+
+    final entries = doc['entries'];
+    if (entries is! List || entries.isEmpty) {
+      report.error(rel, 'entries', 'nicht-leere Liste erwartet');
+      continue;
+    }
+    final byLang = ids.putIfAbsent('$category/$level',
+        () => <String, Set<String>>{});
+    final idSet = byLang.putIfAbsent(lang, () => <String>{});
+    final seen = <String, String>{};
+
+    for (var i = 0; i < entries.length; i++) {
+      final where = 'entries[$i]';
+      final entry = entries[i];
+      if (entry is! Map<String, dynamic>) {
+        report.error(rel, where, 'Objekt erwartet, ist ${_typeOf(entry)}');
+        continue;
+      }
+      _validateRequiredFields(report, rel, where, entry, category);
+      _validateExamples(report, rel, where, entry['examples'],
+          expectedCollectionExamples);
+      _validateAudioMap(report, repoPath, rel, '$where.audio', entry['audio'],
+          lang, category, mandatory: true);
+      _validateExamplesAudio(report, repoPath, rel, '$where.examples_audio',
+          entry['examples_audio'], lang, category,
+          exampleCount: expectedCollectionExamples);
+      if (entry.containsKey('plural_audio')) {
+        _validateAudioMap(report, repoPath, rel, '$where.plural_audio',
+            entry['plural_audio'], lang, category,
+            mandatory: false);
+      }
+      final id = entry['id'];
+      if (_isNonEmptyString(id)) {
+        final text = id as String;
+        if (seen.containsKey(text)) {
+          report.error(rel, '$where.id',
+              'doppelte ID "$text" (bereits in ${seen[text]})');
+        } else {
+          seen[text] = where;
+          idSet.add(text);
+        }
+      }
+    }
+  }
+}
+
+void _validateAdjectives(String repoPath, String lang, Report report,
+    Map<String, Map<String, Set<String>>> ids) {
+  final relDir = 'packs_$lang/language_dict/${lang}_adjectives';
+  final dir = Directory('$repoPath/language_dict/${lang}_adjectives');
+  report.check();
+  if (!dir.existsSync()) {
+    report.warning(relDir, '', 'Kategorie-Ordner fehlt');
+    return;
+  }
+  final prefix = '${lang}_adjectives_';
+  final files = dir.listSync().whereType<File>().toList()
+    ..sort((a, b) => a.path.compareTo(b.path));
+  for (final file in files) {
+    final name = _baseName(file.path);
+    final rel = '$relDir/$name';
+    if (!name.endsWith('.json')) {
+      report.error(rel, '', 'unerwartete Datei (JSON erwartet)');
+      continue;
+    }
+    final stem = name.substring(0, name.length - 5);
+    if (!stem.startsWith(prefix)) {
+      report.error(rel, '', 'Dateiname muss mit "$prefix" beginnen');
+      continue;
+    }
+    final level = stem.substring(prefix.length);
+    if (!levelTokens.contains(level)) {
+      report.error(rel, '', 'ungueltiges CEFR-Level "$level"');
+      continue;
+    }
+    final doc = _readJson(report, rel, file);
+    if (doc is! Map<String, dynamic>) {
+      if (doc != null) report.error(rel, '', 'JSON-Objekt erwartet');
+      continue;
+    }
+    if (doc.isEmpty) {
+      report.error(rel, '', 'leeres Objekt (Lemma -> Eintrag erwartet)');
+      continue;
+    }
+    final byLang = ids.putIfAbsent('adjectives/$level',
+        () => <String, Set<String>>{});
+    final idSet = byLang.putIfAbsent(lang, () => <String>{});
+    final seen = <String, String>{};
+
+    for (final entry in doc.entries) {
+      final where = '["${entry.key}"]';
+      if (entry.key.trim().isEmpty) {
+        report.error(rel, where, 'leeres Lemma');
+      }
+      final value = entry.value;
+      if (value is! Map<String, dynamic>) {
+        report.error(rel, where, 'Objekt erwartet, ist ${_typeOf(value)}');
+        continue;
+      }
+      _validateRequiredFields(report, rel, where, value, 'adjectives');
+      _validateExamples(report, rel, where, value['examples'],
+          expectedCollectionExamples);
+      _validateAudioMap(report, repoPath, rel, '$where.audio', value['audio'],
+          lang, 'adjectives', mandatory: true);
+      _validateExamplesAudio(report, repoPath, rel, '$where.examples_audio',
+          value['examples_audio'], lang, 'adjectives',
+          exampleCount: expectedCollectionExamples);
+      final id = value['id'];
+      if (_isNonEmptyString(id)) {
+        final text = id as String;
+        if (seen.containsKey(text)) {
+          report.error(rel, '$where.id',
+              'doppelte ID "$text" (bereits in ${seen[text]})');
+        } else {
+          seen[text] = where;
+          idSet.add(text);
+        }
+      }
+    }
+  }
+}
+
+void _validateExamplesAudio(Report report, String repoPath, String rel,
+    String where, Object? value, String lang, String category,
+    {required int exampleCount}) {
+  report.check();
+  if (value is! Map<String, dynamic>) {
+    report.error(rel, where,
+        'Objekt (Stimme -> Liste) erwartet, ist ${_typeOf(value)}');
+    return;
+  }
+  final requiredVoices = _mandatoryVoices(lang, category);
+  for (final voice in requiredVoices) {
+    if (!value.containsKey(voice)) {
+      report.error(rel, '$where.$voice', 'Pflichtstimme fehlt');
+    }
+  }
+  for (final entry in value.entries) {
+    final list = entry.value;
+    report.check();
+    if (list is! List) {
+      report.error(rel, '$where.${entry.key}',
+          'Liste erwartet, ist ${_typeOf(list)}');
+      continue;
+    }
+    if (list.length != exampleCount) {
+      report.error(rel, '$where.${entry.key}',
+          '${exampleCount} Eintraege erwartet, gefunden ${list.length}');
+    }
+    final mandatory = requiredVoices.contains(entry.key);
+    for (var i = 0; i < list.length; i++) {
+      _checkAudioRef(report, repoPath, rel, '$where.${entry.key}[$i]', list[i],
+          lang: lang, mandatory: mandatory);
+    }
+  }
+}
+
+void _validateDialogues(String repoPath, String lang, Report report,
+    Map<String, Map<String, Set<String>>> ids) {
+  final relDir = 'packs_$lang/language_dict/${lang}_dialogues';
+  final dir = Directory('$repoPath/language_dict/${lang}_dialogues');
+  report.check();
+  if (!dir.existsSync()) {
+    report.warning(relDir, '', 'Kategorie-Ordner fehlt');
+    return;
+  }
+  final prefix = '${lang}_dialogues_';
+  final files = dir.listSync().whereType<File>().toList()
+    ..sort((a, b) => a.path.compareTo(b.path));
+  for (final file in files) {
+    final name = _baseName(file.path);
+    final rel = '$relDir/$name';
+    if (!name.endsWith('.json')) {
+      report.error(rel, '', 'unerwartete Datei (JSON erwartet)');
+      continue;
+    }
+    final stem = name.substring(0, name.length - 5);
+    if (!stem.startsWith(prefix)) {
+      report.error(rel, '', 'Dateiname muss mit "$prefix" beginnen');
+      continue;
+    }
+    final level = stem.substring(prefix.length);
+    if (!levelTokens.contains(level)) {
+      report.error(rel, '', 'ungueltiges CEFR-Level "$level"');
+      continue;
+    }
+    final doc = _readJson(report, rel, file);
+    if (doc is! Map<String, dynamic>) {
+      if (doc != null) report.error(rel, '', 'JSON-Objekt erwartet');
+      continue;
+    }
+    _validateMeta(report, rel, doc, lang, 'dialogues', level);
+
+    final entries = doc['entries'];
+    if (entries is! List || entries.isEmpty) {
+      report.error(rel, 'entries', 'nicht-leere Liste erwartet');
+      continue;
+    }
+    final byLang = ids.putIfAbsent('dialogues/$level',
+        () => <String, Set<String>>{});
+    final idSet = byLang.putIfAbsent(lang, () => <String>{});
+    final seen = <String, String>{};
+
+    for (var i = 0; i < entries.length; i++) {
+      final where = 'entries[$i]';
+      final entry = entries[i];
+      if (entry is! Map<String, dynamic>) {
+        report.error(rel, where, 'Objekt erwartet, ist ${_typeOf(entry)}');
+        continue;
+      }
+      _requireNonEmptyString(report, rel, where, entry, 'id');
+      _requireNonEmptyString(report, rel, where, entry, 'group');
+      _requireNonEmptyString(report, rel, where, entry, 'title');
+      final turns = entry['turns'];
+      report.check();
+      if (turns is! List || turns.isEmpty) {
+        report.error(rel, '$where.turns', 'nicht-leere Liste erwartet');
+      } else {
+        for (var t = 0; t < turns.length; t++) {
+          final turnWhere = '$where.turns[$t]';
+          final turn = turns[t];
+          if (turn is! Map<String, dynamic>) {
+            report.error(rel, turnWhere, 'Objekt erwartet');
+            continue;
+          }
+          _requireNonEmptyString(report, rel, turnWhere, turn, 'speaker');
+          _requireNonEmptyString(report, rel, turnWhere, turn, 'text');
+          report.check();
+          if (!turn.containsKey('audio')) {
+            report.error(rel, '$turnWhere.audio', 'Pflichtfeld fehlt');
+          } else {
+            _checkAudioRef(report, repoPath, rel, '$turnWhere.audio',
+                turn['audio'], lang: lang, mandatory: true);
+          }
+        }
+      }
+      final id = entry['id'];
+      if (_isNonEmptyString(id)) {
+        final text = id as String;
+        if (seen.containsKey(text)) {
+          report.error(rel, '$where.id',
+              'doppelte ID "$text" (bereits in ${seen[text]})');
+        } else {
+          seen[text] = where;
+          idSet.add(text);
+        }
+      }
+    }
+  }
+}
+
+
+
+
+
+
+
+void _validateReadingTexts(String repoPath, String lang, Report report,
+    Map<String, Map<String, Set<String>>> ids) {
+  final relDir = 'packs_$lang/language_dict/${lang}_reading_texts';
+  final dir = Directory('$repoPath/language_dict/${lang}_reading_texts');
+  report.check();
+  if (!dir.existsSync()) {
+    report.warning(relDir, '', 'Kategorie-Ordner fehlt');
+    return;
+  }
+  final prefix = '${lang}_reading_texts_';
+  final files = dir.listSync().whereType<File>().toList()
+    ..sort((a, b) => a.path.compareTo(b.path));
+  for (final file in files) {
+    final name = _baseName(file.path);
+    final rel = '$relDir/$name';
+    if (!name.endsWith('.json')) {
+      report.error(rel, '', 'unerwartete Datei (JSON erwartet)');
+      continue;
+    }
+    final stem = name.substring(0, name.length - 5);
+    if (!stem.startsWith(prefix)) {
+      report.error(rel, '', 'Dateiname muss mit "$prefix" beginnen');
+      continue;
+    }
+    final level = stem.substring(prefix.length);
+    if (!levelTokens.contains(level)) {
+      report.error(rel, '', 'ungueltiges CEFR-Level "$level"');
+      continue;
+    }
+    final doc = _readJson(report, rel, file);
+    if (doc is! Map<String, dynamic>) {
+      if (doc != null) report.error(rel, '', 'JSON-Objekt erwartet');
+      continue;
+    }
+    report.check();
+    if (!_isNonEmptyString(doc['pack'])) {
+      report.error(rel, 'pack', 'nicht-leerer String erwartet');
+    }
+    if (doc['language'] != lang) {
+      report.error(rel, 'language',
+          'erwartet "$lang", gefunden "${doc['language']}"');
+    }
+    if (doc['level'] != level.toUpperCase()) {
+      report.error(rel, 'level', 'erwartet "${level.toUpperCase()}", '
+          'gefunden "${doc['level']}"');
+    }
+    if (doc['type'] != 'reading_texts') {
+      report.error(rel, 'type',
+          'erwartet "reading_texts", gefunden "${doc['type']}"');
+    }
+    if (!_isNonEmptyString(doc['version'])) {
+      report.error(rel, 'version', 'nicht-leerer String erwartet');
+    }
+    final groups = doc['groups'];
+    report.check();
+    if (groups is! List || groups.isEmpty) {
+      report.error(rel, 'groups', 'nicht-leere Liste erwartet');
+      continue;
+    }
+    final byLang = ids.putIfAbsent(
+        'reading_texts/$level', () => <String, Set<String>>{});
+    final idSet = byLang.putIfAbsent(lang, () => <String>{});
+    final seen = <String, String>{};
+
+    for (var g = 0; g < groups.length; g++) {
+      final groupWhere = 'groups[$g]';
+      final group = groups[g];
+      if (group is! Map<String, dynamic>) {
+        report.error(rel, groupWhere, 'Objekt erwartet');
+        continue;
+      }
+      _requireNonEmptyString(report, rel, groupWhere, group, 'id');
+      _requireNonEmptyString(report, rel, groupWhere, group, 'title');
+      report.check();
+      if (group['level'] != level.toUpperCase()) {
+        report.error(rel, '$groupWhere.level',
+            'erwartet "${level.toUpperCase()}", gefunden "${group['level']}"');
+      }
+      final texts = group['texts'];
+      report.check();
+      if (texts is! List || texts.isEmpty) {
+        report.error(rel, '$groupWhere.texts', 'nicht-leere Liste erwartet');
+        continue;
+      }
+      for (var t = 0; t < texts.length; t++) {
+        final textWhere = '$groupWhere.texts[$t]';
+        final text = texts[t];
+        if (text is! Map<String, dynamic>) {
+          report.error(rel, textWhere, 'Objekt erwartet');
+          continue;
+        }
+        _requireNonEmptyString(report, rel, textWhere, text, 'id');
+        _requireNonEmptyString(report, rel, textWhere, text, 'text');
+        final questions = text['questions'];
+        report.check();
+        if (questions is! List || questions.isEmpty) {
+          report.error(
+              rel, '$textWhere.questions', 'nicht-leere Liste erwartet');
+        } else {
+          for (var q = 0; q < questions.length; q++) {
+            final qWhere = '$textWhere.questions[$q]';
+            final question = questions[q];
+            if (question is! Map<String, dynamic>) {
+              report.error(rel, qWhere, 'Objekt erwartet');
+              continue;
+            }
+            _requireNonEmptyString(report, rel, qWhere, question, 'q');
+            final options = question['options'];
+            report.check();
+            if (options is! List || options.length < 2) {
+              report.error(
+                  rel, '$qWhere.options', 'mindestens 2 Optionen erwartet');
+            } else {
+              for (var o = 0; o < options.length; o++) {
+                if (!_isNonEmptyString(options[o])) {
+                  report.error(rel, '$qWhere.options[$o]',
+                      'nicht-leerer String erwartet');
+                }
+              }
+            }
+            final answer = question['answer'];
+            report.check();
+            if (answer is! int) {
+              report.error(rel, '$qWhere.answer', 'Integer erwartet');
+            } else if (options is List &&
+                (answer < 0 || answer >= options.length)) {
+              report.error(rel, '$qWhere.answer',
+                  'Index $answer ausserhalb der Optionen (${options.length})');
+            }
+          }
+        }
+        final id = text['id'];
+        if (_isNonEmptyString(id)) {
+          final asText = id as String;
+          if (seen.containsKey(asText)) {
+            report.error(rel, '$textWhere.id',
+                'doppelte ID "$asText" (bereits in ${seen[asText]})');
+          } else {
+            seen[asText] = textWhere;
+            idSet.add(asText);
+          }
+        }
+      }
+    }
+  }
+}
+
+
+void _validateVerbs(String repoPath, String lang, Report report,
+    Map<String, Map<String, Set<String>>> ids) {
+  final relDir = 'packs_$lang/language_dict/${lang}_verbs';
+  final dir = Directory('$repoPath/language_dict/${lang}_verbs');
+  report.check();
+  if (!dir.existsSync()) {
+    report.warning(relDir, '', 'Kategorie-Ordner fehlt');
+    return;
+  }
+  final levelPrefix = '${lang}_verbs_';
+  final levelDirs = dir.listSync().whereType<Directory>().toList()
+    ..sort((a, b) => a.path.compareTo(b.path));
+  for (final levelDir in levelDirs) {
+    final levelName = _baseName(levelDir.path);
+    if (!levelName.startsWith(levelPrefix)) {
+      report.error('$relDir/$levelName', '',
+          'Level-Ordner muss mit "$levelPrefix" beginnen');
+      continue;
+    }
+    final level = levelName.substring(levelPrefix.length);
+    if (!levelTokens.contains(level)) {
+      report.error('$relDir/$levelName', '',
+          'ungueltiges CEFR-Level "$level"');
+      continue;
+    }
+    final filePrefix = '${lang}_';
+    final files = levelDir.listSync().whereType<File>().toList()
+      ..sort((a, b) => a.path.compareTo(b.path));
+    for (final file in files) {
+      final name = _baseName(file.path);
+      final rel = '$relDir/$levelName/$name';
+      if (!name.endsWith('.json')) {
+        report.error(rel, '', 'unerwartete Datei (JSON erwartet)');
+        continue;
+      }
+      final stem = name.substring(0, name.length - 5);
+      if (!stem.startsWith(filePrefix) || stem.length == filePrefix.length) {
+        report.error(rel, '', 'Dateiname muss mit "$filePrefix" beginnen');
+        continue;
+      }
+      final doc = _readJson(report, rel, file);
+      if (doc is! Map<String, dynamic>) {
+        if (doc != null) report.error(rel, '', 'JSON-Objekt erwartet');
+        continue;
+      }
+      report.check();
+      if (!_isNonEmptyString(doc[infinitiveKey])) {
+        report.error(
+            rel, infinitiveKey, 'nicht-leerer String (Infinitiv) erwartet');
+      }
+      for (final tense in tenseNames) {
+        report.check();
+        if (!doc.containsKey(tense)) {
+          report.error(rel, tense, 'Zeitform fehlt');
+        }
+      }
+      for (final key in doc.keys) {
+        report.check();
+        if (key != infinitiveKey && !tenseNames.contains(key)) {
+          report.error(rel, key,
+              'unerwarteter Schluessel (erwartet: $infinitiveKey, '
+              '${tenseNames.join(', ')})');
+        }
+      }
+      for (final tense in tenseNames) {
+        final value = doc[tense];
+        if (value == null) continue;
+        if (value is! Map<String, dynamic>) {
+          report.error(rel, tense, 'Objekt erwartet, ist ${_typeOf(value)}');
+          continue;
+        }
+        _validatePersonList(
+            report, rel, '$tense.translations', value['translations']);
+        _validateVerbExamples(report, rel, tense, value['examples']);
+        _validateVerbAudio(report, repoPath, rel, tense, value['audio'], lang);
+        _validateExamplesAudio(
+            report, repoPath, rel, '$tense.examples_audio',
+            value['examples_audio'], lang, 'verbs',
+            exampleCount: expectedPersons);
+      }
+      final id = stem.substring(filePrefix.length);
+      final byLang =
+          ids.putIfAbsent('verbs/$level', () => <String, Set<String>>{});
+      byLang.putIfAbsent(lang, () => <String>{}).add(id);
+    }
+  }
+}
+
+
+void _validatePersonList(
+    Report report, String rel, String where, Object? value) {
+  report.check();
+  if (value is! List) {
+    report.error(rel, where, 'Liste erwartet, ist ${_typeOf(value)}');
+    return;
+  }
+  if (value.length != expectedPersons) {
+    report.error(rel, where,
+        '$expectedPersons Eintraege erwartet, gefunden ${value.length}');
+  }
+  for (var i = 0; i < value.length; i++) {
+    if (!_isNonEmptyString(value[i])) {
+      report.error(rel, '$where[$i]', 'nicht-leerer String erwartet');
+    }
+  }
+}
+
+void _validateVerbExamples(
+    Report report, String rel, String tenseWhere, Object? value) {
+  report.check();
+  final where = '$tenseWhere.examples';
+  if (value is! List) {
+    report.error(rel, where, 'Liste erwartet, ist ${_typeOf(value)}');
+    return;
+  }
+  if (value.length != expectedPersons) {
+    report.error(rel, where,
+        '$expectedPersons Eintraege erwartet, gefunden ${value.length}');
+  }
+  for (var i = 0; i < value.length; i++) {
+    final row = value[i];
+    report.check();
+    if (row is! List) {
+      report.error(rel, '$where[$i]', 'Liste erwartet, ist ${_typeOf(row)}');
+      continue;
+    }
+    if (row.length != expectedExampleSubItems) {
+      report.error(rel, '$where[$i]',
+          '$expectedExampleSubItems Eintraege erwartet, gefunden ${row.length}');
+    }
+    for (var j = 0; j < row.length; j++) {
+      report.check();
+      if (row[j] is! String) {
+        report.error(rel, '$where[$i][$j]',
+            'String erwartet, ist ${_typeOf(row[j])}');
+      }
+    }
+    if (row.isNotEmpty && !_isNonEmptyString(row[0])) {
+      report.error(rel, '$where[$i][0]', 'Beispielsatz fehlt');
+    }
+  }
+}
+
+void _validateVerbAudio(Report report, String repoPath, String rel,
+    String tenseWhere, Object? value, String lang) {
+  report.check();
+  final where = '$tenseWhere.audio';
+  if (value is! List) {
+    report.error(rel, where, 'Liste erwartet, ist ${_typeOf(value)}');
+    return;
+  }
+  final requiredVoices = _mandatoryVoices(lang, 'verbs');
+  if (value.length != defaultVoices.length) {
+    report.error(rel, where,
+        '${defaultVoices.length} Stimmen erwartet, gefunden ${value.length}');
+  }
+  for (var voiceIndex = 0; voiceIndex < value.length; voiceIndex++) {
+    final voice = voiceIndex < defaultVoices.length
+        ? defaultVoices[voiceIndex]
+        : 'voice$voiceIndex';
+    final list = value[voiceIndex];
+    final listWhere = '$where[$voiceIndex]';
+    report.check();
+    if (list is! List) {
+      report.error(rel, listWhere, 'Liste erwartet, ist ${_typeOf(list)}');
+      continue;
+    }
+    if (list.length != expectedPersons) {
+      report.error(rel, listWhere,
+          '$expectedPersons Eintraege erwartet, gefunden ${list.length}');
+    }
+    final mandatory = requiredVoices.contains(voice);
+    for (var i = 0; i < list.length; i++) {
+      _checkAudioRef(report, repoPath, rel, '$listWhere[$i]', list[i],
+          lang: lang, mandatory: mandatory);
+    }
+  }
+}
+
+
+void _validateManifest(String repoPath, String lang, Report report) {
+  final rel = 'packs_$lang/manifest/manifest.json';
+  final file = File('$repoPath/manifest/manifest.json');
+  report.check();
+  if (!file.existsSync()) {
+    report.error(rel, '', 'Manifest fehlt');
+    return;
+  }
+  final doc = _readJson(report, rel, file);
+  if (doc is! Map<String, dynamic>) {
+    if (doc != null) report.error(rel, '', 'JSON-Objekt erwartet');
+    return;
+  }
+  report.check();
+  if (doc['schema_version'] != 2) {
+    report.error(rel, 'schema_version',
+        'erwartet 2, gefunden ${doc['schema_version']}');
+  }
+  final version = doc['version'];
+  if (!_isNonEmptyString(version)) {
+    report.error(rel, 'version', 'nicht-leerer String erwartet');
+  }
+  final packs = doc['packs'];
+  if (packs is! List || packs.isEmpty) {
+    report.error(rel, 'packs', 'nicht-leere Liste erwartet');
+    return;
+  }
+  final shaPattern = RegExp(r'^[0-9a-f]{64}$');
+  final semverPattern = RegExp(r'^\d+\.\d+\.\d+$');
+  const allowedContents = {'language_dict', 'audio', 'grammar'};
+  final seen = <String, int>{};
+
+  for (var i = 0; i < packs.length; i++) {
+    final where = 'packs[$i]';
+    final pack = packs[i];
+    if (pack is! Map<String, dynamic>) {
+      report.error(rel, where, 'Objekt erwartet');
+      continue;
+    }
+    final id = pack['id'];
+    report.check();
+    if (!_isNonEmptyString(id)) {
+      report.error(rel, '$where.id', 'nicht-leerer String erwartet');
+      continue;
+    }
+    final parts = (id as String).split('_');
+    if (parts.length != 2 || parts[0] != lang ||
+        !levelTokens.contains(parts[1])) {
+      report.error(rel, '$where.id',
+          'Pack-ID "$id" muss "<lang>_<level>" sein');
+      continue;
+    }
+    final level = parts[1];
+    if (seen.containsKey(id)) {
+      report.error(rel, '$where.id', 'doppelte Pack-ID "$id"');
+    }
+    seen[id] = i;
+    if (pack['lang'] != lang) {
+      report.error(rel, '$where.lang', 'erwartet "$lang"');
+    }
+    if (pack['level'] != level) {
+      report.error(rel, '$where.level', 'erwartet "$level"');
+    }
+    if (pack['version'] != version) {
+      report.error(rel, '$where.version', 'erwartet "$version"');
+    }
+    final expectedSuffix = '/$level-v$version/pack_${lang}_$level.zip';
+    final url = pack['url'];
+    report.check();
+    if (!_isNonEmptyString(url) ||
+        !(url as String).endsWith(expectedSuffix)) {
+      report.error(rel, '$where.url', 'URL muss auf "$expectedSuffix" enden');
+    }
+    final sha = pack['sha256'];
+    report.check();
+    if (!_isNonEmptyString(sha) || !shaPattern.hasMatch(sha as String)) {
+      report.error(rel, '$where.sha256', '64 Hex-Zeichen erwartet');
+    }
+    final size = pack['size_bytes'];
+    report.check();
+    if (size is! int || size <= 0) {
+      report.error(rel, '$where.size_bytes', 'positive Ganzzahl erwartet');
+    }
+    final minApp = pack['min_app_version'];
+    report.check();
+    if (!_isNonEmptyString(minApp) ||
+        !semverPattern.hasMatch(minApp as String)) {
+      report.error(rel, '$where.min_app_version', 'Version x.y.z erwartet');
+    }
+    final contents = pack['contents'];
+    report.check();
+    if (contents is! List || contents.isEmpty) {
+      report.error(rel, '$where.contents', 'nicht-leere Liste erwartet');
+    } else {
+      for (final content in contents) {
+        if (!allowedContents.contains(content)) {
+          report.error(
+              rel, '$where.contents', 'unbekannter Eintrag "$content"');
+        }
+      }
+    }
+  }
+}
+
+void _checkCrossLanguage(List<String> langs,
+    Map<String, Map<String, Set<String>>> ids, Report report) {
+  final keys = ids.keys.toList()..sort();
+  for (final key in keys) {
+    final byLang = ids[key]!;
+    final union = <String>{};
+    for (final set in byLang.values) {
+      union.addAll(set);
+    }
+    for (final lang in langs) {
+      final present = byLang[lang] ?? <String>{};
+      final missing = union.difference(present).toList()..sort();
+      report.check();
+      if (missing.isNotEmpty) {
+        report.error('packs_$lang', key,
+            '${missing.length} ID(s) fehlen gegenueber den anderen Sprachen, '
+            'z. B. ${_first(missing)}');
+      }
+    }
+  }
+}
+
+void _checkVoiceCoverage(String repoPath, String lang, Report report) {
+  final dir = Directory('$repoPath/language_dict');
+  if (!dir.existsSync()) return;
+  var male = 0;
+  var female = 0;
+  final refs = RegExp(r'audio/[^"\\]+\.mp3');
+  for (final file in dir.listSync(recursive: true).whereType<File>()) {
+    if (!file.path.endsWith('.json')) continue;
+    final text = file.readAsStringSync();
+    for (final match in refs.allMatches(text)) {
+      final path = match.group(0)!;
+      if (path.endsWith('_m.mp3')) {
+        male++;
+      } else if (path.endsWith('_f.mp3')) {
+        female++;
+      }
+    }
+  }
+  report.check();
+  if (male == 0) {
+    report.warning('packs_$lang/language_dict', '',
+        'keine maennliche Stimme in den Audio-Referenzen');
+  }
+  if (female == 0) {
+    report.warning('packs_$lang/language_dict', '',
+        'keine weibliche Stimme in den Audio-Referenzen');
+  }
+}
+

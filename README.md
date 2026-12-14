@@ -22,6 +22,9 @@ overview – it stores **no language data** (Ticket #126).
 learn_A_language_packs/
 ├── tools/build_manifest.dart  Merge/validation tool: reads the per-language
 │                              manifests and writes manifest/v2/manifest.json
+├── tools/validate_packs.dart  Read-only course-pack validator (Ticket #130)
+├── tools/id_baseline.json     Pinned IDs; updated only with --update-baseline
+├── tools/validate_packs_test.dart  Fixture self test for the validator
 ├── manifest/v2/manifest.json  Central release overview: one entry per course
 │                              pack (version + SHA-256 + release URL)
 └── README.md                  Data standards, formats and release process
@@ -36,6 +39,37 @@ learn_A_language_packs_<lang>/
 ```
 
 Language codes: `de`, `en`, `fr`, `es`, `el`, `ru`, `it`, `pt`.
+
+## Validate course packs before a build (Ticket #130)
+
+`tools/validate_packs.dart` checks the eight sibling language repositories
+(`../packs_<lang>`) **without modifying them**: JSON structure (required fields,
+types, array lengths), cross-language ID consistency, audio references and voice
+policy, course layout (flat `language_dict/<lang>_<category>/`, CEFR levels,
+pack IDs) and the per-language manifest. Run it before every pack build:
+
+```bash
+dart run tools/validate_packs.dart                 # all eight languages
+dart run tools/validate_packs.dart --lang de       # single language
+dart run tools/validate_packs.dart --repos-root /path/to/repos
+dart run tools/validate_packs.dart --update-baseline
+```
+
+- Exit code `0` = no errors, `1` = errors found, `2` = usage error.
+- Output: `ERROR <packs_lang>/<file>:<json-path>: <message>` and `WARN …`.
+- IDs are pinned in `tools/id_baseline.json`. New or removed IDs fail until they
+  are released on purpose with `--update-baseline`.
+- Empty audio string `""` means "no audio on purpose"; a referenced path must
+  exist and use `audio/<lang>/…mp3`.
+- Voice policy: all languages provide `male` + `female`, except `fr`
+  (`verbs`: both, `adjectives`/`nouns`/`functions`: `female` only).
+- No dependencies beyond the Dart SDK; it does not write any language data.
+
+Self test (one fixture per check area, no `package:test` needed):
+
+```bash
+dart run tools/validate_packs_test.dart
+```
 
 ### Dictionary structure (Ticket #87, flat layout since Ticket #125)
 
