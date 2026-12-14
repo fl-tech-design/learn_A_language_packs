@@ -1,9 +1,8 @@
 # Build artefacts
 build/
 
-# Versioned pack ZIPs under dist/ are committed; all other ZIPs are ignored
+# ZIPs are release assets (per-language repos), never committed here
 *.zip
-!dist/**/*.zip
 
 # Editor / OS
 .DS_Store

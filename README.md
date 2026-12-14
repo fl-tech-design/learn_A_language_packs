@@ -1,10 +1,13 @@
 # learn_A_language_packs
 
-Language pack repository for the **learn_a_language** Flutter app
+Central **standards and tooling** repository for the language packs of the
+**learn_a_language** Flutter app
 (see [learn_a_language](https://github.com/fl-tech-design/learn_a_language)).
 
-This repository holds the **sources** for all course language packs and the
-**tooling** that turns them into versioned, SHA-256-signed download packages.
+The **sources** of every language and its build pipeline live in the
+per-language repositories `learn_A_language_packs_<lang>` (Ticket #108). This
+repository holds the data standards, the merge tooling and the central release
+overview – it stores **no language data** (Ticket #126).
 
 ## Why separate packs?
 
@@ -17,37 +20,42 @@ This repository holds the **sources** for all course language packs and the
 
 ```
 learn_A_language_packs/
-├── language_dict/<lang>/      ONE main folder per language. Inside: one folder
-│                              per category (`<lang>_verbs/`, `<lang>_adjectives/`,
-│                              …), inside that one folder per CEFR level
-│                              (`<lang>_verbs_a1/`, …). See below.
-├── audio/<lang>/              Audio files; relative paths are identical to the
-│                              `audio` field entries inside the dictionary JSONs
-├── grammar/grammar_<lang>/    Grammar documents (de, es, fr)
-├── tools/build_packs.dart     Build pipeline: creates the course ZIPs + manifest
-├── dist/packs-v<version>/     Versioned course pack ZIPs (committed, served via raw)
-├── manifest/v2/manifest.json  Manifest: one entry per course pack (SHA-256 + URL)
-├── manifest/manifest.json     Earlier manifest (still used by app ≤ 1.25.1)
-└── README.md
+├── tools/build_manifest.dart  Merge/validation tool: reads the per-language
+│                              manifests and writes manifest/v2/manifest.json
+├── manifest/v2/manifest.json  Central release overview: one entry per course
+│                              pack (version + SHA-256 + release URL)
+└── README.md                  Data standards, formats and release process
+
+learn_A_language_packs_<lang>/
+├── language_dict/<lang>_<category>/…  Dictionary sources (flat layout, #125)
+├── audio/<lang>/…                     Audio sources
+├── grammar/grammar_<lang>/…           Grammar sources (if present)
+├── tools/build_packs.dart             Build pipeline: course ZIPs + the
+│                                      per-language manifest/manifest.json
+└── dist/                              Local build output (not committed)
 ```
 
 Language codes: `de`, `en`, `fr`, `es`, `el`, `ru`, `it`, `pt`.
 
-### Dictionary structure (Ticket #87)
+### Dictionary structure (Ticket #87, flat layout since Ticket #125)
 
-Every language has exactly ONE main folder `language_dict/<lang>/`. Inside it
-there is one folder per **category** (`<lang>_verbs/`, `<lang>_adjectives/`, …)
-and inside that one folder per **CEFR level** (`<lang>_verbs_a1/`, …):
+Every language has its category folders directly below `language_dict/` (prefix
+`<lang>_`). Inside each category folder there is one folder per **CEFR level**
+(`<lang>_verbs_a1/`, …) or one collection file per level
+(`<lang>_adjectives_a1.json`, …):
 
 ```
-language_dict/de/
-├── de_verbs/de_verbs_a1/de_to_be.json
-└── de_adjectives/de_adjectives_a1.json
+language_dict/de_verbs/de_verbs_a1/de_to_be.json
+language_dict/de_adjectives/de_adjectives_a1.json
 ```
 
 The build pipeline assigns every category file/folder to its CEFR level by the
 `<level>` suffix, so new category folders are packed automatically – no change
 to `tools/build_packs.dart` needed when a category is added.
+
+The former redundant language folder (`language_dict/<lang>/…`) is a hard error
+in the build and is ignored by app versions ≥ 1.28.0 (Ticket #125): such a pack
+would install "successfully" but stay empty.
 
 ### Adjectives (Ticket #88)
 
@@ -56,7 +64,7 @@ every language and CEFR level gets **one collection file** inside its category
 folder. There is no level sub-folder here – that rule applies to verbs only.
 
 ```
-language_dict/de/de_adjectives/de_adjectives_a1.json
+language_dict/de_adjectives/de_adjectives_a1.json
 ```
 
 The file is a top-level map: key = lemma in the target language (`"groß"`,
@@ -188,7 +196,7 @@ The build pipeline creates **one ZIP per course** (language + CEFR level):
 ```
 pack_<lang>_<level>.zip        e.g. pack_de_a1.zip, pack_de_a2.zip
 ├── pack.json                  Course metadata (see below)
-├── language_dict/<lang>/...   Only this course's dictionary files
+├── language_dict/<lang>_<category>/...  Only this course's dictionary files
 ├── audio/<lang>/...           Audio files referenced by this level
 └── grammar/grammar_<lang>/... Grammar of this level (if present)
 ```
@@ -213,7 +221,7 @@ extracted pack works without path rewrites.
   "id": "de_a1",
   "lang": "de",
   "level": "a1",
-  "version": "1.5.0",
+  "version": "1.8.0",
   "schema_version": 2,
   "contents": ["language_dict", "audio", "grammar"],
   "license": "See repository / app license"
@@ -229,80 +237,100 @@ extracted pack works without path rewrites.
 
 ## Manifest (`manifest/v2/manifest.json`)
 
-Generated by `tools/build_packs.dart`; one entry per course pack:
+Generated by `tools/build_manifest.dart`, which reads the per-language manifests
+(`learn_A_language_packs_<lang>/main/manifest/manifest.json`), validates them and
+merges one entry per course pack:
 
 ```json
 {
   "schema_version": 2,
-  "version": "1.5.0",
+  "version": "1.8.0",
   "packs": [
     {
       "id": "de_a1",
       "lang": "de",
       "level": "a1",
-      "version": "1.5.0",
-      "url": "https://github.com/fl-tech-design/learn_A_language_packs/releases/download/packs-v1.5.0/pack_de_a1.zip",
-      "size_bytes": 75095276,
+      "version": "1.8.0",
+      "url": "https://github.com/fl-tech-design/learn_A_language_packs_de/releases/download/a1-v1.8.0/pack_de_a1.zip",
+      "size_bytes": 120673554,
       "sha256": "…",
-      "min_app_version": "1.26.0",
+      "min_app_version": "1.28.0",
       "contents": ["language_dict", "audio", "grammar"]
     }
   ]
 }
 ```
 
-Download URLs are **immutable**: every pack version gets its own GitHub
-Release tag `packs-v<version>`; existing releases are never overwritten.
+Download URLs are **immutable**: every course has its own GitHub Release tag
+`<level>-v<version>` (e.g. `a1-v1.8.0`) in its language repository.
 
-The earlier manifest `manifest/manifest.json` (schema 1, one ZIP per language)
-keeps serving app versions ≤ 1.25.1 unchanged.
+The app does **not** read this central file: it loads one manifest per language
+repository, so a failing repository only hides its own courses. The central file
+is the authoritative release overview (Ticket #126).
+
+The former schema-1 `manifest/manifest.json` and the former
+`tools/build_packs.dart` of this repository were removed – they described the
+superseded one-ZIP-per-language model and could overwrite the current manifest.
 
 ## Hosting
 
-All course packs and the manifest are served directly from this repository
-**via GitHub's raw content CDN** – no release upload and no GitHub Pages
-deployment needed:
+Course packs are published as **GitHub Release assets** in their language
+repository; the per-language manifests are served via GitHub's raw content CDN:
 
-- Manifest:
-  `https://raw.githubusercontent.com/fl-tech-design/learn_A_language_packs/main/manifest/v2/manifest.json`
+- Manifest per language:
+  `https://raw.githubusercontent.com/fl-tech-design/learn_A_language_packs_<lang>/main/manifest/manifest.json`
 - Course packs:
-  `https://raw.githubusercontent.com/fl-tech-design/learn_A_language_packs/main/dist/packs-v<version>/packs_<lang>/pack_<lang>_<level>.zip`
+  `https://github.com/fl-tech-design/learn_A_language_packs_<lang>/releases/download/<level>-v<version>/pack_<lang>_<level>.zip`
 
-Download URLs are **immutable**: every pack version lives in its own
-`dist/packs-v<version>/` folder and is never overwritten. The earlier language
-pack ZIPs stay committed there and keep serving app versions ≤ 1.25.1.
+Every version lives in its own immutable release tag – published ZIPs are never
+overwritten, so the manifest checksums always match the asset.
 
 ## Building
 
-Requirements: Dart SDK plus `zip` and `sha256sum` (available on Linux/macOS).
+Course ZIPs are built in the language repositories (Dart SDK plus `zip` and
+`sha256sum`):
 
 ```bash
+# in learn_A_language_packs_<lang>/
 dart run tools/build_packs.dart
 ```
 
-The script writes the course ZIPs to `dist/packs-v<version>/packs_<lang>/`
-(committed) and regenerates `manifest/v2/manifest.json`. It aborts when a
-source file cannot be assigned to a course (never silently drops data) and
-lists missing referenced audio files in `build/missing-audio.txt`.
+The script writes one ZIP per course to `build/dist/<level>/` and regenerates
+`manifest/manifest.json`. It aborts when a source file cannot be assigned to a
+course (never silently drops data), when a legacy `language_dict/<lang>/…` path
+would enter a pack, and lists missing referenced audio files in
+`build/missing-audio.txt`.
+
+The central overview is merged here once the language releases exist:
+
+```bash
+# in learn_A_language_packs/
+dart run tools/build_manifest.dart
+```
 
 ## Versioning / Releasing
 
-All language repos share **one version number**. Work on *all* affected
-packages first; bump `packVersion` and publish the releases only when every
-package is finished - the new shared release version is published for all
-language packs together, never for a single language alone.
+All language repos share **one version number** and one `min_app_version`.
+Work on *all* affected packages first; bump `packVersion` and publish the
+releases only when every package is finished - the new shared release version is
+published for all language packs together, never for a single language alone.
 
-1. Bump `packVersion` in `tools/build_packs.dart` (content change required) and
-   re-run the build.
-2. Commit `dist/packs-v<version>/`, `manifest/v2/manifest.json`, the script and
-   the source data and push to `main`.
-3. The app reads the manifest from
-   `https://raw.githubusercontent.com/fl-tech-design/learn_A_language_packs/main/manifest/v2/manifest.json`.
+1. In every affected `learn_A_language_packs_<lang>`: bump `packVersion` (and
+   `minAppVersion` when the app-side requirements change) in
+   `tools/build_packs.dart`, re-run the build and commit the sources plus the
+   regenerated `manifest/manifest.json`.
+2. Create one GitHub Release per course in the language repo
+   (`gh release create <level>-v<version> … build/dist/<level>/pack_<lang>_<level>.zip`)
+   so the manifest URLs resolve.
+3. Push the language repos to `main` – the app only sees a manifest version once
+   the release assets exist.
+4. In this repository run `dart run tools/build_manifest.dart` and commit
+   `manifest/v2/manifest.json`.
 
 Never rebuild a published version – the manifest checksums must match the
 uploaded assets.
 
-## App integration (Ticket #108)
+## App integration (Ticket #108, flat layout Ticket #125)
 
 - Every course (language + level) has its **own Install / Update / Uninstall
   button**; the app compares the manifest version with the installed marker
@@ -310,8 +338,12 @@ uploaded assets.
 - Install = download ZIP → verify size and SHA-256 against the manifest →
   extract into the app documents directory → write a marker
   (`.pack_marker/<lang>_<level>.json`) including the installed file list.
+- A pack must place dictionaries in the flat layout
+  (`language_dict/<lang>_<category>/…`). App versions < 1.28.0 only understand
+  the former double folder, so the manifest declares
+  `min_app_version: 1.28.0` and older apps refuse the download.
 - Shared audio files can be part of several course packs; uninstall/update only
   removes files that no other installed course uses.
-- Existing installations (language pack v1 markers) are migrated to course
-  markers on first start – no re-download.
+- Markers of the former double layout are invalidated on first start (Ticket
+  #125); the affected course is then re-installed from a flat-layout pack.
 - User data is never touched by install/uninstall operations.
