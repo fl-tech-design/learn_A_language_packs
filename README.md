@@ -287,11 +287,16 @@ lists missing referenced audio files in `build/missing-audio.txt`.
 
 ## Versioning / Releasing
 
+All language repos share **one version number**. Work on *all* affected
+packages first; bump `packVersion` and publish the releases only when every
+package is finished - the new shared release version is published for all
+language packs together, never for a single language alone.
+
 1. Bump `packVersion` in `tools/build_packs.dart` (content change required) and
    re-run the build.
 2. Commit `dist/packs-v<version>/`, `manifest/v2/manifest.json`, the script and
    the source data and push to `main`.
-4. The app reads the manifest from
+3. The app reads the manifest from
    `https://raw.githubusercontent.com/fl-tech-design/learn_A_language_packs/main/manifest/v2/manifest.json`.
 
 Never rebuild a published version – the manifest checksums must match the
