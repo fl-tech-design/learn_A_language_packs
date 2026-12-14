@@ -1,0 +1,95 @@
+# CI für das zentrale Sprachpaket-Repository (Ticket #131).
+#
+# Geprüft wird bei Pull Requests und Änderungen auf main:
+#   1. der Validator-Selbsttest (Fixture-Tests, reines Dart, Ticket #130),
+#   2. alle acht Sprach-Repos mit tools/validate_packs.dart
+#      (JSON-Struktur, sprachübergreifende IDs, Audio-Referenzen, Stimm-Policy,
+#      Kursstruktur und Manifest),
+#   3. der Paket-Build je Sprache als Matrix (ohne Artefakt-Upload, damit keine
+#      großen Dateien entstehen – die ZIPs bleiben Release-Assets der
+#      Sprach-Repos).
+#
+# Das zentrale Repo enthält selbst keine Sprachdaten (Ticket #126): Die
+# Sprach-Repos werden zur Laufzeit als Geschwisterordner packs_<lang> geklont,
+# weil der Validator sie dort erwartet (--repos-root). Änderungen in den
+# Sprach-Repos lösen diesen Workflow nicht aus; dort wird der Validator vor
+# dem Paket-Build lokal bzw. im jeweiligen Repo aufgerufen (siehe README).
+name: Packs CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: packs-ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  selftest:
+    name: Validator-Selbsttest
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7.0.1
+
+      - name: Set up Dart
+        uses: dart-lang/setup-dart@v1.8.2
+        with:
+          # Gleiche Dart-Version wie das Flutter-SDK der App (3.47.9).
+          sdk: '3.13.7'
+
+      - name: Selbsttest ausführen
+        run: dart run tools/validate_packs_test.dart
+
+  validate:
+    name: Sprachpakete validieren
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7.0.1
+
+      - name: Set up Dart
+        uses: dart-lang/setup-dart@v1.8.2
+        with:
+          sdk: '3.13.7'
+
+      - name: Sprach-Repos auschecken
+        run: |
+          for lang in de en fr es el ru it pt; do
+            echo "== packs_${lang}"
+            git clone --depth=1 \
+              "https://github.com/fl-tech-design/learn_A_language_packs_${lang}.git" \
+              "packs_${lang}"
+          done
+
+      - name: Validator ausführen
+        run: dart run tools/validate_packs.dart --repos-root "$GITHUB_WORKSPACE"
+
+  pack-build:
+    name: Paket-Build (${{ matrix.lang }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        lang: [de, en, fr, es, el, ru, it, pt]
+    steps:
+      - name: Sprach-Repo auschecken
+        run: |
+          git clone --depth=1 \
+            "https://github.com/fl-tech-design/learn_A_language_packs_${{ matrix.lang }}.git" \
+            "packs_${{ matrix.lang }}"
+
+      - name: Set up Dart
+        uses: dart-lang/setup-dart@v1.8.2
+        with:
+          sdk: '3.13.7'
+
+      - name: Paket-Build
+        working-directory: packs_${{ matrix.lang }}
+        # Erzeugt build/dist/<level>/pack_<lang>_<level>.zip und das
+        # sprachspezifische Manifest; benötigt Dart, zip und sha256sum.
+        run: dart run tools/build_packs.dart
