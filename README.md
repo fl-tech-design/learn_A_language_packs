@@ -258,7 +258,7 @@ extracted pack works without path rewrites.
   "version": "1.8.0",
   "schema_version": 2,
   "contents": ["language_dict", "audio", "grammar"],
-  "license": "See repository / app license"
+  "license": "Code: GPL-3.0-or-later; Content: CC-BY-SA-4.0; Audio: see NOTICE"
 }
 ```
 
@@ -381,3 +381,14 @@ uploaded assets.
 - Markers of the former double layout are invalidated on first start (Ticket
   #125); the affected course is then re-installed from a flat-layout pack.
 - User data is never touched by install/uninstall operations.
+
+## License
+
+The code in this repository (build and validator tools) is licensed under the
+GNU General Public License v3.0 or later - see `LICENSE`.
+
+The data content (dictionaries, grammar, dialogues, reading texts) is licensed
+under CC BY-SA 4.0. Audio licences and attributions: see `NOTICE` in the app
+repository (learn_A_language). Open licence questions are documented in
+`LICENSES.md` there (Ticket #132).
+
