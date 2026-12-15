@@ -35,7 +35,8 @@ learn_A_language_packs_<lang>/
 ├── grammar/grammar_<lang>/…           Grammar sources (if present)
 ├── tools/build_packs.dart             Build pipeline: course ZIPs + the
 │                                      per-language manifest/manifest.json
-└── dist/                              Local build output (not committed)
+└── build/dist/                        Local build output (not committed;
+                                       build/ is gitignored)
 ```
 
 Language codes: `de`, `en`, `fr`, `es`, `el`, `ru`, `it`, `pt`.
@@ -117,6 +118,7 @@ The file is a top-level map: key = lemma in the target language (`"groß"`,
 | `comparative` | optional | Comparative form in the target language. Omitted for lemmas without a gradable form (about 9–17 per language, e.g. `fertig`, `offen`). |
 | `superlative` | optional | Superlative form in the target language. Same omission rule as `comparative`. |
 | `audio` | optional | `{"male": ..., "female": ...}` – paths relative to the pack root: `audio/<lang>/adjectives/<lang>_audio_<slug>_m.mp3` and `_f.mp3`. `<slug>` is the ASCII-transliterated lemma (`groß` → `gross`, `schön` → `schoen`). |
+| `examples_audio` | optional | `{"male": [path, …], "female": [path, …]}` – one path per `examples[]` index: `audio/<lang>/adjectives/<lang>_audio_<slug>_ex1_m.mp3`, `…_ex2_m.mp3` (female analogously). Missing voices are omitted, not empty (see voice policy). |
 | `note` | optional | Free-text remark for language specifics, e.g. `"Brasilien meist 'longo'"` (pt) or a regional variant hint. |
 
 #### Groups
@@ -164,6 +166,16 @@ The file is a top-level map: key = lemma in the target language (`"groß"`,
     "audio": {
       "male": "audio/de/adjectives/de_audio_schoen_m.mp3",
       "female": "audio/de/adjectives/de_audio_schoen_f.mp3"
+    },
+    "examples_audio": {
+      "male": [
+        "audio/de/adjectives/de_audio_schoen_ex1_m.mp3",
+        "audio/de/adjectives/de_audio_schoen_ex2_m.mp3"
+      ],
+      "female": [
+        "audio/de/adjectives/de_audio_schoen_ex1_f.mp3",
+        "audio/de/adjectives/de_audio_schoen_ex2_f.mp3"
+      ]
     }
   }
 }
@@ -180,8 +192,8 @@ Nouns and function words use one collection file per language and level with
 an `entries[]` list (not a `{lemma: entry}` map):
 
 ```
-language_dict/de/de_nouns/de_nouns_a1.json
-language_dict/de/de_functions/de_functions_a1.json
+language_dict/de_nouns/de_nouns_a1.json
+language_dict/de_functions/de_functions_a1.json
 ```
 
 Every entry carries a language-independent `id` (`people_01`, `num_01`, …);
@@ -223,6 +235,67 @@ referenced file exists.
 }
 ```
 
+### Verbs
+
+One file per verb and level, named `<lang>_<verbId>.json`
+(`language_dict/de_verbs/de_verbs_a1/de_to_be.json`). The root holds the
+`infinitive` plus one block per tense (`past`, `present`, `future`):
+
+| Field (per tense) | Content |
+| --- | --- |
+| `translations` | Six conjugated forms (person order 1–6) |
+| `examples` | Six person slots; each slot is a list whose first entry is the sentence (unused slots stay `""`) |
+| `audio` | `[[male ×6], [female ×6]]` – one path per person and voice |
+| `examples_audio` | `{"male": [path, …], "female": [path, …]}` – one path per person slot |
+
+Audio paths: `audio/<lang>/verbs/<lang>_audio_<verbId>/audio_<form>_m.mp3` /
+`_f.mp3` for the conjugation, `ex_<sentence-slug>_m.mp3` for examples. The app
+key is `<verbId>_<tense>_<person>` (e.g. `to_be_present_0`);
+`lib/models/vocab_key.dart` parses it.
+
+```json
+{
+  "infinitive": "sein",
+  "present": {
+    "translations": ["ich bin", "du bist", "…"],
+    "examples": [["Ich bin müde.", "", ""], "…"],
+    "audio": [
+      ["audio/de/verbs/de_audio_to_be/audio_ich_bin_m.mp3", "…"],
+      ["audio/de/verbs/de_audio_to_be/audio_ich_bin_f.mp3", "…"]
+    ],
+    "examples_audio": {
+      "male": ["audio/de/verbs/de_audio_to_be/ex_ich_bin_muede_m.mp3", "…"],
+      "female": ["audio/de/verbs/de_audio_to_be/ex_ich_bin_muede_f.mp3", "…"]
+    }
+  },
+  "past": { "…": "…" },
+  "future": { "…": "…" }
+}
+```
+
+### Dialogues (Ticket #134)
+
+One collection file per language and level
+(`language_dict/<lang>_dialogues/<lang>_dialogues_<level>.json`). The root holds
+`language`, `category`, `level` and `entries[]`; an entry has `id`, `group`,
+`title`, `turns[]` and an optional `note`. Each turn is
+`{"speaker": "A"|"B", "text": …, "audio": …}` with one audio file per turn:
+`audio/<lang>/dialogues/<lang>_dialogue_<id>_turn<N>_m.mp3` / `_f.mp3`.
+IDs are pinned under `dialogues/<level>` in `tools/id_baseline.json` (currently
+100 dialogues with 313 turns per language).
+
+### Reading texts (Ticket #134)
+
+One collection file per language and level
+(`language_dict/<lang>_reading_texts/<lang>_reading_texts_<level>.json`). Root:
+`pack`, `language`, `level`, `type` (`reading_texts`), `version` and `groups[]`.
+A group has `id`, `title`, `level` and `texts[]`; a text has `id`, `text`,
+`questions[]` and an optional `notes`. Each question is
+`{"q": …, "options": […], "answer": <index into options>}`. This schema carries
+no audio; the app evaluates answers without storing progress. IDs are pinned
+under `reading_texts/<level>` (currently 10 groups with 100 texts and 296
+questions per language).
+
 ## Course pack format (Ticket #108)
 
 The build pipeline creates **one ZIP per course** (language + CEFR level):
@@ -230,13 +303,16 @@ The build pipeline creates **one ZIP per course** (language + CEFR level):
 ```
 pack_<lang>_<level>.zip        e.g. pack_de_a1.zip, pack_de_a2.zip
 ├── pack.json                  Course metadata (see below)
-├── language_dict/<lang>_<category>/...  Only this course's dictionary files
-├── audio/<lang>/...           Audio files referenced by this level
+├── language_dict/<lang>_<category>/...  Dictionary files of this course (if present)
+├── audio/<lang>/...           Audio files referenced by this level (if present)
 └── grammar/grammar_<lang>/... Grammar of this level (if present)
 ```
 
 The paths inside the ZIP are identical to the app's data directory, so an
-extracted pack works without path rewrites.
+extracted pack works without path rewrites. `pack.json.contents` lists exactly
+the directories a pack contains in practice: `de_a2`–`de_c2` currently ship
+grammar only, `de_a1` ships dictionaries, audio and grammar, and the other A1
+packs ship dictionaries and audio.
 
 - Dictionary content is assigned to a level by the `<level>` suffix
   (`<lang>_verbs_a1/`, `<lang>_adjectives_a1.json`, `<lang>_dialogues_a1.json`, …).
@@ -258,7 +334,7 @@ extracted pack works without path rewrites.
   "version": "1.8.0",
   "schema_version": 2,
   "contents": ["language_dict", "audio", "grammar"],
-  "license": "Code: GPL-3.0-or-later; Content: CC-BY-SA-4.0; Audio: see NOTICE"
+  "license": "See repository / app license"
 }
 ```
 
