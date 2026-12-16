@@ -18,8 +18,9 @@
 // Regeln (Ist-Stand der Daten, zentral in diesem Kopf konfiguriert):
 //  - Pflicht-/Optionalfelder je Kategorie
 //  - Array-Laengen: 6 Personen (Verben), 3 Unterbeispiele, 2 Sammel-Beispiele
-//  - Stimm-Policy je Sprache+Kategorie (fr hat ausser bei Verben keine
-//    maennliche Stimme)
+//  - Stimm-Policy je Sprache+Kategorie (Default: `male` + `female`; seit
+//    Ticket #140 hat auch `fr` wieder beide Stimmen - maennlich ist Piper
+//    `fr_FR-upmc` "pierre", CC BY-SA 4.0)
 //  - Leerer Audio-String "" = bewusst kein Audio (kein Fehler)
 //  - IDs muessen ueber alle Sprachen identisch sein und duerfen sich ohne
 //    `--update-baseline` nicht aendern (tools/id_baseline.json)
@@ -48,14 +49,11 @@ const Map<String, List<String>> optionalEntryFields = {
 };
 
 /// Pflichtstimmen je Sprache+Kategorie; alles andere: [defaultVoices].
-const Map<String, Map<String, List<String>>> voicePolicy = {
-  'fr': {
-    'verbs': ['male', 'female'],
-    'adjectives': ['female'],
-    'nouns': ['female'],
-    'functions': ['female'],
-  },
-};
+///
+/// Seit Ticket #140 hat auch Franzoesisch beide Stimmen (maennlich = Piper
+/// `fr_FR-upmc`, Sprecher "pierre", CC BY-SA 4.0). Die Map bleibt als
+/// Erweiterungspunkt fuer Sprachen mit abweichender Policy bestehen.
+const Map<String, Map<String, List<String>>> voicePolicy = {};
 
 const int expectedPersons = 6;
 const int expectedExampleSubItems = 3;

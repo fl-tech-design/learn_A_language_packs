@@ -80,15 +80,15 @@ Future<void> main() async {
     stdout.writeln('   ${rawPacks.length} pack(s), version $version');
   }
 
-  if (versions.length != 1) {
-    _fail('language manifests use different versions: ${versions.join(', ')}');
-  }
-
+  // Seit 17.12.2026 (Ticket #140/#145) hat jedes Sprachpaket seine eigene
+  // Version; die App vergleicht pro Kurs-Pack (PackManager.packsWithUpdates).
+  // Die Top-Level-Version ist daher nur eine Zusammenfassung: eine gemeinsame
+  // Version, sonst 'multi' (analog PackManager.loadManifest).
   packs.sort(_comparePacks);
 
   final manifest = <String, dynamic>{
     'schema_version': schemaVersion,
-    'version': versions.first,
+    'version': versions.length == 1 ? versions.first : 'multi',
     'packs': packs,
   };
   final target = File('${root.path}/manifest/v2/manifest.json');

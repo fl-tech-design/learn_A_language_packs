@@ -62,8 +62,8 @@ dart run tools/validate_packs.dart --update-baseline
   are released on purpose with `--update-baseline`.
 - Empty audio string `""` means "no audio on purpose"; a referenced path must
   exist and use `audio/<lang>/…mp3`.
-- Voice policy: all languages provide `male` + `female`, except `fr`
-  (`verbs`: both, `adjectives`/`nouns`/`functions`: `female` only).
+- Voice policy: all languages provide `male` + `female` (since Ticket #140 `fr`
+  too; its male voice is Piper `fr_FR-upmc` "pierre", CC BY-SA 4.0).
 - No dependencies beyond the Dart SDK; it does not write any language data.
 
 Self test (one fixture per check area, no `package:test` needed):
@@ -420,12 +420,17 @@ dart run tools/build_manifest.dart
 
 ## Versioning / Releasing
 
-All language repos share **one version number** and one `min_app_version`.
-Work on *all* affected packages first; bump `packVersion` and publish the
-releases only when every package is finished - the new shared release version is
-published for all language packs together, never for a single language alone.
+Every language pack has **its own version** (`packVersion` in the language repo)
+and its own `min_app_version`. The app compares the manifest version with the
+installed marker **per course pack**
+(`PackManager.packsWithUpdates`), and the merged top-level manifest version is
+only a summary (`multi` when the language repos differ) - mixed versions across
+language packs are therefore supported. Until 16.12.2026 all language repos
+shared one version number; since 17.12.2026 (Ticket #140 / #145) only the
+languages with content changes are bumped and released (`de_a1` and `fr_a1` to
+1.9.0, all other packs stay at 1.8.0).
 
-1. In every affected `learn_A_language_packs_<lang>`: bump `packVersion` (and
+1. In every **affected** `learn_A_language_packs_<lang>`: bump `packVersion` (and
    `minAppVersion` when the app-side requirements change) in
    `tools/build_packs.dart`, re-run the build and commit the sources plus the
    regenerated `manifest/manifest.json`.
