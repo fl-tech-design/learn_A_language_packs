@@ -492,6 +492,15 @@
       "reading_10_09",
       "reading_10_10"
     ],
+    "sentence_patterns/a1": [
+      "cost_01",
+      "from_01",
+      "have_01",
+      "live_01",
+      "want_01",
+      "where_01",
+      "work_01"
+    ],
     "verbs/a1": [
       "to_be",
       "to_be_allowed_to",

@@ -29,6 +29,11 @@
 //    sind optional; `tags` ist ein Objekt mit genau `topic`, `freq`, `sublevel`
 //    und festen Wertelisten
 //  - Unbekannte Felder in Eintraegen sind ein Fehler (Tippfehler-Schutz)
+//  - Satzmuster (Ticket #150, `language_dict/<lang>_sentence_patterns/`):
+//    Wurzel wie Lesetexte (`pack`, `language`, `level`, `type`
+//    `sentence_patterns`, `version`, `groups[]`); je Muster `id`, `pattern`,
+//    `example`, `variations` (genau 3 Strings, gleiche Positionen ueber alle
+//    Sprachen) und optional `note`; unbekannte Felder im Muster = Fehler
 
 import 'dart:convert';
 import 'dart:io';
@@ -84,6 +89,22 @@ const List<String> requiredVerbFields = ['ipa'];
 /// Optionale Wurzel-Felder bei Verben (Einzeldatei-Format, Ticket #148).
 /// `ipa` ist seit Ticket #149 Pflicht (siehe `requiredVerbFields`).
 const List<String> optionalVerbFields = ['tags'];
+
+/// Pflichtfelder je Satzmuster (Ticket #150). Die Satzmuster sind eine eigene
+/// Kategorie (`language_dict/<lang>_sentence_patterns/`), kein Wortschatz.
+const List<String> requiredPatternFields = [
+  'id',
+  'pattern',
+  'example',
+  'variations',
+];
+
+/// Optionale Felder je Satzmuster (Ticket #150).
+const List<String> optionalPatternFields = ['note'];
+
+/// Anzahl Variationen je Satzmuster (Ticket #150); identische Positionen ueber
+/// alle acht Sprachen.
+const int expectedPatternVariations = 3;
 
 /// Pflichtstimmen je Sprache+Kategorie; alles andere: [defaultVoices].
 ///
@@ -352,6 +373,7 @@ Future<void> _validateRepo(Directory root, String lang, Report report,
   _validateAdjectives(repo.path, lang, report, ids);
   _validateDialogues(repo.path, lang, report, ids);
   _validateReadingTexts(repo.path, lang, report, ids);
+  _validateSentencePatterns(repo.path, lang, report, ids);
   _validateVerbs(repo.path, lang, report, ids);
   _validateManifest(repo.path, lang, report);
   _checkVoiceCoverage(repo.path, lang, report);
@@ -1041,6 +1063,167 @@ void _validateReadingTexts(String repoPath, String lang, Report report,
   }
 }
 
+
+/// Prueft die Satzmuster einer Sprache (Ticket #150):
+/// `language_dict/<lang>_sentence_patterns/<lang>_sentence_patterns_<level>.json`.
+///
+/// Wurzel wie bei den Lesetexten: `pack`, `language`, `level`, `type`
+/// (`sentence_patterns`), `version` und `groups[]`. Je Gruppe `id`, `title`,
+/// `level` und `patterns[]`; je Muster `id`, `pattern` (Schablone mit `{X}`),
+/// `example`, `variations` (genau [expectedPatternVariations] Strings, gleiche
+/// Positionen ueber alle Sprachen) und optional `note`. Unbekannte Felder im
+/// Muster sind ein Fehler (Tippfehler-Schutz, wie Ticket #148).
+void _validateSentencePatterns(String repoPath, String lang, Report report,
+    Map<String, Map<String, Set<String>>> ids) {
+  final relDir = 'packs_$lang/language_dict/${lang}_sentence_patterns';
+  final dir = Directory('$repoPath/language_dict/${lang}_sentence_patterns');
+  report.check();
+  if (!dir.existsSync()) {
+    report.warning(relDir, '', 'Kategorie-Ordner fehlt');
+    return;
+  }
+  final prefix = '${lang}_sentence_patterns_';
+  final files = dir.listSync().whereType<File>().toList()
+    ..sort((a, b) => a.path.compareTo(b.path));
+  for (final file in files) {
+    final name = _baseName(file.path);
+    final rel = '$relDir/$name';
+    if (!name.endsWith('.json')) {
+      report.error(rel, '', 'unerwartete Datei (JSON erwartet)');
+      continue;
+    }
+    final stem = name.substring(0, name.length - 5);
+    if (!stem.startsWith(prefix)) {
+      report.error(rel, '', 'Dateiname muss mit "$prefix" beginnen');
+      continue;
+    }
+    final level = stem.substring(prefix.length);
+    if (!levelTokens.contains(level)) {
+      report.error(rel, '', 'ungueltiges CEFR-Level "$level"');
+      continue;
+    }
+    final doc = _readJson(report, rel, file);
+    if (doc is! Map<String, dynamic>) {
+      if (doc != null) report.error(rel, '', 'JSON-Objekt erwartet');
+      continue;
+    }
+    report.check();
+    if (!_isNonEmptyString(doc['pack'])) {
+      report.error(rel, 'pack', 'nicht-leerer String erwartet');
+    }
+    if (doc['language'] != lang) {
+      report.error(rel, 'language',
+          'erwartet "$lang", gefunden "${doc['language']}"');
+    }
+    if (doc['level'] != level.toUpperCase()) {
+      report.error(rel, 'level', 'erwartet "${level.toUpperCase()}", '
+          'gefunden "${doc['level']}"');
+    }
+    if (doc['type'] != 'sentence_patterns') {
+      report.error(rel, 'type',
+          'erwartet "sentence_patterns", gefunden "${doc['type']}"');
+    }
+    if (!_isNonEmptyString(doc['version'])) {
+      report.error(rel, 'version', 'nicht-leerer String erwartet');
+    }
+    final groups = doc['groups'];
+    report.check();
+    if (groups is! List || groups.isEmpty) {
+      report.error(rel, 'groups', 'nicht-leere Liste erwartet');
+      continue;
+    }
+    final byLang = ids.putIfAbsent('sentence_patterns/$level',
+        () => <String, Set<String>>{});
+    final idSet = byLang.putIfAbsent(lang, () => <String>{});
+    final seen = <String, String>{};
+    for (var g = 0; g < groups.length; g++) {
+      final groupWhere = 'groups[$g]';
+      final group = groups[g];
+      if (group is! Map<String, dynamic>) {
+        report.error(rel, groupWhere, 'Objekt erwartet');
+        continue;
+      }
+      _requireNonEmptyString(report, rel, groupWhere, group, 'id');
+      _requireNonEmptyString(report, rel, groupWhere, group, 'title');
+      report.check();
+      if (group['level'] != level.toUpperCase()) {
+        report.error(rel, '$groupWhere.level',
+            'erwartet "${level.toUpperCase()}", gefunden "${group['level']}"');
+      }
+      final patterns = group['patterns'];
+      report.check();
+      if (patterns is! List || patterns.isEmpty) {
+        report.error(rel, '$groupWhere.patterns', 'nicht-leere Liste erwartet');
+        continue;
+      }
+      for (var p = 0; p < patterns.length; p++) {
+        final patternWhere = '$groupWhere.patterns[$p]';
+        final entry = patterns[p];
+        if (entry is! Map<String, dynamic>) {
+          report.error(rel, patternWhere, 'Objekt erwartet');
+          continue;
+        }
+        for (final field in requiredPatternFields) {
+          report.check();
+          if (!entry.containsKey(field)) {
+            report.error(rel, '$patternWhere.$field', 'Pflichtfeld fehlt');
+          }
+        }
+        _requireNonEmptyString(report, rel, patternWhere, entry, 'id');
+        _requireNonEmptyString(report, rel, patternWhere, entry, 'pattern');
+        _requireNonEmptyString(report, rel, patternWhere, entry, 'example');
+        final variations = entry['variations'];
+        report.check();
+        if (variations is! List) {
+          report.error(rel, '$patternWhere.variations',
+              'Liste erwartet, ist ${_typeOf(variations)}');
+        } else if (variations.length != expectedPatternVariations) {
+          report.error(rel, '$patternWhere.variations',
+              '$expectedPatternVariations Eintraege erwartet, '
+              'gefunden ${variations.length}');
+        } else {
+          for (var v = 0; v < variations.length; v++) {
+            report.check();
+            if (!_isNonEmptyString(variations[v])) {
+              report.error(rel, '$patternWhere.variations[$v]',
+                  'nicht-leerer String erwartet');
+            }
+          }
+        }
+        final note = entry['note'];
+        if (note != null) {
+          report.check();
+          if (!_isNonEmptyString(note)) {
+            report.error(
+                rel, '$patternWhere.note', 'nicht-leerer String erwartet');
+          }
+        }
+        final allowed = <String>[
+          ...requiredPatternFields,
+          ...optionalPatternFields,
+        ];
+        for (final key in entry.keys) {
+          report.check();
+          if (!allowed.contains(key)) {
+            report.error(rel, '$patternWhere.$key',
+                'unbekanntes Feld (erlaubt: ${allowed.join(', ')})');
+          }
+        }
+        final id = entry['id'];
+        if (_isNonEmptyString(id)) {
+          final asId = id as String;
+          if (seen.containsKey(asId)) {
+            report.error(rel, '$patternWhere.id',
+                'doppelte ID "$asId" (bereits in ${seen[asId]})');
+          } else {
+            seen[asId] = patternWhere;
+            idSet.add(asId);
+          }
+        }
+      }
+    }
+  }
+}
 
 void _validateVerbs(String repoPath, String lang, Report report,
     Map<String, Map<String, Set<String>>> ids) {

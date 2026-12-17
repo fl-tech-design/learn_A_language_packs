@@ -173,6 +173,37 @@ void _writeRepo(Directory root, String lang) {
     ],
   });
 
+  _writeJson(
+      File('${root.path}/$dict/${lang}_sentence_patterns/'
+          '${lang}_sentence_patterns_a1.json'),
+      {
+    'pack': 'satzmuster_${lang}_a1',
+    'language': lang,
+    'level': 'A1',
+    'type': 'sentence_patterns',
+    'version': '1.0',
+    'groups': [
+      {
+        'id': 'wunsch_besitz',
+        'title': 'Wuensche & Besitz',
+        'level': 'A1',
+        'patterns': [
+          {
+            'id': 'want_01',
+            'pattern': 'Ich moechte {X}.',
+            'example': 'Ich moechte einen Kaffee.',
+            'variations': [
+              'Ich moechte ein Wasser.',
+              'Ich moechte einen Tee.',
+              'Ich moechte ein Sandwich.',
+            ],
+            'note': 'Akkusativ: maskulin einen, neutrum ein.',
+          },
+        ],
+      },
+    ],
+  });
+
   final tenses = <String, dynamic>{};
   for (final tense in ['past', 'present', 'future']) {
     final audio = <List<String>>[];
@@ -556,6 +587,76 @@ Future<void> main() async {
     final result = await _runValidator(root, ['--lang', 'de']);
     _expectExit(result, 1);
     _expectOut(result, 'unerwarteter Schluessel');
+  });
+
+  await _test('Ticket #150: fehlendes Pflichtfeld im Satzmuster', () async {
+    final root = await _fixture(['de']);
+    final file = File('${root.path}/packs_de/language_dict/'
+        'de_sentence_patterns/de_sentence_patterns_a1.json');
+    final doc = _readJson(file);
+    final group = (doc['groups'] as List).first as Map<String, dynamic>;
+    ((group['patterns'] as List).first as Map<String, dynamic>)
+        .remove('pattern');
+    _writeJson(file, doc);
+    final result = await _runValidator(root, ['--lang', 'de']);
+    _expectExit(result, 1);
+    _expectOut(result, 'Pflichtfeld fehlt');
+  });
+
+  await _test('Ticket #150: falsche Anzahl Variationen wird erkannt', () async {
+    final root = await _fixture(['de']);
+    final file = File('${root.path}/packs_de/language_dict/'
+        'de_sentence_patterns/de_sentence_patterns_a1.json');
+    final doc = _readJson(file);
+    final group = (doc['groups'] as List).first as Map<String, dynamic>;
+    final pattern =
+        (group['patterns'] as List).first as Map<String, dynamic>;
+    pattern['variations'] = ['nur eine Variation'];
+    _writeJson(file, doc);
+    final result = await _runValidator(root, ['--lang', 'de']);
+    _expectExit(result, 1);
+    _expectOut(result, '3 Eintraege erwartet');
+  });
+
+  await _test('Ticket #150: unbekanntes Feld im Satzmuster wird erkannt',
+      () async {
+    final root = await _fixture(['de']);
+    final file = File('${root.path}/packs_de/language_dict/'
+        'de_sentence_patterns/de_sentence_patterns_a1.json');
+    final doc = _readJson(file);
+    final group = (doc['groups'] as List).first as Map<String, dynamic>;
+    final pattern =
+        (group['patterns'] as List).first as Map<String, dynamic>;
+    pattern['audio'] = 'audio/de/patterns/want_01.mp3';
+    _writeJson(file, doc);
+    final result = await _runValidator(root, ['--lang', 'de']);
+    _expectExit(result, 1);
+    _expectOut(result, 'unbekanntes Feld');
+  });
+
+  await _test('Ticket #150: doppelte ID im Satzmuster wird erkannt', () async {
+    final root = await _fixture(['de']);
+    final file = File('${root.path}/packs_de/language_dict/'
+        'de_sentence_patterns/de_sentence_patterns_a1.json');
+    final doc = _readJson(file);
+    final group = (doc['groups'] as List).first as Map<String, dynamic>;
+    final patterns = group['patterns'] as List;
+    patterns.add(Map<String, dynamic>.from(
+        patterns.first as Map<String, dynamic>));
+    _writeJson(file, doc);
+    final result = await _runValidator(root, ['--lang', 'de']);
+    _expectExit(result, 1);
+    _expectOut(result, 'doppelte ID');
+  });
+
+  await _test('Ticket #150: fehlende Satzmuster-Datei einer Sprache', () async {
+    final root = await _fixture(['de', 'en']);
+    File('${root.path}/packs_en/language_dict/'
+            'en_sentence_patterns/en_sentence_patterns_a1.json')
+        .deleteSync();
+    final result = await _runValidator(root, ['--lang', 'de', '--lang', 'en']);
+    _expectExit(result, 1);
+    _expectOut(result, 'fehlen gegenueber den anderen Sprachen');
   });
 
   stdout.writeln('');

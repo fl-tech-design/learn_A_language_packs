@@ -406,6 +406,21 @@ no audio; the app evaluates answers without storing progress. IDs are pinned
 under `reading_texts/<level>` (currently 10 groups with 100 texts and 296
 questions per language).
 
+### Sentence patterns (Ticket #150)
+
+One collection file per language and level
+(`language_dict/<lang>_sentence_patterns/<lang>_sentence_patterns_<level>.json`).
+Root: `pack`, `language`, `level`, `type` (`sentence_patterns`), `version` and
+`groups[]` (same shape as the reading texts). A group has `id`, `title`,
+`level` and `patterns[]`; a pattern has `id`, `pattern` (template with a `{X}`
+placeholder), `example`, `variations[]` (exactly 3 strings per pattern with
+identical positions across all eight languages) and an optional `note`.
+`title` and `note` are written in the target language. Unknown fields inside a
+pattern entry are an error (typo protection). The schema carries no audio. IDs
+are pinned under `sentence_patterns/<level>` (currently 3 groups with 7 patterns
+per language: `want_01`, `have_01`, `where_01`, `cost_01`, `from_01`, `live_01`,
+`work_01`).
+
 ## Course pack format (Ticket #108)
 
 The build pipeline creates **one ZIP per course** (language + CEFR level):
