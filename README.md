@@ -273,21 +273,21 @@ key is `<verbId>_<tense>_<person>` (e.g. `to_be_present_0`);
 }
 ```
 
-### IPA and tags (Ticket #148; IPA data since Ticket #149)
+### IPA and tags (Ticket #148; IPA data since Ticket #149, tags since Ticket #153)
 
-One required and two optional fields extend every vocabulary entry – all four
-categories (`nouns`, `functions`, `adjectives`, `verbs`):
+Three fields extend every vocabulary entry – all four categories (`nouns`,
+`functions`, `adjectives`, `verbs`):
 
 | Field | Categories | Required | Content |
 | --- | --- | --- | --- |
 | `ipa` | all four | yes (Ticket #149) | Phonetic transcription (IPA) of the lemma (verb: infinitive), e.g. `"ˈman"`. |
 | `ipa_plural` | nouns only | no | IPA of the plural form, flat like `plural` / `plural_audio`, e.g. `"ˈmɛnɐ"`. |
-| `tags` | all four | no | Object with exactly the three keys `topic`, `freq`, `sublevel` (see below). |
+| `tags` | all four | yes (Ticket #153) | Object with exactly the three keys `topic`, `freq`, `sublevel` (see below). |
 
-`ipa` is **mandatory** since Ticket #149: every one of the 311 lemmas per
-language carries a non-empty IPA string. `ipa_plural` and `tags` stay
-**optional** – `ipa_plural` is currently empty everywhere, `tags` are filled in
-ticket #153. If `tags` is present, **all three** keys are mandatory –
+`ipa` is **mandatory** since Ticket #149, `tags` is **mandatory** since Ticket
+#153: every one of the 311 lemmas per language carries a non-empty IPA string
+and a complete tag object. `ipa_plural` stays **optional** and is currently
+empty everywhere. If `tags` is present, **all three** keys are mandatory –
 half-filled tags are a validation error.
 
 `tags.topic` – exactly one of these 16 language-independent values:
@@ -316,8 +316,9 @@ half-filled tags are a validation error.
 
 All field names and values are English and lower case, like `group`. The
 values are language-independent – every language file uses the same tags for
-the same `id`. Assignment of the individual words is done in ticket #153, not
-here.
+the same `id`. The assignment per `id` was made once for all eight languages
+in ticket #153 (see "Tags (Ticket #153)" below); the validator enforces the
+equality across languages.
 
 #### Example entries
 
@@ -374,14 +375,70 @@ blocks): `"ipa": "zaɪn"`, `"tags": { "topic": "grammar", "freq": "high",
 
 - `ipa`: required in all four categories and a non-empty string; `ipa_plural`
   (nouns only): non-empty string when present.
-- `tags`: object with exactly `topic`, `freq`, `sublevel`; each value must be
-  in the lists above; missing key and unknown key are errors.
+- `tags`: required in all four categories (Ticket #153) and an object with
+  exactly `topic`, `freq`, `sublevel`; each value must be in the lists above;
+  missing key and unknown key are errors.
+- Same tags per `id` across all languages: `_checkCrossLanguageTags` compares
+  the signature `topic|freq|sublevel` per `<category>/<level>/<id>` and
+  reports a language whose tags differ from the majority.
 - Unknown fields in an entry are an error (typo protection) – the allowed
   fields are `requiredEntryFields` plus `optionalEntryFields` per category.
-- Verbs: `ipa` is a required root key and `tags` an allowed optional root key
-  next to `infinitive` and the tense blocks; any other root key is still an
-  error.
+- Verbs: `ipa` and `tags` are required root keys next to `infinitive` and the
+  tense blocks; any other root key is still an error.
 - `tools/id_baseline.json` stays unchanged (no ID changes).
+
+### Tags (Ticket #153)
+
+Data part of the ticket #148 contract: every lemma of the four categories
+carries `tags` (`topic`, `freq`, `sublevel`) right after `ipa`. The assignment
+is made once per `id` for all eight languages – 311 entries per language,
+2.488 tag objects in total, no ID changed, no version bump.
+
+Rules used for the assignment:
+
+- `topic` follows the meaning of the lemma, not the coarse `group`: `work_09`
+  … `work_15` (`der Tag` … `der Abend`) are `time`, `leisure_05` (`das Wetter`)
+  is `weather`, `leisure_10` / `leisure_15` (`das Fahrrad`, `die Straße`) are
+  `transport`, `leisure_11` … `leisure_14` (`der See`, `der Berg`, `die Stadt`,
+  `das Land`) are `nature`; family words (`people_04`, `people_07` …
+  `people_12`) are `family`.
+- Adjectives: size / quality / state / senses keep `description`, except the
+  weather words (`warm`, `kalt`, `heiß`, `kühl`, `nass`, `trocken` → `weather`),
+  health (`gesund`, `krank`, `müde` → `health`), food taste (`hungrig`,
+  `durstig`, `lecker`, `süß`, `salzig`, `sauer` → `food`) and the two marital
+  status words (`verheiratet`, `ledig` → `people`); `früh` / `spät` are `time`,
+  `freundlich` / `nett` are `people`.
+- Verbs: auxiliaries and modals (`to_be`, `to_have`, `to_can`, `to_must`,
+  `to_should`, `to_want`, `to_be_allowed_to`, `to_need`) are `grammar`;
+  full verbs take the topic of their main context (`to_eat` → `food`,
+  `to_live` → `home`, `to_work` → `work`, `to_read` → `leisure`,
+  `to_go` / `to_come` → `transport`, `to_help` / `to_speak` /
+  `to_understand` → `people`, `to_begin` / `to_end` → `time`, `to_like` →
+  `feelings`, `to_find` / `to_see` → `description`).
+- `freq`: `high` for the core A1 inventory (numbers up to ten, weekdays,
+  seasons, colours, core verbs, family), `medium` for the extended A1
+  inventory (months, derived time phrases, colours beyond the basic six),
+  `low` only for rare items (`home_16` `der Balkon`, `time_10` `Mitternacht`,
+  `weekday_09` `der Werktag`, `quality_11` `hässlich`, `quality_13`
+  `langweilig`, `size_09` `schmal`, `state_09` `besetzt`).
+- `sublevel`: `a1_1` for the early A1 inventory (221 entries), `a1_2` for what
+  follows (90 entries) – months, the `im <season>` phrases, abstract and
+  derived vocabulary.
+
+Result per language: `topic` – time 60, description 52, grammar 52, food 26,
+home 21, numbers 20, people 15, work 14, colours 12, leisure 9, family 7,
+weather 7, feelings 5, nature 4, transport 4, health 3; `freq` – high 168,
+medium 136, low 7; `sublevel` – `a1_1` 221, `a1_2` 90.
+
+#### Validation (tools/validate_packs.dart)
+
+- `tags`: mandatory in all four categories (entry field and verb root key),
+  values from the fixed lists; missing or unknown key is an error.
+- Cross-language equality: `_tagSignature` (`topic|freq|sublevel`),
+  `_collectTagSignature` and `_checkCrossLanguageTags` compare each
+  `<category>/<level>/<id>` across all validated languages; a language that
+  deviates from the majority is an error.
+- No ID changes: `tools/id_baseline.json` stays unchanged.
 
 ### Morphology (Ticket #151)
 

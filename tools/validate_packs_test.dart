@@ -95,6 +95,7 @@ void _writeRepo(Directory root, String lang) {
       'group': '$category-group',
       'word': word,
       'ipa': 'ˈman',
+      'tags': {'topic': 'people', 'freq': 'high', 'sublevel': 'a1_1'},
       'examples': ['Beispiel eins', 'Beispiel zwei'],
       'audio': {'male': '${base}_m.mp3', 'female': '${base}_f.mp3'},
       'examples_audio': {
@@ -251,6 +252,7 @@ void _writeRepo(Directory root, String lang) {
       {
         'infinitive': 'sein',
         'ipa': 'zaɪ̯n',
+        'tags': {'topic': 'grammar', 'freq': 'high', 'sublevel': 'a1_1'},
         'conjugation_type': 'irregular',
         if (lang == 'de') 'separation': 'none',
         ...tenses,
@@ -953,6 +955,56 @@ Future<void> main() async {
     final result = await _runValidator(root, ['--lang', 'de']);
     _expectExit(result, 1);
     _expectOut(result, 'unbekanntes Feld');
+  });
+
+  await _test('Ticket #153: fehlendes tags im Eintrag wird erkannt', () async {
+    final root = await _fixture(['de']);
+    final file =
+        File('${root.path}/packs_de/language_dict/de_nouns/de_nouns_a1.json');
+    final doc = _readJson(file);
+    ((doc['entries'] as List).first as Map<String, dynamic>).remove('tags');
+    _writeJson(file, doc);
+    final result = await _runValidator(root, ['--lang', 'de']);
+    _expectExit(result, 1);
+    _expectOut(result, 'entries[0].tags');
+    _expectOut(result, 'Pflichtfeld fehlt');
+  });
+
+  await _test('Ticket #153: fehlendes tags bei Verben wird erkannt', () async {
+    final root = await _fixture(['de']);
+    final file = File('${root.path}/packs_de/language_dict/de_verbs/'
+        'de_verbs_a1/de_to_be.json');
+    final doc = _readJson(file);
+    doc.remove('tags');
+    _writeJson(file, doc);
+    final result = await _runValidator(root, ['--lang', 'de']);
+    _expectExit(result, 1);
+    _expectOut(result, 'Pflichtfeld fehlt (Tags, Ticket #153)');
+  });
+
+  await _test('Ticket #153: gleiche Tags in zwei Sprachen sind gueltig',
+      () async {
+    final root = await _fixture(['de', 'fr']);
+    final result = await _runValidator(root, ['--lang', 'de', '--lang', 'fr']);
+    _expectExit(result, 0);
+  });
+
+  await _test('Ticket #153: abweichende Tags zwischen Sprachen werden erkannt',
+      () async {
+    final root = await _fixture(['de', 'fr']);
+    final file =
+        File('${root.path}/packs_fr/language_dict/fr_nouns/fr_nouns_a1.json');
+    final doc = _readJson(file);
+    ((doc['entries'] as List).first as Map<String, dynamic>)['tags'] = {
+      'topic': 'family',
+      'freq': 'low',
+      'sublevel': 'a1_2',
+    };
+    _writeJson(file, doc);
+    final result = await _runValidator(root, ['--lang', 'de', '--lang', 'fr']);
+    _expectExit(result, 1);
+    _expectOut(result, 'Tags weichen von den anderen Sprachen ab');
+    _expectOut(result, 'nouns/a1/people_01');
   });
 
   stdout.writeln('');

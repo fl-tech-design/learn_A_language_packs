@@ -25,9 +25,11 @@
 //  - IDs muessen ueber alle Sprachen identisch sein und duerfen sich ohne
 //    `--update-baseline` nicht aendern (tools/id_baseline.json)
 //  - `ipa` ist Pflicht in allen vier Kategorien (Sammel-Eintraege und Verben;
-//    Daten aus Ticket #149), `ipa_plural` (nur Nomen) und `tags` (Ticket #148)
-//    sind optional; `tags` ist ein Objekt mit genau `topic`, `freq`, `sublevel`
-//    und festen Wertelisten
+//    Daten aus Ticket #149), `ipa_plural` (nur Nomen) ist optional; `tags`
+//    (Datenvertrag Ticket #148, Daten und Pflicht seit Ticket #153) ist in
+//    allen vier Kategorien Pflicht und ein Objekt mit genau `topic`, `freq`,
+//    `sublevel` und festen Wertelisten; die Tags muessen je ID ueber alle
+//    Sprachen identisch sein
 //  - Listenfelder aus Ticket #152 sind optional: `collocations` (Nomen, Verben;
 //    genau 2 Eintraege), `word_family` (Verben; 2-3), `synonyms` (Adjektive,
 //    Verben; 1-2), `antonyms` (Verben; 1-2) - je nicht-leere Strings in der
@@ -49,11 +51,11 @@ const List<String> tenseNames = ['past', 'present', 'future'];
 const List<String> defaultVoices = ['male', 'female'];
 
 /// Pflichtfelder je Eintrag (Sammel-Kategorien). `ipa` ist seit Ticket #149
-/// Pflicht (Datenvertrag aus Ticket #148).
+/// Pflicht (Datenvertrag aus Ticket #148), `tags` seit Ticket #153.
 const Map<String, List<String>> requiredEntryFields = {
-  'nouns': ['id', 'group', 'word', 'ipa', 'examples', 'audio', 'examples_audio'],
-  'functions': ['id', 'group', 'word', 'ipa', 'examples', 'audio', 'examples_audio'],
-  'adjectives': ['id', 'group', 'word', 'ipa', 'examples', 'audio', 'examples_audio'],
+  'nouns': ['id', 'group', 'word', 'ipa', 'tags', 'examples', 'audio', 'examples_audio'],
+  'functions': ['id', 'group', 'word', 'ipa', 'tags', 'examples', 'audio', 'examples_audio'],
+  'adjectives': ['id', 'group', 'word', 'ipa', 'tags', 'examples', 'audio', 'examples_audio'],
 };
 
 /// Optional zulaessige Felder (fehlend = in Ordnung). `gender` und
@@ -65,18 +67,16 @@ const Map<String, List<String>> optionalEntryFields = {
     'plural_audio',
     'note',
     'ipa_plural',
-    'tags',
     'gender',
     'plural_type',
     'collocations',
   ],
-  'functions': ['note', 'tags'],
+  'functions': ['note'],
   'adjectives': [
     'opposite',
     'comparative',
     'superlative',
     'note',
-    'tags',
     'synonyms',
   ],
 };
@@ -130,16 +130,15 @@ const List<String> allowedSeparations = ['separable', 'inseparable', 'none'];
 const List<String> languagesWithSeparation = ['de'];
 
 /// Pflicht-Wurzel-Feld bei Verben (Einzeldatei-Format); neben `infinitive`
-/// und den Zeitformen. `ipa` ist seit Ticket #149 Pflicht.
-const List<String> requiredVerbFields = ['ipa'];
+/// und den Zeitformen. `ipa` ist seit Ticket #149 Pflicht, `tags` seit #153.
+const List<String> requiredVerbFields = ['ipa', 'tags'];
 
 /// Optionale Wurzel-Felder bei Verben (Einzeldatei-Format, Ticket #148).
-/// `ipa` ist seit Ticket #149 Pflicht (siehe `requiredVerbFields`).
-/// `conjugation_type` und `separation` sind faktisch Pflicht (Ticket #151),
-/// stehen aber hier, weil `separation` nur in [languagesWithSeparation]
-/// vorkommt.
+/// `ipa` ist seit Ticket #149 Pflicht (siehe `requiredVerbFields`), `tags`
+/// seit Ticket #153. `conjugation_type` und `separation` sind faktisch
+/// Pflicht (Ticket #151), stehen aber hier, weil `separation` nur in
+/// [languagesWithSeparation] vorkommt.
 const List<String> optionalVerbFields = [
-  'tags',
   'conjugation_type',
   'separation',
   'collocations',
@@ -280,11 +279,13 @@ Future<void> main(List<String> args) async {
 
   final report = Report();
   final ids = <String, Map<String, Set<String>>>{};
+  final tagSigs = <String, Map<String, String>>{};
 
   for (final lang in langs) {
-    await _validateRepo(root, lang, report, ids);
+    await _validateRepo(root, lang, report, ids, tagSigs);
   }
   _checkCrossLanguage(langs, ids, report);
+  _checkCrossLanguageTags(langs, tagSigs, report);
 
   final baselineFile = baselineOverride.isNotEmpty
       ? File(baselineOverride)
@@ -418,7 +419,8 @@ void _printReport(Report report, List<String> langs) {
 String _baseName(String p) => p.replaceAll('\\', '/').split('/').last;
 
 Future<void> _validateRepo(Directory root, String lang, Report report,
-    Map<String, Map<String, Set<String>>> ids) async {
+    Map<String, Map<String, Set<String>>> ids,
+    Map<String, Map<String, String>> tagSigs) async {
   final repo = Directory('${root.path}/packs_$lang');
   if (!repo.existsSync()) {
     report.error('packs_$lang', '', 'Sprach-Repo fehlt');
@@ -426,13 +428,13 @@ Future<void> _validateRepo(Directory root, String lang, Report report,
   }
   _validateLayout(repo.path, lang, report);
   for (final category in ['nouns', 'functions']) {
-    _validateCollection(repo.path, lang, category, report, ids);
+    _validateCollection(repo.path, lang, category, report, ids, tagSigs);
   }
-  _validateAdjectives(repo.path, lang, report, ids);
+  _validateAdjectives(repo.path, lang, report, ids, tagSigs);
   _validateDialogues(repo.path, lang, report, ids);
   _validateReadingTexts(repo.path, lang, report, ids);
   _validateSentencePatterns(repo.path, lang, report, ids);
-  _validateVerbs(repo.path, lang, report, ids);
+  _validateVerbs(repo.path, lang, report, ids, tagSigs);
   _validateManifest(repo.path, lang, report);
   _checkVoiceCoverage(repo.path, lang, report);
 }
@@ -493,6 +495,9 @@ void _validateRequiredFields(Report report, String rel, String where,
   _requireNonEmptyString(report, rel, where, entry, 'group');
   _requireNonEmptyString(report, rel, where, entry, 'word');
   _requireNonEmptyString(report, rel, where, entry, 'ipa');
+  if (entry.containsKey('tags')) {
+    _validateTags(report, rel, '$where.tags', entry['tags']);
+  }
   final examples = entry['examples'];
   if (examples != null && examples is! List) {
     report.error(rel, '$where.examples',
@@ -527,8 +532,6 @@ void _validateRequiredFields(Report report, String rel, String where,
         report.error(rel, '$where.$field',
             'nicht-leerer String erwartet (Lautschrift, Ticket #148)');
       }
-    } else if (field == 'tags') {
-      _validateTags(report, rel, '$where.tags', value);
     }
   }
   final word = entry['word'];
@@ -539,7 +542,8 @@ void _validateRequiredFields(Report report, String rel, String where,
 }
 
 /// Prueft `tags` (Ticket #148): Objekt mit genau `topic`, `freq`, `sublevel`
-/// und Werte aus den festen Listen. Alle drei Schluessel sind Pflicht.
+/// und Werte aus den festen Listen. Alle drei Schluessel sind Pflicht; `tags`
+/// selbst ist seit Ticket #153 Pflichtfeld in allen vier Kategorien.
 void _validateTags(Report report, String rel, String where, Object? value) {
   report.check();
   if (value is! Map) {
@@ -800,7 +804,8 @@ void _validateAudioMap(Report report, String repoPath, String rel, String where,
 }
 
 void _validateCollection(String repoPath, String lang, String category,
-    Report report, Map<String, Map<String, Set<String>>> ids) {
+    Report report, Map<String, Map<String, Set<String>>> ids,
+    Map<String, Map<String, String>> tagSigs) {
   final relDir = 'packs_$lang/language_dict/${lang}_$category';
   final dir = Directory('$repoPath/language_dict/${lang}_$category');
   report.check();
@@ -878,13 +883,16 @@ void _validateCollection(String repoPath, String lang, String category,
           seen[text] = where;
           idSet.add(text);
         }
+        _collectTagSignature(
+            tagSigs, '$category/$level/$text', lang, entry['tags']);
       }
     }
   }
 }
 
 void _validateAdjectives(String repoPath, String lang, Report report,
-    Map<String, Map<String, Set<String>>> ids) {
+    Map<String, Map<String, Set<String>>> ids,
+    Map<String, Map<String, String>> tagSigs) {
   final relDir = 'packs_$lang/language_dict/${lang}_adjectives';
   final dir = Directory('$repoPath/language_dict/${lang}_adjectives');
   report.check();
@@ -954,6 +962,8 @@ void _validateAdjectives(String repoPath, String lang, Report report,
           seen[text] = where;
           idSet.add(text);
         }
+        _collectTagSignature(
+            tagSigs, 'adjectives/$level/$text', lang, value['tags']);
       }
     }
   }
@@ -1404,7 +1414,8 @@ void _validateSentencePatterns(String repoPath, String lang, Report report,
 }
 
 void _validateVerbs(String repoPath, String lang, Report report,
-    Map<String, Map<String, Set<String>>> ids) {
+    Map<String, Map<String, Set<String>>> ids,
+    Map<String, Map<String, String>> tagSigs) {
   final relDir = 'packs_$lang/language_dict/${lang}_verbs';
   final dir = Directory('$repoPath/language_dict/${lang}_verbs');
   report.check();
@@ -1460,6 +1471,10 @@ void _validateVerbs(String repoPath, String lang, Report report,
         report.error(rel, 'ipa',
             'nicht-leerer String erwartet (Lautschrift, Ticket #149)');
       }
+      report.check();
+      if (!doc.containsKey('tags')) {
+        report.error(rel, 'tags', 'Pflichtfeld fehlt (Tags, Ticket #153)');
+      }
       _validateVerbMorphology(report, rel, doc, lang);
       for (final tense in tenseNames) {
         report.check();
@@ -1480,12 +1495,8 @@ void _validateVerbs(String repoPath, String lang, Report report,
               '${optionalVerbFields.join(', ')})');
         }
       }
-      for (final field in optionalVerbFields) {
-        final value = doc[field];
-        if (value == null) continue;
-        if (field == 'tags') {
-          _validateTags(report, rel, 'tags', value);
-        }
+      if (doc.containsKey('tags')) {
+        _validateTags(report, rel, 'tags', doc['tags']);
       }
       final infinitive = doc[infinitiveKey];
       _validateTextListFields(report, rel, '', doc,
@@ -1511,6 +1522,7 @@ void _validateVerbs(String repoPath, String lang, Report report,
       final byLang =
           ids.putIfAbsent('verbs/$level', () => <String, Set<String>>{});
       byLang.putIfAbsent(lang, () => <String>{}).add(id);
+      _collectTagSignature(tagSigs, 'verbs/$level/$id', lang, doc['tags']);
     }
   }
 }
@@ -1729,6 +1741,58 @@ void _checkCrossLanguage(List<String> langs,
             '${missing.length} ID(s) fehlen gegenueber den anderen Sprachen, '
             'z. B. ${_first(missing)}');
       }
+    }
+  }
+}
+
+/// Signatur der Tags eines Eintrags (Ticket #153): `topic|freq|sublevel`.
+/// Leerer String, wenn `tags` fehlt oder kein Objekt ist (Fehler meldet
+/// `_validateTags`).
+String _tagSignature(Object? tags) {
+  if (tags is! Map) return '';
+  return '${tags['topic']}|${tags['freq']}|${tags['sublevel']}';
+}
+
+/// Sammelt die Tag-Signatur je `<kategorie>/<level>/<id>` und Sprache
+/// (Ticket #153); `_checkCrossLanguageTags` vergleicht sie danach.
+void _collectTagSignature(Map<String, Map<String, String>> tagSigs,
+    String key, String lang, Object? tags) {
+  tagSigs.putIfAbsent(key, () => <String, String>{})[lang] = _tagSignature(tags);
+}
+
+/// Prueft, dass dieselbe ID in allen Sprachen dieselben Tags traegt
+/// (Ticket #153). Massgeblich ist die Signatur der Mehrheit der Sprachen;
+/// abweichende Sprachen werden als Fehler gemeldet.
+void _checkCrossLanguageTags(List<String> langs,
+    Map<String, Map<String, String>> tagSigs, Report report) {
+  final keys = tagSigs.keys.toList()..sort();
+  for (final key in keys) {
+    final byLang = tagSigs[key]!;
+    final counts = <String, int>{};
+    for (final lang in langs) {
+      final sig = byLang[lang];
+      if (sig == null) continue;
+      counts[sig] = (counts[sig] ?? 0) + 1;
+    }
+    var expected = '';
+    var best = -1;
+    for (final lang in langs) {
+      final sig = byLang[lang];
+      if (sig == null) continue;
+      final count = counts[sig] ?? 0;
+      if (count > best) {
+        best = count;
+        expected = sig;
+      }
+    }
+    if (best < 0) continue;
+    for (final lang in langs) {
+      final sig = byLang[lang];
+      if (sig == null || sig == expected) continue;
+      report.check();
+      report.error('packs_$lang', key,
+          'Tags weichen von den anderen Sprachen ab: erwartet "$expected", '
+          'gefunden "$sig"');
     }
   }
 }
