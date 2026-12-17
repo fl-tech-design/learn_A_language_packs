@@ -273,19 +273,21 @@ key is `<verbId>_<tense>_<person>` (e.g. `to_be_present_0`);
 }
 ```
 
-### IPA and tags (Ticket #148)
+### IPA and tags (Ticket #148; IPA data since Ticket #149)
 
-Two optional fields extend every vocabulary entry – all four categories
-(`nouns`, `functions`, `adjectives`, `verbs`) may carry them:
+One required and two optional fields extend every vocabulary entry – all four
+categories (`nouns`, `functions`, `adjectives`, `verbs`):
 
-| Field | Categories | Content |
-| --- | --- | --- |
-| `ipa` | all four | Phonetic transcription (IPA) of the lemma (verb: infinitive), e.g. `"ˈman"`. |
-| `ipa_plural` | nouns only | IPA of the plural form, flat like `plural` / `plural_audio`, e.g. `"ˈmɛnɐ"`. |
-| `tags` | all four | Object with exactly the three keys `topic`, `freq`, `sublevel` (see below). |
+| Field | Categories | Required | Content |
+| --- | --- | --- | --- |
+| `ipa` | all four | yes (Ticket #149) | Phonetic transcription (IPA) of the lemma (verb: infinitive), e.g. `"ˈman"`. |
+| `ipa_plural` | nouns only | no | IPA of the plural form, flat like `plural` / `plural_audio`, e.g. `"ˈmɛnɐ"`. |
+| `tags` | all four | no | Object with exactly the three keys `topic`, `freq`, `sublevel` (see below). |
 
-Both fields are **optional**: no entry has to carry them yet (tickets #149 and
-#153 fill them in). If `tags` is present, **all three** keys are mandatory –
+`ipa` is **mandatory** since Ticket #149: every one of the 311 lemmas per
+language carries a non-empty IPA string. `ipa_plural` and `tags` stay
+**optional** – `ipa_plural` is currently empty everywhere, `tags` are filled in
+ticket #153. If `tags` is present, **all three** keys are mandatory –
 half-filled tags are a validation error.
 
 `tags.topic` – exactly one of these 16 language-independent values:
@@ -346,15 +348,39 @@ Verb (`de_verbs/de_verbs_a1/de_to_be.json`, next to `infinitive` and the tense
 blocks): `"ipa": "zaɪn"`, `"tags": { "topic": "grammar", "freq": "high",
 "sublevel": "a1_1" }`.
 
+#### IPA conventions (Ticket #149)
+
+- Stress: primary stress marked with `ˈ` before the stressed syllable (no
+  stress marks on monosyllabic single words; French has none at all – stress
+  is phrase-final and predictable there).
+- Lemma: `ipa` transcribes the lemma **without** the article (`der Mann` →
+  `man`); parenthetical hints (`ihr (Plural)`, `the friend (female)`) and
+  punctuation (`?`, `¿ … ?`) are not transcribed.
+- Alternatives: entries with ` / ` in `word` carry both alternatives separated
+  by ` / ` (`to / after` → `tuː / ˈɑːftə`).
+- English verbs include the infinitive marker as written in `infinitive`
+  (`to be` → `tə biː`; `must` → `mʌst`).
+- Variant per language: `en` British English (RP), `es` Castilian (θ),
+  `pt` Brazilian Portuguese (matches the pt audio, Kokoro language code `p`),
+  `de` Standard German (r as ʁ / vocalised ɐ̯), `fr` modern Standard French,
+  `it` Standard Italian (gemination marked), `ru` Standard Russian with
+  unstressed-vowel reduction, `el` Standard Modern Greek.
+- Source: espeak-ng 1.51 (`--ipa`) as a raw proposal, then curated and
+  corrected per language by hand (offline, no additional packages). The raw
+  espeak-ng output alone was not usable (e.g. Greek, Russian word-final
+  vowels, German `kurz`).
+
 #### Validation (tools/validate_packs.dart)
 
-- `ipa` / `ipa_plural`: non-empty string.
+- `ipa`: required in all four categories and a non-empty string; `ipa_plural`
+  (nouns only): non-empty string when present.
 - `tags`: object with exactly `topic`, `freq`, `sublevel`; each value must be
   in the lists above; missing key and unknown key are errors.
 - Unknown fields in an entry are an error (typo protection) – the allowed
   fields are `requiredEntryFields` plus `optionalEntryFields` per category.
-- Verbs: `ipa` and `tags` are allowed root keys next to `infinitive` and the
-  tense blocks; any other root key is still an error.
+- Verbs: `ipa` is a required root key and `tags` an allowed optional root key
+  next to `infinitive` and the tense blocks; any other root key is still an
+  error.
 - `tools/id_baseline.json` stays unchanged (no ID changes).
 
 ### Dialogues (Ticket #134)

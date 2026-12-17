@@ -93,6 +93,7 @@ void _writeRepo(Directory root, String lang) {
       'id': id,
       'group': '$category-group',
       'word': word,
+      'ipa': 'ˈman',
       'examples': ['Beispiel eins', 'Beispiel zwei'],
       'audio': {'male': '${base}_m.mp3', 'female': '${base}_f.mp3'},
       'examples_audio': {
@@ -208,7 +209,7 @@ void _writeRepo(Directory root, String lang) {
   _writeJson(
       File('${root.path}/$dict/${lang}_verbs/${lang}_verbs_a1/'
           '${lang}_to_be.json'),
-      {'infinitive': 'sein', ...tenses});
+      {'infinitive': 'sein', 'ipa': 'zaɪ̯n', ...tenses});
 
   _writeJson(File('${root.path}/packs_$lang/manifest/manifest.json'), {
     'schema_version': 2,
@@ -508,6 +509,30 @@ Future<void> main() async {
     _expectOut(result, 'unbekanntes Feld');
   });
 
+  await _test('Ticket #149: fehlendes ipa im Eintrag wird erkannt', () async {
+    final root = await _fixture(['de']);
+    final file = File(
+        '${root.path}/packs_de/language_dict/de_nouns/de_nouns_a1.json');
+    final doc = _readJson(file);
+    ((doc['entries'] as List).first as Map<String, dynamic>).remove('ipa');
+    _writeJson(file, doc);
+    final result = await _runValidator(root, ['--lang', 'de']);
+    _expectExit(result, 1);
+    _expectOut(result, 'Pflichtfeld fehlt');
+  });
+
+  await _test('Ticket #149: fehlendes ipa bei Verben wird erkannt', () async {
+    final root = await _fixture(['de']);
+    final file = File('${root.path}/packs_de/language_dict/de_verbs/'
+        'de_verbs_a1/de_to_be.json');
+    final doc = _readJson(file);
+    doc.remove('ipa');
+    _writeJson(file, doc);
+    final result = await _runValidator(root, ['--lang', 'de']);
+    _expectExit(result, 1);
+    _expectOut(result, 'Pflichtfeld fehlt (Lautschrift, Ticket #149)');
+  });
+
   await _test('Ticket #148: ipa muss ein nicht-leerer String sein', () async {
     final root = await _fixture(['de']);
     final file = File(
@@ -517,7 +542,7 @@ Future<void> main() async {
     _writeJson(file, doc);
     final result = await _runValidator(root, ['--lang', 'de']);
     _expectExit(result, 1);
-    _expectOut(result, 'nicht-leerer String erwartet (Lautschrift');
+    _expectOut(result, 'nicht-leerer String erwartet');
   });
 
   await _test('Ticket #148: unbekannter Wurzel-Schluessel bei Verben',

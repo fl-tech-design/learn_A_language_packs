@@ -24,8 +24,10 @@
 //  - Leerer Audio-String "" = bewusst kein Audio (kein Fehler)
 //  - IDs muessen ueber alle Sprachen identisch sein und duerfen sich ohne
 //    `--update-baseline` nicht aendern (tools/id_baseline.json)
-//  - `ipa`/`ipa_plural` und `tags` (Ticket #148) sind optional; `tags` ist ein
-//    Objekt mit genau `topic`, `freq`, `sublevel` und festen Wertelisten
+//  - `ipa` ist Pflicht in allen vier Kategorien (Sammel-Eintraege und Verben;
+//    Daten aus Ticket #149), `ipa_plural` (nur Nomen) und `tags` (Ticket #148)
+//    sind optional; `tags` ist ein Objekt mit genau `topic`, `freq`, `sublevel`
+//    und festen Wertelisten
 //  - Unbekannte Felder in Eintraegen sind ein Fehler (Tippfehler-Schutz)
 
 import 'dart:convert';
@@ -37,18 +39,19 @@ const String infinitiveKey = 'infinitive';
 const List<String> tenseNames = ['past', 'present', 'future'];
 const List<String> defaultVoices = ['male', 'female'];
 
-/// Pflichtfelder je Eintrag (Sammel-Kategorien).
+/// Pflichtfelder je Eintrag (Sammel-Kategorien). `ipa` ist seit Ticket #149
+/// Pflicht (Datenvertrag aus Ticket #148).
 const Map<String, List<String>> requiredEntryFields = {
-  'nouns': ['id', 'group', 'word', 'examples', 'audio', 'examples_audio'],
-  'functions': ['id', 'group', 'word', 'examples', 'audio', 'examples_audio'],
-  'adjectives': ['id', 'group', 'word', 'examples', 'audio', 'examples_audio'],
+  'nouns': ['id', 'group', 'word', 'ipa', 'examples', 'audio', 'examples_audio'],
+  'functions': ['id', 'group', 'word', 'ipa', 'examples', 'audio', 'examples_audio'],
+  'adjectives': ['id', 'group', 'word', 'ipa', 'examples', 'audio', 'examples_audio'],
 };
 
 /// Optional zulaessige Felder (fehlend = in Ordnung).
 const Map<String, List<String>> optionalEntryFields = {
-  'nouns': ['plural', 'plural_audio', 'note', 'ipa', 'ipa_plural', 'tags'],
-  'functions': ['note', 'ipa', 'tags'],
-  'adjectives': ['opposite', 'comparative', 'superlative', 'note', 'ipa', 'tags'],
+  'nouns': ['plural', 'plural_audio', 'note', 'ipa_plural', 'tags'],
+  'functions': ['note', 'tags'],
+  'adjectives': ['opposite', 'comparative', 'superlative', 'note', 'tags'],
 };
 
 /// Erlaubte Werte der Tag-Felder (Ticket #148); sprachuebergreifend, klein.
@@ -74,8 +77,13 @@ const List<String> allowedTopics = [
 const List<String> allowedFreqs = ['high', 'medium', 'low'];
 const List<String> allowedSublevels = ['a1_1', 'a1_2'];
 
+/// Pflicht-Wurzel-Feld bei Verben (Einzeldatei-Format); neben `infinitive`
+/// und den Zeitformen. `ipa` ist seit Ticket #149 Pflicht.
+const List<String> requiredVerbFields = ['ipa'];
+
 /// Optionale Wurzel-Felder bei Verben (Einzeldatei-Format, Ticket #148).
-const List<String> optionalVerbFields = ['ipa', 'tags'];
+/// `ipa` ist seit Ticket #149 Pflicht (siehe `requiredVerbFields`).
+const List<String> optionalVerbFields = ['tags'];
 
 /// Pflichtstimmen je Sprache+Kategorie; alles andere: [defaultVoices].
 ///
@@ -404,6 +412,7 @@ void _validateRequiredFields(Report report, String rel, String where,
   _requireNonEmptyString(report, rel, where, entry, 'id');
   _requireNonEmptyString(report, rel, where, entry, 'group');
   _requireNonEmptyString(report, rel, where, entry, 'word');
+  _requireNonEmptyString(report, rel, where, entry, 'ipa');
   final examples = entry['examples'];
   if (examples != null && examples is! List) {
     report.error(rel, '$where.examples',
@@ -432,7 +441,7 @@ void _validateRequiredFields(Report report, String rel, String where,
             field == 'superlative') &&
         !_isNonEmptyString(value)) {
       report.error(rel, '$where.$field', 'nicht-leerer String erwartet');
-    } else if (field == 'ipa' || field == 'ipa_plural') {
+    } else if (field == 'ipa_plural') {
       report.check();
       if (!_isNonEmptyString(value)) {
         report.error(rel, '$where.$field',
@@ -1083,6 +1092,13 @@ void _validateVerbs(String repoPath, String lang, Report report,
         report.error(
             rel, infinitiveKey, 'nicht-leerer String (Infinitiv) erwartet');
       }
+      report.check();
+      if (!doc.containsKey('ipa')) {
+        report.error(rel, 'ipa', 'Pflichtfeld fehlt (Lautschrift, Ticket #149)');
+      } else if (!_isNonEmptyString(doc['ipa'])) {
+        report.error(rel, 'ipa',
+            'nicht-leerer String erwartet (Lautschrift, Ticket #149)');
+      }
       for (final tense in tenseNames) {
         report.check();
         if (!doc.containsKey(tense)) {
@@ -1093,9 +1109,11 @@ void _validateVerbs(String repoPath, String lang, Report report,
         report.check();
         if (key != infinitiveKey &&
             !tenseNames.contains(key) &&
+            !requiredVerbFields.contains(key) &&
             !optionalVerbFields.contains(key)) {
           report.error(rel, key,
               'unerwarteter Schluessel (erwartet: $infinitiveKey, '
+              '${requiredVerbFields.join(', ')}, '
               '${tenseNames.join(', ')}, '
               '${optionalVerbFields.join(', ')})');
         }
@@ -1103,13 +1121,7 @@ void _validateVerbs(String repoPath, String lang, Report report,
       for (final field in optionalVerbFields) {
         final value = doc[field];
         if (value == null) continue;
-        if (field == 'ipa') {
-          report.check();
-          if (!_isNonEmptyString(value)) {
-            report.error(rel, 'ipa',
-                'nicht-leerer String erwartet (Lautschrift, Ticket #148)');
-          }
-        } else if (field == 'tags') {
+        if (field == 'tags') {
           _validateTags(report, rel, 'tags', value);
         }
       }
