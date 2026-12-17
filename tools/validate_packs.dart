@@ -28,6 +28,10 @@
 //    Daten aus Ticket #149), `ipa_plural` (nur Nomen) und `tags` (Ticket #148)
 //    sind optional; `tags` ist ein Objekt mit genau `topic`, `freq`, `sublevel`
 //    und festen Wertelisten
+//  - Listenfelder aus Ticket #152 sind optional: `collocations` (Nomen, Verben;
+//    genau 2 Eintraege), `word_family` (Verben; 2-3), `synonyms` (Adjektive,
+//    Verben; 1-2), `antonyms` (Verben; 1-2) - je nicht-leere Strings in der
+//    Zielsprache, ohne Duplikate und ohne das Lemma selbst
 //  - Unbekannte Felder in Eintraegen sind ein Fehler (Tippfehler-Schutz)
 //  - Satzmuster (Ticket #150, `language_dict/<lang>_sentence_patterns/`):
 //    Wurzel wie Lesetexte (`pack`, `language`, `level`, `type`
@@ -64,9 +68,26 @@ const Map<String, List<String>> optionalEntryFields = {
     'tags',
     'gender',
     'plural_type',
+    'collocations',
   ],
   'functions': ['note', 'tags'],
-  'adjectives': ['opposite', 'comparative', 'superlative', 'note', 'tags'],
+  'adjectives': [
+    'opposite',
+    'comparative',
+    'superlative',
+    'note',
+    'tags',
+    'synonyms',
+  ],
+};
+
+/// Optionale Listenfelder aus Ticket #152 (Kollokationen, Wortfamilien,
+/// Synonyme, Antonyme): erlaubte Anzahl Eintraege je Feld (min, max).
+const Map<String, List<int>> optionalTextListBounds = {
+  'collocations': [2, 2],
+  'word_family': [2, 3],
+  'synonyms': [1, 2],
+  'antonyms': [1, 2],
 };
 
 /// Erlaubte Werte der Tag-Felder (Ticket #148); sprachuebergreifend, klein.
@@ -121,6 +142,10 @@ const List<String> optionalVerbFields = [
   'tags',
   'conjugation_type',
   'separation',
+  'collocations',
+  'word_family',
+  'synonyms',
+  'antonyms',
 ];
 
 /// Pflichtfelder je Satzmuster (Ticket #150). Die Satzmuster sind eine eigene
@@ -506,6 +531,10 @@ void _validateRequiredFields(Report report, String rel, String where,
       _validateTags(report, rel, '$where.tags', value);
     }
   }
+  final word = entry['word'];
+  _validateTextListFields(report, rel, where, entry,
+      _isNonEmptyString(word) ? word as String : '',
+      optionalEntryFields[category] ?? const <String>[]);
   _checkUnknownEntryFields(report, rel, where, entry, category);
 }
 
@@ -621,6 +650,51 @@ void _validateVerbMorphology(Report report, String rel,
 
 /// Meldet jedes Feld, das weder Pflicht- noch Optionalfeld der Kategorie ist
 /// (Tippfehler-Schutz, Ticket #148).
+/// Prueft die optionalen Listenfelder aus Ticket #152 (`collocations`,
+/// `word_family`, `synonyms`, `antonyms`): Liste nicht-leerer Strings in der
+/// Zielsprache, Anzahl laut [optionalTextListBounds], keine Duplikate und das
+/// Lemma nicht in der eigenen Liste. Fehlendes Feld = in Ordnung.
+void _validateTextListFields(Report report, String rel, String where,
+    Map<String, dynamic> entry, String lemma, List<String> fields) {
+  for (final field in fields) {
+    final bounds = optionalTextListBounds[field];
+    if (bounds == null) continue;
+    final value = entry[field];
+    if (value == null) continue;
+    report.check();
+    final whereField = where.isEmpty ? field : '$where.$field';
+    if (value is! List) {
+      report.error(rel, whereField, 'Liste erwartet, ist ${_typeOf(value)}');
+      continue;
+    }
+    if (value.length < bounds[0] || value.length > bounds[1]) {
+      final expected = bounds[0] == bounds[1]
+          ? '${bounds[0]} Eintraege'
+          : '${bounds[0]}-${bounds[1]} Eintraege';
+      report.error(
+          rel, whereField, '$expected erwartet, gefunden ${value.length}');
+    }
+    final seen = <String>{};
+    for (final item in value) {
+      report.check();
+      if (!_isNonEmptyString(item)) {
+        report.error(rel, whereField,
+            'nicht-leerer String erwartet, ist ${_typeOf(item)}');
+        continue;
+      }
+      final text = item as String;
+      if (!seen.add(text)) {
+        report.error(rel, whereField, 'doppelter Eintrag "$text"');
+      }
+      if (_isNonEmptyString(lemma) && text.trim() == (lemma as String).trim()) {
+        report.error(rel, whereField,
+            'Lemma "${(lemma as String).trim()}" darf nicht in der eigenen '
+            'Liste stehen');
+      }
+    }
+  }
+}
+
 void _checkUnknownEntryFields(Report report, String rel, String where,
     Map<String, dynamic> entry, String category) {
   final allowed = <String>[
@@ -1413,6 +1487,10 @@ void _validateVerbs(String repoPath, String lang, Report report,
           _validateTags(report, rel, 'tags', value);
         }
       }
+      final infinitive = doc[infinitiveKey];
+      _validateTextListFields(report, rel, '', doc,
+          _isNonEmptyString(infinitive) ? infinitive as String : '',
+          optionalVerbFields);
       for (final tense in tenseNames) {
         final value = doc[tense];
         if (value == null) continue;

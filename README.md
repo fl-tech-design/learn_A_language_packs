@@ -436,6 +436,59 @@ Verb (`de_verbs/de_verbs_a1/de_to_be.json`): `"conjugation_type": "irregular"`,
   entry fields, `conjugation_type` / `separation` allowed verb root keys.
 - No ID changes: `tools/id_baseline.json` stays unchanged.
 
+### Collocations, word families, synonyms, antonyms (Ticket #152)
+
+Four optional list fields extend the vocabulary entries. Every value is a JSON
+array of non-empty strings in the target language; the number of items is fixed
+per field (`optionalTextListBounds` in `tools/validate_packs.dart`).
+
+| Field | Category | Items | Content |
+| --- | --- | --- | --- |
+| `collocations` | nouns, verbs | exactly 2 | typical word pairings as a phrase, e.g. `["Kaffee trinken", "einen Kaffee bestellen"]` |
+| `word_family` | verbs | 2–3 | related words (lemma form, nouns with article), **without** the lemma itself, e.g. `["das Ende", "beenden"]` |
+| `synonyms` | adjectives, verbs | 1–2 | words with the same meaning in lemma form (English verbs with `to`), e.g. `["anfangen"]` |
+| `antonyms` | verbs | 1–2 | opposites in lemma form, e.g. `["schließen"]` |
+
+Adjectives keep `opposite` (single string) as their antonym; `antonyms` is
+**not allowed** on adjectives. Function words carry none of the four fields.
+A missing field is fine – the fields are optional – but as soon as a field is
+present it must be a list of non-empty, duplicate-free strings, and the lemma
+itself must not appear in its own list. An unknown field is still an error.
+
+A1 selection (identical IDs in all eight languages, `id_baseline.json`
+unchanged): `collocations` on 10 verbs (`to_begin`, `to_end`, `to_open`,
+`to_close`, `to_come`, `to_go`, `to_buy`, `to_sell`, `to_speak`, `to_work`) and
+10 nouns (`food_06`, `work_01`, `work_04`, `work_05`, `work_08`, `leisure_01`,
+`leisure_02`, `leisure_03`, `home_01`, `home_03`); `word_family` on 7 of those
+verbs (`to_end`, `to_open`, `to_close`, `to_buy`, `to_sell`, `to_speak`,
+`to_work`); `synonyms` on `to_begin`, `to_end`, `to_come`, `to_go`, `to_speak`
+and on 19 of the 20 selected adjectives; `antonyms` on the four opposite pairs
+`to_begin`/`to_end`, `to_open`/`to_close`, `to_come`/`to_go`,
+`to_buy`/`to_sell`. Where no clean counterpart exists in the A1 context the
+field is omitted **in all eight languages at the same time** (e.g. `word_family`
+for `to_begin`, `to_come`, `to_go`; `synonyms` for `state_06` `offen`/`open`).
+
+#### Example entries
+
+Verb (`de_verbs/de_verbs_a1/de_to_open.json`): `"collocations": ["die Tür
+öffnen", "das Fenster öffnen"]`, `"word_family": ["offen", "die Öffnung"]`,
+`"antonyms": ["schließen"]`.
+
+Noun (`de_nouns/de_nouns_a1.json`, `food_06`): `"collocations": ["Kaffee
+trinken", "Kaffee kochen"]`.
+
+Adjective (`de_adjectives/de_adjectives_a1.json`, `quality_10`):
+`"synonyms": ["hübsch"]` (antonym stays in `"opposite": "hässlich"`).
+
+#### Validation (tools/validate_packs.dart)
+
+- allowed entry fields: `collocations` (nouns), `synonyms` (adjectives);
+  allowed verb root keys: `collocations`, `word_family`, `synonyms`,
+  `antonyms` (`optionalEntryFields` / `optionalVerbFields`).
+- `_validateTextListFields`: list type, item count per
+  `optionalTextListBounds`, non-empty strings, no duplicates, no self reference.
+- Other categories and other fields keep rejecting these keys as unknown fields.
+
 ### Dialogues (Ticket #134)
 
 One collection file per language and level

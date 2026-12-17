@@ -811,6 +811,150 @@ Future<void> main() async {
     _expectOut(result, 'unbekannter Wert "trennbar"');
   });
 
+  await _test(
+      'Ticket #152: collocations, word_family, synonyms, antonyms gueltig',
+      () async {
+    final root = await _fixture(['de']);
+    final nounFile =
+        File('${root.path}/packs_de/language_dict/de_nouns/de_nouns_a1.json');
+    final nounDoc = _readJson(nounFile);
+    ((nounDoc['entries'] as List).first as Map<String, dynamic>)
+        ['collocations'] = ['ein junger Mann', 'der Mann im Haus'];
+    _writeJson(nounFile, nounDoc);
+    final adjFile = File('${root.path}/packs_de/language_dict/'
+        'de_adjectives/de_adjectives_a1.json');
+    final adjDoc = _readJson(adjFile);
+    (adjDoc['gross'] as Map<String, dynamic>)['synonyms'] = ['riesig'];
+    _writeJson(adjFile, adjDoc);
+    final verbFile = File('${root.path}/packs_de/language_dict/de_verbs/'
+        'de_verbs_a1/de_to_be.json');
+    final verbDoc = _readJson(verbFile);
+    verbDoc['collocations'] = ['muede sein', 'zu Hause sein'];
+    verbDoc['word_family'] = ['das Sein', 'das Wesen'];
+    verbDoc['synonyms'] = ['existieren'];
+    verbDoc['antonyms'] = ['fehlen'];
+    _writeJson(verbFile, verbDoc);
+    final result = await _runValidator(root, ['--lang', 'de']);
+    _expectExit(result, 0);
+    _expectOut(result, 'OK - keine Fehler gefunden');
+  });
+
+  await _test('Ticket #152: falsche Anzahl Kollokationen wird erkannt',
+      () async {
+    final root = await _fixture(['de']);
+    final file =
+        File('${root.path}/packs_de/language_dict/de_nouns/de_nouns_a1.json');
+    final doc = _readJson(file);
+    ((doc['entries'] as List).first as Map<String, dynamic>)['collocations'] =
+        ['nur eine Kollokation'];
+    _writeJson(file, doc);
+    final result = await _runValidator(root, ['--lang', 'de']);
+    _expectExit(result, 1);
+    _expectOut(result, '2 Eintraege erwartet, gefunden 1');
+  });
+
+  await _test('Ticket #152: zu viele Wortfamilien-Eintraege werden erkannt',
+      () async {
+    final root = await _fixture(['de']);
+    final file = File('${root.path}/packs_de/language_dict/de_verbs/'
+        'de_verbs_a1/de_to_be.json');
+    final doc = _readJson(file);
+    doc['word_family'] = ['das Sein', 'das Wesen', 'seiend', 'gewesen'];
+    _writeJson(file, doc);
+    final result = await _runValidator(root, ['--lang', 'de']);
+    _expectExit(result, 1);
+    _expectOut(result, '2-3 Eintraege erwartet, gefunden 4');
+  });
+
+  await _test('Ticket #152: doppelter Listeneintrag wird erkannt', () async {
+    final root = await _fixture(['de']);
+    final file = File('${root.path}/packs_de/language_dict/de_verbs/'
+        'de_verbs_a1/de_to_be.json');
+    final doc = _readJson(file);
+    doc['synonyms'] = ['existieren', 'existieren'];
+    _writeJson(file, doc);
+    final result = await _runValidator(root, ['--lang', 'de']);
+    _expectExit(result, 1);
+    _expectOut(result, 'doppelter Eintrag "existieren"');
+  });
+
+  await _test('Ticket #152: Liste mit leerem String wird erkannt', () async {
+    final root = await _fixture(['de']);
+    final file = File('${root.path}/packs_de/language_dict/'
+        'de_adjectives/de_adjectives_a1.json');
+    final doc = _readJson(file);
+    (doc['gross'] as Map<String, dynamic>)['synonyms'] = ['  '];
+    _writeJson(file, doc);
+    final result = await _runValidator(root, ['--lang', 'de']);
+    _expectExit(result, 1);
+    _expectOut(result, 'nicht-leerer String erwartet');
+  });
+
+  await _test('Ticket #152: Einzelstring statt Liste wird erkannt', () async {
+    final root = await _fixture(['de']);
+    final file = File('${root.path}/packs_de/language_dict/de_verbs/'
+        'de_verbs_a1/de_to_be.json');
+    final doc = _readJson(file);
+    doc['antonyms'] = 'fehlen';
+    _writeJson(file, doc);
+    final result = await _runValidator(root, ['--lang', 'de']);
+    _expectExit(result, 1);
+    _expectOut(result, 'Liste erwartet, ist string');
+  });
+
+  await _test('Ticket #152: Lemma in der eigenen Liste wird erkannt',
+      () async {
+    final root = await _fixture(['de']);
+    final file = File('${root.path}/packs_de/language_dict/'
+        'de_adjectives/de_adjectives_a1.json');
+    final doc = _readJson(file);
+    (doc['gross'] as Map<String, dynamic>)['synonyms'] = ['gross'];
+    _writeJson(file, doc);
+    final result = await _runValidator(root, ['--lang', 'de']);
+    _expectExit(result, 1);
+    _expectOut(result, 'darf nicht in der eigenen Liste stehen');
+  });
+
+  await _test('Ticket #152: antonyms bei Adjektiven ist nicht erlaubt',
+      () async {
+    final root = await _fixture(['de']);
+    final file = File('${root.path}/packs_de/language_dict/'
+        'de_adjectives/de_adjectives_a1.json');
+    final doc = _readJson(file);
+    (doc['gross'] as Map<String, dynamic>)['antonyms'] = ['klein'];
+    _writeJson(file, doc);
+    final result = await _runValidator(root, ['--lang', 'de']);
+    _expectExit(result, 1);
+    _expectOut(result, 'unbekanntes Feld');
+  });
+
+  await _test('Ticket #152: word_family bei Nomen ist nicht erlaubt', () async {
+    final root = await _fixture(['de']);
+    final file =
+        File('${root.path}/packs_de/language_dict/de_nouns/de_nouns_a1.json');
+    final doc = _readJson(file);
+    ((doc['entries'] as List).first as Map<String, dynamic>)['word_family'] =
+        ['die Maennlichkeit', 'maennlich'];
+    _writeJson(file, doc);
+    final result = await _runValidator(root, ['--lang', 'de']);
+    _expectExit(result, 1);
+    _expectOut(result, 'unbekanntes Feld');
+  });
+
+  await _test('Ticket #152: collocations bei Funktionswoertern nicht erlaubt',
+      () async {
+    final root = await _fixture(['de']);
+    final file = File('${root.path}/packs_de/language_dict/'
+        'de_functions/de_functions_a1.json');
+    final doc = _readJson(file);
+    ((doc['entries'] as List).first as Map<String, dynamic>)['collocations'] =
+        ['hallo sagen', 'hallo rufen'];
+    _writeJson(file, doc);
+    final result = await _runValidator(root, ['--lang', 'de']);
+    _expectExit(result, 1);
+    _expectOut(result, 'unbekanntes Feld');
+  });
+
   stdout.writeln('');
   stdout.writeln('$_passed bestanden, $_failed fehlgeschlagen');
   exit(_failed == 0 ? 0 : 1);
