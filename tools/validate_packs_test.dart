@@ -288,7 +288,8 @@ Future<void> main() async {
     _expectOut(result, 'Audiodatei fehlt');
   });
 
-  await _test('Audio: optionale Stimme ist Warnung (fr ohne male)', () async {
+  await _test('Audio: Pflichtstimme male fehlt (fr hat seit #140 beide Stimmen)',
+      () async {
     final root = await _fixture(['fr']);
     final file = File('${root.path}/packs_fr/language_dict/'
         'fr_adjectives/fr_adjectives_a1.json');
@@ -300,8 +301,8 @@ Future<void> main() async {
     };
     _writeJson(file, doc);
     final result = await _runValidator(root, ['--lang', 'fr']);
-    _expectExit(result, 0);
-    _expectOut(result, 'optionale Audiodatei fehlt');
+    _expectExit(result, 1);
+    _expectOut(result, 'Audiodatei fehlt');
   });
 
   await _test('Audio: falsche Sprachpfade und Endungen werden erkannt',
@@ -395,6 +396,141 @@ Future<void> main() async {
     _expectExit(result, 1);
     _expectOut(result, 'doppelte Pack-ID');
     _expectOut(result, '64 Hex-Zeichen erwartet');
+  });
+
+  await _test('Ticket #148: ipa, ipa_plural und tags sind gueltig', () async {
+    final root = await _fixture(['de']);
+
+    final nounsFile = File(
+        '${root.path}/packs_de/language_dict/de_nouns/de_nouns_a1.json');
+    final nounsDoc = _readJson(nounsFile);
+    final noun = (nounsDoc['entries'] as List).first as Map<String, dynamic>;
+    noun['ipa'] = 'ˈman';
+    noun['ipa_plural'] = 'ˈmɛnɐ';
+    noun['tags'] = {'topic': 'people', 'freq': 'high', 'sublevel': 'a1_1'};
+    _writeJson(nounsFile, nounsDoc);
+
+    final functionsFile = File('${root.path}/packs_de/language_dict/'
+        'de_functions/de_functions_a1.json');
+    final functionsDoc = _readJson(functionsFile);
+    final function =
+        (functionsDoc['entries'] as List).first as Map<String, dynamic>;
+    function['ipa'] = 'haˈloː';
+    function['tags'] = {'topic': 'grammar', 'freq': 'high', 'sublevel': 'a1_1'};
+    _writeJson(functionsFile, functionsDoc);
+
+    final adjectivesFile = File('${root.path}/packs_de/language_dict/'
+        'de_adjectives/de_adjectives_a1.json');
+    final adjectivesDoc = _readJson(adjectivesFile);
+    (adjectivesDoc['gross'] as Map<String, dynamic>)['ipa'] = 'ɡʁoːs';
+    _writeJson(adjectivesFile, adjectivesDoc);
+
+    final verbFile = File('${root.path}/packs_de/language_dict/de_verbs/'
+        'de_verbs_a1/de_to_be.json');
+    final verbDoc = _readJson(verbFile);
+    verbDoc['ipa'] = 'zaɪn';
+    verbDoc['tags'] = {'topic': 'grammar', 'freq': 'high', 'sublevel': 'a1_1'};
+    _writeJson(verbFile, verbDoc);
+
+    final result = await _runValidator(root, ['--lang', 'de']);
+    _expectExit(result, 0);
+  });
+
+  await _test('Ticket #148: unbekannter topic-Wert wird erkannt', () async {
+    final root = await _fixture(['de']);
+    final file = File(
+        '${root.path}/packs_de/language_dict/de_nouns/de_nouns_a1.json');
+    final doc = _readJson(file);
+    ((doc['entries'] as List).first as Map<String, dynamic>)['tags'] = {
+      'topic': 'wohnen',
+      'freq': 'high',
+      'sublevel': 'a1_1',
+    };
+    _writeJson(file, doc);
+    final result = await _runValidator(root, ['--lang', 'de']);
+    _expectExit(result, 1);
+    _expectOut(result, 'unbekannter Wert "wohnen"');
+  });
+
+  await _test('Ticket #148: unvollstaendiges tags wird erkannt', () async {
+    final root = await _fixture(['de']);
+    final file = File(
+        '${root.path}/packs_de/language_dict/de_nouns/de_nouns_a1.json');
+    final doc = _readJson(file);
+    ((doc['entries'] as List).first as Map<String, dynamic>)['tags'] = {
+      'topic': 'people',
+      'freq': 'high',
+    };
+    _writeJson(file, doc);
+    final result = await _runValidator(root, ['--lang', 'de']);
+    _expectExit(result, 1);
+    _expectOut(result, 'Pflichtfeld fehlt (tags braucht topic, freq, sublevel)');
+  });
+
+  await _test('Ticket #148: unbekannter Tag-Schluessel wird erkannt',
+      () async {
+    final root = await _fixture(['de']);
+    final file = File(
+        '${root.path}/packs_de/language_dict/de_nouns/de_nouns_a1.json');
+    final doc = _readJson(file);
+    ((doc['entries'] as List).first as Map<String, dynamic>)['tags'] = {
+      'topic': 'people',
+      'freq': 'high',
+      'sublevel': 'a1_1',
+      'difficulty': 'easy',
+    };
+    _writeJson(file, doc);
+    final result = await _runValidator(root, ['--lang', 'de']);
+    _expectExit(result, 1);
+    _expectOut(result, 'unbekannter Tag-Schluessel');
+  });
+
+  await _test('Ticket #148: unbekanntes Feld im Eintrag wird erkannt',
+      () async {
+    final root = await _fixture(['de']);
+    final file = File(
+        '${root.path}/packs_de/language_dict/de_nouns/de_nouns_a1.json');
+    final doc = _readJson(file);
+    ((doc['entries'] as List).first as Map<String, dynamic>)['ipa_plural'] =
+        'ˈmɛnɐ';
+    ((doc['entries'] as List).first as Map<String, dynamic>)['tags'] = {
+      'topic': 'people',
+      'freq': 'high',
+      'sublevel': 'a1_1',
+    };
+    // Tippfehler: `tag` statt `tags` (frueher stillschweigend ignoriert).
+    ((doc['entries'] as List).first as Map<String, dynamic>)['tag'] = {
+      'topic': 'people',
+    };
+    _writeJson(file, doc);
+    final result = await _runValidator(root, ['--lang', 'de']);
+    _expectExit(result, 1);
+    _expectOut(result, 'unbekanntes Feld');
+  });
+
+  await _test('Ticket #148: ipa muss ein nicht-leerer String sein', () async {
+    final root = await _fixture(['de']);
+    final file = File(
+        '${root.path}/packs_de/language_dict/de_nouns/de_nouns_a1.json');
+    final doc = _readJson(file);
+    ((doc['entries'] as List).first as Map<String, dynamic>)['ipa'] = '';
+    _writeJson(file, doc);
+    final result = await _runValidator(root, ['--lang', 'de']);
+    _expectExit(result, 1);
+    _expectOut(result, 'nicht-leerer String erwartet (Lautschrift');
+  });
+
+  await _test('Ticket #148: unbekannter Wurzel-Schluessel bei Verben',
+      () async {
+    final root = await _fixture(['de']);
+    final file = File('${root.path}/packs_de/language_dict/de_verbs/'
+        'de_verbs_a1/de_to_be.json');
+    final doc = _readJson(file);
+    doc['ipa_plural'] = 'zaɪn';
+    _writeJson(file, doc);
+    final result = await _runValidator(root, ['--lang', 'de']);
+    _expectExit(result, 1);
+    _expectOut(result, 'unerwarteter Schluessel');
   });
 
   stdout.writeln('');

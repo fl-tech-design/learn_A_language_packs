@@ -273,6 +273,90 @@ key is `<verbId>_<tense>_<person>` (e.g. `to_be_present_0`);
 }
 ```
 
+### IPA and tags (Ticket #148)
+
+Two optional fields extend every vocabulary entry – all four categories
+(`nouns`, `functions`, `adjectives`, `verbs`) may carry them:
+
+| Field | Categories | Content |
+| --- | --- | --- |
+| `ipa` | all four | Phonetic transcription (IPA) of the lemma (verb: infinitive), e.g. `"ˈman"`. |
+| `ipa_plural` | nouns only | IPA of the plural form, flat like `plural` / `plural_audio`, e.g. `"ˈmɛnɐ"`. |
+| `tags` | all four | Object with exactly the three keys `topic`, `freq`, `sublevel` (see below). |
+
+Both fields are **optional**: no entry has to carry them yet (tickets #149 and
+#153 fill them in). If `tags` is present, **all three** keys are mandatory –
+half-filled tags are a validation error.
+
+`tags.topic` – exactly one of these 16 language-independent values:
+
+| Value | Meaning | Typical words |
+| --- | --- | --- |
+| `family` | family | Familie, Vater, Mutter, Bruder, Schwester |
+| `people` | persons | Mann, Frau, Kind, Freund, Nachbar |
+| `home` | living | Wohnung, Haus, Zimmer, Küche, Möbel, Miete |
+| `food` | food and drink | Brot, Käse, Apfel, Wasser, Kaffee |
+| `health` | health and body | krank, müde |
+| `work` | work and profession | Arbeit, Beruf, Büro, Termin |
+| `time` | time | Tag, Woche, Monat, Jahr, Uhr, Montag |
+| `nature` | nature and places | See, Berg, Stadt, Land, Straße |
+| `weather` | weather | Wetter, kalt, warm |
+| `leisure` | leisure | Sport, Kino, Musik, Buch, Film |
+| `transport` | transport | Fahrrad, Straße |
+| `numbers` | numbers and quantities | eins … tausend, viel |
+| `colours` | colours | rot, blau, grün |
+| `grammar` | function words | in, auf, und, wer, mein |
+| `description` | appearance and quality | groß, klein, schön, neu |
+| `feelings` | feelings | glücklich, traurig |
+
+`tags.freq` (frequency): `high`, `medium`, `low`.
+`tags.sublevel` (difficulty inside A1): `a1_1`, `a1_2`.
+
+All field names and values are English and lower case, like `group`. The
+values are language-independent – every language file uses the same tags for
+the same `id`. Assignment of the individual words is done in ticket #153, not
+here.
+
+#### Example entries
+
+Noun (`language_dict/de_nouns/de_nouns_a1.json`):
+
+```json
+{
+  "id": "people_01",
+  "group": "people",
+  "word": "der Mann",
+  "plural": "die Männer",
+  "ipa": "ˈman",
+  "ipa_plural": "ˈmɛnɐ",
+  "tags": { "topic": "people", "freq": "high", "sublevel": "a1_1" },
+  "examples": ["Der Mann ist groß.", "Ich kenne den Mann."],
+  "audio": { "male": "…", "female": "…" }
+}
+```
+
+Function word (`de_functions_a1.json`): `"ipa": "haˈloː"`, `"tags":
+{ "topic": "grammar", "freq": "high", "sublevel": "a1_1" }`.
+
+Adjective (`de_adjectives_a1.json`, entry under the key `"groß"`):
+`"ipa": "ɡʁoːs"`, `"tags": { "topic": "description", "freq": "high",
+"sublevel": "a1_1" }`.
+
+Verb (`de_verbs/de_verbs_a1/de_to_be.json`, next to `infinitive` and the tense
+blocks): `"ipa": "zaɪn"`, `"tags": { "topic": "grammar", "freq": "high",
+"sublevel": "a1_1" }`.
+
+#### Validation (tools/validate_packs.dart)
+
+- `ipa` / `ipa_plural`: non-empty string.
+- `tags`: object with exactly `topic`, `freq`, `sublevel`; each value must be
+  in the lists above; missing key and unknown key are errors.
+- Unknown fields in an entry are an error (typo protection) – the allowed
+  fields are `requiredEntryFields` plus `optionalEntryFields` per category.
+- Verbs: `ipa` and `tags` are allowed root keys next to `infinitive` and the
+  tense blocks; any other root key is still an error.
+- `tools/id_baseline.json` stays unchanged (no ID changes).
+
 ### Dialogues (Ticket #134)
 
 One collection file per language and level

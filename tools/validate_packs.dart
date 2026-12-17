@@ -24,6 +24,9 @@
 //  - Leerer Audio-String "" = bewusst kein Audio (kein Fehler)
 //  - IDs muessen ueber alle Sprachen identisch sein und duerfen sich ohne
 //    `--update-baseline` nicht aendern (tools/id_baseline.json)
+//  - `ipa`/`ipa_plural` und `tags` (Ticket #148) sind optional; `tags` ist ein
+//    Objekt mit genau `topic`, `freq`, `sublevel` und festen Wertelisten
+//  - Unbekannte Felder in Eintraegen sind ein Fehler (Tippfehler-Schutz)
 
 import 'dart:convert';
 import 'dart:io';
@@ -43,10 +46,36 @@ const Map<String, List<String>> requiredEntryFields = {
 
 /// Optional zulaessige Felder (fehlend = in Ordnung).
 const Map<String, List<String>> optionalEntryFields = {
-  'nouns': ['plural', 'plural_audio', 'note'],
-  'functions': ['note'],
-  'adjectives': ['opposite', 'comparative', 'superlative', 'note'],
+  'nouns': ['plural', 'plural_audio', 'note', 'ipa', 'ipa_plural', 'tags'],
+  'functions': ['note', 'ipa', 'tags'],
+  'adjectives': ['opposite', 'comparative', 'superlative', 'note', 'ipa', 'tags'],
 };
+
+/// Erlaubte Werte der Tag-Felder (Ticket #148); sprachuebergreifend, klein.
+const List<String> tagFields = ['topic', 'freq', 'sublevel'];
+const List<String> allowedTopics = [
+  'family',
+  'people',
+  'home',
+  'food',
+  'health',
+  'work',
+  'time',
+  'nature',
+  'weather',
+  'leisure',
+  'transport',
+  'numbers',
+  'colours',
+  'grammar',
+  'description',
+  'feelings',
+];
+const List<String> allowedFreqs = ['high', 'medium', 'low'];
+const List<String> allowedSublevels = ['a1_1', 'a1_2'];
+
+/// Optionale Wurzel-Felder bei Verben (Einzeldatei-Format, Ticket #148).
+const List<String> optionalVerbFields = ['ipa', 'tags'];
 
 /// Pflichtstimmen je Sprache+Kategorie; alles andere: [defaultVoices].
 ///
@@ -403,6 +432,74 @@ void _validateRequiredFields(Report report, String rel, String where,
             field == 'superlative') &&
         !_isNonEmptyString(value)) {
       report.error(rel, '$where.$field', 'nicht-leerer String erwartet');
+    } else if (field == 'ipa' || field == 'ipa_plural') {
+      report.check();
+      if (!_isNonEmptyString(value)) {
+        report.error(rel, '$where.$field',
+            'nicht-leerer String erwartet (Lautschrift, Ticket #148)');
+      }
+    } else if (field == 'tags') {
+      _validateTags(report, rel, '$where.tags', value);
+    }
+  }
+  _checkUnknownEntryFields(report, rel, where, entry, category);
+}
+
+/// Prueft `tags` (Ticket #148): Objekt mit genau `topic`, `freq`, `sublevel`
+/// und Werte aus den festen Listen. Alle drei Schluessel sind Pflicht.
+void _validateTags(Report report, String rel, String where, Object? value) {
+  report.check();
+  if (value is! Map) {
+    report.error(rel, where, 'Objekt erwartet, ist ${_typeOf(value)}');
+    return;
+  }
+  for (final key in value.keys) {
+    report.check();
+    if (!tagFields.contains(key)) {
+      report.error(rel, '$where.$key',
+          'unbekannter Tag-Schluessel (erlaubt: ${tagFields.join(', ')})');
+    }
+  }
+  for (final key in tagFields) {
+    report.check();
+    if (!value.containsKey(key)) {
+      report.error(rel, '$where.$key',
+          'Pflichtfeld fehlt (tags braucht ${tagFields.join(', ')})');
+    }
+  }
+  _checkTagValue(report, rel, '$where.topic', value['topic'], allowedTopics);
+  _checkTagValue(report, rel, '$where.freq', value['freq'], allowedFreqs);
+  _checkTagValue(
+      report, rel, '$where.sublevel', value['sublevel'], allowedSublevels);
+}
+
+void _checkTagValue(Report report, String rel, String where, Object? value,
+    List<String> allowed) {
+  if (value == null) return; // fehlt bereits oben gemeldet
+  report.check();
+  if (value is! String) {
+    report.error(rel, where, 'String erwartet, ist ${_typeOf(value)}');
+    return;
+  }
+  if (!allowed.contains(value)) {
+    report.error(rel, where,
+        'unbekannter Wert "$value" (erlaubt: ${allowed.join(', ')})');
+  }
+}
+
+/// Meldet jedes Feld, das weder Pflicht- noch Optionalfeld der Kategorie ist
+/// (Tippfehler-Schutz, Ticket #148).
+void _checkUnknownEntryFields(Report report, String rel, String where,
+    Map<String, dynamic> entry, String category) {
+  final allowed = <String>[
+    ...?requiredEntryFields[category],
+    ...?optionalEntryFields[category],
+  ];
+  for (final key in entry.keys) {
+    report.check();
+    if (!allowed.contains(key)) {
+      report.error(rel, '$where.$key',
+          'unbekanntes Feld (erlaubt: ${allowed.join(', ')})');
     }
   }
 }
@@ -994,10 +1091,26 @@ void _validateVerbs(String repoPath, String lang, Report report,
       }
       for (final key in doc.keys) {
         report.check();
-        if (key != infinitiveKey && !tenseNames.contains(key)) {
+        if (key != infinitiveKey &&
+            !tenseNames.contains(key) &&
+            !optionalVerbFields.contains(key)) {
           report.error(rel, key,
               'unerwarteter Schluessel (erwartet: $infinitiveKey, '
-              '${tenseNames.join(', ')})');
+              '${tenseNames.join(', ')}, '
+              '${optionalVerbFields.join(', ')})');
+        }
+      }
+      for (final field in optionalVerbFields) {
+        final value = doc[field];
+        if (value == null) continue;
+        if (field == 'ipa') {
+          report.check();
+          if (!_isNonEmptyString(value)) {
+            report.error(rel, 'ipa',
+                'nicht-leerer String erwartet (Lautschrift, Ticket #148)');
+          }
+        } else if (field == 'tags') {
+          _validateTags(report, rel, 'tags', value);
         }
       }
       for (final tense in tenseNames) {
