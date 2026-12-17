@@ -79,7 +79,8 @@ void _writeRepo(Directory root, String lang) {
   final dict = 'packs_$lang/language_dict';
   final refs = <String>[];
 
-  Map<String, dynamic> entry(String id, String category, String word) {
+  Map<String, dynamic> entry(String id, String category, String word,
+      {Map<String, dynamic> extra = const {}}) {
     final base = 'audio/$lang/$category/${category}_${id}';
     refs.addAll([
       '${base}_m.mp3',
@@ -100,6 +101,7 @@ void _writeRepo(Directory root, String lang) {
         'male': ['${base}_ex1_m.mp3', '${base}_ex2_m.mp3'],
         'female': ['${base}_ex1_f.mp3', '${base}_ex2_f.mp3'],
       },
+      ...extra,
     };
   }
 
@@ -107,7 +109,13 @@ void _writeRepo(Directory root, String lang) {
     'language': lang,
     'category': 'nouns',
     'level': 'a1',
-    'entries': [entry('people_01', 'nouns', 'der Mann')],
+    'entries': [
+      entry('people_01', 'nouns', 'der Mann', extra: {
+        if (lang != 'en') 'gender': 'm',
+        'plural': 'die Maenner',
+        'plural_type': 'regular',
+      }),
+    ],
   });
 
   _writeJson(
@@ -240,7 +248,13 @@ void _writeRepo(Directory root, String lang) {
   _writeJson(
       File('${root.path}/$dict/${lang}_verbs/${lang}_verbs_a1/'
           '${lang}_to_be.json'),
-      {'infinitive': 'sein', 'ipa': 'zaɪ̯n', ...tenses});
+      {
+        'infinitive': 'sein',
+        'ipa': 'zaɪ̯n',
+        'conjugation_type': 'irregular',
+        if (lang == 'de') 'separation': 'none',
+        ...tenses,
+      });
 
   _writeJson(File('${root.path}/packs_$lang/manifest/manifest.json'), {
     'schema_version': 2,
@@ -657,6 +671,144 @@ Future<void> main() async {
     final result = await _runValidator(root, ['--lang', 'de', '--lang', 'en']);
     _expectExit(result, 1);
     _expectOut(result, 'fehlen gegenueber den anderen Sprachen');
+  });
+
+  await _test('Ticket #151: gender, plural_type und conjugation_type gueltig',
+      () async {
+    final root = await _fixture(['de', 'en']);
+    final result = await _runValidator(root, ['--lang', 'de', '--lang', 'en']);
+    _expectExit(result, 0);
+    _expectOut(result, 'OK - keine Fehler gefunden');
+  });
+
+  await _test('Ticket #151: fehlendes gender bei Nomen wird erkannt', () async {
+    final root = await _fixture(['de']);
+    final file =
+        File('${root.path}/packs_de/language_dict/de_nouns/de_nouns_a1.json');
+    final doc = _readJson(file);
+    ((doc['entries'] as List).first as Map<String, dynamic>).remove('gender');
+    _writeJson(file, doc);
+    final result = await _runValidator(root, ['--lang', 'de']);
+    _expectExit(result, 1);
+    _expectOut(result, 'Pflichtfeld fehlt (Genus, Ticket #151)');
+  });
+
+  await _test('Ticket #151: gender in en ist nicht erlaubt', () async {
+    final root = await _fixture(['en']);
+    final file =
+        File('${root.path}/packs_en/language_dict/en_nouns/en_nouns_a1.json');
+    final doc = _readJson(file);
+    ((doc['entries'] as List).first as Map<String, dynamic>)['gender'] = 'm';
+    _writeJson(file, doc);
+    final result = await _runValidator(root, ['--lang', 'en']);
+    _expectExit(result, 1);
+    _expectOut(result, 'Feld nicht erlaubt');
+  });
+
+  await _test('Ticket #151: unbekannter gender-Wert wird erkannt', () async {
+    final root = await _fixture(['de']);
+    final file =
+        File('${root.path}/packs_de/language_dict/de_nouns/de_nouns_a1.json');
+    final doc = _readJson(file);
+    ((doc['entries'] as List).first as Map<String, dynamic>)['gender'] = 'x';
+    _writeJson(file, doc);
+    final result = await _runValidator(root, ['--lang', 'de']);
+    _expectExit(result, 1);
+    _expectOut(result, 'gender');
+    _expectOut(result, 'unbekannter Wert "x"');
+  });
+
+  await _test('Ticket #151: plural_type none ohne plural wird akzeptiert',
+      () async {
+    final root = await _fixture(['de']);
+    final file =
+        File('${root.path}/packs_de/language_dict/de_nouns/de_nouns_a1.json');
+    final doc = _readJson(file);
+    final entry = (doc['entries'] as List).first as Map<String, dynamic>;
+    entry['plural'] = null;
+    entry['plural_type'] = 'none';
+    _writeJson(file, doc);
+    final result = await _runValidator(root, ['--lang', 'de']);
+    _expectExit(result, 0);
+  });
+
+  await _test('Ticket #151: plural_type none mit plural wird erkannt',
+      () async {
+    final root = await _fixture(['de']);
+    final file =
+        File('${root.path}/packs_de/language_dict/de_nouns/de_nouns_a1.json');
+    final doc = _readJson(file);
+    ((doc['entries'] as List).first as Map<String, dynamic>)['plural_type'] =
+        'none';
+    _writeJson(file, doc);
+    final result = await _runValidator(root, ['--lang', 'de']);
+    _expectExit(result, 1);
+    _expectOut(result, 'none, aber plural ist gesetzt');
+  });
+
+  await _test('Ticket #151: plural da, plural_type none wird erkannt',
+      () async {
+    final root = await _fixture(['de']);
+    final file =
+        File('${root.path}/packs_de/language_dict/de_nouns/de_nouns_a1.json');
+    final doc = _readJson(file);
+    final entry = (doc['entries'] as List).first as Map<String, dynamic>;
+    entry['plural'] = null;
+    _writeJson(file, doc);
+    final result = await _runValidator(root, ['--lang', 'de']);
+    _expectExit(result, 1);
+    _expectOut(result, 'erwartet none');
+  });
+
+  await _test('Ticket #151: fehlendes conjugation_type wird erkannt',
+      () async {
+    final root = await _fixture(['de']);
+    final file = File('${root.path}/packs_de/language_dict/de_verbs/'
+        'de_verbs_a1/de_to_be.json');
+    final doc = _readJson(file);
+    doc.remove('conjugation_type');
+    _writeJson(file, doc);
+    final result = await _runValidator(root, ['--lang', 'de']);
+    _expectExit(result, 1);
+    _expectOut(result, 'Pflichtfeld fehlt (Konjugationstyp, Ticket #151)');
+  });
+
+  await _test('Ticket #151: fehlendes separation bei de wird erkannt',
+      () async {
+    final root = await _fixture(['de']);
+    final file = File('${root.path}/packs_de/language_dict/de_verbs/'
+        'de_verbs_a1/de_to_be.json');
+    final doc = _readJson(file);
+    doc.remove('separation');
+    _writeJson(file, doc);
+    final result = await _runValidator(root, ['--lang', 'de']);
+    _expectExit(result, 1);
+    _expectOut(result, 'Pflichtfeld fehlt (trennbar/untrennbar, Ticket #151)');
+  });
+
+  await _test('Ticket #151: separation in en ist nicht erlaubt', () async {
+    final root = await _fixture(['en']);
+    final file = File('${root.path}/packs_en/language_dict/en_verbs/'
+        'en_verbs_a1/en_to_be.json');
+    final doc = _readJson(file);
+    doc['separation'] = 'none';
+    _writeJson(file, doc);
+    final result = await _runValidator(root, ['--lang', 'en']);
+    _expectExit(result, 1);
+    _expectOut(result, 'nur fuer de zulaessig');
+  });
+
+  await _test('Ticket #151: unbekannter separation-Wert wird erkannt',
+      () async {
+    final root = await _fixture(['de']);
+    final file = File('${root.path}/packs_de/language_dict/de_verbs/'
+        'de_verbs_a1/de_to_be.json');
+    final doc = _readJson(file);
+    doc['separation'] = 'trennbar';
+    _writeJson(file, doc);
+    final result = await _runValidator(root, ['--lang', 'de']);
+    _expectExit(result, 1);
+    _expectOut(result, 'unbekannter Wert "trennbar"');
   });
 
   stdout.writeln('');

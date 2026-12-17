@@ -383,6 +383,59 @@ blocks): `"ipa": "zaɪn"`, `"tags": { "topic": "grammar", "freq": "high",
   error.
 - `tools/id_baseline.json` stays unchanged (no ID changes).
 
+### Morphology (Ticket #151)
+
+Morphology fields extend nouns and verbs; the adjective fields (`opposite`,
+`comparative`, `superlative`) are untouched.
+
+| Field | Category | Required | Content |
+| --- | --- | --- | --- |
+| `gender` | nouns | yes, except `en` | Genus: `m`, `f`, `n` or `pl` (plural word without singular, e.g. ru `часы`). |
+| `plural_type` | nouns | yes | `regular`, `irregular` or `none` (no plural, `plural` is `null`). |
+| `conjugation_type` | verbs | yes | `regular`, `irregular` or `mixed`. |
+| `separation` | verbs | yes for `de` only | `separable`, `inseparable` or `none` (simplex, no prefix). |
+
+`gender` is **not allowed** in English (no grammatical gender: the field is
+missing in all 81 `en` nouns). `separation` exists only in German; every other
+language must not carry the field. `plural_type: "none"` and `plural: null` must
+match in both directions – `none` with a plural form, or a plural form with
+`none`, is a validation error.
+
+`gender: "pl"` marks entries whose word is a plural form without singular – one
+uniform rule across languages: `fr` `les fruits`, `les légumes`; `pt` `os
+legumes`; `el` `τα φρούτα`, `τα λαχανικά`; `ru` `фрукты`, `овощи`, `часы`.
+
+Rule for `regular` / `irregular`: `regular` is the standard formation without a
+vowel or stem change; `irregular` covers vowel/stem change, irregular endings,
+suppletion and invariable plurals. Examples: `de` Umlaut (`der Mann` → `die
+Männer`), `en` `man → men`, `fr` `gâteau → gâteaux`, `it` `uomo → uomini`,
+`pt` `pão → pães`, `ru` `друг → друзья`, `el` `ρολόι → ρολόγια`. The `es` A1 set
+has no irregular plural. Verb `mixed` is used once (`ru` `хотеть`: `хочу`,
+`хочешь` … `хотят`); German modals count as `irregular`. In German 3 of 30 A1
+verbs are `inseparable` (`beginnen`, `verstehen`, `verkaufen`), none is
+`separable`.
+
+#### Example entries
+
+Noun: `"gender": "m"`, `"plural_type": "irregular"` (`der Mann` → `die Männer`);
+`"gender": "f"`, `"plural_type": "none"` plus `"plural": null` (`die Milch`).
+
+Verb (`de_verbs/de_verbs_a1/de_to_be.json`): `"conjugation_type": "irregular"`,
+`"separation": "none"`; `de_begin.json`: `"conjugation_type": "irregular"`,
+`"separation": "inseparable"`.
+
+#### Validation (tools/validate_packs.dart)
+
+- `gender`: mandatory except for `en`, not allowed for `en`; value must be in
+  the list above (`languagesWithoutGender`, `allowedGenders`).
+- `plural_type`: mandatory; value in `allowedPluralTypes`; must match `plural`.
+- `conjugation_type`: mandatory root key for every verb file.
+- `separation`: mandatory root key for `de`, forbidden for all other languages
+  (`languagesWithSeparation`).
+- Unknown fields are still an error – `gender` / `plural_type` are allowed
+  entry fields, `conjugation_type` / `separation` allowed verb root keys.
+- No ID changes: `tools/id_baseline.json` stays unchanged.
+
 ### Dialogues (Ticket #134)
 
 One collection file per language and level

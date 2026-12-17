@@ -52,9 +52,19 @@ const Map<String, List<String>> requiredEntryFields = {
   'adjectives': ['id', 'group', 'word', 'ipa', 'examples', 'audio', 'examples_audio'],
 };
 
-/// Optional zulaessige Felder (fehlend = in Ordnung).
+/// Optional zulaessige Felder (fehlend = in Ordnung). `gender` und
+/// `plural_type` sind faktisch Pflicht (Ticket #151), stehen aber hier, weil
+/// `gender` in Sprachen ohne Genus fehlt (siehe [languagesWithoutGender]).
 const Map<String, List<String>> optionalEntryFields = {
-  'nouns': ['plural', 'plural_audio', 'note', 'ipa_plural', 'tags'],
+  'nouns': [
+    'plural',
+    'plural_audio',
+    'note',
+    'ipa_plural',
+    'tags',
+    'gender',
+    'plural_type',
+  ],
   'functions': ['note', 'tags'],
   'adjectives': ['opposite', 'comparative', 'superlative', 'note', 'tags'],
 };
@@ -82,13 +92,36 @@ const List<String> allowedTopics = [
 const List<String> allowedFreqs = ['high', 'medium', 'low'];
 const List<String> allowedSublevels = ['a1_1', 'a1_2'];
 
+/// Morphologie-Felder der Nomen (Ticket #151): `gender` und `plural_type`.
+/// `pl` = Pluralwort ohne Singular (z. B. ru `часы`); `none` = kein Plural.
+const List<String> allowedGenders = ['m', 'f', 'n', 'pl'];
+const List<String> allowedPluralTypes = ['regular', 'irregular', 'none'];
+
+/// Sprachen ohne grammatisches Genus: `gender` ist dort nicht zulaessig
+/// (Ticket #151).
+const List<String> languagesWithoutGender = ['en'];
+
+/// Morphologie-Felder der Verben (Ticket #151): `conjugation_type` und
+/// `separation`. `separation` gibt es nur in Sprachen mit trennbaren
+/// Praefixen ([languagesWithSeparation]); `none` = Simplex ohne Praefix.
+const List<String> allowedConjugationTypes = ['regular', 'irregular', 'mixed'];
+const List<String> allowedSeparations = ['separable', 'inseparable', 'none'];
+const List<String> languagesWithSeparation = ['de'];
+
 /// Pflicht-Wurzel-Feld bei Verben (Einzeldatei-Format); neben `infinitive`
 /// und den Zeitformen. `ipa` ist seit Ticket #149 Pflicht.
 const List<String> requiredVerbFields = ['ipa'];
 
 /// Optionale Wurzel-Felder bei Verben (Einzeldatei-Format, Ticket #148).
 /// `ipa` ist seit Ticket #149 Pflicht (siehe `requiredVerbFields`).
-const List<String> optionalVerbFields = ['tags'];
+/// `conjugation_type` und `separation` sind faktisch Pflicht (Ticket #151),
+/// stehen aber hier, weil `separation` nur in [languagesWithSeparation]
+/// vorkommt.
+const List<String> optionalVerbFields = [
+  'tags',
+  'conjugation_type',
+  'separation',
+];
 
 /// Pflichtfelder je Satzmuster (Ticket #150). Die Satzmuster sind eine eigene
 /// Kategorie (`language_dict/<lang>_sentence_patterns/`), kein Wortschatz.
@@ -518,6 +551,74 @@ void _checkTagValue(Report report, String rel, String where, Object? value,
   }
 }
 
+/// Prueft die Morphologie-Felder der Nomen (Ticket #151): `gender` (Pflicht
+/// ausser in [languagesWithoutGender], dort nicht erlaubt) und `plural_type`
+/// (Pflicht; `none` genau dann, wenn `plural` leer ist).
+void _validateNounMorphology(Report report, String rel, String where,
+    Map<String, dynamic> entry, String lang) {
+  final genderAllowed = !languagesWithoutGender.contains(lang);
+  if (genderAllowed) {
+    report.check();
+    if (!entry.containsKey('gender')) {
+      report.error(rel, '$where.gender',
+          'Pflichtfeld fehlt (Genus, Ticket #151)');
+    }
+  } else if (entry.containsKey('gender')) {
+    report.check();
+    report.error(rel, '$where.gender',
+        'Sprache ohne grammatisches Genus - Feld nicht erlaubt (Ticket #151)');
+  }
+  _checkTagValue(report, rel, '$where.gender', entry['gender'], allowedGenders);
+
+  report.check();
+  if (!entry.containsKey('plural_type')) {
+    report.error(rel, '$where.plural_type',
+        'Pflichtfeld fehlt (Pluraltyp, Ticket #151)');
+  }
+  _checkTagValue(report, rel, '$where.plural_type', entry['plural_type'],
+      allowedPluralTypes);
+  final pluralType = entry['plural_type'];
+  if (pluralType is String && allowedPluralTypes.contains(pluralType)) {
+    final plural = entry['plural'];
+    final hasPlural = _isNonEmptyString(plural);
+    report.check();
+    if (pluralType == 'none' && hasPlural) {
+      report.error(rel, '$where.plural_type',
+          'none, aber plural ist gesetzt ("$plural")');
+    }
+    if (pluralType != 'none' && !hasPlural) {
+      report.error(rel, '$where.plural_type',
+          '$pluralType, aber plural fehlt (erwartet none, Ticket #151)');
+    }
+  }
+}
+
+/// Prueft die Morphologie-Felder der Verben (Ticket #151): `conjugation_type`
+/// (Pflicht) und `separation` (Pflicht nur in [languagesWithSeparation]).
+void _validateVerbMorphology(Report report, String rel,
+    Map<String, dynamic> doc, String lang) {
+  report.check();
+  if (!doc.containsKey('conjugation_type')) {
+    report.error(rel, 'conjugation_type',
+        'Pflichtfeld fehlt (Konjugationstyp, Ticket #151)');
+  }
+  _checkTagValue(report, rel, 'conjugation_type', doc['conjugation_type'],
+      allowedConjugationTypes);
+  if (languagesWithSeparation.contains(lang)) {
+    report.check();
+    if (!doc.containsKey('separation')) {
+      report.error(rel, 'separation',
+          'Pflichtfeld fehlt (trennbar/untrennbar, Ticket #151)');
+    }
+  } else if (doc.containsKey('separation')) {
+    report.check();
+    report.error(rel, 'separation', 'nur fuer '
+        '${languagesWithSeparation.join(', ')} zulaessig (Ticket #151)');
+  }
+  _checkTagValue(
+      report, rel, 'separation', doc['separation'], allowedSeparations);
+}
+
 /// Meldet jedes Feld, das weder Pflicht- noch Optionalfeld der Kategorie ist
 /// (Tippfehler-Schutz, Ticket #148).
 void _checkUnknownEntryFields(Report report, String rel, String where,
@@ -678,6 +779,9 @@ void _validateCollection(String repoPath, String lang, String category,
         continue;
       }
       _validateRequiredFields(report, rel, where, entry, category);
+      if (category == 'nouns') {
+        _validateNounMorphology(report, rel, where, entry, lang);
+      }
       _validateExamples(report, rel, where, entry['examples'],
           expectedCollectionExamples);
       _validateAudioMap(report, repoPath, rel, '$where.audio', entry['audio'],
@@ -1282,6 +1386,7 @@ void _validateVerbs(String repoPath, String lang, Report report,
         report.error(rel, 'ipa',
             'nicht-leerer String erwartet (Lautschrift, Ticket #149)');
       }
+      _validateVerbMorphology(report, rel, doc, lang);
       for (final tense in tenseNames) {
         report.check();
         if (!doc.containsKey(tense)) {
