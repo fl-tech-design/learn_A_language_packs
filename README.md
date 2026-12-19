@@ -718,6 +718,14 @@ shared one version number; since 17.12.2026 (Ticket #140 / #145) only the
 languages with content changes are bumped and released (`de_a1` and `fr_a1` to
 1.9.0, all other packs stay at 1.8.0).
 
+**Since 19.12.2026 (Ticket #154):** all eight A1 packs contain the A1 grammar for
+every mother tongue (`grammar/grammar_<l1>/grammar_<l1>_a1/`, 7 files each,
+56 files total, all `content_status: draft`). All eight packs were therefore
+released together as **1.10.0** (releases `a1-v1.10.0`, manifest `contents` now
+includes `grammar`); `min_app_version` stays `1.28.0` (older apps install the
+packs without using the new grammar files). The app loads them from 1.41.0+84
+(Ticket #161).
+
 1. In every **affected** `learn_A_language_packs_<lang>`: bump `packVersion` (and
    `minAppVersion` when the app-side requirements change) in
    `tools/build_packs.dart`, re-run the build and commit the sources plus the
