@@ -24,6 +24,10 @@
 //  - Leerer Audio-String "" = bewusst kein Audio (kein Fehler)
 //  - IDs muessen ueber alle Sprachen identisch sein und duerfen sich ohne
 //    `--update-baseline` nicht aendern (tools/id_baseline.json)
+//  - Reihenfolge und Gruppenzuordnung (`group`) muessen je Kategorie/Level
+//    ueber alle Sprachen identisch sein (Ticket #155); massgeblich ist die
+//    Mehrheit der Sprachen. Verben haben kein `group`-Feld, ihre Reihenfolge
+//    ist die (sortierte) Dateinamenfolge
 //  - `ipa` ist Pflicht in allen vier Kategorien (Sammel-Eintraege und Verben;
 //    Daten aus Ticket #149), `ipa_plural` (nur Nomen) ist optional; `tags`
 //    (Datenvertrag Ticket #148, Daten und Pflicht seit Ticket #153) ist in
@@ -280,11 +284,15 @@ Future<void> main(List<String> args) async {
   final report = Report();
   final ids = <String, Map<String, Set<String>>>{};
   final tagSigs = <String, Map<String, String>>{};
+  final orders = <String, Map<String, List<String>>>{};
+  final groupSigs = <String, Map<String, String>>{};
 
   for (final lang in langs) {
-    await _validateRepo(root, lang, report, ids, tagSigs);
+    await _validateRepo(root, lang, report, ids, tagSigs, orders, groupSigs);
   }
   _checkCrossLanguage(langs, ids, report);
+  _checkCrossLanguageOrder(langs, orders, report);
+  _checkCrossLanguageGroups(langs, groupSigs, report);
   _checkCrossLanguageTags(langs, tagSigs, report);
 
   final baselineFile = baselineOverride.isNotEmpty
@@ -420,7 +428,9 @@ String _baseName(String p) => p.replaceAll('\\', '/').split('/').last;
 
 Future<void> _validateRepo(Directory root, String lang, Report report,
     Map<String, Map<String, Set<String>>> ids,
-    Map<String, Map<String, String>> tagSigs) async {
+    Map<String, Map<String, String>> tagSigs,
+    Map<String, Map<String, List<String>>> orders,
+    Map<String, Map<String, String>> groupSigs) async {
   final repo = Directory('${root.path}/packs_$lang');
   if (!repo.existsSync()) {
     report.error('packs_$lang', '', 'Sprach-Repo fehlt');
@@ -428,13 +438,14 @@ Future<void> _validateRepo(Directory root, String lang, Report report,
   }
   _validateLayout(repo.path, lang, report);
   for (final category in ['nouns', 'functions']) {
-    _validateCollection(repo.path, lang, category, report, ids, tagSigs);
+    _validateCollection(repo.path, lang, category, report, ids, tagSigs,
+        orders, groupSigs);
   }
-  _validateAdjectives(repo.path, lang, report, ids, tagSigs);
-  _validateDialogues(repo.path, lang, report, ids);
-  _validateReadingTexts(repo.path, lang, report, ids);
-  _validateSentencePatterns(repo.path, lang, report, ids);
-  _validateVerbs(repo.path, lang, report, ids, tagSigs);
+  _validateAdjectives(repo.path, lang, report, ids, tagSigs, orders, groupSigs);
+  _validateDialogues(repo.path, lang, report, ids, orders, groupSigs);
+  _validateReadingTexts(repo.path, lang, report, ids, orders, groupSigs);
+  _validateSentencePatterns(repo.path, lang, report, ids, orders, groupSigs);
+  _validateVerbs(repo.path, lang, report, ids, tagSigs, orders);
   _validateManifest(repo.path, lang, report);
   _checkVoiceCoverage(repo.path, lang, report);
 }
@@ -805,7 +816,9 @@ void _validateAudioMap(Report report, String repoPath, String rel, String where,
 
 void _validateCollection(String repoPath, String lang, String category,
     Report report, Map<String, Map<String, Set<String>>> ids,
-    Map<String, Map<String, String>> tagSigs) {
+    Map<String, Map<String, String>> tagSigs,
+    Map<String, Map<String, List<String>>> orders,
+    Map<String, Map<String, String>> groupSigs) {
   final relDir = 'packs_$lang/language_dict/${lang}_$category';
   final dir = Directory('$repoPath/language_dict/${lang}_$category');
   report.check();
@@ -848,6 +861,7 @@ void _validateCollection(String repoPath, String lang, String category,
     final byLang = ids.putIfAbsent('$category/$level',
         () => <String, Set<String>>{});
     final idSet = byLang.putIfAbsent(lang, () => <String>{});
+    final order = _collectOrder(orders, '$category/$level', lang);
     final seen = <String, String>{};
 
     for (var i = 0; i < entries.length; i++) {
@@ -882,9 +896,12 @@ void _validateCollection(String repoPath, String lang, String category,
         } else {
           seen[text] = where;
           idSet.add(text);
+          order.add(text);
         }
         _collectTagSignature(
             tagSigs, '$category/$level/$text', lang, entry['tags']);
+        _collectGroupSignature(
+            groupSigs, '$category/$level/$text', lang, entry['group']);
       }
     }
   }
@@ -892,7 +909,9 @@ void _validateCollection(String repoPath, String lang, String category,
 
 void _validateAdjectives(String repoPath, String lang, Report report,
     Map<String, Map<String, Set<String>>> ids,
-    Map<String, Map<String, String>> tagSigs) {
+    Map<String, Map<String, String>> tagSigs,
+    Map<String, Map<String, List<String>>> orders,
+    Map<String, Map<String, String>> groupSigs) {
   final relDir = 'packs_$lang/language_dict/${lang}_adjectives';
   final dir = Directory('$repoPath/language_dict/${lang}_adjectives');
   report.check();
@@ -932,6 +951,7 @@ void _validateAdjectives(String repoPath, String lang, Report report,
     final byLang = ids.putIfAbsent('adjectives/$level',
         () => <String, Set<String>>{});
     final idSet = byLang.putIfAbsent(lang, () => <String>{});
+    final order = _collectOrder(orders, 'adjectives/$level', lang);
     final seen = <String, String>{};
 
     for (final entry in doc.entries) {
@@ -961,9 +981,12 @@ void _validateAdjectives(String repoPath, String lang, Report report,
         } else {
           seen[text] = where;
           idSet.add(text);
+          order.add(text);
         }
         _collectTagSignature(
             tagSigs, 'adjectives/$level/$text', lang, value['tags']);
+        _collectGroupSignature(
+            groupSigs, 'adjectives/$level/$text', lang, value['group']);
       }
     }
   }
@@ -1005,7 +1028,9 @@ void _validateExamplesAudio(Report report, String repoPath, String rel,
 }
 
 void _validateDialogues(String repoPath, String lang, Report report,
-    Map<String, Map<String, Set<String>>> ids) {
+    Map<String, Map<String, Set<String>>> ids,
+    Map<String, Map<String, List<String>>> orders,
+    Map<String, Map<String, String>> groupSigs) {
   final relDir = 'packs_$lang/language_dict/${lang}_dialogues';
   final dir = Directory('$repoPath/language_dict/${lang}_dialogues');
   report.check();
@@ -1048,6 +1073,7 @@ void _validateDialogues(String repoPath, String lang, Report report,
     final byLang = ids.putIfAbsent('dialogues/$level',
         () => <String, Set<String>>{});
     final idSet = byLang.putIfAbsent(lang, () => <String>{});
+    final order = _collectOrder(orders, 'dialogues/$level', lang);
     final seen = <String, String>{};
 
     for (var i = 0; i < entries.length; i++) {
@@ -1092,7 +1118,10 @@ void _validateDialogues(String repoPath, String lang, Report report,
         } else {
           seen[text] = where;
           idSet.add(text);
+          order.add(text);
         }
+        _collectGroupSignature(
+            groupSigs, 'dialogues/$level/$text', lang, entry['group']);
       }
     }
   }
@@ -1105,7 +1134,9 @@ void _validateDialogues(String repoPath, String lang, Report report,
 
 
 void _validateReadingTexts(String repoPath, String lang, Report report,
-    Map<String, Map<String, Set<String>>> ids) {
+    Map<String, Map<String, Set<String>>> ids,
+    Map<String, Map<String, List<String>>> orders,
+    Map<String, Map<String, String>> groupSigs) {
   final relDir = 'packs_$lang/language_dict/${lang}_reading_texts';
   final dir = Directory('$repoPath/language_dict/${lang}_reading_texts');
   report.check();
@@ -1166,6 +1197,7 @@ void _validateReadingTexts(String repoPath, String lang, Report report,
     final byLang = ids.putIfAbsent(
         'reading_texts/$level', () => <String, Set<String>>{});
     final idSet = byLang.putIfAbsent(lang, () => <String>{});
+    final order = _collectOrder(orders, 'reading_texts/$level', lang);
     final seen = <String, String>{};
 
     for (var g = 0; g < groups.length; g++) {
@@ -1244,7 +1276,10 @@ void _validateReadingTexts(String repoPath, String lang, Report report,
           } else {
             seen[asText] = textWhere;
             idSet.add(asText);
+            order.add(asText);
           }
+          _collectGroupSignature(
+              groupSigs, 'reading_texts/$level/$asText', lang, group['id']);
         }
       }
     }
@@ -1262,7 +1297,9 @@ void _validateReadingTexts(String repoPath, String lang, Report report,
 /// Positionen ueber alle Sprachen) und optional `note`. Unbekannte Felder im
 /// Muster sind ein Fehler (Tippfehler-Schutz, wie Ticket #148).
 void _validateSentencePatterns(String repoPath, String lang, Report report,
-    Map<String, Map<String, Set<String>>> ids) {
+    Map<String, Map<String, Set<String>>> ids,
+    Map<String, Map<String, List<String>>> orders,
+    Map<String, Map<String, String>> groupSigs) {
   final relDir = 'packs_$lang/language_dict/${lang}_sentence_patterns';
   final dir = Directory('$repoPath/language_dict/${lang}_sentence_patterns');
   report.check();
@@ -1323,6 +1360,7 @@ void _validateSentencePatterns(String repoPath, String lang, Report report,
     final byLang = ids.putIfAbsent('sentence_patterns/$level',
         () => <String, Set<String>>{});
     final idSet = byLang.putIfAbsent(lang, () => <String>{});
+    final order = _collectOrder(orders, 'sentence_patterns/$level', lang);
     final seen = <String, String>{};
     for (var g = 0; g < groups.length; g++) {
       final groupWhere = 'groups[$g]';
@@ -1406,7 +1444,10 @@ void _validateSentencePatterns(String repoPath, String lang, Report report,
           } else {
             seen[asId] = patternWhere;
             idSet.add(asId);
+            order.add(asId);
           }
+          _collectGroupSignature(
+              groupSigs, 'sentence_patterns/$level/$asId', lang, group['id']);
         }
       }
     }
@@ -1415,7 +1456,8 @@ void _validateSentencePatterns(String repoPath, String lang, Report report,
 
 void _validateVerbs(String repoPath, String lang, Report report,
     Map<String, Map<String, Set<String>>> ids,
-    Map<String, Map<String, String>> tagSigs) {
+    Map<String, Map<String, String>> tagSigs,
+    Map<String, Map<String, List<String>>> orders) {
   final relDir = 'packs_$lang/language_dict/${lang}_verbs';
   final dir = Directory('$repoPath/language_dict/${lang}_verbs');
   report.check();
@@ -1522,6 +1564,7 @@ void _validateVerbs(String repoPath, String lang, Report report,
       final byLang =
           ids.putIfAbsent('verbs/$level', () => <String, Set<String>>{});
       byLang.putIfAbsent(lang, () => <String>{}).add(id);
+      _collectOrder(orders, 'verbs/$level', lang).add(id);
       _collectTagSignature(tagSigs, 'verbs/$level/$id', lang, doc['tags']);
     }
   }
@@ -1741,6 +1784,111 @@ void _checkCrossLanguage(List<String> langs,
             '${missing.length} ID(s) fehlen gegenueber den anderen Sprachen, '
             'z. B. ${_first(missing)}');
       }
+    }
+  }
+}
+
+/// Liefert die geordnete ID-Liste einer Sprache fuer `<kategorie>/<level>`
+/// und legt sie bei Bedarf an (Ticket #155).
+List<String> _collectOrder(
+    Map<String, Map<String, List<String>>> orders, String key, String lang) {
+  return orders
+      .putIfAbsent(key, () => <String, List<String>>{})
+      .putIfAbsent(lang, () => <String>[]);
+}
+
+/// Sammelt die Gruppenzuordnung (`group`) je `<kategorie>/<level>/<id>` und
+/// Sprache (Ticket #155); `_checkCrossLanguageGroups` vergleicht sie danach.
+/// Leerer String, wenn `group` fehlt oder kein String ist (Fehler meldet die
+/// Pflichtfeld-Pruefung).
+void _collectGroupSignature(Map<String, Map<String, String>> groupSigs,
+    String key, String lang, Object? group) {
+  groupSigs.putIfAbsent(key, () => <String, String>{})[lang] =
+      group is String ? group : '';
+}
+
+/// Haeufigste Signatur ueber die geprueften Sprachen; bei Gleichstand gewinnt
+/// die erste Sprache in [langs] (dieselbe Regel wie bei den Tags, Ticket #153).
+String? _majorityValue(List<String> langs, Map<String, String> byLang) {
+  final counts = <String, int>{};
+  for (final lang in langs) {
+    final sig = byLang[lang];
+    if (sig == null) continue;
+    counts[sig] = (counts[sig] ?? 0) + 1;
+  }
+  var expected = '';
+  var best = -1;
+  for (final lang in langs) {
+    final sig = byLang[lang];
+    if (sig == null) continue;
+    final count = counts[sig] ?? 0;
+    if (count > best) {
+      best = count;
+      expected = sig;
+    }
+  }
+  return best < 0 ? null : expected;
+}
+
+/// Trennzeichen fuer die Reihenfolge-Signatur (kommt in IDs nicht vor).
+const String _orderSeparator = '\u0000';
+
+/// Prueft, dass die Eintraege je `<kategorie>/<level>` in allen Sprachen in
+/// derselben Reihenfolge stehen (Ticket #155). Massgeblich ist die Mehrheit
+/// der Sprachen; abweichende Sprachen werden als Fehler gemeldet.
+void _checkCrossLanguageOrder(List<String> langs,
+    Map<String, Map<String, List<String>>> orders, Report report) {
+  final keys = orders.keys.toList()..sort();
+  for (final key in keys) {
+    final byLang = orders[key]!;
+    final sigs = <String, String>{};
+    for (final lang in langs) {
+      final order = byLang[lang];
+      if (order == null) continue;
+      sigs[lang] = order.join(_orderSeparator);
+    }
+    final expected = _majorityValue(langs, sigs);
+    if (expected == null) continue;
+    final expectedIds = expected.split(_orderSeparator);
+    for (final lang in langs) {
+      final sig = sigs[lang];
+      if (sig == null || sig == expected) continue;
+      report.check();
+      final actualIds = sig.split(_orderSeparator);
+      var position = 0;
+      while (position < expectedIds.length &&
+          position < actualIds.length &&
+          expectedIds[position] == actualIds[position]) {
+        position++;
+      }
+      final expectedId =
+          position < expectedIds.length ? expectedIds[position] : '(Ende)';
+      final actualId =
+          position < actualIds.length ? actualIds[position] : '(Ende)';
+      report.error('packs_$lang', key,
+          'Reihenfolge weicht von den anderen Sprachen ab: Position '
+          '${position + 1} erwartet "$expectedId", gefunden "$actualId"');
+    }
+  }
+}
+
+/// Prueft, dass dieselbe ID in allen Sprachen in derselben Gruppe (`group`)
+/// liegt (Ticket #155). Massgeblich ist die Mehrheit der Sprachen;
+/// abweichende Sprachen werden als Fehler gemeldet.
+void _checkCrossLanguageGroups(List<String> langs,
+    Map<String, Map<String, String>> groupSigs, Report report) {
+  final keys = groupSigs.keys.toList()..sort();
+  for (final key in keys) {
+    final byLang = groupSigs[key]!;
+    final expected = _majorityValue(langs, byLang);
+    if (expected == null) continue;
+    for (final lang in langs) {
+      final sig = byLang[lang];
+      if (sig == null || sig == expected) continue;
+      report.check();
+      report.error('packs_$lang', key,
+          'Gruppe weicht von den anderen Sprachen ab: erwartet "$expected", '
+          'gefunden "$sig"');
     }
   }
 }

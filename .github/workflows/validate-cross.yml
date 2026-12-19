@@ -1,0 +1,45 @@
+# Sprachuebergreifende Konsistenzpruefung (Ticket #155).
+#
+# Aufrufbarer Workflow (`workflow_call`): die acht Sprach-Repos
+# `learn_A_language_packs_<lang>` rufen ihn ueber ihren Workflow
+# `.github/workflows/cross-language-validation.yml` auf, sobald sich dort Daten
+# aendern. Damit laeuft die Pruefung auch bei Pack-Aenderungen, ohne dass
+# dieses Tooling-Repo angefasst wird.
+#
+# Kein Secret/Token noetig: Tooling-Repo und Sprach-Repos sind oeffentlich und
+# werden per HTTPS geklont. Geprueft wird read-only mit
+# `tools/validate_packs.dart` (JSON-Struktur, sprachuebergreifende IDs,
+# Reihenfolge, Gruppenzuordnung, Tags, Audio-Referenzen, Kursstruktur,
+# Manifest).
+name: Cross-language validation
+
+on:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Sprachpakete validieren
+    runs-on: ubuntu-latest
+    steps:
+      - name: Set up Dart
+        uses: dart-lang/setup-dart@v1.8.2
+        with:
+          # Gleiche Dart-Version wie im Tooling-Workflow (validate.yml).
+          sdk: '3.13.7'
+
+      - name: Tooling-Repo und Sprach-Repos auschecken
+        run: |
+          git clone --depth=1 \
+            https://github.com/fl-tech-design/learn_A_language_packs.git tooling
+          for lang in de en fr es el ru it pt; do
+            echo "== packs_${lang}"
+            git clone --depth=1 \
+              "https://github.com/fl-tech-design/learn_A_language_packs_${lang}.git" \
+              "packs_${lang}"
+          done
+
+      - name: Validator ausfuehren
+        run: dart run tooling/tools/validate_packs.dart --repos-root "$GITHUB_WORKSPACE"

@@ -283,6 +283,45 @@ void _writeRepo(Directory root, String lang) {
 }
 
 
+/// Haengt einen zusaetzlichen Nomen-Eintrag samt Audio-Platzhaltern an die
+/// Nomen-Datei einer Sprache an (Fixture fuer die Reihenfolge-/Gruppen-Tests,
+/// Ticket #155).
+void _appendNoun(Directory root, String lang, String id, {String? group}) {
+  final file = File('${root.path}/packs_$lang/language_dict/'
+      '${lang}_nouns/${lang}_nouns_a1.json');
+  final doc = _readJson(file);
+  final category = 'nouns';
+  final base = 'audio/$lang/$category/${category}_$id';
+  final refs = <String>[
+    '${base}_m.mp3',
+    '${base}_f.mp3',
+    '${base}_ex1_m.mp3',
+    '${base}_ex1_f.mp3',
+    '${base}_ex2_m.mp3',
+    '${base}_ex2_f.mp3',
+  ];
+  (doc['entries'] as List).add({
+    'id': id,
+    'group': group ?? '$category-group',
+    'word': 'Wort $id',
+    'ipa': 'ˈman',
+    'tags': {'topic': 'people', 'freq': 'high', 'sublevel': 'a1_1'},
+    'examples': ['Beispiel eins', 'Beispiel zwei'],
+    'audio': {'male': '${base}_m.mp3', 'female': '${base}_f.mp3'},
+    'examples_audio': {
+      'male': ['${base}_ex1_m.mp3', '${base}_ex2_m.mp3'],
+      'female': ['${base}_ex1_f.mp3', '${base}_ex2_f.mp3'],
+    },
+    if (lang != 'en') 'gender': 'm',
+    'plural': 'die Woerter',
+    'plural_type': 'regular',
+  });
+  _writeJson(file, doc);
+  for (final ref in refs) {
+    _touch(root, 'packs_$lang/$ref');
+  }
+}
+
 Map<String, dynamic> _readJson(File file) =>
     jsonDecode(file.readAsStringSync()) as Map<String, dynamic>;
 
@@ -1005,6 +1044,67 @@ Future<void> main() async {
     _expectExit(result, 1);
     _expectOut(result, 'Tags weichen von den anderen Sprachen ab');
     _expectOut(result, 'nouns/a1/people_01');
+  });
+
+  await _test('Ticket #155: gleiche Reihenfolge und Gruppen sind gueltig',
+      () async {
+    final root = await _fixture(['de', 'fr']);
+    for (final lang in ['de', 'fr']) {
+      _appendNoun(root, lang, 'people_02');
+    }
+    final result = await _runValidator(root, ['--lang', 'de', '--lang', 'fr']);
+    _expectExit(result, 0);
+  });
+
+  await _test(
+      'Ticket #155: abweichende Reihenfolge zwischen Sprachen wird erkannt',
+      () async {
+    final root = await _fixture(['de', 'fr']);
+    for (final lang in ['de', 'fr']) {
+      _appendNoun(root, lang, 'people_02');
+    }
+    final file =
+        File('${root.path}/packs_fr/language_dict/fr_nouns/fr_nouns_a1.json');
+    final doc = _readJson(file);
+    final entries = doc['entries'] as List;
+    entries.add(entries.removeAt(0));
+    _writeJson(file, doc);
+    final result = await _runValidator(root, ['--lang', 'de', '--lang', 'fr']);
+    _expectExit(result, 1);
+    _expectOut(result, 'Reihenfolge weicht von den anderen Sprachen ab');
+    _expectOut(result, 'nouns/a1');
+  });
+
+  await _test('Ticket #155: abweichende Gruppe zwischen Sprachen wird erkannt',
+      () async {
+    final root = await _fixture(['de', 'fr']);
+    for (final lang in ['de', 'fr']) {
+      _appendNoun(root, lang, 'people_02');
+    }
+    final file =
+        File('${root.path}/packs_fr/language_dict/fr_nouns/fr_nouns_a1.json');
+    final doc = _readJson(file);
+    ((doc['entries'] as List)[1] as Map<String, dynamic>)['group'] =
+        'andere-gruppe';
+    _writeJson(file, doc);
+    final result = await _runValidator(root, ['--lang', 'de', '--lang', 'fr']);
+    _expectExit(result, 1);
+    _expectOut(result, 'Gruppe weicht von den anderen Sprachen ab');
+    _expectOut(result, 'nouns/a1/people_02');
+  });
+
+  await _test('Ticket #155: abweichende Lesetext-Gruppe wird erkannt', () async {
+    final root = await _fixture(['de', 'fr']);
+    final file = File('${root.path}/packs_fr/language_dict/fr_reading_texts/'
+        'fr_reading_texts_a1.json');
+    final doc = _readJson(file);
+    ((doc['groups'] as List).first as Map<String, dynamic>)['id'] =
+        'anderes_thema';
+    _writeJson(file, doc);
+    final result = await _runValidator(root, ['--lang', 'de', '--lang', 'fr']);
+    _expectExit(result, 1);
+    _expectOut(result, 'Gruppe weicht von den anderen Sprachen ab');
+    _expectOut(result, 'reading_texts/a1/reading_01');
   });
 
   stdout.writeln('');

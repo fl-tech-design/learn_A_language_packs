@@ -25,6 +25,8 @@ learn_A_language_packs/
 ├── tools/validate_packs.dart  Read-only course-pack validator (Ticket #130)
 ├── tools/id_baseline.json     Pinned IDs; updated only with --update-baseline
 ├── tools/validate_packs_test.dart  Fixture self test for the validator
+├── .github/workflows/validate-cross.yml  Reusable workflow for pack-repo
+│                              pushes (Ticket #155), called via workflow_call
 ├── manifest/v2/manifest.json  Central release overview: one entry per course
 │                              pack (version + SHA-256 + release URL)
 └── README.md                  Data standards, formats and release process
@@ -583,6 +585,32 @@ pattern entry are an error (typo protection). The schema carries no audio. IDs
 are pinned under `sentence_patterns/<level>` (currently 3 groups with 7 patterns
 per language: `want_01`, `have_01`, `where_01`, `cost_01`, `from_01`, `live_01`,
 `work_01`).
+
+### Cross-language order and groups (Ticket #155)
+
+Beyond the ID sets (Ticket #130), `tools/validate_packs.dart` checks two more
+cross-language properties per `<category>/<level>`:
+
+- **Order**: the entries of every language must appear in the same order as in
+  the other languages (nouns, functions, adjectives, dialogues, reading texts,
+  sentence patterns; verbs by their sorted file names). A deviation is an error
+  (exit code 1) naming the first differing position.
+- **Groups**: an ID must belong to the same `group` in every language; for
+  reading texts and sentence patterns the group is the enclosing group's `id`.
+  Verbs carry no `group` field and are skipped.
+
+For both checks the majority of the eight languages is authoritative (same rule
+as the tags in Ticket #153); a language that deviates is reported as an error.
+Status 19.12.2026: all eight packs are identical in order and groups (0
+deviations), the validator run reports 0 errors and 0 warnings.
+
+Trigger: `.github/workflows/validate-cross.yml` in this repo is a reusable
+workflow (`on: workflow_call`). Each language repo calls it from
+`.github/workflows/cross-language-validation.yml` on every push that touches
+`language_dict/**`, `audio/**` or `manifest/**`, so data changes in a pack repo
+run the check without touching this repo. No secret or token is needed (public
+repos are cloned via HTTPS); a local `dart run tools/validate_packs.dart`
+behaves identically.
 
 ## Course pack format (Ticket #108)
 
