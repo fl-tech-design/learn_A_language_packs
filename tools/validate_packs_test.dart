@@ -325,6 +325,33 @@ void _appendNoun(Directory root, String lang, String id, {String? group}) {
 Map<String, dynamic> _readJson(File file) =>
     jsonDecode(file.readAsStringSync()) as Map<String, dynamic>;
 
+/// Wandelt das Fixture-Manifest einer Sprache in ein getrenntes Text-/Audio-
+/// Pack um (Fixture fuer Ticket #168): Text-Pack ohne Audio, dazu ein
+/// Audio-Pack mit eigener ID und `min_app_version` 1.48.0.
+void _splitManifest(Directory root, String lang) {
+  final file = File('${root.path}/packs_$lang/manifest/manifest.json');
+  final doc = _readJson(file);
+  final text =
+      Map<String, dynamic>.from((doc['packs'] as List).first as Map);
+  text['min_app_version'] = '1.48.0';
+  text['contents'] = ['language_dict'];
+  doc['packs'] = [
+    text,
+    {
+      'id': '${lang}_a1_audio',
+      'lang': lang,
+      'level': 'a1',
+      'version': '1.0.0',
+      'url': 'https://example.invalid/$lang/a1-v1.0.0/pack_${lang}_a1-audio.zip',
+      'size_bytes': 456,
+      'sha256': 'b' * 64,
+      'min_app_version': '1.48.0',
+      'contents': ['audio'],
+    },
+  ];
+  _writeJson(file, doc);
+}
+
 Future<void> main() async {
   await _test('gueltiges Geruest hat keine Fehler', () async {
     final root = await _fixture(['de']);
@@ -1105,6 +1132,54 @@ Future<void> main() async {
     _expectExit(result, 1);
     _expectOut(result, 'Gruppe weicht von den anderen Sprachen ab');
     _expectOut(result, 'reading_texts/a1/reading_01');
+  });
+
+  await _test('Ticket #168: getrenntes Text-/Audio-Pack ist gueltig', () async {
+    final root = await _fixture(['de']);
+    _splitManifest(root, 'de');
+    final result = await _runValidator(root, ['--lang', 'de']);
+    _expectExit(result, 0);
+  });
+
+  await _test('Ticket #168: Text-Pack mit audio neben Audio-Pack wird erkannt',
+      () async {
+    final root = await _fixture(['de']);
+    _splitManifest(root, 'de');
+    final file = File('${root.path}/packs_de/manifest/manifest.json');
+    final doc = _readJson(file);
+    (doc['packs'] as List).cast<Map>().first['contents'] = [
+      'language_dict',
+      'audio',
+    ];
+    _writeJson(file, doc);
+    final result = await _runValidator(root, ['--lang', 'de']);
+    _expectExit(result, 1);
+    _expectOut(result, 'Text-Pack darf kein');
+  });
+
+  await _test('Ticket #168: Audio-Pack unter min_app_version 1.48.0 wird erkannt',
+      () async {
+    final root = await _fixture(['de']);
+    _splitManifest(root, 'de');
+    final file = File('${root.path}/packs_de/manifest/manifest.json');
+    final doc = _readJson(file);
+    (doc['packs'] as List).cast<Map>().last['min_app_version'] = '1.28.0';
+    _writeJson(file, doc);
+    final result = await _runValidator(root, ['--lang', 'de']);
+    _expectExit(result, 1);
+    _expectOut(result, 'Audio-Pack braucht mindestens 1.48.0');
+  });
+
+  await _test('Ticket #168: Audio-Pack ohne Text-Pack wird erkannt', () async {
+    final root = await _fixture(['de']);
+    _splitManifest(root, 'de');
+    final file = File('${root.path}/packs_de/manifest/manifest.json');
+    final doc = _readJson(file);
+    doc['packs'] = [(doc['packs'] as List).last];
+    _writeJson(file, doc);
+    final result = await _runValidator(root, ['--lang', 'de']);
+    _expectExit(result, 1);
+    _expectOut(result, 'Audio-Pack ohne Text-Pack');
   });
 
   stdout.writeln('');
