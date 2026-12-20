@@ -4,9 +4,11 @@
 // central manifest `manifest/v2/manifest.json` (Ticket #108).
 //
 // Each language repository publishes one GitHub Release per course
-// (tag `<level>-v<version>`, asset `pack_<lang>_<level>.zip`) and a manifest
-// with URL, size and SHA-256 per course. This script only validates and merges
-// them - no language data is stored in this repository anymore.
+// (tag `<level>-v<version>`) with **two** assets since Ticket #168 -
+// `pack_<lang>_<level>.zip` (text) and `pack_<lang>_<level>-audio.zip` (audio) -
+// and a manifest with URL, size and SHA-256 per pack. This script only
+// validates and merges them - no language data is stored in this repository
+// anymore.
 //
 // Usage (from the repository root):
 //   dart run tools/build_manifest.dart
@@ -101,11 +103,14 @@ Future<void> main() async {
       '(${packs.length} packs, ${_human(total)})');
 }
 
-({String lang, String level})? _parseCoursePackId(String id) {
+({String lang, String level, bool audio})? _parseCoursePackId(String id) {
+  // Ticket #168: Text-Pack `<lang>_<level>` und Audio-Pack
+  // `<lang>_<level>_audio`.
   final parts = id.split('_');
-  if (parts.length != 2) return null;
+  final audio = parts.length == 3 && parts[2] == 'audio';
+  if (parts.length != 2 && !audio) return null;
   if (!levelTokens.contains(parts[1])) return null;
-  return (lang: parts[0], level: parts[1]);
+  return (lang: parts[0], level: parts[1], audio: audio);
 }
 
 int _comparePacks(Map<String, dynamic> a, Map<String, dynamic> b) {
@@ -114,8 +119,11 @@ int _comparePacks(Map<String, dynamic> a, Map<String, dynamic> b) {
   final lang = languageCodes.indexOf(idA.lang)
       .compareTo(languageCodes.indexOf(idB.lang));
   if (lang != 0) return lang;
-  return levelTokens.indexOf(idA.level)
+  final level = levelTokens.indexOf(idA.level)
       .compareTo(levelTokens.indexOf(idB.level));
+  if (level != 0) return level;
+  // Text-Pack vor Audio-Pack desselben Kurses.
+  return (idA.audio ? 1 : 0).compareTo(idB.audio ? 1 : 0);
 }
 
 Future<String> _get(String url) async {
