@@ -24,6 +24,11 @@
 //  - Leerer Audio-String "" = bewusst kein Audio (kein Fehler)
 //  - IDs muessen ueber alle Sprachen identisch sein und duerfen sich ohne
 //    `--update-baseline` nicht aendern (tools/id_baseline.json)
+//  - Manifest (Ticket #168): Pack-ID `<lang>_<level>` = Text-Pack
+//    (Woerterbuecher + Grammatik) oder `<lang>_<level>_audio` = Audio-Pack
+//    (genau ["audio"], `min_app_version` >= 1.48.0); sobald Audio-Packs
+//    existieren, darf kein Text-Pack mehr `audio` enthalten und jedes
+//    Audio-Pack braucht sein Text-Pack
 //  - Reihenfolge und Gruppenzuordnung (`group`) muessen je Kategorie/Level
 //    ueber alle Sprachen identisch sein (Ticket #155); massgeblich ist die
 //    Mehrheit der Sprachen. Verben haben kein `group`-Feld, ihre Reihenfolge
@@ -1708,10 +1713,13 @@ void _validateManifest(String repoPath, String lang, Report report) {
       continue;
     }
     final parts = (id as String).split('_');
-    if (parts.length != 2 || parts[0] != lang ||
+    // Ticket #168: Text-Pack `<lang>_<level>` und Audio-Pack
+    // `<lang>_<level>_audio`.
+    final isAudioPack = parts.length == 3 && parts[2] == 'audio';
+    if ((parts.length != 2 && !isAudioPack) || parts[0] != lang ||
         !levelTokens.contains(parts[1])) {
       report.error(rel, '$where.id',
-          'Pack-ID "$id" muss "<lang>_<level>" sein');
+          'Pack-ID "$id" muss "<lang>_<level>" oder "<lang>_<level>_audio" sein');
       continue;
     }
     final level = parts[1];
@@ -1728,7 +1736,9 @@ void _validateManifest(String repoPath, String lang, Report report) {
     if (pack['version'] != version) {
       report.error(rel, '$where.version', 'erwartet "$version"');
     }
-    final expectedSuffix = '/$level-v$version/pack_${lang}_$level.zip';
+    final expectedSuffix = isAudioPack
+        ? '/$level-v$version/pack_${lang}_$level-audio.zip'
+        : '/$level-v$version/pack_${lang}_$level.zip';
     final url = pack['url'];
     report.check();
     if (!_isNonEmptyString(url) ||
@@ -1750,6 +1760,10 @@ void _validateManifest(String repoPath, String lang, Report report) {
     if (!_isNonEmptyString(minApp) ||
         !semverPattern.hasMatch(minApp as String)) {
       report.error(rel, '$where.min_app_version', 'Version x.y.z erwartet');
+    } else if (isAudioPack && _semVerLessThan(minApp, '1.48.0')) {
+      // Ticket #168: Das Audio-Pack kennen nur App-Versionen ab 1.48.0.
+      report.error(rel, '$where.min_app_version',
+          'Audio-Pack braucht mindestens 1.48.0');
     }
     final contents = pack['contents'];
     report.check();
@@ -1762,8 +1776,62 @@ void _validateManifest(String repoPath, String lang, Report report) {
               rel, '$where.contents', 'unbekannter Eintrag "$content"');
         }
       }
+      // Ticket #168: Audio-Pack = nur Audio; Text-Pack braucht Woerterbuecher.
+      final set = contents.whereType<String>().toSet();
+      if (isAudioPack) {
+        if (set.length != 1 || !set.contains('audio')) {
+          report.error(rel, '$where.contents',
+              'Audio-Pack: genau ["audio"] erwartet');
+        }
+      } else if (!set.contains('language_dict')) {
+        report.error(
+            rel, '$where.contents', 'Text-Pack braucht "language_dict"');
+      }
     }
   }
+
+  // Ticket #168: Sobald Audio-Packs ausgeliefert werden, darf kein Text-Pack
+  // mehr Audio enthalten (sonst waere eine Sprache halb migriert) und jedes
+  // Audio-Pack braucht sein Text-Pack.
+  final audioIds = <String>[];
+  for (final pack in packs) {
+    if (pack is! Map<String, dynamic>) continue;
+    final id = pack['id'];
+    if (_isNonEmptyString(id) && (id as String).endsWith('_audio')) {
+      audioIds.add(id);
+    }
+  }
+  if (audioIds.isEmpty) return; // kombinierte Pakete (Stand 1.10.0)
+  for (final audioId in audioIds) {
+    final base = audioId.substring(0, audioId.length - '_audio'.length);
+    report.check();
+    if (!seen.containsKey(base)) {
+      report.error(rel, audioId, 'Audio-Pack ohne Text-Pack "$base"');
+    }
+  }
+  for (final pack in packs) {
+    if (pack is! Map<String, dynamic>) continue;
+    final id = pack['id'];
+    if (!_isNonEmptyString(id) || (id as String).endsWith('_audio')) continue;
+    final contents = pack['contents'];
+    report.check();
+    if (contents is List && contents.contains('audio')) {
+      report.error(
+          rel, '$id.contents',
+          'Text-Pack darf kein "audio" enthalten, sobald Audio-Packs '
+          'existieren');
+    }
+  }
+}
+
+/// true, wenn [a] kleiner als [b] ist (Format `x.y.z`, numerisch verglichen).
+bool _semVerLessThan(String a, String b) {
+  final pa = a.split('.').map(int.parse).toList();
+  final pb = b.split('.').map(int.parse).toList();
+  for (var i = 0; i < 3; i++) {
+    if (pa[i] != pb[i]) return pa[i] < pb[i];
+  }
+  return false;
 }
 
 void _checkCrossLanguage(List<String> langs,

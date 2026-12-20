@@ -614,21 +614,30 @@ behaves identically.
 
 ## Course pack format (Ticket #108)
 
-The build pipeline creates **one ZIP per course** (language + CEFR level):
+The build pipeline creates **two ZIPs per course** (language + CEFR level,
+Ticket #168) – a **text pack** and an **audio pack**:
 
 ```
-pack_<lang>_<level>.zip        e.g. pack_de_a1.zip, pack_de_a2.zip
+pack_<lang>_<level>.zip        e.g. pack_de_a1.zip     TEXT pack
 ├── pack.json                  Course metadata (see below)
 ├── language_dict/<lang>_<category>/...  Dictionary files of this course (if present)
-├── audio/<lang>/...           Audio files referenced by this level (if present)
 └── grammar/grammar_<lang>/... Grammar of this level (if present)
+
+pack_<lang>_<level>-audio.zip  e.g. pack_de_a1-audio.zip  AUDIO pack
+├── pack.json                  id = <lang>_<level>_audio, contents = ["audio"]
+└── audio/<lang>/...           Audio files referenced by this level
 ```
 
-The paths inside the ZIP are identical to the app's data directory, so an
-extracted pack works without path rewrites. `pack.json.contents` lists exactly
-the directories a pack contains in practice: `de_a2`–`de_c2` currently ship
-grammar only, `de_a1` ships dictionaries, audio and grammar, and the other A1
-packs ship dictionaries and audio.
+The paths inside the ZIPs are identical to the app's data directory, so
+extracted packs work without path rewrites. `pack.json.contents` lists exactly
+the directories a pack contains in practice: the text pack of `de_a1` ships
+dictionaries and grammar, `de_a2`–`de_c2` ship grammar only, the audio pack
+ships `audio` only.
+
+**Why two packs:** the app reads the mother-tongue pack only for translations and
+grammar (never its audio), so the automatic mother-tongue download must not pull
+100+ MB. The text pack is installed for every role; the audio pack only for
+courses the learner actually listens to.
 
 - Dictionary content is assigned to a level by the `<level>` suffix
   (`<lang>_verbs_a1/`, `<lang>_adjectives_a1.json`, `<lang>_dialogues_a1.json`, …).
@@ -649,12 +658,16 @@ packs ship dictionaries and audio.
   "level": "a1",
   "version": "1.8.0",
   "schema_version": 2,
-  "contents": ["language_dict", "audio", "grammar"],
+  "contents": ["language_dict", "grammar"],
   "license": "See repository / app license"
 }
 ```
 
-- `id` – course pack ID `<lang>_<level>`, used as marker name and validation key.
+The audio pack uses the same shape with `"id": "de_a1_audio"` and
+`"contents": ["audio"]`.
+
+- `id` – pack ID; `<lang>_<level>` for the text pack, `<lang>_<level>_audio`
+  for the audio pack (Ticket #168). Used as marker name and validation key.
 - `lang` / `level` – ISO 639-1 language code and lower-case CEFR level.
 - `version` – pack version (matches the release tag).
 - `schema_version` – format version of this pack.json (currently 2).
@@ -688,7 +701,10 @@ merges one entry per course pack:
 ```
 
 Download URLs are **immutable**: every course has its own GitHub Release tag
-`<level>-v<version>` (e.g. `a1-v1.8.0`) in its language repository.
+`<level>-v<version>` (e.g. `a1-v1.8.0`) in its language repository. Since
+Ticket #168 a course has **two entries**: the text pack (`pack_<lang>_<level>.zip`)
+and the audio pack (`pack_<lang>_<level>-audio.zip`, ID `<lang>_<level>_audio`,
+`min_app_version` ≥ `1.48.0`).
 
 The app does **not** read this central file: it loads one manifest per language
 repository, so a failing repository only hides its own courses. The central file
@@ -707,6 +723,7 @@ repository; the per-language manifests are served via GitHub's raw content CDN:
   `https://raw.githubusercontent.com/fl-tech-design/learn_A_language_packs_<lang>/main/manifest/manifest.json`
 - Course packs:
   `https://github.com/fl-tech-design/learn_A_language_packs_<lang>/releases/download/<level>-v<version>/pack_<lang>_<level>.zip`
+  (text) and `…/pack_<lang>_<level>-audio.zip` (audio, Ticket #168)
 
 Every version lives in its own immutable release tag – published ZIPs are never
 overwritten, so the manifest checksums always match the asset.
@@ -721,11 +738,12 @@ Course ZIPs are built in the language repositories (Dart SDK plus `zip` and
 dart run tools/build_packs.dart
 ```
 
-The script writes one ZIP per course to `build/dist/<level>/` and regenerates
-`manifest/manifest.json`. It aborts when a source file cannot be assigned to a
-course (never silently drops data), when a legacy `language_dict/<lang>/…` path
-would enter a pack, and lists missing referenced audio files in
-`build/missing-audio.txt`.
+The script writes **two ZIPs per course** (text + audio, Ticket #168) to
+`build/dist/<level>/` and regenerates `manifest/manifest.json` with one entry per
+ZIP. It aborts when a source file cannot be assigned to a course (never silently
+drops data), when a legacy `language_dict/<lang>/…` path would enter a pack, when
+the audio pack would contain anything but `audio/`, and lists missing referenced
+audio files in `build/missing-audio.txt`.
 
 The central overview is merged here once the language releases exist:
 
@@ -757,9 +775,12 @@ packs without using the new grammar files). The app loads them from 1.41.0+84
 1. In every **affected** `learn_A_language_packs_<lang>`: bump `packVersion` (and
    `minAppVersion` when the app-side requirements change) in
    `tools/build_packs.dart`, re-run the build and commit the sources plus the
-   regenerated `manifest/manifest.json`.
-2. Create one GitHub Release per course in the language repo
-   (`gh release create <level>-v<version> … build/dist/<level>/pack_<lang>_<level>.zip`)
+   regenerated `manifest/manifest.json`. Since Ticket #168 each course produces a
+   text pack **and** an audio pack; `minAppVersion` is `1.48.0` because older app
+   versions neither know the `<lang>_<level>_audio` ID nor survive a text pack
+   without audio.
+2. Create one GitHub Release per course in the language repo with **both** assets
+   (`gh release create <level>-v<version> … build/dist/<level>/pack_<lang>_<level>.zip build/dist/<level>/pack_<lang>_<level>-audio.zip`)
    so the manifest URLs resolve.
 3. Push the language repos to `main` – the app only sees a manifest version once
    the release assets exist.
@@ -773,7 +794,9 @@ uploaded assets.
 
 - Every course (language + level) has its **own Install / Update / Uninstall
   button**; the app compares the manifest version with the installed marker
-  version per course.
+  version per course. Since Ticket #168 the audio pack has its own row and its
+  own marker (`.pack_marker/<lang>_<level>_audio.json`); the mother-tongue role
+  installs the text pack only.
 - Install = download ZIP → verify size and SHA-256 against the manifest →
   extract into the app documents directory → write a marker
   (`.pack_marker/<lang>_<level>.json`) including the installed file list.
